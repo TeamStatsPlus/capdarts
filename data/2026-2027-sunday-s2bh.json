@@ -666,21 +666,6 @@
    0
   ],
   [
-   "Nolan Manahan",
-   "Glass N Stache",
-   1.66,
-   6,
-   2,
-   1,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Charles Adger",
    "Team Titos",
    1.66,
@@ -692,6 +677,21 @@
    10,
    6,
    2,
+   0,
+   0
+  ],
+  [
+   "Nolan Manahan",
+   "Glass N Stache",
+   1.66,
+   6,
+   2,
+   1,
+   0,
+   0,
+   2,
+   0,
+   0,
    0,
    0
   ],
@@ -917,24 +917,24 @@
    29
   ],
   [
-   "Neal Kenyon",
-   "One Hole Off",
-   19.32,
-   42,
-   14,
-   3,
-   0,
-   0,
-   1,
-   26
-  ],
-  [
    "Donovan Caraballo",
    "Talk Darty To Me",
    19.32,
    49,
    12,
    4,
+   0,
+   0,
+   1,
+   26
+  ],
+  [
+   "Neal Kenyon",
+   "One Hole Off",
+   19.32,
+   42,
+   14,
+   3,
    0,
    0,
    1,
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-11-28T11:58:36Z"
+ "updated": "2026-11-28T20:18:38Z"
 }
