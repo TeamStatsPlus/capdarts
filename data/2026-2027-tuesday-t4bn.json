@@ -172,16 +172,16 @@
     2.18
    ],
    [
-    "Mike Fischer",
-    "Show Your Tips",
-    1.08,
-    1.17
-   ],
-   [
     "Will Zimmer",
     "AM Lumber",
     2.23,
     2.32
+   ],
+   [
+    "Mike Fischer",
+    "Show Your Tips",
+    1.08,
+    1.17
    ]
   ],
   "x": [
@@ -372,6 +372,21 @@
    0
   ],
   [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.1,
+   18,
+   8,
+   6,
+   1,
+   0,
+   5,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Jose Santiago",
    "Dartbags",
    2.1,
@@ -387,17 +402,17 @@
    0
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.1,
-   18,
-   8,
-   6,
-   1,
-   0,
+   "John Bailey",
+   "Chicks And Dicks",
+   2.08,
+   12,
    5,
    1,
+   1,
    0,
+   3,
+   1,
+   1,
    0,
    0
   ],
@@ -427,21 +442,6 @@
    0,
    2,
    2,
-   1,
-   0,
-   0
-  ],
-  [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.08,
-   12,
-   5,
-   1,
-   1,
-   0,
-   3,
-   1,
    1,
    0,
    0
@@ -537,21 +537,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   1.96,
-   15,
-   3,
-   5,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    1.96,
@@ -563,6 +548,21 @@
    6,
    3,
    0,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   1.96,
+   15,
+   3,
+   5,
+   0,
+   0,
+   4,
+   2,
+   1,
    0,
    0
   ],
@@ -792,6 +792,21 @@
    0
   ],
   [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.64,
+   27,
+   6,
+   7,
+   0,
+   0,
+   3,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "Jim Oneill",
    "Points And Pints",
    1.64,
@@ -833,21 +848,6 @@
    3,
    4,
    0,
-   0,
-   0
-  ],
-  [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.64,
-   27,
-   6,
-   7,
-   0,
-   0,
-   3,
-   1,
-   2,
    0,
    0
   ],
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Tricia Busardo",
-   "Aiming Fluid",
-   1.38,
-   27,
-   2,
-   6,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Joey Tortora",
    "Points And Pints",
    1.38,
@@ -1058,6 +1043,21 @@
    2,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Tricia Busardo",
+   "Aiming Fluid",
+   1.38,
+   27,
+   2,
+   6,
+   0,
+   0,
+   4,
+   2,
+   1,
    0,
    0
   ],
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-11-29T10:40:46Z"
+ "updated": "2026-11-29T19:25:08Z"
 }
