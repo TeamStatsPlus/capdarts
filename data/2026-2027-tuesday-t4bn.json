@@ -172,16 +172,16 @@
     2.18
    ],
    [
-    "Will Zimmer",
-    "AM Lumber",
-    2.23,
-    2.32
-   ],
-   [
     "Mike Fischer",
     "Show Your Tips",
     1.08,
     1.17
+   ],
+   [
+    "Will Zimmer",
+    "AM Lumber",
+    2.23,
+    2.32
    ]
   ],
   "x": [
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "Brad Paradise",
-   "Dartbags",
-   1.98,
-   24,
-   8,
-   10,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Jasen Torres",
    "Trippin On Trips",
    1.98,
@@ -518,6 +503,21 @@
    2,
    3,
    2,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   1.98,
+   24,
+   8,
+   10,
+   0,
+   0,
+   7,
+   0,
+   1,
    0,
    0
   ],
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-11-29T02:15:29Z"
+ "updated": "2026-11-29T10:40:46Z"
 }
