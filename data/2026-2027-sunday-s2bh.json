@@ -6,13 +6,8 @@
  "standings": [
   [
    "One Hole Off",
-   68,
-   23
-  ],
-  [
-   "We Dem Boyz",
-   58,
-   33
+   75,
+   29
   ],
   [
    "Tintins",
@@ -20,8 +15,8 @@
    34
   ],
   [
-   "Docs Crew",
-   51,
+   "We Dem Boyz",
+   64,
    40
   ],
   [
@@ -35,19 +30,19 @@
    47
   ],
   [
+   "Docs Crew",
+   56,
+   48
+  ],
+  [
    "Night Shot",
    63,
    54
   ],
   [
    "Team Titos",
-   61,
-   56
-  ],
-  [
-   "Fing The Neighbors",
-   38,
-   40
+   69,
+   61
   ],
   [
    "Glass N Stache",
@@ -55,9 +50,14 @@
    40
   ],
   [
-   "Ones Are Closed",
+   "Fing The Neighbors",
    42,
-   62
+   49
+  ],
+  [
+   "Ones Are Closed",
+   51,
+   66
   ],
   [
    "Talk Darty To Me",
@@ -82,18 +82,18 @@
  ],
  "results": [
   [
-   "One Hole Off",
-   "Night Shot",
-   "11/15/2026",
-   8,
-   10,
-   3
-  ],
-  [
    "The Dartbags",
    "We Dem Boyz",
    "11/22/2026",
    9,
+   9,
+   4
+  ],
+  [
+   "Ones Are Closed",
+   "Fing The Neighbors",
+   "11/29/2026",
+   10,
    9,
    4
   ],
@@ -106,34 +106,26 @@
    4
   ],
   [
+   "Team Titos",
    "Docs Crew",
-   "Double 1s",
-   "11/22/2026",
-   9,
+   "11/29/2026",
+   10,
    8,
    5
-  ],
-  [
-   "Fing The Neighbors",
-   "Talk Darty To Me",
-   "11/22/2026",
-   9,
-   7,
-   6
-  ],
-  [
-   "Team Titos",
-   "Brothas",
-   "11/22/2026",
-   9,
-   7,
-   6
   ],
   [
    "TWINS",
    "Ones Are Closed",
    "11/23/2026",
    9,
+   7,
+   6
+  ],
+  [
+   "One Hole Off",
+   "We Dem Boyz",
+   "11/29/2026",
+   10,
    7,
    6
   ],
@@ -146,18 +138,18 @@
    6
   ],
   [
-   "Ones Are Closed",
-   "TWINS",
-   "11/23/2026",
+   "Talk Darty To Me",
+   "Fing The Neighbors",
+   "11/22/2026",
    9,
    6,
    7
   ],
   [
-   "Talk Darty To Me",
-   "Fing The Neighbors",
-   "11/22/2026",
-   9,
+   "We Dem Boyz",
+   "One Hole Off",
+   "11/29/2026",
+   10,
    6,
    7
   ],
@@ -186,10 +178,18 @@
    8
   ],
   [
-   "We Dem Boyz",
-   "The Dartbags",
-   "11/22/2026",
-   9,
+   "Docs Crew",
+   "Team Titos",
+   "11/29/2026",
+   10,
+   5,
+   8
+  ],
+  [
+   "Fing The Neighbors",
+   "Ones Are Closed",
+   "11/29/2026",
+   10,
    4,
    9
   ],
@@ -205,42 +205,42 @@
  "improved": {
   "c": [
    [
-    "Charles Adger",
-    "Team Titos",
-    1.57,
-    1.66
+    "Andrew Williams",
+    "One Hole Off",
+    2.33,
+    2.38
    ],
    [
-    "Dustin Nelson",
-    "TWINS",
-    1.63,
-    1.69
+    "Ken Azzarello",
+    "Ones Are Closed",
+    1.28,
+    1.31
    ],
    [
-    "Dave Heschke",
-    "Fing The Neighbors",
-    1.83,
-    1.88
+    "Robyn Ralston",
+    "We Dem Boyz",
+    1.99,
+    2.02
    ]
   ],
   "x": [
    [
-    "Dustin Nelson",
-    "TWINS",
-    17.21,
-    18.01
+    "Cameron Giles",
+    "Team Titos",
+    19.23,
+    19.5
    ],
    [
-    "Adam Martinez",
-    "Talk Darty To Me",
-    19.0,
-    19.48
+    "James Davis",
+    "Ones Are Closed",
+    19.84,
+    20.06
    ],
    [
-    "Enzo Maiola",
-    "Docs Crew",
-    24.57,
-    24.83
+    "Dave Heschke",
+    "Fing The Neighbors",
+    16.92,
+    17.12
    ]
   ]
  },
@@ -263,29 +263,44 @@
   [
    "Dave Coin",
    "We Dem Boyz",
-   2.54,
-   36,
+   2.5,
+   42,
    14,
-   9,
+   13,
    1,
    0,
-   15,
-   8,
-   4,
+   16,
+   9,
+   5,
    0,
    0
   ],
   [
-   "Enzo Maiola",
-   "Docs Crew",
-   2.4,
+   "Andrew Williams",
+   "One Hole Off",
+   2.38,
    42,
    14,
-   9,
+   16,
+   1,
+   2,
+   10,
+   10,
+   4,
+   0,
+   1
+  ],
+  [
+   "Enzo Maiola",
+   "Docs Crew",
+   2.37,
+   48,
+   15,
+   10,
    2,
    0,
-   12,
-   7,
+   16,
+   8,
    5,
    0,
    1
@@ -302,36 +317,6 @@
    17,
    12,
    6,
-   0,
-   1
-  ],
-  [
-   "Andrew Williams",
-   "One Hole Off",
-   2.33,
-   36,
-   13,
-   15,
-   1,
-   2,
-   7,
-   8,
-   3,
-   0,
-   1
-  ],
-  [
-   "Neal Kenyon",
-   "One Hole Off",
-   2.26,
-   36,
-   15,
-   13,
-   0,
-   0,
-   11,
-   3,
-   2,
    0,
    1
   ],
@@ -366,6 +351,21 @@
    0
   ],
   [
+   "Neal Kenyon",
+   "One Hole Off",
+   2.18,
+   42,
+   16,
+   14,
+   0,
+   0,
+   11,
+   4,
+   2,
+   0,
+   1
+  ],
+  [
    "David Caesar",
    "Night Shot",
    2.17,
@@ -384,12 +384,12 @@
    "James Davis",
    "Ones Are Closed",
    2.17,
-   48,
-   11,
-   3,
+   54,
+   13,
+   5,
    1,
    0,
-   17,
+   18,
    4,
    2,
    0,
@@ -413,44 +413,44 @@
   [
    "Steve Bauman",
    "Docs Crew",
-   2.13,
-   36,
-   7,
-   10,
+   2.1,
+   42,
+   8,
+   11,
    0,
    0,
-   4,
    5,
    6,
+   7,
    0,
    1
   ],
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   1.99,
-   36,
-   9,
+   2.02,
+   42,
+   13,
    14,
    1,
    0,
-   10,
+   13,
    1,
-   3,
+   4,
    1,
    0
   ],
   [
    "Jason Miles",
    "Fing The Neighbors",
-   1.99,
-   36,
+   1.97,
+   42,
    9,
-   9,
+   11,
    0,
    0,
    10,
-   2,
+   3,
    1,
    0,
    1
@@ -473,30 +473,15 @@
   [
    "Cameron Giles",
    "Team Titos",
-   1.91,
-   48,
-   17,
-   6,
+   1.89,
+   54,
+   19,
+   8,
    1,
    0,
-   7,
+   8,
    3,
    0,
-   0,
-   0
-  ],
-  [
-   "Dave Heschke",
-   "Fing The Neighbors",
-   1.88,
-   36,
-   9,
-   9,
-   0,
-   0,
-   7,
-   0,
-   1,
    0,
    0
   ],
@@ -512,6 +497,21 @@
    17,
    3,
    2,
+   0,
+   0
+  ],
+  [
+   "Dave Heschke",
+   "Fing The Neighbors",
+   1.87,
+   42,
+   11,
+   9,
+   0,
+   0,
+   7,
+   0,
+   1,
    0,
    0
   ],
@@ -636,6 +636,21 @@
    0
   ],
   [
+   "Charles Adger",
+   "Team Titos",
+   1.69,
+   54,
+   8,
+   19,
+   0,
+   0,
+   11,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Dustin Nelson",
    "TWINS",
    1.69,
@@ -661,21 +676,6 @@
    0,
    7,
    4,
-   2,
-   0,
-   0
-  ],
-  [
-   "Charles Adger",
-   "Team Titos",
-   1.66,
-   48,
-   6,
-   17,
-   0,
-   0,
-   10,
-   6,
    2,
    0,
    0
@@ -743,13 +743,13 @@
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   1.28,
-   36,
-   3,
-   9,
+   1.31,
+   42,
+   5,
+   11,
    0,
    0,
-   4,
+   5,
    2,
    0,
    0,
@@ -775,14 +775,14 @@
   [
    "Enzo Maiola",
    "Docs Crew",
-   24.83,
-   49,
-   17,
-   16,
+   24.72,
+   56,
+   19,
+   18,
    0,
    0,
    0,
-   54
+   59
   ],
   [
    "Justin Southwick",
@@ -821,52 +821,52 @@
    54
   ],
   [
+   "Andrew Williams",
+   "One Hole Off",
+   21.94,
+   49,
+   17,
+   7,
+   0,
+   0,
+   1,
+   37
+  ],
+  [
    "Dave Coin",
    "We Dem Boyz",
-   21.97,
-   42,
-   14,
+   21.36,
+   49,
+   16,
    7,
    0,
    0,
    0,
-   31
-  ],
-  [
-   "Andrew Williams",
-   "One Hole Off",
-   21.84,
-   42,
-   13,
-   6,
-   0,
-   0,
-   1,
-   30
+   34
   ],
   [
    "Steve Bauman",
    "Docs Crew",
-   21.03,
-   42,
-   10,
+   21.07,
+   49,
+   11,
+   2,
    0,
    0,
    0,
-   0,
-   33
+   35
   ],
   [
    "James Davis",
    "Ones Are Closed",
-   19.84,
-   56,
-   24,
-   3,
+   20.06,
+   63,
+   29,
+   4,
    0,
    0,
    0,
-   38
+   43
   ],
   [
    "Sean Crowell",
@@ -879,6 +879,18 @@
    0,
    0,
    42
+  ],
+  [
+   "Cameron Giles",
+   "Team Titos",
+   19.5,
+   63,
+   18,
+   13,
+   0,
+   0,
+   0,
+   39
   ],
   [
    "Adam Martinez",
@@ -929,18 +941,6 @@
    26
   ],
   [
-   "Neal Kenyon",
-   "One Hole Off",
-   19.32,
-   42,
-   14,
-   3,
-   0,
-   0,
-   1,
-   26
-  ],
-  [
    "Tony Maiola",
    "Docs Crew",
    19.26,
@@ -953,18 +953,6 @@
    6
   ],
   [
-   "Cameron Giles",
-   "Team Titos",
-   19.23,
-   56,
-   17,
-   12,
-   0,
-   0,
-   0,
-   33
-  ],
-  [
    "TJ Vay",
    "Tintins",
    19.16,
@@ -975,6 +963,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Neal Kenyon",
+   "One Hole Off",
+   19.16,
+   49,
+   15,
+   3,
+   0,
+   0,
+   1,
+   33
   ],
   [
    "Claude Yeoumas",
@@ -1013,6 +1013,18 @@
    19
   ],
   [
+   "Jason Miles",
+   "Fing The Neighbors",
+   17.79,
+   49,
+   15,
+   1,
+   0,
+   0,
+   2,
+   15
+  ],
+  [
    "Karl Taylor",
    "Tires And Soda",
    17.78,
@@ -1023,18 +1035,6 @@
    0,
    0,
    26
-  ],
-  [
-   "Jason Miles",
-   "Fing The Neighbors",
-   17.78,
-   42,
-   14,
-   1,
-   0,
-   0,
-   2,
-   14
   ],
   [
    "Jeff Bush",
@@ -1051,26 +1051,26 @@
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   17.41,
-   42,
+   17.56,
+   49,
    8,
    3,
    0,
    0,
    0,
-   18
+   20
   ],
   [
    "Dave Heschke",
    "Fing The Neighbors",
-   16.92,
-   42,
-   6,
-   1,
+   17.12,
+   49,
+   7,
+   3,
    0,
    0,
    1,
-   10
+   14
   ],
   [
    "Chaz Carley",
@@ -1099,14 +1099,14 @@
   [
    "Charles Adger",
    "Team Titos",
-   15.94,
-   56,
-   8,
-   2,
+   16.06,
+   63,
+   11,
+   3,
    0,
    0,
    0,
-   21
+   23
   ],
   [
    "Nolan Manahan",
@@ -1171,14 +1171,14 @@
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   13.51,
-   42,
+   13.57,
+   49,
    4,
    0,
    0,
    0,
    0,
-   3
+   6
   ],
   [
    "Jenna Roelle",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-11-29T19:24:16Z"
+ "updated": "2026-11-30T01:59:47Z"
 }
