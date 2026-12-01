@@ -6,13 +6,8 @@
  "standings": [
   [
    "RamRod",
-   79,
-   56
-  ],
-  [
-   "The Four Horseman",
-   78,
-   57
+   86,
+   64
   ],
   [
    "Right There",
@@ -20,14 +15,19 @@
    64
   ],
   [
+   "The Four Horseman",
+   86,
+   64
+  ],
+  [
    "Take It Out",
-   72,
-   63
+   83,
+   67
   ],
   [
    "Wrong Hole",
-   58,
-   62
+   64,
+   71
   ],
   [
    "Dartbags",
@@ -36,16 +36,24 @@
   ],
   [
    "Roasted Shenanigans",
-   52,
-   68
+   61,
+   74
   ],
   [
    "Connor And The Jets",
-   45,
-   90
+   49,
+   101
   ]
  ],
  "results": [
+  [
+   "Take It Out",
+   "Connor And The Jets",
+   "11/30/2026",
+   10,
+   11,
+   4
+  ],
   [
    "Right There",
    "Dartbags",
@@ -55,50 +63,34 @@
    5
   ],
   [
-   "Connor And The Jets",
-   "Right There",
-   "11/23/2026",
-   9,
-   9,
-   6
-  ],
-  [
-   "RamRod",
-   "Take It Out",
-   "11/23/2026",
-   9,
+   "Roasted Shenanigans",
+   "Wrong Hole",
+   "11/30/2026",
+   10,
    9,
    6
   ],
   [
    "The Four Horseman",
-   "Roasted Shenanigans",
-   "11/23/2026",
-   9,
-   9,
-   6
-  ],
-  [
-   "Roasted Shenanigans",
-   "The Four Horseman",
-   "11/23/2026",
-   9,
-   6,
-   9
-  ],
-  [
-   "Take It Out",
    "RamRod",
-   "11/23/2026",
-   9,
-   6,
-   9
+   "11/30/2026",
+   10,
+   8,
+   7
+  ],
+  [
+   "RamRod",
+   "The Four Horseman",
+   "11/30/2026",
+   10,
+   7,
+   8
   ],
   [
    "Wrong Hole",
-   "Dartbags",
-   "11/23/2026",
-   9,
+   "Roasted Shenanigans",
+   "11/30/2026",
+   10,
    6,
    9
   ],
@@ -109,35 +101,55 @@
    10,
    5,
    10
+  ],
+  [
+   "Connor And The Jets",
+   "Take It Out",
+   "11/30/2026",
+   10,
+   4,
+   11
   ]
  ],
  "improved": {
   "c": [
    [
-    "Bailey Plummer",
-    "Dartbags",
-    2.01,
-    2.02
+    "Sarah McKnight",
+    "Take It Out",
+    1.55,
+    1.72
    ],
    [
-    "Tim Olmsted",
-    "Dartbags",
-    1.84,
-    1.85
+    "Todd Hanley",
+    "Take It Out",
+    2.02,
+    2.14
    ],
    [
-    "Sean Clarke",
-    "Dartbags",
-    2.27,
-    2.28
+    "Johnny Spinks",
+    "The Four Horseman",
+    2.25,
+    2.36
    ]
   ],
   "x": [
    [
-    "Anthony Alletto",
-    "Dartbags",
-    15.85,
-    15.9
+    "Sarah McKnight",
+    "Take It Out",
+    10.28,
+    12.24
+   ],
+   [
+    "Sean Grimes",
+    "Wrong Hole",
+    20.01,
+    20.43
+   ],
+   [
+    "Roger Furmanski",
+    "The Four Horseman",
+    19.13,
+    19.52
    ]
   ]
  },
@@ -145,15 +157,15 @@
   [
    "Brad Virkler",
    "RamRod",
-   3.36,
-   27,
-   11,
-   4,
+   3.41,
+   30,
+   12,
+   5,
    2,
    0,
-   19,
-   8,
-   15,
+   22,
+   11,
+   16,
    1,
    2
   ],
@@ -161,13 +173,13 @@
    "Chad Benedict",
    "Wrong Hole",
    2.93,
-   24,
+   27,
    9,
    5,
+   2,
    1,
-   1,
-   10,
-   5,
+   11,
+   6,
    6,
    2,
    1
@@ -205,14 +217,14 @@
   [
    "Greg Poltorak",
    "Take It Out",
-   2.61,
-   27,
-   8,
-   5,
+   2.6,
+   30,
+   9,
+   6,
    1,
    0,
-   10,
-   7,
+   12,
+   8,
    4,
    0,
    0
@@ -235,14 +247,14 @@
   [
    "Joel Diaz",
    "RamRod",
-   2.5,
-   24,
-   12,
+   2.53,
+   27,
+   13,
    3,
    0,
    0,
-   14,
-   7,
+   16,
+   8,
    4,
    0,
    1
@@ -250,32 +262,32 @@
   [
    "Roger Furmanski",
    "The Four Horseman",
-   2.48,
-   27,
+   2.5,
+   30,
    14,
-   1,
+   2,
    1,
    0,
-   13,
+   14,
    9,
-   2,
+   3,
    0,
    1
   ],
   [
-   "Nick Pritchard",
-   "The Four Horseman",
-   2.41,
-   27,
-   15,
+   "Chris Hattala",
+   "Roasted Shenanigans",
+   2.4,
    3,
    2,
    1,
-   5,
-   5,
-   5,
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Mike Murphy",
@@ -293,6 +305,21 @@
    0
   ],
   [
+   "Nick Pritchard",
+   "The Four Horseman",
+   2.37,
+   30,
+   17,
+   3,
+   2,
+   1,
+   6,
+   5,
+   5,
+   0,
+   1
+  ],
+  [
    "Chris Jones",
    "Right There",
    2.36,
@@ -308,17 +335,32 @@
    0
   ],
   [
+   "Johnny Spinks",
+   "The Four Horseman",
+   2.36,
+   30,
+   9,
+   10,
+   0,
+   0,
+   10,
+   12,
+   3,
+   0,
+   0
+  ],
+  [
    "Scott Prince",
    "The Four Horseman",
    2.33,
-   27,
+   30,
    4,
    8,
-   1,
+   2,
    0,
    12,
-   5,
-   1,
+   6,
+   2,
    0,
    1
   ],
@@ -356,29 +398,14 @@
    "Sean Grimes",
    "Wrong Hole",
    2.27,
-   24,
-   7,
+   27,
+   8,
    4,
    3,
    0,
-   7,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
-   "Johnny Spinks",
-   "The Four Horseman",
-   2.25,
-   27,
-   7,
-   9,
-   0,
-   0,
    8,
-   9,
-   2,
+   6,
+   3,
    0,
    0
   ],
@@ -400,43 +427,43 @@
   [
    "James Oneal",
    "Roasted Shenanigans",
-   2.19,
-   18,
-   9,
-   2,
+   2.2,
+   21,
+   10,
+   3,
+   1,
    0,
-   0,
    9,
-   5,
+   6,
    5,
    0,
    1
   ],
   [
-   "Tony Villani",
-   "Wrong Hole",
+   "Keith West",
+   "Take It Out",
    2.18,
-   21,
+   27,
+   9,
    5,
+   0,
+   0,
+   11,
    2,
-   0,
-   0,
-   7,
-   4,
-   3,
+   1,
    0,
    0
   ],
   [
-   "Keith West",
+   "Todd Hanley",
    "Take It Out",
-   2.17,
-   24,
-   8,
+   2.14,
+   9,
+   7,
+   0,
+   0,
+   0,
    3,
-   0,
-   0,
-   10,
    1,
    1,
    0,
@@ -445,32 +472,47 @@
   [
    "Brett ONeal",
    "Roasted Shenanigans",
-   2.05,
-   21,
-   7,
+   2.08,
+   24,
+   10,
    4,
    1,
    0,
-   5,
+   7,
    2,
    1,
    0,
    3
   ],
   [
-   "Todd Hanley",
-   "Take It Out",
-   2.02,
-   6,
+   "Tony Villani",
+   "Wrong Hole",
+   2.06,
+   24,
    5,
+   2,
    0,
    0,
-   0,
-   1,
-   1,
-   1,
+   8,
+   4,
+   3,
    0,
    0
+  ],
+  [
+   "Steve Wehry",
+   "RamRod",
+   2.05,
+   27,
+   7,
+   6,
+   1,
+   0,
+   10,
+   2,
+   0,
+   0,
+   1
   ],
   [
    "Bailey Plummer",
@@ -484,21 +526,6 @@
    13,
    5,
    2,
-   0,
-   1
-  ],
-  [
-   "Steve Wehry",
-   "RamRod",
-   2.01,
-   24,
-   6,
-   6,
-   1,
-   0,
-   8,
-   1,
-   0,
    0,
    1
   ],
@@ -533,6 +560,21 @@
    0
   ],
   [
+   "Matt Kraft",
+   "Wrong Hole",
+   1.96,
+   24,
+   7,
+   3,
+   0,
+   0,
+   8,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
    "Brian Faucher",
    "RamRod",
    1.94,
@@ -548,6 +590,21 @@
    0
   ],
   [
+   "Connor Starr",
+   "Connor And The Jets",
+   1.93,
+   27,
+   9,
+   4,
+   2,
+   0,
+   4,
+   5,
+   2,
+   0,
+   0
+  ],
+  [
    "Marc Hinds",
    "Roasted Shenanigans",
    1.91,
@@ -559,36 +616,6 @@
    0,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Matt Kraft",
-   "Wrong Hole",
-   1.91,
-   21,
-   6,
-   3,
-   0,
-   0,
-   6,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
-   "Connor Starr",
-   "Connor And The Jets",
-   1.88,
-   24,
-   7,
-   4,
-   1,
-   0,
-   3,
-   4,
-   2,
    0,
    0
   ],
@@ -653,15 +680,30 @@
    0
   ],
   [
+   "Sarah McKnight",
+   "Take It Out",
+   1.72,
+   6,
+   4,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Samuel Gordinier",
    "Connor And The Jets",
-   1.7,
-   27,
+   1.67,
+   30,
    8,
+   4,
+   0,
+   0,
    3,
-   0,
-   0,
-   2,
    3,
    0,
    0,
@@ -683,75 +725,60 @@
    0
   ],
   [
-   "Sarah McKnight",
-   "Take It Out",
-   1.55,
-   3,
-   2,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Blake Stevenson",
    "RamRod",
-   1.51,
-   21,
-   8,
-   4,
-   0,
-   0,
-   5,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
-   "John Wiemer",
-   "Connor And The Jets",
-   1.47,
+   1.54,
    24,
+   9,
    5,
    1,
+   0,
+   6,
    1,
-   0,
-   4,
    2,
-   0,
    0,
    0
   ],
   [
    "Angie Coville",
    "Roasted Shenanigans",
-   1.43,
-   24,
+   1.48,
+   27,
    4,
-   5,
+   7,
    0,
    0,
-   6,
+   7,
    0,
    1,
    0,
    0
   ],
   [
+   "John Wiemer",
+   "Connor And The Jets",
+   1.43,
+   27,
+   5,
+   1,
+   1,
+   0,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Harrison",
    "Connor And The Jets",
-   1.42,
-   24,
+   1.41,
+   27,
    5,
    2,
    0,
    0,
-   4,
+   5,
    1,
    0,
    0,
@@ -777,26 +804,26 @@
   [
    "Brad Virkler",
    "RamRod",
-   27.01,
-   36,
-   13,
-   20,
+   27.03,
+   40,
+   15,
+   22,
    0,
    0,
    2,
-   64
+   70
   ],
   [
    "Joel Diaz",
    "RamRod",
-   23.73,
-   32,
-   12,
-   10,
+   23.72,
+   36,
+   13,
+   11,
    0,
    0,
    1,
-   47
+   51
   ],
   [
    "Fred James",
@@ -811,28 +838,28 @@
    75
   ],
   [
-   "Scott Prince",
-   "The Four Horseman",
-   23.03,
-   36,
-   12,
-   10,
-   0,
-   0,
-   0,
-   45
-  ],
-  [
    "Chad Benedict",
    "Wrong Hole",
-   22.69,
-   32,
-   6,
+   22.86,
+   36,
+   9,
    0,
    0,
    0,
    7,
-   48
+   54
+  ],
+  [
+   "Scott Prince",
+   "The Four Horseman",
+   22.58,
+   40,
+   13,
+   10,
+   0,
+   0,
+   0,
+   50
   ],
   [
    "Jamie Johnson",
@@ -847,28 +874,16 @@
    16
   ],
   [
-   "Todd Hanley",
-   "Take It Out",
-   21.74,
-   8,
-   3,
-   3,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Nick Pritchard",
    "The Four Horseman",
-   21.73,
-   36,
-   8,
-   8,
+   21.95,
+   40,
+   10,
+   10,
    0,
    0,
    0,
-   43
+   47
   ],
   [
    "Mike Murphy",
@@ -883,6 +898,18 @@
    4
   ],
   [
+   "Todd Hanley",
+   "Take It Out",
+   21.45,
+   12,
+   5,
+   3,
+   0,
+   0,
+   0,
+   11
+  ],
+  [
    "Sean Clarke",
    "Dartbags",
    21.11,
@@ -895,6 +922,30 @@
    48
   ],
   [
+   "Greg Poltorak",
+   "Take It Out",
+   21.08,
+   40,
+   13,
+   3,
+   0,
+   0,
+   2,
+   52
+  ],
+  [
+   "Chris Hattala",
+   "Roasted Shenanigans",
+   20.97,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  [
    "Chris Nesci",
    "Right There",
    20.91,
@@ -905,30 +956,6 @@
    0,
    1,
    42
-  ],
-  [
-   "Johnny Spinks",
-   "The Four Horseman",
-   20.85,
-   36,
-   8,
-   3,
-   0,
-   0,
-   1,
-   37
-  ],
-  [
-   "Greg Poltorak",
-   "Take It Out",
-   20.73,
-   36,
-   10,
-   2,
-   0,
-   0,
-   1,
-   46
   ],
   [
    "Pat Childs",
@@ -957,10 +984,22 @@
   [
    "Sean Grimes",
    "Wrong Hole",
-   20.01,
-   32,
-   11,
+   20.43,
+   36,
+   12,
    0,
+   0,
+   0,
+   3,
+   45
+  ],
+  [
+   "Johnny Spinks",
+   "The Four Horseman",
+   20.42,
+   40,
+   9,
+   3,
    0,
    0,
    1,
@@ -969,14 +1008,26 @@
   [
    "Roger Furmanski",
    "The Four Horseman",
-   19.13,
-   36,
+   19.52,
+   40,
    10,
-   6,
+   7,
    0,
    0,
    1,
-   25
+   30
+  ],
+  [
+   "Brett ONeal",
+   "Roasted Shenanigans",
+   18.79,
+   32,
+   9,
+   4,
+   0,
+   0,
+   2,
+   26
   ],
   [
    "Brian Faucher",
@@ -1015,18 +1066,6 @@
    37
   ],
   [
-   "Brett ONeal",
-   "Roasted Shenanigans",
-   18.46,
-   28,
-   7,
-   4,
-   0,
-   0,
-   2,
-   20
-  ],
-  [
    "Tim Till Jackson",
    "Connor And The Jets",
    18.37,
@@ -1041,62 +1080,62 @@
   [
    "James Oneal",
    "Roasted Shenanigans",
-   17.84,
-   24,
+   18.22,
+   28,
    5,
-   4,
+   5,
    0,
    0,
    0,
-   20
-  ],
-  [
-   "Connor Starr",
-   "Connor And The Jets",
-   17.62,
-   32,
-   8,
-   1,
-   0,
-   0,
-   0,
-   32
+   23
   ],
   [
    "Steve Wehry",
    "RamRod",
-   17.55,
-   32,
+   17.89,
+   36,
    6,
-   2,
+   3,
    0,
    0,
    0,
-   25
+   30
+  ],
+  [
+   "Connor Starr",
+   "Connor And The Jets",
+   17.76,
+   36,
+   10,
+   1,
+   0,
+   0,
+   0,
+   33
   ],
   [
    "Matt Kraft",
    "Wrong Hole",
-   17.53,
-   28,
+   17.35,
+   32,
    6,
    0,
    0,
    0,
    0,
-   15
+   18
   ],
   [
    "Keith West",
    "Take It Out",
-   17.26,
-   32,
+   17.3,
+   36,
    9,
    0,
    0,
    0,
    1,
-   13
+   14
   ],
   [
    "Todd Palmer",
@@ -1113,14 +1152,14 @@
   [
    "Tony Villani",
    "Wrong Hole",
-   16.85,
-   28,
+   17.07,
+   32,
    5,
    0,
    0,
    0,
-   1,
-   17
+   2,
+   20
   ],
   [
    "Tom Reeder",
@@ -1197,20 +1236,20 @@
   [
    "Blake Stevenson",
    "RamRod",
-   14.62,
-   28,
+   14.36,
+   32,
    5,
    1,
    1,
    0,
    0,
-   7
+   9
   ],
   [
    "Angie Coville",
    "Roasted Shenanigans",
-   14.55,
-   32,
+   14.28,
+   36,
    5,
    1,
    0,
@@ -1221,20 +1260,20 @@
   [
    "Samuel Gordinier",
    "Connor And The Jets",
-   14.12,
-   36,
+   14.19,
+   40,
    4,
    2,
    0,
    0,
    0,
-   13
+   15
   ],
   [
    "Mike Harrison",
    "Connor And The Jets",
-   13.13,
-   32,
+   12.97,
+   36,
    5,
    0,
    0,
@@ -1245,14 +1284,26 @@
   [
    "John Wiemer",
    "Connor And The Jets",
-   12.59,
-   32,
+   12.41,
+   36,
    1,
    1,
    0,
    0,
    0,
    11
+  ],
+  [
+   "Sarah McKnight",
+   "Take It Out",
+   12.24,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Brandon Gerritz",
@@ -1265,18 +1316,6 @@
    0,
    0,
    4
-  ],
-  [
-   "Sarah McKnight",
-   "Take It Out",
-   10.28,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  ],
  "teams": [
@@ -1853,7 +1892,7 @@
   },
   {
    "name": "Linwood",
-   "machines": 1,
+   "machines": 2,
    "phone": "585-458-0047",
    "address": "191 Lee Rd., Rochester, NY 14606"
   },
@@ -1882,5 +1921,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-01T02:33:19Z"
+ "updated": "2026-12-01T21:31:46Z"
 }

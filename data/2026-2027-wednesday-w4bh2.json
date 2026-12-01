@@ -274,21 +274,6 @@
    0
   ],
   [
-   "Toby Affronti",
-   "RRP Crew",
-   2.19,
-   18,
-   8,
-   2,
-   2,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "BJ Ashford",
    "Rizm With The Tizm",
    2.19,
@@ -314,6 +299,21 @@
    0,
    5,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Toby Affronti",
+   "RRP Crew",
+   2.19,
+   18,
+   8,
+   2,
+   2,
+   0,
+   3,
+   1,
    1,
    0,
    0
@@ -1557,18 +1557,6 @@
    7
   ],
   [
-   "Nick Maguire",
-   "Team Stinky",
-   16.53,
-   32,
-   4,
-   1,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Dean Affronti",
    "RRP Crew",
    16.53,
@@ -1579,6 +1567,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Nick Maguire",
+   "Team Stinky",
+   16.53,
+   32,
+   4,
+   1,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Jon Nolte",
@@ -2683,5 +2683,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-01T02:34:16Z"
+ "updated": "2026-12-01T21:32:37Z"
 }

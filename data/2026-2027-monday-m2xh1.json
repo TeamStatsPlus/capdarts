@@ -21,8 +21,8 @@
   ],
   [
    "636ers",
-   63,
-   54
+   73,
+   57
   ],
   [
    "Bulleye Bandits",
@@ -46,8 +46,8 @@
   ],
   [
    "Couples Terapy",
-   43,
-   74
+   46,
+   84
   ],
   [
    "Girls Wanna Have Fun",
@@ -56,6 +56,14 @@
   ]
  ],
  "results": [
+  [
+   "636ers",
+   "Couples Terapy",
+   "11/30/2026",
+   10,
+   10,
+   3
+  ],
   [
    "Bulleye Bandits",
    "Your In Treble",
@@ -73,14 +81,6 @@
    3
   ],
   [
-   "636ers",
-   "Your In Treble",
-   "11/23/2026",
-   9,
-   9,
-   4
-  ],
-  [
    "Double Trouble",
    "No Bulls",
    "11/30/2026",
@@ -92,7 +92,7 @@
    "Ballsagna",
    "Who Darted",
    "11/30/2026",
-   3,
+   10,
    7,
    6
   ],
@@ -100,17 +100,9 @@
    "Who Darted",
    "Ballsagna",
    "11/30/2026",
-   3,
+   10,
    6,
    7
-  ],
-  [
-   "Couples Terapy",
-   "No Bulls",
-   "11/23/2026",
-   9,
-   4,
-   9
   ],
   [
    "No Bulls",
@@ -119,6 +111,14 @@
    10,
    4,
    9
+  ],
+  [
+   "Couples Terapy",
+   "636ers",
+   "11/30/2026",
+   10,
+   3,
+   10
   ],
   [
    "Girls Wanna Have Fun",
@@ -166,16 +166,16 @@
     13.54
    ],
    [
-    "Jessica Zimmerman",
-    "Dark Sharts",
-    15.73,
-    15.95
+    "Zach Gooding",
+    "Ballsagna",
+    21.34,
+    21.59
    ],
    [
-    "Lou Sanchez",
-    "Double Trouble",
-    13.9,
-    14.03
+    "Chris Wagner",
+    "636ers",
+    18.3,
+    18.52
    ]
   ]
  },
@@ -196,6 +196,21 @@
    0
   ],
   [
+   "Chris Wagner",
+   "636ers",
+   1.99,
+   42,
+   17,
+   11,
+   2,
+   0,
+   12,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Zach Gooding",
    "Ballsagna",
    1.98,
@@ -207,21 +222,6 @@
    14,
    2,
    3,
-   0,
-   0
-  ],
-  [
-   "Chris Wagner",
-   "636ers",
-   1.98,
-   36,
-   13,
-   10,
-   2,
-   0,
-   8,
-   1,
-   1,
    0,
    0
   ],
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Carrie Shaw",
-   "Couples Terapy",
-   1.5,
-   54,
-   12,
-   9,
-   1,
-   0,
-   7,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
    "Alyssa Rank",
    "Dark Sharts",
    1.49,
@@ -406,17 +391,17 @@
    0
   ],
   [
-   "Ted Temple",
-   "No Bulls",
-   1.43,
+   "Carrie Shaw",
+   "Couples Terapy",
+   1.48,
    60,
-   17,
    13,
-   0,
-   0,
    9,
    1,
-   2,
+   0,
+   8,
+   6,
+   0,
    0,
    0
   ],
@@ -432,6 +417,21 @@
    8,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Ted Temple",
+   "No Bulls",
+   1.43,
+   60,
+   17,
+   13,
+   0,
+   0,
+   9,
+   1,
+   2,
    0,
    0
   ],
@@ -469,12 +469,12 @@
    "Steve Gallwey",
    "636ers",
    1.33,
-   36,
-   5,
-   12,
+   42,
+   6,
+   16,
    0,
    0,
-   5,
+   6,
    2,
    0,
    0,
@@ -526,21 +526,6 @@
    0
   ],
   [
-   "Rob Hall",
-   "Girls Wanna Have Fun",
-   1.21,
-   6,
-   0,
-   0,
-   0,
-   0,
-   2,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Kristen Hall",
    "Girls Wanna Have Fun",
    1.21,
@@ -556,12 +541,27 @@
    0
   ],
   [
+   "Rob Hall",
+   "Girls Wanna Have Fun",
+   1.21,
+   6,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Paul Humennyj",
    "Couples Terapy",
    1.16,
-   48,
+   54,
    9,
-   12,
+   13,
    0,
    0,
    6,
@@ -614,14 +614,14 @@
   [
    "Chris Wagner",
    "636ers",
-   18.3,
-   42,
-   17,
+   18.52,
+   49,
+   21,
    3,
    0,
    0,
    0,
-   24
+   30
   ],
   [
    "Nick Gatti",
@@ -830,20 +830,20 @@
   [
    "Steve Gallwey",
    "636ers",
-   14.42,
-   42,
-   4,
+   14.55,
+   49,
+   5,
    0,
    0,
    0,
    0,
-   4
+   5
   ],
   [
    "Carrie Shaw",
    "Couples Terapy",
-   14.4,
-   63,
+   14.32,
+   70,
    14,
    1,
    0,
@@ -902,14 +902,14 @@
   [
    "Paul Humennyj",
    "Couples Terapy",
-   12.89,
-   56,
-   7,
+   12.99,
+   63,
+   9,
    0,
    0,
    0,
    0,
-   6
+   8
   ]
  ],
  "teams": [
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-01T02:33:00Z"
+ "updated": "2026-12-01T21:31:30Z"
 }

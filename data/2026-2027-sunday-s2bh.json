@@ -336,6 +336,21 @@
    2
   ],
   [
+   "Claude Yeoumas",
+   "Brothas",
+   2.18,
+   54,
+   15,
+   15,
+   1,
+   1,
+   15,
+   9,
+   4,
+   0,
+   0
+  ],
+  [
    "Neal Kenyon",
    "One Hole Off",
    2.18,
@@ -351,16 +366,16 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.18,
-   54,
+   "Sean Crowell",
+   "The Dartbags",
+   2.17,
+   42,
+   12,
+   2,
+   0,
+   0,
    15,
-   15,
-   1,
-   1,
-   15,
-   9,
+   2,
    4,
    0,
    0
@@ -392,21 +407,6 @@
    18,
    4,
    2,
-   0,
-   0
-  ],
-  [
-   "Sean Crowell",
-   "The Dartbags",
-   2.17,
-   42,
-   12,
-   2,
-   0,
-   0,
-   15,
-   2,
-   4,
    0,
    0
   ],
@@ -486,21 +486,6 @@
    0
   ],
   [
-   "Dave Heschke",
-   "Fing The Neighbors",
-   1.87,
-   42,
-   11,
-   9,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Karl Taylor",
    "Tires And Soda",
    1.87,
@@ -512,6 +497,21 @@
    17,
    3,
    2,
+   0,
+   0
+  ],
+  [
+   "Dave Heschke",
+   "Fing The Neighbors",
+   1.87,
+   42,
+   11,
+   9,
+   0,
+   0,
+   7,
+   0,
+   1,
    0,
    0
   ],
@@ -2226,7 +2226,7 @@
   },
   {
    "name": "Linwood",
-   "machines": 1,
+   "machines": 2,
    "phone": "585-458-0047",
    "address": "191 Lee Rd., Rochester, NY 14606"
   },
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-11-30T11:50:41Z"
+ "updated": "2026-12-01T21:31:07Z"
 }

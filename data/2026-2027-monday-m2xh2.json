@@ -66,7 +66,7 @@
    "APA",
    "Game Of Throws",
    "11/30/2026",
-   3,
+   10,
    7,
    6
   ],
@@ -106,7 +106,7 @@
    "Game Of Throws",
    "APA",
    "11/30/2026",
-   3,
+   10,
    6,
    7
   ]
@@ -120,16 +120,16 @@
     2.2
    ],
    [
-    "Desmond Parris",
-    "Kookeez Krumble",
-    2.41,
-    2.43
+    "Jamie Rialdi",
+    "Game Of Throws",
+    1.92,
+    1.96
    ],
    [
-    "Jim Gangarossa",
-    "Oh Look Butterflies",
-    2.61,
-    2.62
+    "Matt Ferugia",
+    "APA",
+    2.07,
+    2.09
    ]
   ],
   "x": [
@@ -146,10 +146,10 @@
     25.16
    ],
    [
-    "Mian Saladeen",
-    "ApologiseNow",
-    20.75,
-    20.87
+    "Matt Ferugia",
+    "APA",
+    16.92,
+    17.09
    ]
   ]
  },
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-01T02:33:06Z"
+ "updated": "2026-12-01T21:31:36Z"
 }
