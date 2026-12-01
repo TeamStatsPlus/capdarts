@@ -5,19 +5,19 @@
  },
  "standings": [
   [
-   "Dave And Rich",
-   74,
-   28
-  ],
-  [
    "RCE",
-   61,
-   24
+   76,
+   26
   ],
   [
    "Off In Church",
-   69,
-   33
+   81,
+   38
+  ],
+  [
+   "Dave And Rich",
+   79,
+   40
   ],
   [
    "Straight 2 The Point",
@@ -26,8 +26,8 @@
   ],
   [
    "Gingers Unite",
-   71,
-   48
+   79,
+   57
   ],
   [
    "Dirty Draws",
@@ -40,24 +40,24 @@
    58
   ],
   [
-   "Dirty Kids MFWs",
-   46,
-   73
+   "Water Off",
+   56,
+   97
   ],
   [
-   "Water Off",
-   47,
-   89
+   "Dirty Kids MFWs",
+   48,
+   88
   ],
   [
    "IGY6",
-   31,
-   71
+   42,
+   77
   ],
   [
    "Respectdabull",
-   28,
-   108
+   34,
+   119
   ]
  ],
  "results": [
@@ -70,28 +70,28 @@
    2
   ],
   [
-   "Off In Church",
-   "IGY6",
-   "11/23/2026",
-   9,
-   14,
-   3
-  ],
-  [
-   "Dave And Rich",
-   "Water Off",
-   "11/16/2026",
-   8,
-   12,
-   5
-  ],
-  [
+   "RCE",
    "Dirty Kids MFWs",
-   "Water Off",
-   "11/23/2026",
-   9,
+   "11/30/2026",
+   10,
+   15,
+   2
+  ],
+  [
+   "Off In Church",
+   "Dave And Rich",
+   "11/30/2026",
+   10,
    12,
    5
+  ],
+  [
+   "IGY6",
+   "Respectdabull",
+   "11/30/2026",
+   10,
+   11,
+   6
   ],
   [
    "Dirty Draws",
@@ -102,44 +102,44 @@
    8
   ],
   [
-   "Gingers Unite",
-   "Dirty Draws",
-   "11/23/2026",
-   9,
-   8,
-   9
-  ],
-  [
-   "RCE",
-   "Off In Church",
-   "11/16/2026",
-   8,
-   8,
-   9
-  ],
-  [
    "Water Off",
-   "Dirty Kids MFWs",
-   "11/23/2026",
+   "Gingers Unite",
+   "11/30/2026",
+   10,
    9,
+   8
+  ],
+  [
+   "Gingers Unite",
+   "Water Off",
+   "11/30/2026",
+   10,
+   8,
+   9
+  ],
+  [
+   "Respectdabull",
+   "IGY6",
+   "11/30/2026",
+   10,
+   6,
+   11
+  ],
+  [
+   "Dave And Rich",
+   "Off In Church",
+   "11/30/2026",
+   10,
    5,
    12
   ],
   [
-   "Respectdabull",
-   "Straight 2 The Point",
-   "11/22/2026",
-   9,
-   4,
-   13
-  ],
-  [
-   "IGY6",
-   "Off In Church",
-   "11/23/2026",
-   9,
-   3,
-   14
+   "Dirty Kids MFWs",
+   "RCE",
+   "11/30/2026",
+   10,
+   2,
+   15
   ],
   [
    "The Regulators",
@@ -153,13 +153,31 @@
  "improved": {
   "c": [
    [
-    "Tashawn Rucker",
-    "Straight 2 The Point",
-    3.15,
-    3.17
+    "Alex Brant",
+    "RCE",
+    3.77,
+    3.87
+   ],
+   [
+    "Anthony Nesci",
+    "Respectdabull",
+    2.42,
+    2.48
+   ],
+   [
+    "Jeff Childs",
+    "Off In Church",
+    3.86,
+    3.92
    ]
   ],
   "x": [
+   [
+    "Jay Pierce",
+    "IGY6",
+    20.59,
+    21.07
+   ],
    [
     "Tashawn Rucker",
     "Straight 2 The Point",
@@ -167,14 +185,29 @@
     23.86
    ],
    [
-    "Carlton Smith",
-    "Straight 2 The Point",
-    27.3,
-    27.39
+    "Dave Wallace",
+    "Dave And Rich",
+    26.48,
+    26.61
    ]
   ]
  },
  "cricket": [
+  [
+   "Jeff Childs",
+   "Off In Church",
+   3.92,
+   56,
+   28,
+   13,
+   4,
+   1,
+   40,
+   21,
+   32,
+   3,
+   6
+  ],
   [
    "Taylor Bennett",
    "IGY6",
@@ -191,19 +224,19 @@
    1
   ],
   [
-   "Jeff Childs",
-   "Off In Church",
-   3.86,
+   "Alex Brant",
+   "RCE",
+   3.87,
    48,
-   24,
-   11,
-   4,
+   22,
+   14,
+   6,
+   2,
+   40,
+   15,
+   28,
    1,
-   33,
-   18,
-   25,
-   3,
-   5
+   6
   ],
   [
    "Steve Dailor",
@@ -217,21 +250,6 @@
    44,
    30,
    27,
-   1,
-   5
-  ],
-  [
-   "Alex Brant",
-   "RCE",
-   3.77,
-   40,
-   18,
-   10,
-   4,
-   1,
-   33,
-   11,
-   23,
    1,
    5
   ],
@@ -253,15 +271,15 @@
   [
    "Chris Maloney",
    "RCE",
-   3.54,
-   40,
-   17,
-   11,
+   3.51,
+   48,
+   22,
+   13,
    3,
-   0,
-   33,
-   12,
-   11,
+   2,
+   40,
+   14,
+   13,
    2,
    3
   ],
@@ -296,34 +314,19 @@
    0
   ],
   [
-   "Cory Kent",
-   "Gingers Unite",
-   3.2,
-   56,
-   25,
-   8,
-   1,
-   1,
-   42,
-   22,
-   11,
-   0,
-   0
-  ],
-  [
    "Ashton Maracle",
    "Gingers Unite",
-   3.17,
-   56,
-   18,
+   3.2,
+   64,
+   23,
    19,
-   6,
+   8,
    0,
-   34,
-   25,
-   19,
+   40,
+   27,
+   23,
    0,
-   1
+   2
   ],
   [
    "Tashawn Rucker",
@@ -343,32 +346,62 @@
   [
    "Dave Wallace",
    "Dave And Rich",
-   3.13,
-   48,
-   21,
-   10,
+   3.14,
+   56,
+   22,
+   12,
    5,
    1,
-   38,
-   15,
-   18,
+   43,
+   17,
+   20,
    0,
    1
   ],
   [
    "Rich Allen",
    "Dave And Rich",
-   3.09,
-   48,
-   19,
+   3.13,
+   56,
+   21,
    13,
    8,
    0,
-   27,
-   16,
-   13,
+   31,
+   18,
+   15,
    0,
-   4
+   6
+  ],
+  [
+   "Cory Kent",
+   "Gingers Unite",
+   3.13,
+   64,
+   25,
+   11,
+   2,
+   1,
+   44,
+   22,
+   14,
+   0,
+   0
+  ],
+  [
+   "Joe Gillett",
+   "Off In Church",
+   3.09,
+   56,
+   21,
+   18,
+   4,
+   1,
+   26,
+   20,
+   15,
+   0,
+   2
   ],
   [
    "Tom Williamson",
@@ -386,21 +419,6 @@
    0
   ],
   [
-   "Joe Gillett",
-   "Off In Church",
-   3.07,
-   48,
-   18,
-   16,
-   4,
-   1,
-   24,
-   16,
-   12,
-   0,
-   2
-  ],
-  [
    "Houston Hughey III",
    "Dirty Draws",
    3.04,
@@ -416,34 +434,34 @@
    4
   ],
   [
-   "Cory Humphries",
-   "Water Off",
-   3.03,
-   64,
-   14,
-   9,
-   4,
-   0,
-   41,
-   17,
-   18,
-   0,
-   3
-  ],
-  [
    "Alex Hoestermann",
    "Dirty Kids MFWs",
-   3.01,
-   48,
+   3.02,
+   56,
    16,
    1,
    4,
    1,
-   31,
-   13,
-   11,
+   35,
+   15,
+   14,
    0,
    1
+  ],
+  [
+   "Cory Humphries",
+   "Water Off",
+   3.01,
+   72,
+   18,
+   9,
+   4,
+   0,
+   45,
+   17,
+   19,
+   0,
+   3
   ],
   [
    "Mike Frank",
@@ -461,79 +479,79 @@
    0
   ],
   [
-   "Aaron Garrett",
-   "Respectdabull",
-   2.87,
-   48,
-   10,
-   3,
-   3,
-   0,
-   19,
-   19,
-   14,
-   1,
-   1
-  ],
-  [
    "Dashay Earlsey",
    "Water Off",
-   2.85,
-   56,
-   13,
-   7,
-   0,
-   0,
-   27,
+   2.9,
+   64,
+   14,
    10,
+   0,
+   0,
+   31,
+   11,
+   17,
+   1,
+   2
+  ],
+  [
+   "Aaron Garrett",
+   "Respectdabull",
+   2.81,
+   56,
+   12,
+   4,
+   4,
+   0,
+   23,
+   20,
    15,
    1,
    1
   ],
   [
-   "Jay Pierce",
-   "IGY6",
-   2.63,
-   40,
-   7,
-   5,
-   5,
-   0,
-   23,
-   9,
-   8,
-   0,
-   0
-  ],
-  [
    "Archie Donaldson",
    "IGY6",
-   2.58,
-   48,
-   9,
-   8,
-   2,
-   0,
-   23,
+   2.62,
+   56,
    10,
-   6,
+   11,
+   3,
+   0,
+   29,
+   12,
+   7,
    1,
    1
   ],
   [
    "Amy DeBruyne",
    "Dirty Kids MFWs",
-   2.56,
-   48,
-   5,
+   2.61,
+   56,
+   6,
    9,
    3,
    0,
-   27,
-   11,
-   6,
+   31,
+   13,
+   7,
    0,
    1
+  ],
+  [
+   "Jay Pierce",
+   "IGY6",
+   2.58,
+   48,
+   11,
+   5,
+   5,
+   0,
+   28,
+   9,
+   10,
+   0,
+   0
   ],
   [
    "William Lupiani",
@@ -553,15 +571,15 @@
   [
    "Anthony Nesci",
    "Respectdabull",
-   2.42,
-   56,
-   5,
-   7,
+   2.48,
+   64,
+   8,
+   9,
    1,
    0,
-   18,
-   14,
-   8,
+   23,
+   16,
+   10,
    0,
    2
   ],
@@ -624,14 +642,14 @@
   [
    "Jeff Childs",
    "Off In Church",
-   30.71,
-   42,
-   21,
-   27,
+   30.58,
+   49,
+   23,
+   33,
    0,
    0,
    1,
-   103
+   113
   ],
   [
    "Taylor Bennett",
@@ -648,14 +666,14 @@
   [
    "Alex Brant",
    "RCE",
-   29.88,
-   35,
-   17,
-   27,
+   29.87,
+   42,
+   23,
+   33,
    0,
    1,
-   9,
-   57
+   11,
+   70
   ],
   [
    "JohnnyLee Jenkins",
@@ -672,26 +690,14 @@
   [
    "Chris Maloney",
    "RCE",
-   27.9,
-   35,
+   27.39,
+   42,
    9,
    12,
    0,
    1,
-   3,
-   67
-  ],
-  [
-   "Rich Allen",
-   "Dave And Rich",
-   27.7,
-   42,
-   21,
-   22,
-   0,
-   0,
-   1,
-   75
+   4,
+   81
   ],
   [
    "Carlton Smith",
@@ -718,76 +724,76 @@
    24
   ],
   [
+   "Rich Allen",
+   "Dave And Rich",
+   26.81,
+   49,
+   23,
+   25,
+   0,
+   0,
+   1,
+   83
+  ],
+  [
    "Dave Wallace",
    "Dave And Rich",
-   26.48,
-   42,
+   26.61,
+   49,
    13,
-   9,
+   11,
    0,
    3,
    6,
-   81
+   93
   ],
   [
    "Cory Humphries",
    "Water Off",
-   26.18,
-   56,
-   16,
-   17,
+   25.9,
+   63,
+   19,
+   20,
    0,
    0,
    5,
-   93
+   104
   ],
   [
    "Alex Hoestermann",
    "Dirty Kids MFWs",
-   25.89,
-   42,
-   13,
-   18,
+   25.81,
+   49,
+   14,
+   20,
    0,
    1,
-   3,
-   62
+   4,
+   71
   ],
   [
    "Joe Gillett",
    "Off In Church",
-   25.67,
-   42,
-   6,
-   21,
+   25.75,
+   49,
+   9,
+   25,
    0,
    0,
    0,
-   66
+   76
   ],
   [
    "Cory Kent",
    "Gingers Unite",
-   25.33,
-   49,
-   11,
-   20,
-   0,
-   0,
-   2,
-   75
-  ],
-  [
-   "Ashton Maracle",
-   "Gingers Unite",
-   24.19,
-   49,
-   15,
+   24.89,
+   56,
    13,
+   21,
    0,
    0,
    2,
-   80
+   85
   ],
   [
    "Tashawn Rucker",
@@ -800,6 +806,18 @@
    0,
    0,
    84
+  ],
+  [
+   "Ashton Maracle",
+   "Gingers Unite",
+   23.75,
+   56,
+   16,
+   14,
+   0,
+   0,
+   2,
+   92
   ],
   [
    "Houston Hughey III",
@@ -816,26 +834,26 @@
   [
    "Dashay Earlsey",
    "Water Off",
-   22.95,
-   49,
-   4,
-   12,
+   23.0,
+   56,
+   5,
+   15,
    0,
    0,
    2,
-   69
+   80
   ],
   [
    "Archie Donaldson",
    "IGY6",
-   22.87,
-   42,
+   22.86,
+   49,
+   9,
    7,
-   5,
    0,
    0,
    2,
-   68
+   78
   ],
   [
    "William Lupiani",
@@ -850,28 +868,40 @@
    50
   ],
   [
+   "Anthony Nesci",
+   "Respectdabull",
+   21.63,
+   56,
+   3,
+   9,
+   0,
+   0,
+   0,
+   67
+  ],
+  [
    "Aaron Garrett",
    "Respectdabull",
-   21.89,
-   42,
-   4,
+   21.2,
+   49,
+   5,
    11,
    0,
    0,
    1,
-   55
+   61
   ],
   [
-   "Anthony Nesci",
-   "Respectdabull",
-   21.79,
-   49,
-   3,
-   8,
+   "Jay Pierce",
+   "IGY6",
+   21.07,
+   42,
+   9,
+   13,
    0,
    0,
    0,
-   60
+   49
   ],
   [
    "Tom Williamson",
@@ -886,28 +916,16 @@
    19
   ],
   [
-   "Jay Pierce",
-   "IGY6",
-   20.59,
-   35,
-   5,
-   12,
-   0,
-   0,
-   0,
-   34
-  ],
-  [
    "Amy DeBruyne",
    "Dirty Kids MFWs",
-   20.34,
-   42,
+   20.25,
+   49,
    5,
-   4,
+   6,
    0,
    0,
    1,
-   48
+   52
   ],
   [
    "Austin Prince",
@@ -1660,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-11-30T11:50:50Z"
+ "updated": "2026-12-01T02:32:56Z"
 }

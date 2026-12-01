@@ -335,21 +335,6 @@
    0
   ],
   [
-   "Steve Wright",
-   "Bad Boys",
-   2.07,
-   3,
-   0,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam Grandmont",
    "Sloppy Darts",
    2.07,
@@ -365,16 +350,16 @@
    0
   ],
   [
-   "PAT REILLY",
-   "{Substitutes}",
-   2.05,
+   "Steve Wright",
+   "Bad Boys",
+   2.07,
    3,
-   1,
    0,
    1,
    0,
-   2,
    0,
+   1,
+   1,
    0,
    0,
    0
@@ -391,6 +376,21 @@
    10,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Patrick Reilly",
+   "Bulls And Brews",
+   2.05,
+   3,
+   1,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
    0,
    0
   ],
@@ -1330,8 +1330,8 @@
    5
   ],
   [
-   "PAT REILLY",
-   "{Substitutes}",
+   "Patrick Reilly",
+   "Bulls And Brews",
    15.06,
    4,
    0,
@@ -1366,18 +1366,6 @@
    1
   ],
   [
-   "Chyanel Adinoel",
-   "Goodlife",
-   13.93,
-   8,
-   0,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Jamey Trembley",
    "Bad News Beers",
    13.93,
@@ -1388,6 +1376,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Chyanel Adinoel",
+   "Goodlife",
+   13.93,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Bryan McCarrell",
@@ -2029,5 +2029,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-11-30T11:51:25Z"
+ "updated": "2026-12-01T02:33:31Z"
 }

@@ -5,19 +5,19 @@
  },
  "standings": [
   [
-   "Oh Look Butterflies",
-   64,
-   40
-  ],
-  [
    "Galactic Platypus",
    71,
    46
   ],
   [
+   "Oh Look Butterflies",
+   71,
+   46
+  ],
+  [
    "Kookeez Krumble",
-   59,
-   45
+   66,
+   51
   ],
   [
    "CHEERS",
@@ -26,34 +26,26 @@
   ],
   [
    "ApologiseNow",
-   43,
-   48
+   49,
+   55
   ],
   [
    "APA",
-   34,
-   44
+   41,
+   50
   ],
   [
    "Snuggs Snipers",
-   45,
-   72
+   51,
+   79
   ],
   [
    "Game Of Throws",
-   31,
-   60
+   37,
+   67
   ]
  ],
  "results": [
-  [
-   "Oh Look Butterflies",
-   "Game Of Throws",
-   "11/23/2026",
-   9,
-   10,
-   3
-  ],
   [
    "CHEERS",
    "APA",
@@ -71,85 +63,93 @@
    5
   ],
   [
+   "APA",
+   "Game Of Throws",
+   "11/30/2026",
+   3,
+   7,
+   6
+  ],
+  [
    "Kookeez Krumble",
-   "Galactic Platypus",
-   "11/16/2026",
-   8,
+   "Snuggs Snipers",
+   "11/30/2026",
+   10,
+   7,
+   6
+  ],
+  [
+   "Oh Look Butterflies",
+   "ApologiseNow",
+   "11/30/2026",
+   10,
    7,
    6
   ],
   [
    "ApologiseNow",
-   "Kookeez Krumble",
-   "11/09/2026",
-   7,
+   "Oh Look Butterflies",
+   "11/30/2026",
+   10,
    6,
    7
   ],
   [
-   "APA",
-   "CHEERS",
-   "11/16/2026",
-   8,
-   5,
-   8
-  ],
-  [
    "Snuggs Snipers",
-   "Galactic Platypus",
-   "11/23/2026",
-   9,
-   5,
-   8
+   "Kookeez Krumble",
+   "11/30/2026",
+   10,
+   6,
+   7
   ],
   [
    "Game Of Throws",
-   "Oh Look Butterflies",
-   "11/23/2026",
-   9,
+   "APA",
+   "11/30/2026",
    3,
-   10
+   6,
+   7
   ]
  ],
  "improved": {
   "c": [
    [
-    "Dillen Malone",
+    "Mian Saladeen",
+    "ApologiseNow",
+    2.16,
+    2.2
+   ],
+   [
+    "Desmond Parris",
+    "Kookeez Krumble",
+    2.41,
+    2.43
+   ],
+   [
+    "Jim Gangarossa",
     "Oh Look Butterflies",
-    2.83,
-    2.9
-   ],
-   [
-    "Alli Distler",
-    "Galactic Platypus",
-    2.17,
-    2.21
-   ],
-   [
-    "Shawn Laffin",
-    "Snuggs Snipers",
-    1.93,
-    1.95
+    2.61,
+    2.62
    ]
   ],
   "x": [
    [
     "Rowdy Woodworth",
     "Snuggs Snipers",
-    18.59,
-    18.84
+    18.84,
+    19.27
    ],
    [
-    "Will Zimmer",
-    "Game Of Throws",
-    24.34,
-    24.45
+    "Jim Gangarossa",
+    "Oh Look Butterflies",
+    24.86,
+    25.16
    ],
    [
-    "Alli Distler",
-    "Galactic Platypus",
-    20.2,
-    20.22
+    "Mian Saladeen",
+    "ApologiseNow",
+    20.75,
+    20.87
    ]
   ]
  },
@@ -173,14 +173,14 @@
    "Dillen Malone",
    "Oh Look Butterflies",
    2.9,
-   48,
-   18,
-   19,
+   54,
+   20,
+   20,
    2,
    0,
-   24,
+   27,
    12,
-   12,
+   13,
    0,
    2
   ],
@@ -202,43 +202,43 @@
   [
    "Jim Gangarossa",
    "Oh Look Butterflies",
-   2.61,
-   48,
-   19,
-   18,
+   2.62,
+   54,
+   20,
+   20,
    3,
    0,
-   19,
-   10,
-   8,
+   21,
+   12,
+   9,
    0,
    1
   ],
   [
    "Zach Baker",
    "APA",
-   2.51,
-   36,
-   10,
-   4,
+   2.5,
+   42,
+   11,
+   6,
    5,
    0,
-   14,
-   7,
+   17,
    9,
+   11,
    0,
    1
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
-   2.49,
-   48,
-   12,
+   2.47,
+   54,
+   16,
    13,
    0,
    0,
-   21,
+   25,
    7,
    9,
    0,
@@ -247,15 +247,15 @@
   [
    "Desmond Parris",
    "Kookeez Krumble",
-   2.41,
-   48,
+   2.43,
+   54,
    13,
-   12,
+   16,
    1,
    0,
-   24,
+   27,
    14,
-   1,
+   2,
    0,
    1
   ],
@@ -263,28 +263,28 @@
    "Todd Guichard",
    "ApologiseNow",
    2.41,
-   42,
+   48,
    10,
-   7,
+   10,
    0,
    0,
-   8,
+   12,
    10,
-   5,
+   6,
    0,
    0
   ],
   [
    "Will Zimmer",
    "Game Of Throws",
-   2.39,
-   42,
-   5,
-   8,
-   2,
-   0,
-   22,
+   2.34,
+   48,
    6,
+   10,
+   3,
+   0,
+   24,
+   8,
    7,
    0,
    0
@@ -322,28 +322,28 @@
   [
    "Mian Saladeen",
    "ApologiseNow",
-   2.16,
-   42,
-   7,
+   2.2,
+   48,
+   10,
    10,
    0,
    0,
-   18,
+   21,
    3,
    1,
    1,
-   0
+   1
   ],
   [
    "Matt Ferugia",
    "APA",
-   2.07,
-   36,
-   4,
-   10,
+   2.09,
+   42,
+   6,
+   11,
    0,
    0,
-   12,
+   18,
    3,
    4,
    0,
@@ -352,15 +352,30 @@
   [
    "Rowdy Woodworth",
    "Snuggs Snipers",
-   2.05,
-   54,
+   2.04,
+   60,
+   11,
    9,
-   9,
+   2,
    1,
-   1,
-   13,
+   15,
    5,
    2,
+   0,
+   0
+  ],
+  [
+   "Jamie Rialdi",
+   "Game Of Throws",
+   1.96,
+   48,
+   10,
+   6,
+   0,
+   0,
+   13,
+   6,
+   3,
    0,
    0
   ],
@@ -368,29 +383,14 @@
    "Shawn Laffin",
    "Snuggs Snipers",
    1.95,
-   54,
+   60,
    9,
-   9,
+   11,
    0,
    0,
-   12,
+   16,
    5,
    1,
-   0,
-   0
-  ],
-  [
-   "Jamie Rialdi",
-   "Game Of Throws",
-   1.92,
-   42,
-   8,
-   5,
-   0,
-   0,
-   11,
-   4,
-   2,
    0,
    0
   ]
@@ -411,14 +411,14 @@
   [
    "Dillen Malone",
    "Oh Look Butterflies",
-   26.56,
-   56,
-   16,
-   15,
+   26.65,
+   63,
+   18,
+   18,
    0,
    0,
    0,
-   60
+   67
   ],
   [
    "Mike Infantino",
@@ -435,86 +435,86 @@
   [
    "Desmond Parris",
    "Kookeez Krumble",
-   25.15,
-   56,
-   22,
-   10,
+   25.26,
+   63,
+   25,
+   11,
    0,
    0,
    0,
-   60
+   72
   ],
   [
    "Jim Gangarossa",
    "Oh Look Butterflies",
-   24.86,
-   56,
-   11,
-   17,
+   25.16,
+   63,
+   13,
+   19,
    1,
    0,
    3,
-   48
+   58
   ],
   [
    "Will Zimmer",
    "Game Of Throws",
-   24.45,
-   49,
-   11,
+   24.27,
+   56,
+   13,
    8,
    0,
    0,
    0,
-   48
+   54
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
    23.23,
-   56,
+   63,
    12,
-   6,
+   7,
    0,
    0,
    0,
-   55
+   63
   ],
   [
    "Zach Baker",
    "APA",
-   23.04,
-   42,
-   14,
-   9,
+   22.94,
+   49,
+   16,
+   10,
    0,
    0,
    0,
-   39
+   43
   ],
   [
    "Todd Guichard",
    "ApologiseNow",
    21.16,
-   49,
-   10,
-   6,
+   56,
+   12,
+   7,
    0,
    0,
    0,
-   37
+   42
   ],
   [
    "Mian Saladeen",
    "ApologiseNow",
-   20.75,
-   49,
-   15,
-   4,
+   20.87,
+   56,
+   16,
+   5,
    0,
    0,
    1,
-   30
+   34
   ],
   [
    "Todd Keller",
@@ -543,50 +543,50 @@
   [
    "Jamie Rialdi",
    "Game Of Throws",
-   20.04,
-   49,
-   7,
+   20.02,
+   56,
+   8,
    1,
    0,
    0,
    0,
-   30
-  ],
-  [
-   "Shawn Laffin",
-   "Snuggs Snipers",
-   19.13,
-   63,
-   11,
-   3,
-   0,
-   0,
-   0,
-   31
+   34
   ],
   [
    "Rowdy Woodworth",
    "Snuggs Snipers",
-   18.84,
-   63,
-   16,
-   1,
+   19.27,
+   70,
+   19,
+   2,
    0,
    0,
    0,
-   37
+   43
+  ],
+  [
+   "Shawn Laffin",
+   "Snuggs Snipers",
+   19.12,
+   70,
+   12,
+   3,
+   0,
+   0,
+   0,
+   35
   ],
   [
    "Matt Ferugia",
    "APA",
-   16.92,
-   42,
-   6,
+   17.09,
+   49,
+   8,
+   1,
    0,
    0,
    0,
-   0,
-   13
+   17
   ]
  ],
  "teams": [
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-11-29T02:14:53Z"
+ "updated": "2026-12-01T02:33:06Z"
 }
