@@ -271,21 +271,6 @@
    0
   ],
   [
-   "Benjamin Gill",
-   "Who Darted",
-   1.76,
-   48,
-   18,
-   14,
-   0,
-   0,
-   10,
-   4,
-   2,
-   0,
-   0
-  ],
-  [
    "Nick Gatti",
    "Your In Treble",
    1.76,
@@ -299,6 +284,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Benjamin Gill",
+   "Who Darted",
+   1.76,
+   48,
+   18,
+   14,
+   0,
+   0,
+   10,
+   4,
+   2,
+   0,
+   0
   ],
   [
    "Brian Zicari",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-01T21:31:30Z"
+ "updated": "2026-12-02T17:34:16Z"
 }

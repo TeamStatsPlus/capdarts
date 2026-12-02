@@ -728,6 +728,21 @@
    0
   ],
   [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Danny Zysman",
    "The Shockers",
    1.82,
@@ -753,21 +768,6 @@
    0,
    6,
    6,
-   0,
-   0,
-   0
-  ],
-  [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
    0,
    0,
    0
@@ -893,21 +893,6 @@
    0
   ],
   [
-   "Kevin Rowland",
-   "Off Target",
-   1.67,
-   27,
-   2,
-   5,
-   0,
-   0,
-   4,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "John Mitrano",
    "Here 4 The Beer",
    1.67,
@@ -919,6 +904,21 @@
    7,
    2,
    3,
+   0,
+   0
+  ],
+  [
+   "Kevin Rowland",
+   "Off Target",
+   1.67,
+   27,
+   2,
+   5,
+   0,
+   0,
+   4,
+   2,
+   2,
    0,
    0
   ],
@@ -1073,21 +1073,6 @@
    0
   ],
   [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.51,
-   24,
-   3,
-   9,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Coates",
    "Wired",
    1.51,
@@ -1097,6 +1082,21 @@
    0,
    0,
    6,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.51,
+   24,
+   3,
+   9,
+   0,
+   0,
+   3,
    1,
    0,
    0,
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-01T21:31:40Z"
+ "updated": "2026-12-02T17:34:25Z"
 }
