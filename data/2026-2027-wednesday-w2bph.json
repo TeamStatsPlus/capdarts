@@ -5,24 +5,24 @@
  },
  "standings": [
   [
-   "Dem BOYZ",
-   67,
-   38
+   "Cheers For Bad Darts",
+   86,
+   49
   ],
   [
-   "Cheers For Bad Darts",
+   "Dem BOYZ",
    74,
    46
   ],
   [
-   "Brighton Bruins",
-   68,
-   52
+   "Carpet Cleaners",
+   66,
+   54
   ],
   [
-   "Carpet Cleaners",
-   58,
-   47
+   "Brighton Bruins",
+   71,
+   64
   ],
   [
    "Squishy Business",
@@ -36,53 +36,45 @@
   ],
   [
    "We Dem Boyz",
-   53,
-   67
+   66,
+   69
   ],
   [
    "Tony And Julian",
-   26,
-   94
+   28,
+   107
   ]
  ],
  "results": [
   [
    "We Dem Boyz",
-   "Where The Bacon",
-   "11/18/2026",
-   8,
-   11,
-   4
-  ],
-  [
-   "Brighton Bruins",
    "Tony And Julian",
-   "11/18/2026",
-   8,
-   10,
-   5
+   "12/02/2026",
+   9,
+   13,
+   2
   ],
   [
    "Cheers For Bad Darts",
+   "Brighton Bruins",
+   "12/02/2026",
+   9,
+   12,
+   3
+  ],
+  [
    "Carpet Cleaners",
-   "11/18/2026",
-   8,
+   "Dem BOYZ",
+   "12/02/2026",
+   9,
    8,
    7
   ],
   [
    "Dem BOYZ",
-   "Squishy Business",
-   "11/18/2026",
-   8,
-   8,
-   7
-  ],
-  [
    "Carpet Cleaners",
-   "Cheers For Bad Darts",
-   "11/18/2026",
-   8,
+   "12/02/2026",
+   9,
    7,
    8
   ],
@@ -93,14 +85,6 @@
    8,
    7,
    8
-  ],
-  [
-   "Tony And Julian",
-   "Brighton Bruins",
-   "11/18/2026",
-   8,
-   5,
-   10
   ],
   [
    "Where The Bacon",
@@ -109,47 +93,63 @@
    8,
    4,
    11
+  ],
+  [
+   "Brighton Bruins",
+   "Cheers For Bad Darts",
+   "12/02/2026",
+   9,
+   3,
+   12
+  ],
+  [
+   "Tony And Julian",
+   "We Dem Boyz",
+   "12/02/2026",
+   9,
+   2,
+   13
   ]
  ],
  "improved": {
   "c": [
    [
+    "William Lupiani",
+    "Cheers For Bad Darts",
+    2.24,
+    2.44
+   ],
+   [
+    "James Mitchell",
+    "Dem BOYZ",
+    2.78,
+    2.83
+   ],
+   [
     "Steven Haag",
     "Carpet Cleaners",
-    2.24,
-    2.3
-   ],
-   [
-    "Robyn Ralston",
-    "We Dem Boyz",
-    1.97,
-    2.01
-   ],
-   [
-    "Dave Coin",
-    "We Dem Boyz",
-    2.44,
-    2.47
+    2.3,
+    2.35
    ]
   ],
   "x": [
    [
-    "Travis Perry",
-    "Brighton Bruins",
-    19.59,
-    20.44
-   ],
-   [
-    "Anthony Mineo",
-    "Tony And Julian",
-    17.32,
-    17.94
-   ],
-   [
-    "Jason Miles",
+    "William Lupiani",
     "Cheers For Bad Darts",
-    17.61,
-    17.96
+    17.43,
+    18.35
+   ],
+   [
+    "Dave Coin",
+    "We Dem Boyz",
+    20.75,
+    21.32
+   ],
+   [
+    "Robyn Ralston",
+    "We Dem Boyz",
+    17.07,
+    17.54
    ]
   ]
  },
@@ -202,14 +202,14 @@
   [
    "Shaun Stocking",
    "Cheers For Bad Darts",
-   2.94,
-   48,
-   23,
-   8,
+   2.96,
+   54,
+   28,
+   9,
    9,
    0,
-   36,
-   13,
+   40,
+   18,
    14,
    0,
    3
@@ -217,15 +217,15 @@
   [
    "James Mitchell",
    "Dem BOYZ",
-   2.78,
-   42,
-   16,
-   10,
+   2.83,
+   48,
+   18,
+   11,
    6,
    0,
-   20,
-   19,
-   5,
+   23,
+   21,
+   8,
    0,
    3
   ],
@@ -247,75 +247,90 @@
   [
    "Mark Sennett",
    "Brighton Bruins",
-   2.71,
-   42,
-   14,
+   2.66,
+   48,
+   15,
    13,
-   4,
+   5,
    0,
    20,
    10,
-   8,
+   9,
    0,
    1
   ],
   [
+   "Archie Donaldson",
+   "Dem BOYZ",
+   2.6,
+   48,
+   23,
+   5,
+   0,
+   0,
+   25,
+   13,
+   9,
+   0,
+   0
+  ],
+  [
    "Tom Ralston",
    "Carpet Cleaners",
-   2.59,
-   42,
-   16,
-   6,
+   2.6,
+   48,
+   19,
+   7,
    2,
    1,
-   23,
-   9,
+   27,
+   10,
    8,
    1,
    3
   ],
   [
-   "Archie Donaldson",
-   "Dem BOYZ",
-   2.58,
-   42,
-   21,
-   5,
-   0,
-   0,
-   21,
-   11,
-   7,
-   0,
-   0
-  ],
-  [
    "Dave Coin",
    "We Dem Boyz",
-   2.47,
-   48,
-   14,
-   8,
+   2.51,
+   54,
+   18,
+   10,
    2,
    0,
-   18,
-   12,
-   2,
+   21,
+   13,
+   5,
    0,
    1
   ],
   [
+   "William Lupiani",
+   "Cheers For Bad Darts",
+   2.44,
+   12,
+   4,
+   4,
+   0,
+   1,
+   9,
+   3,
+   2,
+   0,
+   0
+  ],
+  [
    "Travis Perry",
    "Brighton Bruins",
-   2.41,
-   48,
+   2.42,
+   54,
    22,
    8,
-   3,
+   4,
    0,
-   22,
-   12,
-   5,
+   23,
+   13,
+   6,
    0,
    0
   ],
@@ -337,47 +352,47 @@
   [
    "Steven Haag",
    "Carpet Cleaners",
-   2.3,
-   42,
-   15,
-   9,
-   0,
-   0,
-   19,
-   6,
-   6,
-   0,
-   0
-  ],
-  [
-   "William Lupiani",
-   "Cheers For Bad Darts",
-   2.24,
-   6,
-   2,
+   2.35,
+   48,
+   16,
+   11,
    1,
    0,
+   22,
+   7,
+   6,
    0,
-   4,
-   1,
-   0,
-   0,
-   0
+   1
   ],
   [
    "Anthony Mineo",
    "Tony And Julian",
-   2.22,
-   48,
+   2.24,
+   54,
    10,
    0,
    2,
    0,
-   18,
-   8,
-   4,
+   22,
+   9,
+   6,
    0,
-   0
+   1
+  ],
+  [
+   "Robyn Ralston",
+   "We Dem Boyz",
+   2.04,
+   48,
+   15,
+   11,
+   2,
+   0,
+   13,
+   8,
+   5,
+   0,
+   1
   ],
   [
    "Jason Miles",
@@ -391,21 +406,6 @@
    16,
    5,
    0,
-   0,
-   1
-  ],
-  [
-   "Robyn Ralston",
-   "We Dem Boyz",
-   2.01,
-   42,
-   11,
-   9,
-   1,
-   0,
-   10,
-   7,
-   4,
    0,
    1
   ],
@@ -442,15 +442,15 @@
   [
    "Julian Diaz",
    "Tony And Julian",
-   1.33,
-   48,
+   1.34,
+   54,
    0,
    2,
    0,
    0,
-   8,
+   10,
    1,
-   1,
+   2,
    0,
    0
   ]
@@ -483,14 +483,14 @@
   [
    "Shaun Stocking",
    "Cheers For Bad Darts",
-   26.74,
-   56,
-   25,
+   26.81,
+   63,
+   27,
+   22,
+   0,
+   0,
    15,
-   0,
-   0,
-   14,
-   139
+   154
   ],
   [
    "Dave Wallace",
@@ -517,18 +517,6 @@
    17
   ],
   [
-   "Mark Sennett",
-   "Brighton Bruins",
-   24.16,
-   49,
-   11,
-   17,
-   0,
-   0,
-   1,
-   85
-  ],
-  [
    "Brian Galletto",
    "Where The Bacon",
    23.94,
@@ -541,76 +529,100 @@
    75
   ],
   [
+   "Mark Sennett",
+   "Brighton Bruins",
+   23.69,
+   56,
+   12,
+   18,
+   0,
+   0,
+   1,
+   98
+  ],
+  [
    "James Mitchell",
    "Dem BOYZ",
-   23.1,
-   49,
-   17,
+   23.14,
+   56,
+   20,
    9,
    0,
    0,
    4,
-   100
+   117
   ],
   [
    "Tom Ralston",
    "Carpet Cleaners",
-   22.59,
-   49,
-   16,
-   17,
+   22.57,
+   56,
+   18,
+   19,
    0,
    0,
    0,
-   76
+   84
   ],
   [
    "Archie Donaldson",
    "Dem BOYZ",
-   21.21,
-   49,
+   21.33,
+   56,
    13,
-   3,
+   4,
    0,
    0,
    2,
-   74
+   84
   ],
   [
    "Dave Coin",
    "We Dem Boyz",
-   20.75,
-   56,
-   18,
-   13,
+   21.32,
+   63,
+   21,
+   16,
    0,
    0,
    0,
-   81
+   98
   ],
   [
    "Steven Haag",
    "Carpet Cleaners",
-   20.54,
-   49,
+   20.7,
+   56,
+   13,
    11,
-   9,
    0,
    0,
-   1,
-   58
+   2,
+   64
   ],
   [
    "Travis Perry",
    "Brighton Bruins",
-   20.44,
-   56,
-   17,
-   7,
+   20.66,
+   63,
+   18,
+   8,
    0,
    0,
    0,
-   69
+   82
+  ],
+  [
+   "William Lupiani",
+   "Cheers For Bad Darts",
+   18.35,
+   14,
+   3,
+   1,
+   0,
+   0,
+   1,
+   10
   ],
   [
    "Jason Miles",
@@ -627,38 +639,26 @@
   [
    "Anthony Mineo",
    "Tony And Julian",
-   17.94,
-   56,
-   14,
-   5,
+   17.95,
+   63,
+   15,
+   6,
    0,
    0,
    0,
-   56
-  ],
-  [
-   "William Lupiani",
-   "Cheers For Bad Darts",
-   17.43,
-   7,
-   0,
-   1,
-   0,
-   0,
-   1,
-   3
+   59
   ],
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   17.07,
-   49,
-   4,
+   17.54,
+   56,
+   6,
    3,
    0,
    0,
    0,
-   38
+   48
   ],
   [
    "Kelli Nash",
@@ -687,14 +687,14 @@
   [
    "Julian Diaz",
    "Tony And Julian",
-   12.29,
-   56,
-   2,
+   12.71,
+   63,
+   3,
    0,
    0,
    0,
    0,
-   12
+   14
   ]
  ],
  "teams": [
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-02T17:35:03Z"
+ "updated": "2026-12-03T19:39:54Z"
 }

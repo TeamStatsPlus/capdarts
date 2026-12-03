@@ -5,19 +5,24 @@
  },
  "standings": [
   [
-   "Tre Stronzi",
-   70,
-   34
+   "No Bulls Hit",
+   77,
+   40
   ],
   [
-   "No Bulls Hit",
-   67,
-   37
+   "Tre Stronzi",
+   75,
+   42
   ],
   [
    "Just The Tip",
-   62,
-   42
+   70,
+   47
+  ],
+  [
+   "Wheres My Darts",
+   59,
+   45
   ],
   [
    "Aiming Fluid Needed",
@@ -26,18 +31,13 @@
   ],
   [
    "Cant Hit Bull",
-   49,
-   42
-  ],
-  [
-   "Wheres My Darts",
-   37,
-   41
+   53,
+   64
   ],
   [
    "BullsDeep",
-   47,
-   57
+   50,
+   67
   ],
   [
    "BYE INCOMPLETE",
@@ -47,34 +47,34 @@
  ],
  "results": [
   [
-   "Tre Stronzi",
+   "Wheres My Darts",
+   "Cant Hit Bull",
+   "12/02/2026",
+   9,
+   12,
+   1
+  ],
+  [
+   "No Bulls Hit",
    "BullsDeep",
-   "11/18/2026",
-   8,
-   11,
-   2
+   "12/02/2026",
+   9,
+   10,
+   3
   ],
   [
    "Just The Tip",
-   "Wheres My Darts",
-   "11/20/2026",
-   6,
+   "Tre Stronzi",
+   "12/02/2026",
    9,
-   4
-  ],
-  [
-   "Cant Hit Bull",
-   "No Bulls Hit",
-   "11/18/2026",
-   8,
    8,
    5
   ],
   [
-   "No Bulls Hit",
-   "Cant Hit Bull",
-   "11/18/2026",
-   8,
+   "Tre Stronzi",
+   "Just The Tip",
+   "12/02/2026",
+   9,
    5,
    8
   ],
@@ -87,20 +87,20 @@
    9
   ],
   [
-   "Wheres My Darts",
-   "Just The Tip",
-   "11/20/2026",
-   6,
-   4,
-   9
+   "BullsDeep",
+   "No Bulls Hit",
+   "12/02/2026",
+   9,
+   3,
+   10
   ],
   [
-   "BullsDeep",
-   "Tre Stronzi",
-   "11/18/2026",
-   8,
-   2,
-   11
+   "Cant Hit Bull",
+   "Wheres My Darts",
+   "12/02/2026",
+   9,
+   1,
+   12
   ],
   [
    "BYE INCOMPLETE",
@@ -114,42 +114,42 @@
  "improved": {
   "c": [
    [
-    "Eddie Gibson",
-    "Just The Tip",
-    2.09,
-    2.12
-   ],
-   [
-    "John Lehman",
-    "BullsDeep",
-    1.66,
-    1.67
+    "Joe Ferrigno",
+    "Tre Stronzi",
+    1.72,
+    1.78
    ],
    [
     "John Lyn",
     "Cant Hit Bull",
-    1.62,
-    1.63
+    1.68,
+    1.73
+   ],
+   [
+    "Josh Bzduch Melino",
+    "Just The Tip",
+    1.82,
+    1.86
    ]
   ],
   "x": [
    [
-    "Aaron Garrett",
-    "Cant Hit Bull",
-    21.32,
-    21.94
+    "Joe Ferrigno",
+    "Tre Stronzi",
+    16.26,
+    16.73
    ],
    [
-    "Tony Maiola",
-    "Tre Stronzi",
-    16.3,
-    16.67
+    "Josh Bzduch Melino",
+    "Just The Tip",
+    18.77,
+    19.19
    ],
    [
     "Daniel Skerritt",
     "No Bulls Hit",
-    16.81,
-    16.91
+    16.91,
+    17.32
    ]
   ]
  },
@@ -157,15 +157,15 @@
   [
    "Daniel Roberts",
    "Wheres My Darts",
-   2.81,
-   30,
-   12,
-   1,
+   2.8,
+   42,
+   19,
    3,
+   5,
    0,
-   17,
+   26,
+   16,
    11,
-   9,
    0,
    2
   ],
@@ -202,13 +202,13 @@
   [
    "Todd Hanley",
    "No Bulls Hit",
-   2.29,
-   42,
-   24,
-   9,
+   2.28,
+   48,
+   29,
+   10,
    1,
    0,
-   10,
+   13,
    4,
    5,
    0,
@@ -230,30 +230,15 @@
    0
   ],
   [
-   "Tony Maiola",
-   "Tre Stronzi",
-   2.15,
-   30,
-   7,
-   13,
-   0,
-   0,
-   6,
-   2,
-   3,
-   0,
-   0
-  ],
-  [
    "Eddie Gibson",
    "Just The Tip",
-   2.12,
-   48,
+   2.16,
+   54,
+   20,
+   12,
+   0,
+   0,
    19,
-   8,
-   0,
-   0,
-   17,
    6,
    3,
    0,
@@ -305,10 +290,40 @@
    0
   ],
   [
+   "Tony Maiola",
+   "Tre Stronzi",
+   2.01,
+   36,
+   7,
+   14,
+   0,
+   0,
+   6,
+   2,
+   3,
+   0,
+   0
+  ],
+  [
+   "Josh Bzduch Melino",
+   "Just The Tip",
+   1.86,
+   54,
+   12,
+   20,
+   6,
+   0,
+   4,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "Sean Wiggins",
    "BullsDeep",
-   1.87,
-   42,
+   1.86,
+   48,
    7,
    3,
    1,
@@ -316,20 +331,35 @@
    12,
    5,
    4,
-   0,
+   1,
    0
   ],
   [
-   "Josh Bzduch Melino",
-   "Just The Tip",
-   1.82,
-   48,
+   "Daniel Skerritt",
+   "No Bulls Hit",
+   1.81,
+   36,
    8,
-   19,
+   21,
+   1,
+   0,
    5,
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   "Patrick Reilly",
+   "Aiming Fluid Needed",
+   1.79,
+   42,
+   7,
+   11,
+   1,
    0,
    3,
-   2,
+   4,
    1,
    0,
    0
@@ -350,91 +380,61 @@
    0
   ],
   [
-   "Patrick Reilly",
-   "Aiming Fluid Needed",
-   1.79,
-   42,
-   7,
-   11,
-   1,
-   0,
-   3,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
-   "Daniel Skerritt",
-   "No Bulls Hit",
-   1.77,
-   30,
-   7,
-   16,
-   1,
-   0,
-   4,
-   1,
-   1,
-   0,
-   1
-  ],
-  [
    "Joe Ferrigno",
    "Tre Stronzi",
-   1.72,
-   24,
-   8,
+   1.78,
+   30,
+   9,
    7,
    1,
    0,
-   2,
    3,
+   4,
    0,
-   0,
-   0
-  ],
-  [
-   "John Lehman",
-   "BullsDeep",
-   1.67,
-   42,
-   3,
-   7,
-   0,
-   0,
-   10,
-   2,
-   1,
    0,
    0
   ],
   [
    "John Lyn",
    "Cant Hit Bull",
-   1.63,
-   30,
-   2,
-   10,
-   0,
-   0,
+   1.73,
+   42,
    4,
+   11,
+   0,
+   0,
+   8,
    1,
+   2,
    1,
+   0
+  ],
+  [
+   "John Lehman",
+   "BullsDeep",
+   1.67,
+   48,
+   3,
+   7,
+   0,
+   0,
+   12,
+   2,
+   2,
    0,
    0
   ],
   [
    "Kimberly Deuel",
    "Wheres My Darts",
-   1.5,
-   30,
-   1,
-   12,
+   1.45,
+   42,
+   3,
+   19,
    0,
    0,
    4,
-   1,
+   2,
    2,
    0,
    0
@@ -442,13 +442,13 @@
   [
    "Laurie Chapman",
    "Cant Hit Bull",
-   1.27,
-   6,
+   1.01,
+   18,
+   1,
+   4,
+   0,
    0,
    2,
-   0,
-   0,
-   1,
    1,
    0,
    0,
@@ -459,14 +459,14 @@
   [
    "Daniel Roberts",
    "Wheres My Darts",
-   26.15,
-   35,
-   10,
-   9,
+   25.58,
+   49,
+   22,
+   13,
    0,
    0,
    0,
-   46
+   71
   ],
   [
    "Enzo Maiola",
@@ -481,18 +481,6 @@
    49
   ],
   [
-   "Todd Hanley",
-   "No Bulls Hit",
-   22.14,
-   49,
-   13,
-   10,
-   0,
-   0,
-   0,
-   48
-  ],
-  [
    "Aaron Garrett",
    "Cant Hit Bull",
    21.94,
@@ -503,6 +491,18 @@
    1,
    3,
    40
+  ],
+  [
+   "Todd Hanley",
+   "No Bulls Hit",
+   21.75,
+   56,
+   15,
+   11,
+   0,
+   0,
+   0,
+   52
   ],
   [
    "Mike Ward",
@@ -531,26 +531,26 @@
   [
    "Eddie Gibson",
    "Just The Tip",
-   19.18,
-   56,
-   17,
+   19.4,
+   63,
+   19,
    4,
    0,
-   0,
-   0,
-   45
+   1,
+   1,
+   50
   ],
   [
    "Josh Bzduch Melino",
    "Just The Tip",
-   18.77,
-   56,
-   14,
-   4,
+   19.19,
+   63,
+   15,
+   5,
    0,
    0,
    0,
-   31
+   39
   ],
   [
    "Keith West",
@@ -577,16 +577,28 @@
    5
   ],
   [
+   "Daniel Skerritt",
+   "No Bulls Hit",
+   17.32,
+   42,
+   7,
+   1,
+   0,
+   0,
+   0,
+   14
+  ],
+  [
    "Sean Wiggins",
    "BullsDeep",
-   17.3,
-   49,
+   17.12,
+   56,
    15,
    2,
    0,
    0,
    0,
-   20
+   23
   ],
   [
    "Patrick Reilly",
@@ -601,11 +613,11 @@
    15
   ],
   [
-   "Daniel Skerritt",
-   "No Bulls Hit",
-   16.91,
-   35,
-   5,
+   "Tony Maiola",
+   "Tre Stronzi",
+   16.99,
+   42,
+   10,
    0,
    0,
    0,
@@ -613,76 +625,52 @@
    11
   ],
   [
-   "Tony Maiola",
+   "Joe Ferrigno",
    "Tre Stronzi",
-   16.67,
+   16.73,
    35,
    8,
+   4,
    0,
    0,
    0,
-   0,
-   7
+   10
   ],
   [
    "John Lehman",
    "BullsDeep",
-   16.43,
-   49,
-   8,
+   16.42,
+   56,
+   11,
    2,
    0,
    0,
    1,
-   16
-  ],
-  [
-   "Joe Ferrigno",
-   "Tre Stronzi",
-   16.26,
-   28,
-   6,
-   3,
-   0,
-   0,
-   0,
-   8
+   18
   ],
   [
    "John Lyn",
    "Cant Hit Bull",
-   15.84,
-   35,
-   6,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
-   "Kimberly Deuel",
-   "Wheres My Darts",
-   15.04,
-   35,
-   1,
-   0,
-   0,
-   0,
-   1,
-   5
-  ],
-  [
-   "Laurie Chapman",
-   "Cant Hit Bull",
-   14.95,
+   15.35,
+   49,
    7,
    0,
    0,
    0,
    0,
+   12
+  ],
+  [
+   "Kimberly Deuel",
+   "Wheres My Darts",
+   15.08,
+   49,
+   2,
    0,
-   1
+   0,
+   0,
+   1,
+   8
   ],
   [
    "Ruben Lowery",
@@ -690,6 +678,18 @@
    14.55,
    7,
    1,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  [
+   "Laurie Chapman",
+   "Cant Hit Bull",
+   13.52,
+   21,
+   0,
    0,
    0,
    0,
@@ -1306,5 +1306,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-01T02:33:54Z"
+ "updated": "2026-12-03T19:39:49Z"
 }

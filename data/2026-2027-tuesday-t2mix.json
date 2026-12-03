@@ -230,10 +230,10 @@
     3.25
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.7,
-    1.71
+    "Katrina ReedMullen",
+    "Pointless",
+    1.67,
+    1.68
    ]
   ],
   "x": [
@@ -2080,7 +2080,7 @@
   },
   {
    "name": "Dougies",
-   "machines": 2,
+   "machines": 3,
    "phone": "585-430-1250",
    "address": "80 N Main St., Fairport, NY 14450"
   },
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-02T17:34:34Z"
+ "updated": "2026-12-03T19:39:25Z"
 }

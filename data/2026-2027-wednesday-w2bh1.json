@@ -6,28 +6,28 @@
  "standings": [
   [
    "Turd Ferguson",
-   63,
-   28
+   72,
+   32
   ],
   [
    "In Whiskey We Trust",
-   63,
-   41
+   70,
+   47
   ],
   [
    "Darts Deep",
-   61,
-   43
+   65,
+   52
   ],
   [
    "Two Furry Dudes",
-   59,
-   45
+   63,
+   54
   ],
   [
    "Bull Shitters",
-   53,
-   51
+   58,
+   59
   ],
   [
    "Methodical Missers",
@@ -35,84 +35,100 @@
    53
   ],
   [
-   "Pointless",
-   51,
-   53
-  ],
-  [
    "Girls Night",
    51,
    53
   ],
   [
+   "Pointless",
+   57,
+   60
+  ],
+  [
    "BitterDisappointment",
-   41,
-   50
+   50,
+   54
   ],
   [
    "Two Girls One Bull",
-   36,
-   55
+   43,
+   61
   ],
   [
    "Shared Brain Cell",
-   28,
-   50
+   34,
+   57
   ],
   [
    "Fairly Oddparents",
-   28,
-   63
+   36,
+   68
   ]
  ],
  "results": [
   [
-   "BitterDisappointment",
-   "Fairly Oddparents",
-   "11/18/2026",
-   8,
-   9,
-   4
-  ],
-  [
-   "Bull Shitters",
-   "In Whiskey We Trust",
-   "11/18/2026",
-   8,
-   9,
-   4
-  ],
-  [
    "Turd Ferguson",
-   "Pointless",
-   "11/18/2026",
-   8,
+   "Two Furry Dudes",
+   "12/02/2026",
+   9,
    9,
    4
   ],
   [
+   "BitterDisappointment",
    "Darts Deep",
-   "Girls Night",
-   "11/18/2026",
-   8,
+   "12/02/2026",
+   9,
+   9,
+   4
+  ],
+  [
+   "Fairly Oddparents",
+   "Bull Shitters",
+   "12/02/2026",
+   9,
    8,
    5
   ],
   [
-   "Two Furry Dudes",
-   "Two Girls One Bull",
-   "11/18/2026",
-   8,
+   "In Whiskey We Trust",
+   "Pointless",
+   "12/02/2026",
+   9,
    7,
    6
   ],
   [
    "Two Girls One Bull",
-   "Two Furry Dudes",
-   "11/18/2026",
-   8,
+   "Shared Brain Cell",
+   "12/02/2026",
+   9,
+   7,
+   6
+  ],
+  [
+   "Pointless",
+   "In Whiskey We Trust",
+   "12/02/2026",
+   9,
    6,
    7
+  ],
+  [
+   "Shared Brain Cell",
+   "Two Girls One Bull",
+   "12/02/2026",
+   9,
+   6,
+   7
+  ],
+  [
+   "Bull Shitters",
+   "Fairly Oddparents",
+   "12/02/2026",
+   9,
+   5,
+   8
   ],
   [
    "Girls Night",
@@ -123,18 +139,10 @@
    8
   ],
   [
-   "Fairly Oddparents",
+   "Darts Deep",
    "BitterDisappointment",
-   "11/18/2026",
-   8,
-   4,
-   9
-  ],
-  [
-   "In Whiskey We Trust",
-   "Bull Shitters",
-   "11/18/2026",
-   8,
+   "12/02/2026",
+   9,
    4,
    9
   ],
@@ -147,49 +155,53 @@
    9
   ],
   [
-   "Pointless",
+   "Two Furry Dudes",
    "Turd Ferguson",
-   "11/18/2026",
-   8,
+   "12/02/2026",
+   9,
    4,
    9
-  ],
-  [
-   "Shared Brain Cell",
-   "Darts Deep",
-   "11/11/2026",
-   7,
-   3,
-   10
   ]
  ],
  "improved": {
   "c": [
    [
-    "Melissa Wallace",
-    "Girls Night",
-    2.2,
-    2.21
+    "Keith Seiffert",
+    "BitterDisappointment",
+    1.86,
+    1.94
    ],
    [
-    "Kelly Hodgkins",
-    "Girls Night",
-    1.46,
-    1.47
+    "Jarrett Boutet",
+    "Turd Ferguson",
+    2.31,
+    2.35
+   ],
+   [
+    "Matthew Sutherland",
+    "Darts Deep",
+    2.24,
+    2.28
    ]
   ],
   "x": [
    [
-    "Kelly Hodgkins",
-    "Girls Night",
-    14.84,
-    15.2
+    "Vinny Cardinale",
+    "Bull Shitters",
+    17.01,
+    17.57
    ],
    [
-    "Jim Cox",
-    "Methodical Missers",
-    16.36,
-    16.38
+    "Chrissie Cosola",
+    "Fairly Oddparents",
+    10.45,
+    10.94
+   ],
+   [
+    "Jarrett Boutet",
+    "Turd Ferguson",
+    18.46,
+    18.83
    ]
   ]
  },
@@ -197,29 +209,29 @@
   [
    "Greg Poltorak",
    "In Whiskey We Trust",
-   2.5,
-   48,
-   21,
+   2.51,
+   54,
+   24,
    8,
    4,
    0,
-   22,
+   24,
    7,
-   3,
+   5,
    0,
    0
   ],
   [
    "Jarrett Boutet",
    "Turd Ferguson",
-   2.31,
-   42,
-   17,
-   13,
-   0,
-   0,
+   2.35,
+   48,
+   18,
+   15,
+   1,
+   1,
    12,
-   8,
+   9,
    1,
    0,
    0
@@ -227,15 +239,15 @@
   [
    "Matthew Sutherland",
    "Darts Deep",
-   2.24,
-   42,
-   20,
-   10,
+   2.28,
+   48,
+   21,
+   11,
    1,
-   0,
-   14,
-   8,
-   3,
+   1,
+   16,
+   9,
+   4,
    1,
    1
   ],
@@ -270,75 +282,75 @@
    0
   ],
   [
-   "Will Pardue",
-   "Bull Shitters",
-   1.96,
-   42,
-   10,
-   7,
-   0,
-   0,
-   10,
-   2,
-   0,
-   0,
-   2
-  ],
-  [
    "Oscar Wheeler",
    "Two Furry Dudes",
-   1.95,
-   48,
-   10,
-   16,
+   1.98,
+   54,
+   12,
+   17,
    3,
    0,
-   13,
+   15,
    4,
    4,
-   0,
-   0
-  ],
-  [
-   "Breonna Provorse",
-   "Shared Brain Cell",
-   1.94,
-   36,
-   7,
-   8,
-   2,
-   0,
-   14,
-   1,
-   3,
    0,
    0
   ],
   [
    "Keith Seiffert",
    "BitterDisappointment",
-   1.86,
-   42,
-   15,
-   6,
+   1.94,
+   48,
+   17,
+   8,
    1,
    0,
-   5,
-   3,
+   8,
+   6,
+   2,
    1,
+   0
+  ],
+  [
+   "Will Pardue",
+   "Bull Shitters",
+   1.93,
+   48,
+   10,
+   9,
+   0,
+   0,
+   12,
+   3,
+   0,
+   0,
+   2
+  ],
+  [
+   "Breonna Provorse",
+   "Shared Brain Cell",
+   1.89,
+   42,
+   10,
+   8,
+   2,
+   0,
+   14,
+   1,
+   4,
    0,
    0
   ],
   [
    "Zach Morgan",
    "Two Furry Dudes",
-   1.76,
-   48,
-   16,
+   1.78,
+   54,
+   17,
+   12,
+   0,
+   0,
    10,
-   0,
-   0,
-   7,
    6,
    2,
    0,
@@ -362,9 +374,9 @@
   [
    "Vinny Cardinale",
    "Bull Shitters",
-   1.74,
-   48,
-   9,
+   1.72,
+   54,
+   11,
    12,
    0,
    0,
@@ -375,31 +387,31 @@
    1
   ],
   [
-   "Syrica Story",
-   "Two Girls One Bull",
-   1.7,
-   42,
-   15,
-   3,
-   1,
-   0,
-   5,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Tim Turner",
    "Fairly Oddparents",
-   1.69,
-   36,
-   10,
+   1.7,
+   42,
+   14,
    6,
    1,
    0,
-   4,
+   5,
    0,
+   1,
+   1,
+   0
+  ],
+  [
+   "Syrica Story",
+   "Two Girls One Bull",
+   1.7,
+   48,
+   16,
+   5,
+   1,
+   0,
+   5,
+   2,
    1,
    0,
    0
@@ -422,13 +434,13 @@
   [
    "Karen Delbert",
    "Pointless",
-   1.54,
-   48,
-   10,
-   10,
+   1.56,
+   54,
+   12,
+   11,
    0,
    0,
-   7,
+   10,
    2,
    0,
    0,
@@ -453,14 +465,44 @@
    "James Miller",
    "Turd Ferguson",
    1.48,
-   42,
-   13,
-   17,
+   48,
+   15,
+   18,
    0,
    0,
    9,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Grace Maracle",
+   "Shared Brain Cell",
+   1.48,
+   42,
+   8,
+   10,
+   0,
+   0,
+   5,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
+   "Sean Robertson",
+   "Pointless",
+   1.48,
+   54,
+   11,
+   12,
+   0,
+   0,
+   7,
+   4,
+   3,
    0,
    0
   ],
@@ -480,62 +522,32 @@
    0
   ],
   [
-   "Sean Robertson",
-   "Pointless",
-   1.47,
-   48,
-   10,
-   10,
-   0,
-   0,
-   6,
+   "Mike Kolberg",
+   "In Whiskey We Trust",
+   1.4,
+   30,
    4,
+   14,
+   0,
+   0,
+   2,
    3,
    0,
-   0
-  ],
-  [
-   "Grace Maracle",
-   "Shared Brain Cell",
-   1.46,
-   36,
-   8,
-   7,
-   0,
-   0,
-   5,
-   4,
-   3,
    0,
    0
   ],
   [
    "Joe Martinez",
    "Darts Deep",
-   1.41,
-   42,
-   9,
-   15,
+   1.37,
+   48,
+   10,
+   16,
    0,
    0,
    3,
    3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Mike Kolberg",
-   "In Whiskey We Trust",
-   1.41,
-   24,
-   4,
-   11,
-   0,
-   0,
    2,
-   3,
-   0,
    0,
    0
   ],
@@ -557,13 +569,13 @@
   [
    "Amiee Story",
    "Two Girls One Bull",
-   1.33,
-   42,
+   1.34,
+   48,
+   5,
+   16,
+   0,
+   0,
    3,
-   15,
-   0,
-   0,
-   2,
    1,
    0,
    0,
@@ -588,12 +600,12 @@
    "Kevin Tierney",
    "BitterDisappointment",
    1.22,
-   36,
-   4,
-   13,
+   42,
+   6,
+   15,
    0,
    0,
-   5,
+   6,
    1,
    0,
    0,
@@ -617,13 +629,13 @@
   [
    "Chrissie Cosola",
    "Fairly Oddparents",
-   0.93,
-   24,
+   0.96,
+   30,
    3,
-   7,
+   11,
    0,
    0,
-   1,
+   2,
    1,
    0,
    0,
@@ -649,14 +661,14 @@
   [
    "Greg Poltorak",
    "In Whiskey We Trust",
-   23.43,
-   56,
-   30,
+   23.47,
+   63,
+   34,
    5,
    0,
    1,
    5,
-   73
+   82
   ],
   [
    "Melissa Wallace",
@@ -673,14 +685,14 @@
   [
    "Matthew Sutherland",
    "Darts Deep",
-   21.67,
-   49,
-   19,
-   2,
+   21.44,
+   56,
+   20,
+   3,
    0,
    0,
    0,
-   55
+   59
   ],
   [
    "John Tubiolo",
@@ -707,112 +719,112 @@
    33
   ],
   [
-   "Oscar Wheeler",
-   "Two Furry Dudes",
-   18.65,
-   56,
-   18,
-   4,
-   0,
-   0,
-   0,
-   36
-  ],
-  [
    "Jarrett Boutet",
    "Turd Ferguson",
-   18.46,
-   49,
-   20,
-   3,
+   18.83,
+   56,
+   25,
+   5,
    0,
    0,
    0,
-   35
+   39
+  ],
+  [
+   "Oscar Wheeler",
+   "Two Furry Dudes",
+   18.73,
+   63,
+   19,
+   5,
+   0,
+   0,
+   0,
+   40
   ],
   [
    "Will Pardue",
    "Bull Shitters",
-   18.19,
-   49,
-   16,
+   17.87,
+   56,
+   17,
    2,
+   0,
+   0,
+   0,
+   31
+  ],
+  [
+   "Keith Seiffert",
+   "BitterDisappointment",
+   17.6,
+   56,
+   18,
+   2,
+   0,
+   1,
+   1,
+   36
+  ],
+  [
+   "Vinny Cardinale",
+   "Bull Shitters",
+   17.57,
+   63,
+   16,
+   3,
+   0,
+   0,
+   0,
+   29
+  ],
+  [
+   "Breonna Provorse",
+   "Shared Brain Cell",
+   17.14,
+   49,
+   6,
+   3,
+   0,
+   0,
+   0,
+   21
+  ],
+  [
+   "Tim Turner",
+   "Fairly Oddparents",
+   16.69,
+   49,
+   12,
+   3,
+   1,
+   0,
+   0,
+   26
+  ],
+  [
+   "Karen Delbert",
+   "Pointless",
+   16.66,
+   63,
+   14,
+   1,
    0,
    0,
    0,
    28
   ],
   [
-   "Keith Seiffert",
-   "BitterDisappointment",
-   17.49,
-   49,
-   15,
-   2,
-   0,
-   1,
-   1,
-   31
-  ],
-  [
-   "Breonna Provorse",
-   "Shared Brain Cell",
-   17.07,
-   42,
-   4,
-   3,
-   0,
-   0,
-   0,
-   17
-  ],
-  [
-   "Vinny Cardinale",
-   "Bull Shitters",
-   17.01,
-   56,
-   14,
-   1,
-   0,
-   0,
-   0,
-   23
-  ],
-  [
-   "Karen Delbert",
-   "Pointless",
-   16.72,
-   56,
-   13,
-   1,
-   0,
-   0,
-   0,
-   25
-  ],
-  [
    "Zach Morgan",
    "Two Furry Dudes",
-   16.59,
-   56,
+   16.52,
+   63,
    15,
    0,
    0,
    0,
    0,
-   26
-  ],
-  [
-   "Tim Turner",
-   "Fairly Oddparents",
-   16.56,
-   42,
-   9,
-   3,
-   1,
-   0,
-   0,
-   22
+   28
   ],
   [
    "Jim Cox",
@@ -827,34 +839,34 @@
    25
   ],
   [
+   "Sean Robertson",
+   "Pointless",
+   15.97,
+   63,
+   18,
+   1,
+   0,
+   0,
+   0,
+   20
+  ],
+  [
    "Syrica Story",
    "Two Girls One Bull",
-   16.09,
-   49,
+   15.95,
+   56,
    14,
    2,
    0,
    0,
    0,
-   22
-  ],
-  [
-   "Sean Robertson",
-   "Pointless",
-   15.84,
-   56,
-   16,
-   0,
-   0,
-   0,
-   0,
-   17
+   24
   ],
   [
    "Mike Kolberg",
    "In Whiskey We Trust",
-   15.63,
-   28,
+   15.53,
+   35,
    1,
    0,
    0,
@@ -865,14 +877,14 @@
   [
    "Amiee Story",
    "Two Girls One Bull",
-   15.56,
-   49,
-   4,
+   15.51,
+   56,
+   8,
    0,
    0,
    0,
    0,
-   18
+   21
   ],
   [
    "Eric Bullock",
@@ -901,14 +913,14 @@
   [
    "Grace Maracle",
    "Shared Brain Cell",
-   14.8,
-   42,
-   8,
+   14.76,
+   49,
+   9,
    1,
    0,
    0,
    0,
-   11
+   12
   ],
   [
    "Amy Poltorak",
@@ -925,9 +937,9 @@
   [
    "James Miller",
    "Turd Ferguson",
-   14.26,
-   49,
-   12,
+   14.23,
+   56,
+   13,
    0,
    0,
    0,
@@ -947,28 +959,28 @@
    2
   ],
   [
-   "Joe Martinez",
-   "Darts Deep",
-   13.91,
-   49,
-   11,
-   0,
-   0,
-   0,
-   0,
-   8
-  ],
-  [
    "Kevin Tierney",
    "BitterDisappointment",
-   13.53,
-   42,
-   2,
+   13.67,
+   49,
+   4,
    0,
    0,
    0,
    0,
    5
+  ],
+  [
+   "Joe Martinez",
+   "Darts Deep",
+   13.63,
+   56,
+   11,
+   0,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Lisa Gaita",
@@ -997,9 +1009,9 @@
   [
    "Chrissie Cosola",
    "Fairly Oddparents",
-   10.45,
-   28,
-   2,
+   10.94,
+   35,
+   3,
    0,
    0,
    0,
@@ -1821,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-02T17:34:54Z"
+ "updated": "2026-12-03T19:39:45Z"
 }

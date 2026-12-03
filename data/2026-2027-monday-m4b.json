@@ -518,21 +518,6 @@
    1
   ],
   [
-   "Alan Porteous",
-   "Slow Mother Chuckers",
-   2.11,
-   30,
-   8,
-   14,
-   0,
-   0,
-   13,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Shawn Hodgeman",
    "Here 4 The Beer",
    2.11,
@@ -544,6 +529,21 @@
    7,
    2,
    3,
+   0,
+   0
+  ],
+  [
+   "Alan Porteous",
+   "Slow Mother Chuckers",
+   2.11,
+   30,
+   8,
+   14,
+   0,
+   0,
+   13,
+   5,
+   1,
    0,
    0
   ],
@@ -623,21 +623,6 @@
    0
   ],
   [
-   "David Caesar",
-   "IDF NightCaps",
-   1.96,
-   24,
-   7,
-   5,
-   0,
-   0,
-   4,
-   1,
-   4,
-   0,
-   0
-  ],
-  [
    "Randy Cook",
    "Money Shot",
    1.96,
@@ -649,6 +634,21 @@
    9,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "David Caesar",
+   "IDF NightCaps",
+   1.96,
+   24,
+   7,
+   5,
+   0,
+   0,
+   4,
+   1,
+   4,
    0,
    0
   ],
@@ -728,21 +728,6 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Danny Zysman",
    "The Shockers",
    1.82,
@@ -768,6 +753,21 @@
    0,
    6,
    6,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -863,21 +863,6 @@
    1
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
-   1.68,
-   12,
-   4,
-   6,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Marchbanks",
    "Wired",
    1.68,
@@ -893,17 +878,17 @@
    0
   ],
   [
-   "John Mitrano",
-   "Here 4 The Beer",
-   1.67,
-   27,
-   2,
-   8,
+   "Alex Todisco",
+   "Slow Mother Chuckers",
+   1.68,
+   12,
+   4,
+   6,
+   0,
+   0,
+   3,
    1,
    0,
-   7,
-   2,
-   3,
    0,
    0
   ],
@@ -923,17 +908,17 @@
    0
   ],
   [
-   "Mike Wemett",
-   "Good Smoke BBQ",
-   1.66,
+   "John Mitrano",
+   "Here 4 The Beer",
+   1.67,
    27,
-   5,
-   10,
-   0,
+   2,
+   8,
+   1,
    0,
    7,
-   4,
-   0,
+   2,
+   3,
    0,
    0
   ],
@@ -965,6 +950,21 @@
    1,
    0,
    1,
+   0
+  ],
+  [
+   "Mike Wemett",
+   "Good Smoke BBQ",
+   1.66,
+   27,
+   5,
+   10,
+   0,
+   0,
+   7,
+   4,
+   0,
+   0,
    0
   ],
   [
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-02T17:34:25Z"
+ "updated": "2026-12-03T19:39:13Z"
 }

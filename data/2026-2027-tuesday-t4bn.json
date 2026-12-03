@@ -166,12 +166,6 @@
  "improved": {
   "c": [
    [
-    "Zach Zeek Smith",
-    "Is It In",
-    2.17,
-    2.23
-   ],
-   [
     "Tino Aiming Fluid",
     "Aiming Fluid",
     2.31,
@@ -182,6 +176,12 @@
     "Trippin On Trips",
     1.98,
     2.04
+   ],
+   [
+    "Zach Zeek Smith",
+    "Is It In",
+    2.17,
+    2.23
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.12,
-   27,
-   9,
-   6,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Michael Bell",
    "Is It In",
    2.12,
@@ -398,6 +383,21 @@
    4,
    3,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.12,
+   27,
+   9,
+   6,
+   2,
+   0,
+   6,
+   6,
+   2,
    0,
    0
   ],
@@ -612,21 +612,6 @@
    0
   ],
   [
-   "Zack Fee",
-   "Trippin On Trips",
-   1.87,
-   12,
-   3,
-   6,
-   0,
-   0,
-   2,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    1.87,
@@ -638,6 +623,21 @@
    7,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Zack Fee",
+   "Trippin On Trips",
+   1.87,
+   12,
+   3,
+   6,
+   0,
+   0,
+   2,
+   4,
+   0,
    0,
    0
   ],
@@ -807,21 +807,6 @@
    0
   ],
   [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.66,
-   30,
-   6,
-   7,
-   0,
-   0,
-   3,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Jim Oneill",
    "Points And Pints",
    1.66,
@@ -833,6 +818,21 @@
    3,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.66,
+   30,
+   6,
+   7,
+   0,
+   0,
+   3,
+   3,
+   2,
    0,
    0
   ],
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-02T17:34:49Z"
+ "updated": "2026-12-03T19:39:40Z"
 }

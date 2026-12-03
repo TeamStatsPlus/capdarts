@@ -6,13 +6,13 @@
  "standings": [
   [
    "Duckin Farts",
-   53,
-   25
+   61,
+   30
   ],
   [
    "One For The Ditch",
-   45,
-   33
+   54,
+   37
   ],
   [
    "Flight Phucked",
@@ -21,39 +21,31 @@
   ],
   [
    "Andycapped",
-   35,
-   30
+   40,
+   38
   ],
   [
    "Wasted Talent",
-   44,
-   47
+   48,
+   56
   ],
   [
    "Pig Roasters",
-   28,
-   50
+   36,
+   55
   ],
   [
    "TQMB",
-   17,
-   48
+   22,
+   56
   ]
  ],
  "results": [
   [
    "One For The Ditch",
-   "TQMB",
-   "11/11/2026",
-   7,
-   10,
-   3
-  ],
-  [
-   "Duckin Farts",
-   "Pig Roasters",
-   "11/11/2026",
-   7,
+   "Wasted Talent",
+   "12/02/2026",
+   9,
    9,
    4
   ],
@@ -66,77 +58,85 @@
    5
   ],
   [
-   "Andycapped",
-   "Flight Phucked",
-   "11/11/2026",
-   7,
-   7,
-   6
-  ],
-  [
-   "TQMB",
-   "Wasted Talent",
-   "11/18/2026",
-   8,
-   7,
-   6
-  ],
-  [
-   "Wasted Talent",
-   "TQMB",
-   "11/18/2026",
-   8,
-   6,
-   7
-  ],
-  [
    "Pig Roasters",
-   "Flight Phucked",
-   "11/18/2026",
+   "Andycapped",
+   "12/02/2026",
+   9,
    8,
+   5
+  ],
+  [
+   "Duckin Farts",
+   "TQMB",
+   "12/02/2026",
+   9,
+   8,
+   5
+  ],
+  [
+   "Andycapped",
+   "Pig Roasters",
+   "12/02/2026",
+   9,
    5,
    8
+  ],
+  [
+   "TQMB",
+   "Duckin Farts",
+   "12/02/2026",
+   9,
+   5,
+   8
+  ],
+  [
+   "Wasted Talent",
+   "One For The Ditch",
+   "12/02/2026",
+   9,
+   4,
+   9
   ]
  ],
  "improved": {
   "c": [
    [
-    "Howie Revans",
-    "TQMB",
-    1.15,
-    1.27
+    "Dave Radner",
+    "Andycapped",
+    2.66,
+    2.78
    ],
    [
-    "Ron Pierce",
-    "TQMB",
-    1.63,
-    1.75
-   ],
-   [
-    "Matt Rothenburgh",
+    "Johnny Nichols",
     "Wasted Talent",
-    1.46,
-    1.56
+    2.03,
+    2.13
+   ],
+   [
+    "Jim Chodak",
+    "TQMB",
+    1.69,
+    1.77
    ]
   ],
   "x": [
    [
-    "Howie Revans",
-    "TQMB",
-    14.35,
-    15.07
+    "Christopher Welling",
+    "One For The Ditch",
+    18.51,
+    19.19
    ],
    [
-    "Jeff Brown",
-    "Flight Phucked",
-    17.85,
-    18.44
+    "Mike Meyers",
+    "Pig Roasters",
+    19.16,
+    19.6
    ],
    [
-    "Mike Georgetti",
-    "Flight Phucked",
-    25.19,
-    25.66
+    "Kevin Welling",
+    "One For The Ditch",
+    21.01,
+    21.42
    ]
   ]
  },
@@ -144,45 +144,45 @@
   [
    "Chris Marquis",
    "Wasted Talent",
-   2.94,
-   9,
-   5,
+   2.99,
+   12,
+   6,
    2,
    1,
    1,
    3,
    2,
-   3,
-   0,
-   0
-  ],
-  [
-   "Andy Georgetti",
-   "Andycapped",
-   2.77,
-   15,
-   9,
-   3,
-   1,
-   0,
    4,
-   3,
-   5,
    0,
    0
   ],
   [
    "Dave Radner",
    "Andycapped",
-   2.66,
-   9,
-   2,
+   2.78,
+   12,
+   3,
    4,
    0,
    0,
+   7,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
+   "Andy Georgetti",
+   "Andycapped",
+   2.7,
+   18,
+   10,
+   3,
+   2,
+   0,
+   4,
+   3,
    6,
-   1,
-   1,
    0,
    0
   ],
@@ -202,11 +202,26 @@
    0
   ],
   [
+   "Ken Geer",
+   "One For The Ditch",
+   2.48,
+   21,
+   4,
+   6,
+   0,
+   0,
+   6,
+   5,
+   1,
+   0,
+   2
+  ],
+  [
    "Jamie Johnson",
    "Duckin Farts",
    2.47,
-   15,
-   4,
+   18,
+   7,
    6,
    0,
    0,
@@ -215,21 +230,6 @@
    1,
    0,
    0
-  ],
-  [
-   "Ken Geer",
-   "One For The Ditch",
-   2.41,
-   18,
-   3,
-   5,
-   0,
-   0,
-   4,
-   5,
-   1,
-   0,
-   1
   ],
   [
    "Joel Diaz",
@@ -277,17 +277,17 @@
    0
   ],
   [
-   "Kevin Welling",
-   "One For The Ditch",
+   "Brian Faucher",
+   "Duckin Farts",
    2.28,
-   18,
-   5,
-   5,
-   0,
-   0,
-   7,
+   21,
+   9,
    4,
+   1,
    0,
+   8,
+   5,
+   1,
    0,
    0
   ],
@@ -307,76 +307,76 @@
    1
   ],
   [
-   "Brian Faucher",
-   "Duckin Farts",
-   2.24,
-   18,
-   8,
-   3,
-   1,
-   0,
-   6,
+   "Kevin Welling",
+   "One For The Ditch",
+   2.25,
+   21,
    5,
-   1,
+   5,
+   0,
+   0,
+   7,
+   4,
+   0,
    0,
    0
   ],
   [
    "John Bailey",
    "One For The Ditch",
-   2.13,
-   12,
-   7,
-   1,
-   0,
-   0,
-   7,
+   2.18,
+   15,
+   8,
    2,
+   0,
+   0,
+   9,
+   3,
    0,
    0,
    0
   ],
   [
-   "Tom Alletto",
-   "Pig Roasters",
-   2.11,
+   "Johnny Nichols",
+   "Wasted Talent",
+   2.13,
    18,
-   3,
-   2,
+   4,
+   8,
    0,
    0,
-   6,
-   0,
+   5,
    1,
+   0,
    0,
    0
   ],
   [
    "John Clarke",
    "Duckin Farts",
-   2.05,
-   18,
+   2.11,
+   21,
    9,
-   4,
+   6,
    0,
    0,
    1,
    1,
-   0,
+   1,
    0,
    0
   ],
   [
-   "Dominick Posadni",
-   "Andycapped",
-   2.04,
-   15,
+   "Tom Alletto",
+   "Pig Roasters",
+   2.08,
+   21,
    3,
-   4,
+   3,
    0,
    0,
-   4,
-   7,
+   6,
+   2,
    1,
    0,
    0
@@ -397,16 +397,31 @@
    0
   ],
   [
-   "Johnny Nichols",
-   "Wasted Talent",
+   "Dominick Posadni",
+   "Andycapped",
    2.03,
-   15,
+   18,
+   3,
+   6,
+   0,
+   0,
    4,
+   8,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bob Newell",
+   "Pig Roasters",
+   2.01,
+   21,
+   5,
    5,
    0,
    0,
+   9,
    4,
-   1,
    0,
    0,
    0
@@ -427,30 +442,15 @@
    0
   ],
   [
-   "Bob Newell",
-   "Pig Roasters",
-   1.96,
-   18,
-   4,
-   4,
-   0,
-   0,
-   6,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Jay Musshafen",
    "Wasted Talent",
-   1.92,
-   21,
-   8,
+   1.93,
+   24,
+   9,
    4,
    1,
    0,
-   8,
+   9,
    2,
    1,
    0,
@@ -472,17 +472,47 @@
    0
   ],
   [
-   "John Frazer",
-   "Duckin Farts",
-   1.81,
+   "Mike Meyers",
+   "Pig Roasters",
+   1.84,
    15,
+   5,
+   2,
    0,
-   10,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "Christopher Welling",
+   "One For The Ditch",
+   1.83,
+   21,
+   5,
+   9,
    0,
    0,
    3,
-   2,
-   2,
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Ron Pierce",
+   "TQMB",
+   1.8,
+   18,
+   4,
+   1,
+   0,
+   0,
+   6,
+   1,
+   0,
    0,
    0
   ],
@@ -502,57 +532,12 @@
    0
   ],
   [
-   "Christopher Welling",
-   "One For The Ditch",
-   1.78,
-   18,
-   4,
-   8,
-   0,
-   0,
-   3,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mike Meyers",
-   "Pig Roasters",
-   1.78,
-   12,
-   3,
-   2,
-   0,
-   0,
-   1,
-   0,
-   2,
-   0,
-   0
-  ],
-  [
-   "Ron Pierce",
-   "TQMB",
-   1.75,
-   15,
-   3,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Aaron Lindenberg",
    "Pig Roasters",
-   1.74,
-   15,
+   1.79,
+   18,
    1,
-   5,
+   6,
    0,
    0,
    7,
@@ -564,28 +549,43 @@
   [
    "Jim Chodak",
    "TQMB",
-   1.69,
-   15,
-   1,
+   1.77,
+   18,
+   2,
    3,
    0,
    0,
    4,
-   1,
+   2,
    0,
    1,
    0
   ],
   [
+   "John Frazer",
+   "Duckin Farts",
+   1.72,
+   18,
+   0,
+   11,
+   0,
+   0,
+   3,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
    "Pat Nichols",
    "Wasted Talent",
-   1.65,
-   12,
-   1,
+   1.69,
+   15,
+   2,
    2,
    0,
    0,
-   1,
+   2,
    0,
    0,
    0,
@@ -639,13 +639,13 @@
   [
    "Kayla Ross",
    "Andycapped",
-   1.34,
-   15,
-   3,
-   5,
+   1.36,
+   18,
+   4,
+   6,
    0,
    0,
-   1,
+   2,
    1,
    0,
    0,
@@ -654,14 +654,14 @@
   [
    "Howie Revans",
    "TQMB",
-   1.27,
-   12,
+   1.34,
+   15,
+   2,
    2,
    0,
    0,
    0,
-   0,
-   1,
+   2,
    0,
    0,
    0
@@ -669,8 +669,8 @@
   [
    "Jon Harrel",
    "TQMB",
-   1.18,
-   15,
+   1.12,
+   18,
    0,
    3,
    0,
@@ -716,26 +716,14 @@
   [
    "Chris Marquis",
    "Wasted Talent",
-   28.04,
-   12,
+   26.01,
+   16,
    4,
    1,
    0,
    0,
    1,
-   16
-  ],
-  [
-   "Dave Radner",
-   "Andycapped",
-   26.25,
-   12,
-   5,
-   2,
-   0,
-   0,
-   0,
-   16
+   20
   ],
   [
    "Mike Georgetti",
@@ -750,16 +738,16 @@
    31
   ],
   [
-   "Andy Georgetti",
+   "Dave Radner",
    "Andycapped",
-   24.35,
-   20,
+   25.15,
+   16,
    6,
    2,
    0,
    0,
    0,
-   20
+   21
   ],
   [
    "Joel Diaz",
@@ -772,6 +760,18 @@
    0,
    0,
    7
+  ],
+  [
+   "Andy Georgetti",
+   "Andycapped",
+   23.79,
+   24,
+   6,
+   2,
+   0,
+   0,
+   0,
+   22
   ],
   [
    "Alex Wasted Talent",
@@ -800,26 +800,50 @@
   [
    "Jamie Johnson",
    "Duckin Farts",
-   22.45,
-   20,
-   8,
-   3,
+   22.48,
+   24,
+   9,
+   4,
    0,
    0,
    0,
-   11
+   15
   ],
   [
    "John Bailey",
    "One For The Ditch",
-   21.78,
-   16,
+   22.18,
+   20,
+   5,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  [
+   "Jay Musshafen",
+   "Wasted Talent",
+   21.54,
+   32,
+   7,
    3,
+   0,
+   0,
    1,
+   18
+  ],
+  [
+   "Kevin Welling",
+   "One For The Ditch",
+   21.42,
+   28,
+   7,
    0,
    0,
    0,
-   8
+   0,
+   17
   ],
   [
    "Marc Hinds",
@@ -834,18 +858,6 @@
    8
   ],
   [
-   "Jay Musshafen",
-   "Wasted Talent",
-   21.24,
-   28,
-   7,
-   2,
-   0,
-   0,
-   1,
-   17
-  ],
-  [
    "Steve Ruffino",
    "Flight Phucked",
    21.02,
@@ -858,40 +870,16 @@
    2
   ],
   [
-   "Kevin Welling",
-   "One For The Ditch",
-   21.01,
-   24,
-   7,
-   0,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
-   "Brian Faucher",
-   "Duckin Farts",
-   20.86,
+   "Aaron Lindenberg",
+   "Pig Roasters",
+   20.61,
    24,
    5,
-   3,
+   2,
    0,
    0,
    0,
-   15
-  ],
-  [
-   "Ken Geer",
-   "One For The Ditch",
-   20.7,
-   24,
-   6,
-   3,
-   0,
-   0,
-   0,
-   11
+   14
   ],
   [
    "Zach Baker",
@@ -906,59 +894,95 @@
    19
   ],
   [
-   "Aaron Lindenberg",
-   "Pig Roasters",
-   20.47,
-   20,
-   4,
-   2,
+   "Ken Geer",
+   "One For The Ditch",
+   20.49,
+   28,
+   7,
+   3,
    0,
    0,
    0,
-   9
+   11
+  ],
+  [
+   "Brian Faucher",
+   "Duckin Farts",
+   20.4,
+   28,
+   6,
+   5,
+   0,
+   0,
+   0,
+   17
   ],
   [
    "John Clarke",
    "Duckin Farts",
-   20.05,
-   24,
+   19.62,
+   28,
+   6,
+   0,
+   0,
+   0,
+   0,
+   18
+  ],
+  [
+   "Mike Meyers",
+   "Pig Roasters",
+   19.6,
+   20,
    4,
    0,
    0,
    0,
-   0,
-   15
+   2,
+   11
   ],
   [
    "Dominick Posadni",
    "Andycapped",
-   19.91,
-   20,
-   3,
+   19.57,
+   24,
+   4,
    2,
    0,
    0,
    0,
-   13
+   14
   ],
   [
    "John Frazer",
    "Duckin Farts",
-   19.44,
-   20,
+   19.22,
+   24,
    8,
    0,
    0,
    0,
    0,
-   10
+   12
+  ],
+  [
+   "Christopher Welling",
+   "One For The Ditch",
+   19.19,
+   28,
+   11,
+   1,
+   0,
+   0,
+   1,
+   14
   ],
   [
    "Tom Alletto",
    "Pig Roasters",
-   19.31,
-   24,
-   3,
+   18.87,
+   28,
+   5,
    0,
    0,
    0,
@@ -966,64 +990,40 @@
    11
   ],
   [
-   "Mike Meyers",
-   "Pig Roasters",
-   19.16,
-   16,
-   3,
+   "Johnny Nichols",
+   "Wasted Talent",
+   18.7,
+   24,
+   2,
    0,
    0,
    0,
-   1,
-   9
+   0,
+   11
   ],
   [
    "Ron Pierce",
    "TQMB",
-   18.72,
-   20,
+   18.65,
+   24,
    5,
    1,
    0,
    0,
    0,
-   13
-  ],
-  [
-   "Johnny Nichols",
-   "Wasted Talent",
-   18.57,
-   20,
-   2,
-   0,
-   0,
-   0,
-   0,
-   9
+   14
   ],
   [
    "Bob Newell",
    "Pig Roasters",
-   18.56,
-   24,
-   1,
+   18.49,
+   28,
+   2,
    0,
    0,
    0,
    2,
-   7
-  ],
-  [
-   "Christopher Welling",
-   "One For The Ditch",
-   18.51,
-   24,
-   8,
-   0,
-   0,
-   0,
-   1,
-   11
+   8
   ],
   [
    "Jeff Brown",
@@ -1052,14 +1052,14 @@
   [
    "Pat Nichols",
    "Wasted Talent",
-   16.38,
-   16,
-   8,
+   16.49,
+   20,
+   9,
    0,
    0,
    0,
    0,
-   7
+   9
   ],
   [
    "Matt Rothenburgh",
@@ -1076,9 +1076,9 @@
   [
    "Jim Chodak",
    "TQMB",
-   15.54,
-   20,
-   2,
+   15.32,
+   24,
+   3,
    0,
    0,
    0,
@@ -1086,33 +1086,21 @@
    6
   ],
   [
-   "Howie Revans",
-   "TQMB",
-   15.07,
-   16,
-   1,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Kayla Ross",
    "Andycapped",
-   14.97,
-   20,
+   15.09,
+   24,
    2,
    0,
    0,
    0,
    0,
-   1
+   2
   ],
   [
-   "Jon Harrel",
+   "Howie Revans",
    "TQMB",
-   14.4,
+   14.74,
    20,
    1,
    0,
@@ -1156,6 +1144,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Jon Harrel",
+   "TQMB",
+   13.92,
+   24,
+   2,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Angie Coville",
@@ -1671,5 +1671,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-02T17:35:22Z"
+ "updated": "2026-12-03T19:40:12Z"
 }
