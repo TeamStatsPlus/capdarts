@@ -6,33 +6,33 @@
  "standings": [
   [
    "The Nobodys",
-   62,
-   29
+   70,
+   34
   ],
   [
    "2 Guys 1 Bull",
-   54,
-   37
-  ],
-  [
-   "Not These Guys Again",
-   54,
-   37
-  ],
-  [
-   "Split Decision",
-   52,
-   39
+   63,
+   41
   ],
   [
    "B And D",
-   51,
-   40
+   60,
+   44
+  ],
+  [
+   "Not These Guys Again",
+   58,
+   46
+  ],
+  [
+   "Split Decision",
+   56,
+   48
   ],
   [
    "Top Shottas",
-   50,
-   41
+   55,
+   49
   ],
   [
    "Tipped Out",
@@ -52,14 +52,6 @@
  ],
  "results": [
   [
-   "Not These Guys Again",
-   "BYE INCOMPLETE 2",
-   "11/19/2026",
-   8,
-   13,
-   0
-  ],
-  [
    "Dave N Buster",
    "BYE INCOMPLETE 2",
    "12/03/2026",
@@ -68,18 +60,26 @@
    0
   ],
   [
-   "The Nobodys",
-   "B And D",
-   "11/19/2026",
-   8,
+   "2 Guys 1 Bull",
+   "Not These Guys Again",
+   "12/03/2026",
+   9,
    9,
    4
   ],
   [
+   "B And D",
    "Split Decision",
-   "2 Guys 1 Bull",
-   "11/19/2026",
-   8,
+   "12/03/2026",
+   9,
+   9,
+   4
+  ],
+  [
+   "The Nobodys",
+   "Top Shottas",
+   "12/03/2026",
+   9,
    8,
    5
   ],
@@ -92,28 +92,28 @@
    7
   ],
   [
-   "2 Guys 1 Bull",
-   "Split Decision",
-   "11/19/2026",
-   8,
+   "Top Shottas",
+   "The Nobodys",
+   "12/03/2026",
+   9,
    5,
    8
   ],
   [
+   "Split Decision",
    "B And D",
-   "The Nobodys",
-   "11/19/2026",
-   8,
+   "12/03/2026",
+   9,
    4,
    9
   ],
   [
-   "Top Shottas",
-   "Dave N Buster",
-   "11/12/2026",
-   7,
-   2,
-   11
+   "Not These Guys Again",
+   "2 Guys 1 Bull",
+   "12/03/2026",
+   9,
+   4,
+   9
   ],
   [
    "BYE INCOMPLETE 2",
@@ -127,42 +127,42 @@
  "improved": {
   "c": [
    [
-    "Dave DeCarlo",
-    "Dave N Buster",
+    "Matt Cortese",
+    "2 Guys 1 Bull",
     1.78,
-    1.84
+    1.81
    ],
    [
-    "Paul Guadagna",
-    "Tipped Out",
-    1.55,
-    1.59
+    "David Benwell",
+    "Top Shottas",
+    2.12,
+    2.15
    ],
    [
-    "Dan Mousseau Jr",
-    "B And D",
-    2.54,
-    2.58
+    "Dan Carroll",
+    "Not These Guys Again",
+    2.0,
+    2.02
    ]
   ],
   "x": [
    [
-    "Rowdy Woodworth",
-    "The Nobodys",
-    18.11,
-    18.69
+    "Shane Cronkwright",
+    "2 Guys 1 Bull",
+    19.58,
+    21.09
    ],
    [
-    "Brian Palermo",
-    "B And D",
-    15.95,
-    16.22
+    "Peter Patall",
+    "Not These Guys Again",
+    15.12,
+    15.71
    ],
    [
-    "Colin Mousseau",
-    "The Nobodys",
-    18.31,
-    18.44
+    "Matt Cortese",
+    "2 Guys 1 Bull",
+    18.34,
+    18.9
    ]
   ]
  },
@@ -185,29 +185,29 @@
   [
    "Dan Mousseau Jr",
    "B And D",
-   2.58,
-   36,
-   12,
-   6,
-   2,
-   1,
+   2.56,
+   42,
    17,
+   6,
+   3,
+   1,
+   19,
    11,
-   2,
+   4,
    0,
    1
   ],
   [
    "Shane Cronkwright",
    "2 Guys 1 Bull",
-   2.37,
-   6,
-   2,
-   1,
+   2.29,
+   12,
+   3,
+   4,
    0,
    0,
-   1,
    2,
+   5,
    0,
    0,
    0
@@ -215,14 +215,14 @@
   [
    "Rowdy Woodworth",
    "The Nobodys",
-   2.31,
-   42,
-   15,
-   9,
+   2.28,
+   48,
+   16,
+   12,
    0,
    1,
-   17,
-   1,
+   19,
+   2,
    4,
    0,
    0
@@ -245,16 +245,16 @@
   [
    "David Benwell",
    "Top Shottas",
-   2.12,
-   30,
-   13,
-   5,
+   2.15,
+   36,
+   14,
+   6,
    1,
    0,
-   10,
-   4,
-   3,
-   0,
+   13,
+   5,
+   5,
+   1,
    0
   ],
   [
@@ -269,6 +269,21 @@
    4,
    3,
    3,
+   0,
+   0
+  ],
+  [
+   "Dan Carroll",
+   "Not These Guys Again",
+   2.02,
+   36,
+   11,
+   6,
+   1,
+   0,
+   9,
+   2,
+   0,
    0,
    0
   ],
@@ -288,48 +303,18 @@
    0
   ],
   [
-   "Dan Carroll",
-   "Not These Guys Again",
-   2.0,
-   30,
-   10,
-   5,
-   1,
-   0,
-   7,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Colin Mousseau",
    "The Nobodys",
    1.94,
-   42,
-   9,
-   15,
+   48,
+   12,
+   16,
    0,
    0,
    12,
-   2,
+   3,
    1,
    1,
-   0
-  ],
-  [
-   "Peter Patall",
-   "Not These Guys Again",
-   1.88,
-   6,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
    0
   ],
   [
@@ -363,17 +348,32 @@
    0
   ],
   [
-   "Jon Green",
-   "Split Decision",
-   1.8,
-   42,
-   7,
-   14,
-   0,
-   0,
-   9,
-   4,
+   "Peter Patall",
+   "Not These Guys Again",
+   1.82,
+   12,
    2,
+   2,
+   0,
+   0,
+   2,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "Matt Cortese",
+   "2 Guys 1 Bull",
+   1.81,
+   30,
+   9,
+   9,
+   1,
+   0,
+   5,
+   2,
+   1,
    0,
    0
   ],
@@ -393,17 +393,17 @@
    0
   ],
   [
-   "Matt Cortese",
-   "2 Guys 1 Bull",
-   1.78,
-   24,
-   6,
+   "Jon Green",
+   "Split Decision",
+   1.76,
+   48,
    8,
+   14,
    0,
    0,
-   4,
+   9,
+   5,
    2,
-   1,
    0,
    0
   ],
@@ -425,13 +425,13 @@
   [
    "Brian Palermo",
    "B And D",
-   1.53,
-   36,
+   1.55,
+   42,
    6,
-   12,
+   17,
    0,
    0,
-   5,
+   6,
    2,
    1,
    0,
@@ -455,14 +455,14 @@
   [
    "Holden Sandlar",
    "Split Decision",
-   1.49,
-   36,
+   1.47,
+   42,
    11,
-   6,
+   7,
    0,
    0,
-   6,
-   0,
+   7,
+   1,
    0,
    0,
    0
@@ -470,10 +470,10 @@
   [
    "Bill Lutomski",
    "Top Shottas",
-   1.49,
-   36,
-   5,
-   14,
+   1.45,
+   42,
+   6,
+   15,
    0,
    0,
    6,
@@ -532,14 +532,14 @@
   [
    "Dan Mousseau Jr",
    "B And D",
-   24.02,
-   42,
-   14,
-   7,
+   23.92,
+   49,
+   16,
+   9,
    0,
    0,
    1,
-   46
+   55
   ],
   [
    "Cory Humphries",
@@ -554,28 +554,40 @@
    11
   ],
   [
+   "Shane Cronkwright",
+   "2 Guys 1 Bull",
+   21.09,
+   14,
+   3,
+   2,
+   0,
+   0,
+   1,
+   7
+  ],
+  [
    "David Benwell",
    "Top Shottas",
-   21.1,
-   35,
-   11,
+   20.91,
+   42,
+   13,
    2,
    0,
    0,
    0,
-   35
+   40
   ],
   [
-   "Shane Cronkwright",
-   "2 Guys 1 Bull",
-   19.58,
-   7,
+   "Dan Carroll",
+   "Not These Guys Again",
+   19.66,
+   42,
+   12,
+   3,
    0,
-   1,
    0,
    0,
-   1,
-   3
+   25
   ],
   [
    "Jack Ruppert",
@@ -590,16 +602,16 @@
    27
   ],
   [
-   "Dan Carroll",
-   "Not These Guys Again",
-   19.2,
+   "Matt Cortese",
+   "2 Guys 1 Bull",
+   18.9,
    35,
    11,
-   3,
+   2,
    0,
    0,
    0,
-   19
+   18
   ],
   [
    "Connor Fletcher",
@@ -616,14 +628,14 @@
   [
    "Rowdy Woodworth",
    "The Nobodys",
-   18.69,
-   49,
-   10,
-   3,
+   18.65,
+   56,
+   11,
+   4,
    0,
    0,
    0,
-   26
+   28
   ],
   [
    "Brian Pintagro",
@@ -640,38 +652,26 @@
   [
    "Colin Mousseau",
    "The Nobodys",
-   18.44,
-   49,
-   19,
+   18.24,
+   56,
+   22,
    1,
    0,
    0,
    0,
-   22
-  ],
-  [
-   "Matt Cortese",
-   "2 Guys 1 Bull",
-   18.34,
-   28,
-   9,
-   1,
-   0,
-   0,
-   0,
-   12
+   23
   ],
   [
    "Jon Green",
    "Split Decision",
    17.85,
-   49,
-   9,
+   56,
+   11,
    4,
    0,
    0,
    0,
-   27
+   31
   ],
   [
    "Joe Scalise",
@@ -724,14 +724,14 @@
   [
    "Brian Palermo",
    "B And D",
-   16.22,
-   42,
-   6,
+   16.15,
+   49,
+   8,
+   1,
    0,
    0,
    0,
-   0,
-   7
+   9
   ],
   [
    "Bill Hills",
@@ -746,28 +746,28 @@
    3
   ],
   [
+   "Peter Patall",
+   "Not These Guys Again",
+   15.71,
+   14,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  [
    "Holden Sandlar",
    "Split Decision",
-   15.32,
-   42,
-   11,
+   15.45,
+   49,
+   12,
    0,
    0,
    0,
    0,
    12
-  ],
-  [
-   "Bill Lutomski",
-   "Top Shottas",
-   15.31,
-   42,
-   6,
-   1,
-   1,
-   0,
-   0,
-   13
   ],
   [
    "Josh Miller",
@@ -782,16 +782,16 @@
    2
   ],
   [
-   "Peter Patall",
-   "Not These Guys Again",
-   15.12,
+   "Bill Lutomski",
+   "Top Shottas",
+   15.07,
+   49,
    7,
+   1,
+   1,
    0,
    0,
-   0,
-   0,
-   0,
-   2
+   15
   ],
   [
    "Michael Palumbo",
@@ -1527,5 +1527,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-03T19:40:25Z"
+ "updated": "2026-12-04T10:21:29Z"
 }

@@ -166,6 +166,12 @@
  "improved": {
   "c": [
    [
+    "Zach Zeek Smith",
+    "Is It In",
+    2.17,
+    2.23
+   ],
+   [
     "Tino Aiming Fluid",
     "Aiming Fluid",
     2.31,
@@ -176,12 +182,6 @@
     "Trippin On Trips",
     1.98,
     2.04
-   ],
-   [
-    "Zach Zeek Smith",
-    "Is It In",
-    2.17,
-    2.23
    ]
   ],
   "x": [
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   18,
-   3,
-   5,
-   0,
-   0,
-   6,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "John Bailey",
    "Chicks And Dicks",
    2.0,
@@ -517,6 +502,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   18,
+   3,
+   5,
+   0,
+   0,
+   6,
+   3,
    1,
    0,
    0
@@ -552,6 +552,21 @@
    0
   ],
   [
+   "Scott Tartaglia",
+   "New Wave",
+   1.94,
+   27,
+   6,
+   7,
+   0,
+   0,
+   6,
+   5,
+   0,
+   0,
+   0
+  ],
+  [
    "Kevin Adams",
    "Aiming Fluid",
    1.94,
@@ -582,21 +597,6 @@
    0
   ],
   [
-   "Scott Tartaglia",
-   "New Wave",
-   1.94,
-   27,
-   6,
-   7,
-   0,
-   0,
-   6,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Cottingham",
    "AM Lumber",
    1.88,
@@ -607,6 +607,21 @@
    0,
    3,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Zack Fee",
+   "Trippin On Trips",
+   1.87,
+   12,
+   3,
+   6,
+   0,
+   0,
+   2,
+   4,
    0,
    0,
    0
@@ -623,21 +638,6 @@
    7,
    1,
    1,
-   0,
-   0
-  ],
-  [
-   "Zack Fee",
-   "Trippin On Trips",
-   1.87,
-   12,
-   3,
-   6,
-   0,
-   0,
-   2,
-   4,
-   0,
    0,
    0
   ],
@@ -807,21 +807,6 @@
    0
   ],
   [
-   "Jim Oneill",
-   "Points And Pints",
-   1.66,
-   27,
-   3,
-   6,
-   0,
-   0,
-   3,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Brian Leach",
    "Truckin Bulls",
    1.66,
@@ -833,6 +818,21 @@
    3,
    3,
    2,
+   0,
+   0
+  ],
+  [
+   "Jim Oneill",
+   "Points And Pints",
+   1.66,
+   27,
+   3,
+   6,
+   0,
+   0,
+   3,
+   3,
+   1,
    0,
    0
   ],
@@ -957,21 +957,6 @@
    0
   ],
   [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.46,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "John Dole",
    "Aiming Fluid",
    1.46,
@@ -982,6 +967,21 @@
    0,
    8,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.46,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -1493,18 +1493,6 @@
    14
   ],
   [
-   "Dale Pickens",
-   "Points And Pints",
-   17.87,
-   36,
-   8,
-   0,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
    "David Rogers",
    "Truckin Bulls",
    17.87,
@@ -1515,6 +1503,18 @@
    0,
    0,
    16
+  ],
+  [
+   "Dale Pickens",
+   "Points And Pints",
+   17.87,
+   36,
+   8,
+   0,
+   0,
+   0,
+   0,
+   14
   ],
   [
    "Brian Leach",
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-03T19:39:40Z"
+ "updated": "2026-12-04T10:20:37Z"
 }

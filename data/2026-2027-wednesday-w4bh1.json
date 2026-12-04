@@ -597,6 +597,21 @@
    0
   ],
   [
+   "Adam Fowles",
+   "Tips Dont Lie",
+   1.51,
+   27,
+   4,
+   10,
+   0,
+   0,
+   7,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Philip Salvaggio",
    "Tips Dont Lie",
    1.51,
@@ -624,21 +639,6 @@
    1,
    0,
    2,
-   0
-  ],
-  [
-   "Adam Fowles",
-   "Tips Dont Lie",
-   1.51,
-   27,
-   4,
-   10,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
    0
   ],
   [
@@ -717,6 +717,21 @@
    0
   ],
   [
+   "John Waud",
+   "Shart Shooters",
+   1.41,
+   24,
+   4,
+   5,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Collin Owczarzak",
    "The Limp Wristers",
    1.41,
@@ -732,16 +747,16 @@
    0
   ],
   [
-   "John Waud",
-   "Shart Shooters",
-   1.41,
+   "Tyler CannonBailey",
+   "Squeekertips",
+   1.39,
    24,
-   4,
-   5,
+   8,
+   6,
    0,
    0,
-   3,
-   0,
+   2,
+   1,
    0,
    0,
    0
@@ -760,21 +775,6 @@
    1,
    0,
    1
-  ],
-  [
-   "Tyler CannonBailey",
-   "Squeekertips",
-   1.39,
-   24,
-   8,
-   6,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
   ],
   [
    "Tyler Campbell",
@@ -1122,21 +1122,6 @@
    0
   ],
   [
-   "Brandon Shampoe",
-   "Struggle Bus",
-   1.06,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam Phillips",
    "Struggle Bus",
    1.06,
@@ -1147,6 +1132,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Brandon Shampoe",
+   "Struggle Bus",
+   1.06,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -1182,6 +1182,21 @@
    0
   ],
   [
+   "Lydia Wheeler",
+   "Shart Shooters",
+   1.0,
+   24,
+   2,
+   5,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Ashley McLaughlin",
    "Throwgasms",
    1.0,
@@ -1197,15 +1212,15 @@
    0
   ],
   [
-   "Lydia Wheeler",
-   "Shart Shooters",
-   1.0,
-   24,
-   2,
-   5,
-   0,
-   0,
+   "Jamie Brown",
+   "Tips Dont Lie",
+   0.98,
+   9,
    1,
+   2,
+   0,
+   0,
+   0,
    1,
    0,
    0,
@@ -1237,21 +1252,6 @@
    0,
    1,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Jamie Brown",
-   "Tips Dont Lie",
-   0.98,
-   9,
-   1,
-   2,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -1766,18 +1766,6 @@
    4
   ],
   [
-   "Howie Klick",
-   "Emerald Society",
-   14.36,
-   28,
-   7,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
    "Jason Post",
    "Struggle Bus",
    14.36,
@@ -1788,6 +1776,18 @@
    0,
    0,
    3
+  ],
+  [
+   "Howie Klick",
+   "Emerald Society",
+   14.36,
+   28,
+   7,
+   0,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Golden Showr Squeekertips",
@@ -1838,8 +1838,8 @@
    5
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1850,8 +1850,8 @@
    1
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -2006,18 +2006,6 @@
    1
   ],
   [
-   "Carly Kostiw",
-   "Squeekertips",
-   13.51,
-   28,
-   6,
-   0,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
    "Christa Herbst",
    "Cant Close",
    13.51,
@@ -2028,6 +2016,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Carly Kostiw",
+   "Squeekertips",
+   13.51,
+   28,
+   6,
+   0,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Katy Carges",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-03T19:40:04Z"
+ "updated": "2026-12-04T10:21:04Z"
 }

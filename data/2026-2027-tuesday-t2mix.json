@@ -1098,18 +1098,6 @@
    58
   ],
   [
-   "Ashley Gault",
-   "Right There",
-   16.78,
-   63,
-   11,
-   4,
-   1,
-   0,
-   0,
-   43
-  ],
-  [
    "Mark Dalberth",
    "And Then There Was 2",
    16.78,
@@ -1120,6 +1108,18 @@
    0,
    0,
    47
+  ],
+  [
+   "Ashley Gault",
+   "Right There",
+   16.78,
+   63,
+   11,
+   4,
+   1,
+   0,
+   0,
+   43
   ],
   [
    "Brian Zicari",
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-03T19:39:25Z"
+ "updated": "2026-12-04T10:20:22Z"
 }

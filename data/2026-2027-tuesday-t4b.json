@@ -6,8 +6,8 @@
  "standings": [
   [
    "3 Guys And A Girl",
-   63,
-   41
+   70,
+   47
   ],
   [
    "Sloppy Darts",
@@ -16,8 +16,8 @@
   ],
   [
    "Dirty O Boys",
-   63,
-   54
+   69,
+   61
   ],
   [
    "Bad Boys",
@@ -47,14 +47,6 @@
  ],
  "results": [
   [
-   "Dirty O Boys",
-   "Bulls And Brews",
-   "11/24/2026",
-   9,
-   8,
-   5
-  ],
-  [
    "Goodlife",
    "Caps N Plaids",
    "12/01/2026",
@@ -72,9 +64,9 @@
   ],
   [
    "3 Guys And A Girl",
-   "Bad News Beers",
-   "11/24/2026",
-   9,
+   "Dirty O Boys",
+   "12/03/2026",
+   10,
    7,
    6
   ],
@@ -85,6 +77,14 @@
    9,
    7,
    6
+  ],
+  [
+   "Dirty O Boys",
+   "3 Guys And A Girl",
+   "12/03/2026",
+   10,
+   6,
+   7
   ],
   [
    "Bulls And Brews",
@@ -114,22 +114,22 @@
  "improved": {
   "c": [
    [
+    "Norberto Cervantes",
+    "Dirty O Boys",
+    2.32,
+    2.49
+   ],
+   [
     "Chebo Goodlife",
     "Goodlife",
     1.67,
     1.74
    ],
    [
-    "Hannah Mayne",
-    "Bad News Beers",
-    1.41,
-    1.46
-   ],
-   [
-    "Chuck Marchbanks",
-    "Bad Boys",
-    1.71,
-    1.74
+    "Robin Guerrieri",
+    "3 Guys And A Girl",
+    1.63,
+    1.68
    ]
   ],
   "x": [
@@ -140,16 +140,16 @@
     22.56
    ],
    [
+    "Robin Guerrieri",
+    "3 Guys And A Girl",
+    16.1,
+    16.47
+   ],
+   [
     "Goel Adinoel",
     "Goodlife",
     16.58,
     16.91
-   ],
-   [
-    "Peter Rogers",
-    "Bad Boys",
-    20.08,
-    20.4
    ]
   ]
  },
@@ -157,17 +157,32 @@
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   2.61,
-   24,
-   16,
-   6,
+   2.65,
+   27,
+   17,
+   7,
    0,
    0,
    15,
-   9,
-   4,
+   10,
+   6,
    1,
    1
+  ],
+  [
+   "Norberto Cervantes",
+   "Dirty O Boys",
+   2.49,
+   15,
+   8,
+   1,
+   1,
+   0,
+   4,
+   0,
+   2,
+   1,
+   0
   ],
   [
    "Colin Sprague",
@@ -210,21 +225,6 @@
    1,
    8,
    6,
-   2,
-   0,
-   0
-  ],
-  [
-   "Norberto Cervantes",
-   "Dirty O Boys",
-   2.32,
-   12,
-   6,
-   1,
-   1,
-   0,
-   1,
-   0,
    2,
    0,
    0
@@ -335,21 +335,6 @@
    0
   ],
   [
-   "Steve Wright",
-   "Bad Boys",
-   2.07,
-   3,
-   0,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam Grandmont",
    "Sloppy Darts",
    2.07,
@@ -365,17 +350,17 @@
    0
   ],
   [
-   "Robert Gare",
-   "3 Guys And A Girl",
-   2.05,
-   24,
-   7,
-   9,
+   "Steve Wright",
+   "Bad Boys",
+   2.07,
+   3,
+   0,
+   1,
    0,
    0,
-   10,
-   2,
-   2,
+   1,
+   1,
+   0,
    0,
    0
   ],
@@ -391,6 +376,21 @@
    2,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Robert Gare",
+   "3 Guys And A Girl",
+   2.02,
+   27,
+   7,
+   10,
+   0,
+   0,
+   12,
+   2,
+   2,
    0,
    0
   ],
@@ -485,21 +485,6 @@
    0
   ],
   [
-   "Bill Fitzgerald",
-   "Bad Boys",
-   1.84,
-   6,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ed Goodell",
    "Caps N Plaids",
    1.84,
@@ -517,14 +502,29 @@
   [
    "Brendan Sheerwood",
    "Dirty O Boys",
-   1.8,
-   27,
-   7,
-   12,
+   1.84,
+   30,
+   8,
+   14,
    0,
    0,
-   13,
+   16,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bill Fitzgerald",
+   "Bad Boys",
+   1.84,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -560,21 +560,6 @@
    0
   ],
   [
-   "Chuck Marchbanks",
-   "Bad Boys",
-   1.74,
-   24,
-   6,
-   1,
-   1,
-   0,
-   7,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Dun Goodlife",
    "Goodlife",
    1.74,
@@ -605,12 +590,27 @@
    0
   ],
   [
+   "Chuck Marchbanks",
+   "Bad Boys",
+   1.74,
+   24,
+   6,
+   1,
+   1,
+   0,
+   7,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
    "Chris Philbin",
    "Dirty O Boys",
    1.73,
-   27,
+   30,
+   8,
    7,
-   6,
    0,
    0,
    5,
@@ -637,14 +637,14 @@
   [
    "Pete Guerrieri",
    "3 Guys And A Girl",
-   1.68,
-   24,
+   1.7,
+   27,
    6,
    7,
-   1,
+   2,
    0,
    3,
-   1,
+   2,
    0,
    0,
    0
@@ -652,13 +652,13 @@
   [
    "Matthew Griffin",
    "Dirty O Boys",
-   1.66,
-   27,
+   1.69,
+   30,
    6,
-   9,
+   10,
    0,
    0,
-   7,
+   8,
    0,
    0,
    0,
@@ -667,14 +667,14 @@
   [
    "Robin Guerrieri",
    "3 Guys And A Girl",
-   1.63,
-   24,
-   4,
+   1.68,
+   27,
+   5,
    11,
    0,
    0,
-   5,
-   0,
+   8,
+   1,
    1,
    0,
    0
@@ -785,21 +785,6 @@
    0
   ],
   [
-   "Marty Cordy",
-   "Dirty O Boys",
-   1.42,
-   3,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Coates",
    "Bad Boys",
    1.42,
@@ -811,6 +796,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Marty Cordy",
+   "Dirty O Boys",
+   1.42,
+   3,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -879,26 +879,26 @@
   [
    "Norberto Cervantes",
    "Dirty O Boys",
-   25.66,
-   16,
-   9,
-   6,
+   25.46,
+   20,
+   11,
+   7,
    0,
    0,
    0,
-   14
+   19
   ],
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   23.56,
-   32,
-   15,
-   6,
+   23.75,
+   36,
+   17,
+   7,
    0,
    0,
    4,
-   22
+   24
   ],
   [
    "Jeff Hunt",
@@ -1117,18 +1117,6 @@
    5
   ],
   [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   17.84,
-   36,
-   8,
-   0,
-   0,
-   0,
-   2,
-   18
-  ],
-  [
    "Chuck Marchbanks",
    "Bad Boys",
    17.77,
@@ -1153,6 +1141,30 @@
    2
   ],
   [
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   17.44,
+   40,
+   8,
+   0,
+   0,
+   0,
+   2,
+   19
+  ],
+  [
+   "Robert Gare",
+   "3 Guys And A Girl",
+   17.39,
+   36,
+   8,
+   0,
+   0,
+   0,
+   0,
+   12
+  ],
+  [
    "Tim Rogers",
    "Bad Boys",
    17.37,
@@ -1163,18 +1175,6 @@
    0,
    0,
    2
-  ],
-  [
-   "Robert Gare",
-   "3 Guys And A Girl",
-   17.19,
-   32,
-   6,
-   0,
-   0,
-   0,
-   0,
-   10
   ],
   [
    "Jake Boudrez",
@@ -1203,14 +1203,14 @@
   [
    "Pete Guerrieri",
    "3 Guys And A Girl",
-   16.74,
-   32,
-   4,
+   16.9,
+   36,
+   5,
    1,
    0,
    0,
    1,
-   9
+   13
   ],
   [
    "Andrew Phelps",
@@ -1225,6 +1225,18 @@
    8
   ],
   [
+   "Robin Guerrieri",
+   "3 Guys And A Girl",
+   16.47,
+   36,
+   5,
+   1,
+   0,
+   0,
+   0,
+   10
+  ],
+  [
    "Ashley Samuelson",
    "Bad News Beers",
    16.35,
@@ -1235,6 +1247,18 @@
    0,
    0,
    11
+  ],
+  [
+   "Matthew Griffin",
+   "Dirty O Boys",
+   16.21,
+   40,
+   2,
+   0,
+   0,
+   0,
+   2,
+   8
   ],
   [
    "Andrew Bochetto",
@@ -1249,18 +1273,6 @@
    12
   ],
   [
-   "Robin Guerrieri",
-   "3 Guys And A Girl",
-   16.1,
-   32,
-   5,
-   1,
-   0,
-   0,
-   0,
-   7
-  ],
-  [
    "Chebo Goodlife",
    "Goodlife",
    15.96,
@@ -1271,18 +1283,6 @@
    0,
    0,
    3
-  ],
-  [
-   "Matthew Griffin",
-   "Dirty O Boys",
-   15.9,
-   36,
-   2,
-   0,
-   0,
-   0,
-   2,
-   7
   ],
   [
    "Marty Cordy",
@@ -1347,8 +1347,8 @@
   [
    "Chris Philbin",
    "Dirty O Boys",
-   15.02,
-   36,
+   15.05,
+   40,
    5,
    0,
    0,
@@ -2056,5 +2056,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-02T17:34:39Z"
+ "updated": "2026-12-04T10:20:27Z"
 }
