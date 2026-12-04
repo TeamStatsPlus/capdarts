@@ -127,16 +127,16 @@
  "improved": {
   "c": [
    [
-    "Matt Cortese",
-    "2 Guys 1 Bull",
-    1.78,
-    1.81
-   ],
-   [
     "David Benwell",
     "Top Shottas",
     2.12,
     2.15
+   ],
+   [
+    "Matt Cortese",
+    "2 Guys 1 Bull",
+    1.78,
+    1.81
    ],
    [
     "Dan Carroll",
@@ -1527,5 +1527,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-04T10:21:29Z"
+ "updated": "2026-12-04T19:48:32Z"
 }

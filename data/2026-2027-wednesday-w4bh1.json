@@ -717,21 +717,6 @@
    0
   ],
   [
-   "John Waud",
-   "Shart Shooters",
-   1.41,
-   24,
-   4,
-   5,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Collin Owczarzak",
    "The Limp Wristers",
    1.41,
@@ -743,6 +728,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "John Waud",
+   "Shart Shooters",
+   1.41,
+   24,
+   4,
+   5,
+   0,
+   0,
+   3,
+   0,
+   0,
    0,
    0
   ],
@@ -807,21 +807,6 @@
    0
   ],
   [
-   "Christa Herbst",
-   "Cant Close",
-   1.35,
-   12,
-   5,
-   4,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Josh Struggle Bus",
    "Struggle Bus",
    1.35,
@@ -831,6 +816,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Christa Herbst",
+   "Cant Close",
+   1.35,
+   12,
+   5,
+   4,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -1077,21 +1077,6 @@
    0
   ],
   [
-   "Katy Carges",
-   "Throwgasms",
-   1.08,
-   18,
-   1,
-   4,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "John Inzinna",
    "Cant Close",
    1.08,
@@ -1104,6 +1089,21 @@
    0,
    0,
    1,
+   0
+  ],
+  [
+   "Katy Carges",
+   "Throwgasms",
+   1.08,
+   18,
+   1,
+   4,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -1212,6 +1212,21 @@
    0
   ],
   [
+   "Carly Kostiw",
+   "Squeekertips",
+   0.98,
+   21,
+   1,
+   5,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Jamie Brown",
    "Tips Dont Lie",
    0.98,
@@ -1233,21 +1248,6 @@
    18,
    3,
    2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Carly Kostiw",
-   "Squeekertips",
-   0.98,
-   21,
-   1,
-   5,
    0,
    0,
    1,
@@ -1946,18 +1946,6 @@
    1
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   13.74,
-   22,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jess Post",
    "Closer To Zero",
    13.74,
@@ -1968,6 +1956,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Bri Smith",
+   "3some Plus 1",
+   13.74,
+   22,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "John Waud",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-04T10:21:04Z"
+ "updated": "2026-12-04T19:48:07Z"
 }

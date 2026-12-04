@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Tom Clonch",
-    "Almost There",
-    1.52,
-    1.62
-   ],
-   [
     "Jason Stitt",
     "Tip Deep",
     2.29,
     2.39
+   ],
+   [
+    "Tom Clonch",
+    "Almost There",
+    1.52,
+    1.62
    ],
    [
     "Pete Guerrieri",
@@ -1942,5 +1942,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-04T10:20:57Z"
+ "updated": "2026-12-04T19:48:04Z"
 }
