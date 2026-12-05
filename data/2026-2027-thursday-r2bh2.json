@@ -146,10 +146,10 @@
     19.58
    ],
    [
-    "Rob Youdan",
-    "Paint It Black",
-    19.38,
-    19.48
+    "Michael DAccursio",
+    "Sticky Bandits",
+    21.69,
+    21.79
    ]
   ]
  },
@@ -260,21 +260,6 @@
    2
   ],
   [
-   "Todd Palmer",
-   "Double Out",
-   2.15,
-   42,
-   4,
-   9,
-   0,
-   0,
-   10,
-   9,
-   2,
-   1,
-   1
-  ],
-  [
    "Tie Lightle",
    "Tie And Spye",
    2.15,
@@ -288,6 +273,21 @@
    3,
    0,
    0
+  ],
+  [
+   "Todd Palmer",
+   "Double Out",
+   2.15,
+   42,
+   4,
+   9,
+   0,
+   0,
+   10,
+   9,
+   2,
+   1,
+   1
   ],
   [
    "Rob Youdan",
@@ -1273,5 +1273,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-04T19:48:38Z"
+ "updated": "2026-12-05T02:32:59Z"
 }

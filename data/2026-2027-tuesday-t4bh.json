@@ -560,21 +560,6 @@
    0
   ],
   [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Debbie Olyer",
    "Gettin Looped",
    1.45,
@@ -615,6 +600,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-04T10:20:33Z"
+ "updated": "2026-12-05T02:31:58Z"
 }

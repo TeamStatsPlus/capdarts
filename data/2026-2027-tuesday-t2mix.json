@@ -230,10 +230,10 @@
     3.25
    ],
    [
-    "Chris Diaz",
-    "Better Together",
-    3.52,
-    3.53
+    "Katrina ReedMullen",
+    "Pointless",
+    1.67,
+    1.68
    ]
   ],
   "x": [
@@ -1098,18 +1098,6 @@
    58
   ],
   [
-   "Mark Dalberth",
-   "And Then There Was 2",
-   16.78,
-   56,
-   11,
-   2,
-   0,
-   0,
-   0,
-   47
-  ],
-  [
    "Ashley Gault",
    "Right There",
    16.78,
@@ -1120,6 +1108,18 @@
    0,
    0,
    43
+  ],
+  [
+   "Mark Dalberth",
+   "And Then There Was 2",
+   16.78,
+   56,
+   11,
+   2,
+   0,
+   0,
+   0,
+   47
   ],
   [
    "Brian Zicari",
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-04T19:47:33Z"
+ "updated": "2026-12-05T02:31:47Z"
 }

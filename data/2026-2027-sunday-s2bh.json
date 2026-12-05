@@ -211,16 +211,16 @@
     2.38
    ],
    [
+    "Charles Adger",
+    "Team Titos",
+    1.66,
+    1.69
+   ],
+   [
     "Ken Azzarello",
     "Ones Are Closed",
     1.28,
     1.31
-   ],
-   [
-    "Robyn Ralston",
-    "We Dem Boyz",
-    1.99,
-    2.02
    ]
   ],
   "x": [
@@ -366,6 +366,21 @@
    0
   ],
   [
+   "David Caesar",
+   "Night Shot",
+   2.17,
+   54,
+   17,
+   13,
+   2,
+   0,
+   19,
+   10,
+   4,
+   0,
+   0
+  ],
+  [
    "James Davis",
    "Ones Are Closed",
    2.17,
@@ -391,21 +406,6 @@
    0,
    15,
    2,
-   4,
-   0,
-   0
-  ],
-  [
-   "David Caesar",
-   "Night Shot",
-   2.17,
-   54,
-   17,
-   13,
-   2,
-   0,
-   19,
-   10,
    4,
    0,
    0
@@ -486,21 +486,6 @@
    0
   ],
   [
-   "Karl Taylor",
-   "Tires And Soda",
-   1.87,
-   48,
-   11,
-   8,
-   3,
-   0,
-   17,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Heschke",
    "Fing The Neighbors",
    1.87,
@@ -512,6 +497,21 @@
    7,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Karl Taylor",
+   "Tires And Soda",
+   1.87,
+   48,
+   11,
+   8,
+   3,
+   0,
+   17,
+   3,
+   2,
    0,
    0
   ],
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-04T19:46:54Z"
+ "updated": "2026-12-05T02:31:06Z"
 }
