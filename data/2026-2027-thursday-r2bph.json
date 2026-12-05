@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:16:23Z",
+ "updated": "2026-12-05T20:44:22Z",
  "standings": [
   [
    "No Clue",
@@ -353,21 +353,6 @@
    1
   ],
   [
-   "Kevin DeHollander",
-   "Draw Two",
-   2.68,
-   42,
-   22,
-   0,
-   1,
-   1,
-   22,
-   9,
-   9,
-   0,
-   0
-  ],
-  [
    "Kirk Santelli",
    "DoubleIn StumbleOut",
    2.68,
@@ -381,6 +366,21 @@
    6,
    0,
    2
+  ],
+  [
+   "Kevin DeHollander",
+   "Draw Two",
+   2.68,
+   42,
+   22,
+   0,
+   1,
+   1,
+   22,
+   9,
+   9,
+   0,
+   0
   ],
   [
    "Anthony Kelly",
@@ -1138,6 +1138,12 @@
  "improved": {
   "c": [
    [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
+   ],
+   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1148,12 +1154,6 @@
     "Wags To Richs",
     1.71,
     1.77
-   ],
-   [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Mike Ronzo",
-    "Tag Team Tami",
-    19.43,
-    19.74
+    "Jason Arena",
+    "Throwing Shade",
+    20.75,
+    21.06
    ]
   ]
  },

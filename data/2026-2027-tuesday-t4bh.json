@@ -395,21 +395,6 @@
    0
   ],
   [
-   "Ben Vassallo",
-   "Lady And The Tramps",
-   1.73,
-   9,
-   4,
-   3,
-   0,
-   0,
-   3,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris DiStasio",
    "No Sleep",
    1.73,
@@ -422,6 +407,21 @@
    2,
    2,
    1,
+   0
+  ],
+  [
+   "Ben Vassallo",
+   "Lady And The Tramps",
+   1.73,
+   9,
+   4,
+   3,
+   0,
+   0,
+   3,
+   2,
+   0,
+   0,
    0
   ],
   [
@@ -515,21 +515,6 @@
    0
   ],
   [
-   "Tony Jackson",
-   "Gettin Looped",
-   1.47,
-   27,
-   4,
-   11,
-   0,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jimmy Mietus",
    "Team Name",
    1.47,
@@ -560,31 +545,16 @@
    0
   ],
   [
-   "Debbie Olyer",
+   "Tony Jackson",
    "Gettin Looped",
-   1.45,
-   30,
-   5,
-   9,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Casey Birch",
-   "The Critters",
-   1.45,
+   1.47,
    27,
+   4,
+   11,
+   0,
+   0,
+   6,
    1,
-   8,
-   0,
-   0,
-   5,
-   2,
    0,
    0,
    0
@@ -615,6 +585,36 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Debbie Olyer",
+   "Gettin Looped",
+   1.45,
+   30,
+   5,
+   9,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Casey Birch",
+   "The Critters",
+   1.45,
+   27,
+   1,
+   8,
+   0,
+   0,
+   5,
+   2,
    0,
    0,
    0
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-05T12:15:16Z"
+ "updated": "2026-12-05T20:43:18Z"
 }

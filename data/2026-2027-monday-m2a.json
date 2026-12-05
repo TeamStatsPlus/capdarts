@@ -359,21 +359,6 @@
    1
   ],
   [
-   "Rich Allen",
-   "Dave And Rich",
-   3.13,
-   56,
-   21,
-   13,
-   8,
-   0,
-   31,
-   18,
-   15,
-   0,
-   6
-  ],
-  [
    "Cory Kent",
    "Gingers Unite",
    3.13,
@@ -387,6 +372,21 @@
    14,
    0,
    0
+  ],
+  [
+   "Rich Allen",
+   "Dave And Rich",
+   3.13,
+   56,
+   21,
+   13,
+   8,
+   0,
+   31,
+   18,
+   15,
+   0,
+   6
   ],
   [
    "Joe Gillett",
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-05T12:14:38Z"
+ "updated": "2026-12-05T20:42:41Z"
 }

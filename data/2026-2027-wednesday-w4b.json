@@ -200,12 +200,12 @@
    1
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -215,12 +215,12 @@
    0
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -560,21 +560,6 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "Gameday",
-   1.69,
-   3,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Cerquia",
    "OGs",
    1.69,
@@ -586,6 +571,21 @@
    4,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Robin Guerrieri",
+   "Gameday",
+   1.69,
+   3,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1942,5 +1942,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-05T12:15:41Z"
+ "updated": "2026-12-05T20:43:42Z"
 }

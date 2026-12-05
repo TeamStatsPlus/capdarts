@@ -560,6 +560,21 @@
    0
   ],
   [
+   "Chebo Goodlife",
+   "Goodlife",
+   1.74,
+   15,
+   3,
+   4,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "Chuck Marchbanks",
    "Bad Boys",
    1.74,
@@ -586,21 +601,6 @@
    1,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Chebo Goodlife",
-   "Goodlife",
-   1.74,
-   15,
-   3,
-   4,
-   1,
-   0,
-   1,
-   1,
-   1,
    0,
    0
   ],
@@ -1381,18 +1381,6 @@
    1
   ],
   [
-   "Jamey Trembley",
-   "Bad News Beers",
-   13.93,
-   28,
-   2,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Chyanel Adinoel",
    "Goodlife",
    13.93,
@@ -1403,6 +1391,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Jamey Trembley",
+   "Bad News Beers",
+   13.93,
+   28,
+   2,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Bryan McCarrell",
@@ -2056,5 +2056,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-05T12:15:10Z"
+ "updated": "2026-12-05T20:43:13Z"
 }
