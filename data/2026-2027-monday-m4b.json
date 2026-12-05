@@ -518,21 +518,6 @@
    1
   ],
   [
-   "Shawn Hodgeman",
-   "Here 4 The Beer",
-   2.11,
-   27,
-   8,
-   11,
-   1,
-   0,
-   7,
-   2,
-   3,
-   0,
-   0
-  ],
-  [
    "Alan Porteous",
    "Slow Mother Chuckers",
    2.11,
@@ -544,6 +529,21 @@
    13,
    5,
    1,
+   0,
+   0
+  ],
+  [
+   "Shawn Hodgeman",
+   "Here 4 The Beer",
+   2.11,
+   27,
+   8,
+   11,
+   1,
+   0,
+   7,
+   2,
+   3,
    0,
    0
   ],
@@ -623,21 +623,6 @@
    0
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   1.96,
-   27,
-   9,
-   11,
-   0,
-   0,
-   9,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "David Caesar",
    "IDF NightCaps",
    1.96,
@@ -649,6 +634,21 @@
    4,
    1,
    4,
+   0,
+   0
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   1.96,
+   27,
+   9,
+   11,
+   0,
+   0,
+   9,
+   3,
+   1,
    0,
    0
   ],
@@ -728,21 +728,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Bad News Beers",
-   1.82,
-   27,
-   7,
-   11,
-   0,
-   0,
-   6,
-   6,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Maracle",
    "Slow Mother Chuckers",
    1.82,
@@ -768,6 +753,21 @@
    0,
    10,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Bad News Beers",
+   1.82,
+   27,
+   7,
+   11,
+   0,
+   0,
+   6,
+   6,
    0,
    0,
    0
@@ -818,21 +818,6 @@
    0
   ],
   [
-   "Ryan Cuer",
-   "RedEye",
-   1.73,
-   27,
-   6,
-   1,
-   0,
-   0,
-   8,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.73,
@@ -844,6 +829,21 @@
    8,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Ryan Cuer",
+   "RedEye",
+   1.73,
+   27,
+   6,
+   1,
+   0,
+   0,
+   8,
+   1,
+   2,
    0,
    0
   ],
@@ -863,6 +863,21 @@
    1
   ],
   [
+   "Alex Todisco",
+   "Slow Mother Chuckers",
+   1.68,
+   12,
+   4,
+   6,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Chuck Marchbanks",
    "Wired",
    1.68,
@@ -878,17 +893,17 @@
    0
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
-   1.68,
-   12,
+   "Kevin Rowland",
+   "Off Target",
+   1.67,
+   27,
+   2,
+   5,
+   0,
+   0,
    4,
-   6,
-   0,
-   0,
-   3,
-   1,
-   0,
+   2,
+   2,
    0,
    0
   ],
@@ -908,17 +923,17 @@
    0
   ],
   [
-   "Kevin Rowland",
-   "Off Target",
-   1.67,
+   "Mike Wemett",
+   "Good Smoke BBQ",
+   1.66,
    27,
-   2,
    5,
+   10,
    0,
    0,
+   7,
    4,
-   2,
-   2,
+   0,
    0,
    0
   ],
@@ -950,21 +965,6 @@
    1,
    0,
    1,
-   0
-  ],
-  [
-   "Mike Wemett",
-   "Good Smoke BBQ",
-   1.66,
-   27,
-   5,
-   10,
-   0,
-   0,
-   7,
-   4,
-   0,
-   0,
    0
   ],
   [
@@ -1073,21 +1073,6 @@
    0
   ],
   [
-   "Chuck Coates",
-   "Wired",
-   1.51,
-   27,
-   2,
-   9,
-   0,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Orion Wilkerson",
    "IDF NightCaps",
    1.51,
@@ -1103,15 +1088,15 @@
    0
   ],
   [
-   "Tyrell Carver",
-   "IDF NightCaps",
-   1.5,
-   24,
-   4,
+   "Chuck Coates",
+   "Wired",
+   1.51,
+   27,
    2,
+   9,
    0,
    0,
-   2,
+   6,
    1,
    0,
    0,
@@ -1129,6 +1114,21 @@
    5,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyrell Carver",
+   "IDF NightCaps",
+   1.5,
+   24,
+   4,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
    0,
    0
   ],
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-04T19:47:19Z"
+ "updated": "2026-12-05T12:14:53Z"
 }

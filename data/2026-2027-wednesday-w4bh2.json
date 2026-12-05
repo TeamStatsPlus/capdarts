@@ -484,21 +484,6 @@
    0
   ],
   [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.88,
-   24,
-   6,
-   5,
-   2,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam TeWinkle",
    "Bullshots",
    1.88,
@@ -512,6 +497,21 @@
    0,
    0,
    2
+  ],
+  [
+   "Steve Gonzalez",
+   "ReDarted",
+   1.88,
+   24,
+   6,
+   5,
+   2,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
   ],
   [
    "Al Ask Bobby",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-05T02:32:35Z"
+ "updated": "2026-12-05T12:15:53Z"
 }

@@ -462,21 +462,6 @@
    0
   ],
   [
-   "Grace Maracle",
-   "Shared Brain Cell",
-   1.48,
-   42,
-   8,
-   10,
-   0,
-   0,
-   5,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
    "Sean Robertson",
    "Pointless",
    1.48,
@@ -503,6 +488,21 @@
    9,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Grace Maracle",
+   "Shared Brain Cell",
+   1.48,
+   42,
+   8,
+   10,
+   0,
+   0,
+   5,
+   5,
+   3,
    0,
    0
   ],
@@ -552,21 +552,6 @@
    0
   ],
   [
-   "Amiee Story",
-   "Two Girls One Bull",
-   1.34,
-   48,
-   5,
-   16,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Eric Bullock",
    "BitterDisappointment",
    1.34,
@@ -577,6 +562,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Amiee Story",
+   "Two Girls One Bull",
+   1.34,
+   48,
+   5,
+   16,
+   0,
+   0,
+   3,
+   1,
    0,
    0,
    0
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-05T02:32:08Z"
+ "updated": "2026-12-05T12:15:26Z"
 }

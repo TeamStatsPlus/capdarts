@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Jason Stitt",
-    "Tip Deep",
-    2.29,
-    2.39
-   ],
-   [
     "Tom Clonch",
     "Almost There",
     1.52,
     1.62
+   ],
+   [
+    "Jason Stitt",
+    "Tip Deep",
+    2.29,
+    2.39
    ],
    [
     "Pete Guerrieri",
@@ -200,12 +200,12 @@
    1
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -215,12 +215,12 @@
    0
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -380,21 +380,6 @@
    0
   ],
   [
-   "Tom Barnard",
-   "Tip Deep",
-   2.07,
-   21,
-   2,
-   12,
-   1,
-   0,
-   9,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Lou Dawg",
    "Anotha One",
    2.07,
@@ -404,6 +389,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tom Barnard",
+   "Tip Deep",
+   2.07,
+   21,
+   2,
+   12,
+   1,
+   0,
+   9,
    0,
    0,
    0,
@@ -1942,5 +1942,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-04T19:48:04Z"
+ "updated": "2026-12-05T12:15:41Z"
 }
