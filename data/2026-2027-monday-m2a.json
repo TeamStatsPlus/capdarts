@@ -159,16 +159,16 @@
     3.87
    ],
    [
-    "Jeff Childs",
-    "Off In Church",
-    3.86,
-    3.92
-   ],
-   [
     "Anthony Nesci",
     "Respectdabull",
     2.42,
     2.48
+   ],
+   [
+    "Jeff Childs",
+    "Off In Church",
+    3.86,
+    3.92
    ]
   ],
   "x": [
@@ -359,21 +359,6 @@
    1
   ],
   [
-   "Rich Allen",
-   "Dave And Rich",
-   3.13,
-   56,
-   21,
-   13,
-   8,
-   0,
-   31,
-   18,
-   15,
-   0,
-   6
-  ],
-  [
    "Cory Kent",
    "Gingers Unite",
    3.13,
@@ -387,6 +372,21 @@
    14,
    0,
    0
+  ],
+  [
+   "Rich Allen",
+   "Dave And Rich",
+   3.13,
+   56,
+   21,
+   13,
+   8,
+   0,
+   31,
+   18,
+   15,
+   0,
+   6
   ],
   [
    "Joe Gillett",
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-06T02:26:50Z"
+ "updated": "2026-12-06T12:12:00Z"
 }

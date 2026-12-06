@@ -694,21 +694,6 @@
    0
   ],
   [
-   "Joe Porcaro",
-   "Dart Vaders",
-   1.77,
-   24,
-   9,
-   7,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   1
-  ],
-  [
    "Jon Nolte",
    "Average Joes",
    1.77,
@@ -722,6 +707,21 @@
    1,
    0,
    0
+  ],
+  [
+   "Joe Porcaro",
+   "Dart Vaders",
+   1.77,
+   24,
+   9,
+   7,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   1
   ],
   [
    "Courtney Armstrong",
@@ -889,21 +889,6 @@
    0
   ],
   [
-   "Miguel Carmona",
-   "RRP Crew",
-   1.56,
-   24,
-   6,
-   3,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chester Mathis",
    "Toasted Darts",
    1.56,
@@ -917,6 +902,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Miguel Carmona",
+   "RRP Crew",
+   1.56,
+   24,
+   6,
+   3,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Russ Baumbarger",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-06T02:28:06Z"
+ "updated": "2026-12-06T12:13:21Z"
 }

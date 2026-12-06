@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:28:35Z",
+ "updated": "2026-12-06T12:13:53Z",
  "standings": [
   [
    "No Clue",
@@ -323,21 +323,6 @@
    3
   ],
   [
-   "Mike Georgetti",
-   "No Clue",
-   2.69,
-   54,
-   24,
-   13,
-   1,
-   0,
-   27,
-   13,
-   7,
-   2,
-   0
-  ],
-  [
    "Daniel Purpura",
    "Retreat",
    2.69,
@@ -353,19 +338,19 @@
    1
   ],
   [
-   "Kirk Santelli",
-   "DoubleIn StumbleOut",
-   2.68,
-   48,
-   18,
+   "Mike Georgetti",
+   "No Clue",
+   2.69,
+   54,
+   24,
+   13,
+   1,
+   0,
+   27,
+   13,
    7,
-   5,
-   0,
-   35,
-   6,
-   6,
-   0,
-   2
+   2,
+   0
   ],
   [
    "Kevin DeHollander",
@@ -381,6 +366,21 @@
    9,
    0,
    0
+  ],
+  [
+   "Kirk Santelli",
+   "DoubleIn StumbleOut",
+   2.68,
+   48,
+   18,
+   7,
+   5,
+   0,
+   35,
+   6,
+   6,
+   0,
+   2
   ],
   [
    "Anthony Kelly",
@@ -488,21 +488,6 @@
    0
   ],
   [
-   "Eric Porte",
-   "Never Trust A Dart",
-   2.44,
-   54,
-   19,
-   7,
-   3,
-   1,
-   30,
-   10,
-   4,
-   1,
-   1
-  ],
-  [
    "Jason Bateman",
    "Retreat",
    2.44,
@@ -516,6 +501,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Eric Porte",
+   "Never Trust A Dart",
+   2.44,
+   54,
+   19,
+   7,
+   3,
+   1,
+   30,
+   10,
+   4,
+   1,
+   1
   ],
   [
    "Archie Donaldson",
@@ -548,21 +548,6 @@
    1
   ],
   [
-   "Scott King",
-   "Scotts On The Rocks",
-   2.38,
-   54,
-   20,
-   10,
-   5,
-   0,
-   24,
-   11,
-   3,
-   0,
-   1
-  ],
-  [
    "Jamie Love",
    "Draw Two",
    2.38,
@@ -576,6 +561,21 @@
    7,
    0,
    3
+  ],
+  [
+   "Scott King",
+   "Scotts On The Rocks",
+   2.38,
+   54,
+   20,
+   10,
+   5,
+   0,
+   24,
+   11,
+   3,
+   0,
+   1
   ],
   [
    "Chris Contrera",
@@ -871,18 +871,6 @@
    99
   ],
   [
-   "Scott Etter",
-   "Scotts On The Rocks",
-   22.39,
-   63,
-   26,
-   17,
-   1,
-   0,
-   2,
-   82
-  ],
-  [
    "Erica Wall",
    "TakingNamesTakingAim",
    22.39,
@@ -893,6 +881,18 @@
    0,
    1,
    115
+  ],
+  [
+   "Scott Etter",
+   "Scotts On The Rocks",
+   22.39,
+   63,
+   26,
+   17,
+   1,
+   0,
+   2,
+   82
   ],
   [
    "Todd Wagner",
@@ -1138,10 +1138,10 @@
  "improved": {
   "c": [
    [
-    "Carol Bartell",
-    "Wags To Richs",
-    1.71,
-    1.77
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
    ],
    [
     "Carlton Smith",
@@ -1150,10 +1150,10 @@
     3.25
    ],
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
+    "Carol Bartell",
+    "Wags To Richs",
+    1.71,
+    1.77
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Mike Ronzo",
-    "Tag Team Tami",
-    19.43,
-    19.74
+    "Jason Arena",
+    "Throwing Shade",
+    20.75,
+    21.06
    ]
   ]
  },

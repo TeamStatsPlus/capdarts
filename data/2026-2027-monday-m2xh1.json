@@ -160,22 +160,22 @@
   ],
   "x": [
    [
-    "Zach Gooding",
-    "Ballsagna",
-    21.34,
-    21.59
-   ],
-   [
     "Melissa Cocchiara",
     "Bulleye Bandits",
     13.29,
     13.54
    ],
    [
-    "Jessica Zimmerman",
-    "Dark Sharts",
-    15.73,
-    15.95
+    "Zach Gooding",
+    "Ballsagna",
+    21.34,
+    21.59
+   ],
+   [
+    "Chris Wagner",
+    "636ers",
+    18.3,
+    18.52
    ]
   ]
  },
@@ -271,21 +271,6 @@
    0
   ],
   [
-   "Benjamin Gill",
-   "Who Darted",
-   1.76,
-   48,
-   18,
-   14,
-   0,
-   0,
-   10,
-   4,
-   2,
-   0,
-   0
-  ],
-  [
    "Nick Gatti",
    "Your In Treble",
    1.76,
@@ -299,6 +284,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Benjamin Gill",
+   "Who Darted",
+   1.76,
+   48,
+   18,
+   14,
+   0,
+   0,
+   10,
+   4,
+   2,
+   0,
+   0
   ],
   [
    "Brian Zicari",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-06T02:26:56Z"
+ "updated": "2026-12-06T12:12:06Z"
 }

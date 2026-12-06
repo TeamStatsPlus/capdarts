@@ -279,21 +279,6 @@
    0
   ],
   [
-   "Fred James",
-   "We Made The Cut",
-   2.76,
-   24,
-   8,
-   5,
-   1,
-   0,
-   13,
-   8,
-   6,
-   0,
-   2
-  ],
-  [
    "Jason Davis",
    "Bigg Darts",
    2.76,
@@ -307,6 +292,21 @@
    3,
    0,
    0
+  ],
+  [
+   "Fred James",
+   "We Made The Cut",
+   2.76,
+   24,
+   8,
+   5,
+   1,
+   0,
+   13,
+   8,
+   6,
+   0,
+   2
   ],
   [
    "Desmond Parris",
@@ -369,21 +369,6 @@
    1
   ],
   [
-   "Justin Burdett",
-   "We Made The Cut",
-   2.58,
-   24,
-   6,
-   7,
-   0,
-   0,
-   16,
-   6,
-   5,
-   0,
-   0
-  ],
-  [
    "Luis Rodriguez",
    "We Made The Cut",
    2.58,
@@ -397,6 +382,21 @@
    2,
    0,
    2
+  ],
+  [
+   "Justin Burdett",
+   "We Made The Cut",
+   2.58,
+   24,
+   6,
+   7,
+   0,
+   0,
+   16,
+   6,
+   5,
+   0,
+   0
   ],
   [
    "Scott Ingham",
@@ -429,21 +429,6 @@
    0
   ],
   [
-   "Alan Porteous",
-   "Ryans Renegades",
-   2.3,
-   24,
-   5,
-   4,
-   1,
-   0,
-   13,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Hofstetter",
    "Satchel Of Richards",
    2.3,
@@ -457,6 +442,21 @@
    3,
    0,
    2
+  ],
+  [
+   "Alan Porteous",
+   "Ryans Renegades",
+   2.3,
+   24,
+   5,
+   4,
+   1,
+   0,
+   13,
+   6,
+   2,
+   0,
+   0
   ],
   [
    "Joe Dibernardo",
@@ -489,21 +489,6 @@
    0
   ],
   [
-   "James Walsh",
-   "Water Off",
-   2.23,
-   27,
-   9,
-   4,
-   1,
-   0,
-   9,
-   4,
-   5,
-   1,
-   2
-  ],
-  [
    "Chris Hattala",
    "Bigg Darts",
    2.23,
@@ -517,6 +502,21 @@
    4,
    1,
    1
+  ],
+  [
+   "James Walsh",
+   "Water Off",
+   2.23,
+   27,
+   9,
+   4,
+   1,
+   0,
+   9,
+   4,
+   5,
+   1,
+   2
   ],
   [
    "Pat Childs",
@@ -698,18 +698,6 @@
    16
   ],
   [
-   "Joseph Shiner",
-   "Satchel Of Richards",
-   21.56,
-   28,
-   3,
-   4,
-   0,
-   0,
-   0,
-   26
-  ],
-  [
    "Jason Davis",
    "Bigg Darts",
    21.56,
@@ -720,6 +708,18 @@
    0,
    1,
    10
+  ],
+  [
+   "Joseph Shiner",
+   "Satchel Of Richards",
+   21.56,
+   28,
+   3,
+   4,
+   0,
+   0,
+   0,
+   26
   ],
   [
    "Ashton Maracle",
@@ -1396,5 +1396,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-06T02:28:15Z"
+ "updated": "2026-12-06T12:13:31Z"
 }
