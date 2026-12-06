@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:44:22Z",
+ "updated": "2026-12-06T02:28:35Z",
  "standings": [
   [
    "No Clue",
@@ -871,18 +871,6 @@
    99
   ],
   [
-   "Erica Wall",
-   "TakingNamesTakingAim",
-   22.39,
-   56,
-   16,
-   10,
-   0,
-   0,
-   1,
-   115
-  ],
-  [
    "Scott Etter",
    "Scotts On The Rocks",
    22.39,
@@ -893,6 +881,18 @@
    0,
    2,
    82
+  ],
+  [
+   "Erica Wall",
+   "TakingNamesTakingAim",
+   22.39,
+   56,
+   16,
+   10,
+   0,
+   0,
+   1,
+   115
   ],
   [
    "Todd Wagner",
@@ -1138,10 +1138,10 @@
  "improved": {
   "c": [
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
+    "Carol Bartell",
+    "Wags To Richs",
+    1.71,
+    1.77
    ],
    [
     "Carlton Smith",
@@ -1150,10 +1150,10 @@
     3.25
    ],
    [
-    "Carol Bartell",
-    "Wags To Richs",
-    1.71,
-    1.77
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Jason Arena",
-    "Throwing Shade",
-    20.75,
-    21.06
+    "Mike Ronzo",
+    "Tag Team Tami",
+    19.43,
+    19.74
    ]
   ]
  },

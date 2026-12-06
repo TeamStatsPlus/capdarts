@@ -515,6 +515,21 @@
    0
   ],
   [
+   "Tony Jackson",
+   "Gettin Looped",
+   1.47,
+   27,
+   4,
+   11,
+   0,
+   0,
+   6,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Jimmy Mietus",
    "Team Name",
    1.47,
@@ -545,16 +560,16 @@
    0
   ],
   [
-   "Tony Jackson",
-   "Gettin Looped",
-   1.47,
+   "Casey Birch",
+   "The Critters",
+   1.45,
    27,
-   4,
-   11,
-   0,
-   0,
-   6,
    1,
+   8,
+   0,
+   0,
+   5,
+   2,
    0,
    0,
    0
@@ -600,21 +615,6 @@
    0,
    3,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Casey Birch",
-   "The Critters",
-   1.45,
-   27,
-   1,
-   8,
-   0,
-   0,
-   5,
-   2,
    0,
    0,
    0
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-05T20:43:18Z"
+ "updated": "2026-12-06T02:27:30Z"
 }

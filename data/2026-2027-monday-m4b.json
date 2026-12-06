@@ -683,21 +683,6 @@
    0
   ],
   [
-   "Rory Doran",
-   "Bad News Beers",
-   1.92,
-   27,
-   11,
-   11,
-   1,
-   0,
-   4,
-   3,
-   1,
-   0,
-   1
-  ],
-  [
    "Dave Biedrzycki",
    "Here 4 The Beer",
    1.92,
@@ -711,6 +696,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Rory Doran",
+   "Bad News Beers",
+   1.92,
+   27,
+   11,
+   11,
+   1,
+   0,
+   4,
+   3,
+   1,
+   0,
+   1
   ],
   [
    "Bill Fitzgerald",
@@ -863,21 +863,6 @@
    1
   ],
   [
-   "Chuck Marchbanks",
-   "Wired",
-   1.68,
-   3,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    1.68,
@@ -893,17 +878,17 @@
    0
   ],
   [
-   "John Mitrano",
-   "Here 4 The Beer",
-   1.67,
-   27,
+   "Chuck Marchbanks",
+   "Wired",
+   1.68,
+   3,
+   1,
    2,
-   8,
+   0,
+   0,
+   1,
    1,
    0,
-   7,
-   2,
-   3,
    0,
    0
   ],
@@ -923,18 +908,18 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
+   "John Mitrano",
+   "Here 4 The Beer",
+   1.67,
+   27,
+   2,
+   8,
    1,
    0,
+   7,
+   2,
+   3,
    0,
-   0,
-   1,
-   1,
-   0,
-   1,
    0
   ],
   [
@@ -965,6 +950,21 @@
    1,
    2,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -1073,21 +1073,6 @@
    0
   ],
   [
-   "Chuck Coates",
-   "Wired",
-   1.51,
-   27,
-   2,
-   9,
-   0,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Orion Wilkerson",
    "IDF NightCaps",
    1.51,
@@ -1103,15 +1088,15 @@
    0
   ],
   [
-   "Tyrell Carver",
-   "IDF NightCaps",
-   1.5,
-   24,
-   4,
+   "Chuck Coates",
+   "Wired",
+   1.51,
+   27,
    2,
+   9,
    0,
    0,
-   2,
+   6,
    1,
    0,
    0,
@@ -1129,6 +1114,21 @@
    5,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyrell Carver",
+   "IDF NightCaps",
+   1.5,
+   24,
+   4,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
    0,
    0
   ],
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-05T20:42:56Z"
+ "updated": "2026-12-06T02:27:06Z"
 }
