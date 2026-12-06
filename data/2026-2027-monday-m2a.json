@@ -21,8 +21,8 @@
   ],
   [
    "Straight 2 The Point",
-   90,
-   46
+   101,
+   52
   ],
   [
    "Gingers Unite",
@@ -31,8 +31,8 @@
   ],
   [
    "Dirty Draws",
-   68,
-   51
+   74,
+   62
   ],
   [
    "The Regulators",
@@ -62,14 +62,6 @@
  ],
  "results": [
   [
-   "Straight 2 The Point",
-   "The Regulators",
-   "11/29/2026",
-   10,
-   15,
-   2
-  ],
-  [
    "RCE",
    "Dirty Kids MFWs",
    "11/30/2026",
@@ -94,12 +86,12 @@
    6
   ],
   [
+   "Straight 2 The Point",
    "Dirty Draws",
-   "Gingers Unite",
-   "11/23/2026",
-   9,
-   9,
-   8
+   "12/06/2026",
+   11,
+   11,
+   6
   ],
   [
    "Water Off",
@@ -116,6 +108,14 @@
    10,
    8,
    9
+  ],
+  [
+   "Dirty Draws",
+   "Straight 2 The Point",
+   "12/06/2026",
+   11,
+   6,
+   11
   ],
   [
    "Respectdabull",
@@ -153,42 +153,24 @@
  "improved": {
   "c": [
    [
-    "Alex Brant",
-    "RCE",
-    3.77,
-    3.87
-   ],
-   [
-    "Anthony Nesci",
-    "Respectdabull",
-    2.42,
-    2.48
-   ],
-   [
-    "Jeff Childs",
-    "Off In Church",
-    3.86,
-    3.92
+    "Steve Dailor",
+    "Dirty Draws",
+    3.83,
+    3.86
    ]
   ],
   "x": [
    [
-    "Jay Pierce",
-    "IGY6",
-    20.59,
-    21.07
-   ],
-   [
     "Tashawn Rucker",
     "Straight 2 The Point",
-    23.45,
-    23.86
+    23.86,
+    24.16
    ],
    [
-    "Dave Wallace",
-    "Dave And Rich",
-    26.48,
-    26.61
+    "Carlton Smith",
+    "Straight 2 The Point",
+    27.39,
+    27.51
    ]
   ]
  },
@@ -241,17 +223,17 @@
   [
    "Steve Dailor",
    "Dirty Draws",
-   3.83,
-   56,
-   24,
-   9,
-   8,
-   0,
-   44,
-   30,
+   3.86,
+   64,
    27,
+   10,
+   10,
    1,
-   5
+   51,
+   34,
+   34,
+   1,
+   6
   ],
   [
    "JohnnyLee Jenkins",
@@ -286,16 +268,16 @@
   [
    "Carlton Smith",
    "Straight 2 The Point",
-   3.38,
-   64,
-   26,
-   19,
+   3.37,
+   72,
+   30,
+   20,
    5,
-   2,
-   39,
-   26,
-   25,
-   0,
+   3,
+   45,
+   28,
+   29,
+   1,
    6
   ],
   [
@@ -331,15 +313,15 @@
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   3.17,
-   64,
-   30,
-   13,
-   4,
+   3.15,
+   72,
+   32,
+   15,
+   5,
    0,
-   57,
-   20,
-   13,
+   62,
+   22,
+   18,
    2,
    6
   ],
@@ -359,21 +341,6 @@
    1
   ],
   [
-   "Cory Kent",
-   "Gingers Unite",
-   3.13,
-   64,
-   25,
-   11,
-   2,
-   1,
-   44,
-   22,
-   14,
-   0,
-   0
-  ],
-  [
    "Rich Allen",
    "Dave And Rich",
    3.13,
@@ -387,6 +354,21 @@
    15,
    0,
    6
+  ],
+  [
+   "Cory Kent",
+   "Gingers Unite",
+   3.13,
+   64,
+   25,
+   11,
+   2,
+   1,
+   44,
+   22,
+   14,
+   0,
+   0
   ],
   [
    "Joe Gillett",
@@ -417,21 +399,6 @@
    5,
    0,
    0
-  ],
-  [
-   "Houston Hughey III",
-   "Dirty Draws",
-   3.04,
-   56,
-   15,
-   12,
-   3,
-   2,
-   33,
-   14,
-   16,
-   1,
-   4
   ],
   [
    "Alex Hoestermann",
@@ -492,6 +459,21 @@
    17,
    1,
    2
+  ],
+  [
+   "Houston Hughey III",
+   "Dirty Draws",
+   2.88,
+   64,
+   16,
+   14,
+   3,
+   2,
+   33,
+   14,
+   16,
+   1,
+   4
   ],
   [
    "Aaron Garrett",
@@ -628,18 +610,6 @@
    11
   ],
   [
-   "Steve Dailor",
-   "Dirty Draws",
-   30.78,
-   49,
-   26,
-   39,
-   0,
-   0,
-   1,
-   108
-  ],
-  [
    "Jeff Childs",
    "Off In Church",
    30.58,
@@ -650,6 +620,18 @@
    0,
    1,
    113
+  ],
+  [
+   "Steve Dailor",
+   "Dirty Draws",
+   30.5,
+   56,
+   27,
+   45,
+   0,
+   0,
+   1,
+   120
   ],
   [
    "Taylor Bennett",
@@ -688,6 +670,18 @@
    69
   ],
   [
+   "Carlton Smith",
+   "Straight 2 The Point",
+   27.51,
+   63,
+   27,
+   30,
+   0,
+   0,
+   8,
+   119
+  ],
+  [
    "Chris Maloney",
    "RCE",
    27.39,
@@ -698,18 +692,6 @@
    1,
    4,
    81
-  ],
-  [
-   "Carlton Smith",
-   "Straight 2 The Point",
-   27.39,
-   56,
-   23,
-   24,
-   0,
-   0,
-   8,
-   107
   ],
   [
    "Matt Herne",
@@ -798,14 +780,14 @@
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   23.86,
-   56,
-   11,
+   24.16,
+   63,
+   12,
    18,
    0,
    0,
-   0,
-   84
+   1,
+   100
   ],
   [
    "Ashton Maracle",
@@ -822,14 +804,14 @@
   [
    "Houston Hughey III",
    "Dirty Draws",
-   23.59,
-   49,
-   3,
-   14,
+   23.44,
+   56,
+   4,
+   16,
    0,
    0,
    1,
-   67
+   74
   ],
   [
    "Dashay Earlsey",
@@ -1678,5 +1660,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-06T12:12:00Z"
+ "updated": "2026-12-06T20:42:24Z"
 }

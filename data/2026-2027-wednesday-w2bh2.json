@@ -350,21 +350,6 @@
    1
   ],
   [
-   "Ruben Lowery",
-   "BYE INCOMPLETE",
-   1.79,
-   6,
-   1,
-   1,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Patrick Reilly",
    "Aiming Fluid Needed",
    1.79,
@@ -376,6 +361,21 @@
    3,
    4,
    1,
+   0,
+   0
+  ],
+  [
+   "Ruben Lowery",
+   "BYE INCOMPLETE",
+   1.79,
+   6,
+   1,
+   1,
+   0,
+   0,
+   2,
+   0,
+   0,
    0,
    0
   ],
@@ -1306,5 +1306,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-06T12:12:59Z"
+ "updated": "2026-12-06T20:43:18Z"
 }

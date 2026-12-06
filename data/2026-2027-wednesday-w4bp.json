@@ -279,21 +279,6 @@
    0
   ],
   [
-   "Jason Davis",
-   "Bigg Darts",
-   2.76,
-   9,
-   4,
-   0,
-   1,
-   0,
-   5,
-   4,
-   3,
-   0,
-   0
-  ],
-  [
    "Fred James",
    "We Made The Cut",
    2.76,
@@ -307,6 +292,21 @@
    6,
    0,
    2
+  ],
+  [
+   "Jason Davis",
+   "Bigg Darts",
+   2.76,
+   9,
+   4,
+   0,
+   1,
+   0,
+   5,
+   4,
+   3,
+   0,
+   0
   ],
   [
    "Desmond Parris",
@@ -489,21 +489,6 @@
    0
   ],
   [
-   "Chris Hattala",
-   "Bigg Darts",
-   2.23,
-   27,
-   3,
-   2,
-   2,
-   0,
-   9,
-   6,
-   4,
-   1,
-   1
-  ],
-  [
    "James Walsh",
    "Water Off",
    2.23,
@@ -517,6 +502,21 @@
    5,
    1,
    2
+  ],
+  [
+   "Chris Hattala",
+   "Bigg Darts",
+   2.23,
+   27,
+   3,
+   2,
+   2,
+   0,
+   9,
+   6,
+   4,
+   1,
+   1
   ],
   [
    "Pat Childs",
@@ -1396,5 +1396,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-06T12:13:31Z"
+ "updated": "2026-12-06T20:43:49Z"
 }

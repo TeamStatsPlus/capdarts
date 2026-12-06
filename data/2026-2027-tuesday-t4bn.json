@@ -172,16 +172,16 @@
     2.23
    ],
    [
-    "Tino Aiming Fluid",
-    "Aiming Fluid",
-    2.31,
-    2.37
-   ],
-   [
     "Jasen Torres",
     "Trippin On Trips",
     1.98,
     2.04
+   ],
+   [
+    "Tino Aiming Fluid",
+    "Aiming Fluid",
+    2.31,
+    2.37
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   2.09,
-   12,
-   4,
-   4,
-   0,
-   0,
-   2,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Alex Riley",
    "New Wave",
    2.09,
@@ -443,6 +428,21 @@
    5,
    1,
    6,
+   0,
+   0
+  ],
+  [
+   "Mike Tantalo",
+   "AM Lumber",
+   2.09,
+   12,
+   4,
+   4,
+   0,
+   0,
+   2,
+   2,
+   1,
    0,
    0
   ],
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    2.0,
@@ -517,6 +502,21 @@
    0,
    6,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
    1,
    0,
    0
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Chris Laloggia",
-   "Fat Bastards",
-   1.83,
-   27,
-   6,
-   11,
-   0,
-   0,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Preston",
    "Show Your Tips",
    1.83,
@@ -685,6 +670,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Chris Laloggia",
+   "Fat Bastards",
+   1.83,
+   27,
+   6,
+   11,
+   0,
+   0,
+   4,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Jamie Rialdi",
@@ -747,6 +747,21 @@
    1
   ],
   [
+   "Justin Ricci",
+   "Show Your Tips",
+   1.69,
+   3,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Coyle",
    "Fat Bastards",
    1.69,
@@ -762,12 +777,12 @@
    0
   ],
   [
-   "Justin Ricci",
-   "Show Your Tips",
-   1.69,
+   "Chris New Wave",
+   "New Wave",
+   1.68,
    3,
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -788,21 +803,6 @@
    6,
    5,
    2,
-   0,
-   0
-  ],
-  [
-   "Chris New Wave",
-   "New Wave",
-   1.68,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ],
@@ -1122,21 +1122,6 @@
    0
   ],
   [
-   "Greg Cotchiti",
-   "Peppers And Onions",
-   1.18,
-   27,
-   0,
-   2,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Billy Bradburn",
    "Truckin Bulls",
    1.18,
@@ -1146,6 +1131,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Greg Cotchiti",
+   "Peppers And Onions",
+   1.18,
+   27,
+   0,
+   2,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-06T12:12:47Z"
+ "updated": "2026-12-06T20:43:08Z"
 }

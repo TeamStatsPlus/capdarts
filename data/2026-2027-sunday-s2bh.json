@@ -336,21 +336,6 @@
    2
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.18,
-   54,
-   15,
-   15,
-   1,
-   1,
-   15,
-   9,
-   4,
-   0,
-   0
-  ],
-  [
    "Neal Kenyon",
    "One Hole Off",
    2.18,
@@ -364,6 +349,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Claude Yeoumas",
+   "Brothas",
+   2.18,
+   54,
+   15,
+   15,
+   1,
+   1,
+   15,
+   9,
+   4,
+   0,
+   0
   ],
   [
    "David Caesar",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-06T12:11:49Z"
+ "updated": "2026-12-06T20:42:14Z"
 }

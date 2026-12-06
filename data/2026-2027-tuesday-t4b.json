@@ -126,10 +126,10 @@
     1.74
    ],
    [
-    "Robin Guerrieri",
-    "3 Guys And A Girl",
-    1.63,
-    1.68
+    "Hannah Mayne",
+    "Bad News Beers",
+    1.41,
+    1.46
    ]
   ],
   "x": [
@@ -485,21 +485,6 @@
    0
   ],
   [
-   "Bill Fitzgerald",
-   "Bad Boys",
-   1.84,
-   6,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ed Goodell",
    "Caps N Plaids",
    1.84,
@@ -525,6 +510,21 @@
    0,
    16,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bill Fitzgerald",
+   "Bad Boys",
+   1.84,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -560,21 +560,6 @@
    0
   ],
   [
-   "Chebo Goodlife",
-   "Goodlife",
-   1.74,
-   15,
-   3,
-   4,
-   1,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Chuck Marchbanks",
    "Bad Boys",
    1.74,
@@ -601,6 +586,21 @@
    1,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   1.74,
+   15,
+   3,
+   4,
+   1,
+   0,
+   1,
+   1,
+   1,
    0,
    0
   ],
@@ -785,21 +785,6 @@
    0
   ],
   [
-   "Marty Cordy",
-   "Dirty O Boys",
-   1.42,
-   3,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Coates",
    "Bad Boys",
    1.42,
@@ -811,6 +796,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Marty Cordy",
+   "Dirty O Boys",
+   1.42,
+   3,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -1381,18 +1381,6 @@
    1
   ],
   [
-   "Chyanel Adinoel",
-   "Goodlife",
-   13.93,
-   8,
-   0,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Jamey Trembley",
    "Bad News Beers",
    13.93,
@@ -1403,6 +1391,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Chyanel Adinoel",
+   "Goodlife",
+   13.93,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Bryan McCarrell",
@@ -2056,5 +2056,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-05T20:43:13Z"
+ "updated": "2026-12-06T20:42:57Z"
 }

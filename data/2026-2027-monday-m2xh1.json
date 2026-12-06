@@ -271,21 +271,6 @@
    0
   ],
   [
-   "Nick Gatti",
-   "Your In Treble",
-   1.76,
-   60,
-   13,
-   12,
-   1,
-   0,
-   9,
-   5,
-   2,
-   0,
-   1
-  ],
-  [
    "Benjamin Gill",
    "Who Darted",
    1.76,
@@ -299,6 +284,21 @@
    2,
    0,
    0
+  ],
+  [
+   "Nick Gatti",
+   "Your In Treble",
+   1.76,
+   60,
+   13,
+   12,
+   1,
+   0,
+   9,
+   5,
+   2,
+   0,
+   1
   ],
   [
    "Brian Zicari",
@@ -376,6 +376,21 @@
    0
   ],
   [
+   "Todd Cornell",
+   "Ballsagna",
+   1.48,
+   54,
+   13,
+   22,
+   0,
+   0,
+   12,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
    "Carrie Shaw",
    "Couples Terapy",
    1.48,
@@ -391,16 +406,16 @@
    0
   ],
   [
-   "Todd Cornell",
-   "Ballsagna",
-   1.48,
-   54,
+   "Jessica Zimmerman",
+   "Dark Sharts",
+   1.43,
+   60,
    13,
-   22,
+   26,
    0,
    0,
-   12,
-   4,
+   8,
+   2,
    1,
    0,
    0
@@ -417,21 +432,6 @@
    9,
    1,
    2,
-   0,
-   0
-  ],
-  [
-   "Jessica Zimmerman",
-   "Dark Sharts",
-   1.43,
-   60,
-   13,
-   26,
-   0,
-   0,
-   8,
-   2,
-   1,
    0,
    0
   ],
@@ -526,21 +526,6 @@
    0
   ],
   [
-   "Rob Hall",
-   "Girls Wanna Have Fun",
-   1.21,
-   6,
-   0,
-   0,
-   0,
-   0,
-   2,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Kristen Hall",
    "Girls Wanna Have Fun",
    1.21,
@@ -551,6 +536,21 @@
    0,
    7,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Rob Hall",
+   "Girls Wanna Have Fun",
+   1.21,
+   6,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
    1,
    0,
    0
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-06T12:12:06Z"
+ "updated": "2026-12-06T20:42:30Z"
 }

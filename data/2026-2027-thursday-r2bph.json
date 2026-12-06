@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:13:53Z",
+ "updated": "2026-12-06T20:44:09Z",
  "standings": [
   [
    "No Clue",
@@ -323,21 +323,6 @@
    3
   ],
   [
-   "Daniel Purpura",
-   "Retreat",
-   2.69,
-   48,
-   18,
-   4,
-   1,
-   0,
-   28,
-   14,
-   6,
-   0,
-   1
-  ],
-  [
    "Mike Georgetti",
    "No Clue",
    2.69,
@@ -353,19 +338,19 @@
    0
   ],
   [
-   "Kevin DeHollander",
-   "Draw Two",
-   2.68,
-   42,
-   22,
-   0,
+   "Daniel Purpura",
+   "Retreat",
+   2.69,
+   48,
+   18,
+   4,
    1,
-   1,
-   22,
-   9,
-   9,
    0,
-   0
+   28,
+   14,
+   6,
+   0,
+   1
   ],
   [
    "Kirk Santelli",
@@ -381,6 +366,21 @@
    6,
    0,
    2
+  ],
+  [
+   "Kevin DeHollander",
+   "Draw Two",
+   2.68,
+   42,
+   22,
+   0,
+   1,
+   1,
+   22,
+   9,
+   9,
+   0,
+   0
   ],
   [
    "Anthony Kelly",
@@ -488,21 +488,6 @@
    0
   ],
   [
-   "Jason Bateman",
-   "Retreat",
-   2.44,
-   6,
-   1,
-   0,
-   1,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Eric Porte",
    "Never Trust A Dart",
    2.44,
@@ -516,6 +501,21 @@
    4,
    1,
    1
+  ],
+  [
+   "Jason Bateman",
+   "Retreat",
+   2.44,
+   6,
+   1,
+   0,
+   1,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Archie Donaldson",
@@ -548,21 +548,6 @@
    1
   ],
   [
-   "Jamie Love",
-   "Draw Two",
-   2.38,
-   42,
-   6,
-   13,
-   2,
-   0,
-   17,
-   4,
-   7,
-   0,
-   3
-  ],
-  [
    "Scott King",
    "Scotts On The Rocks",
    2.38,
@@ -576,6 +561,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Jamie Love",
+   "Draw Two",
+   2.38,
+   42,
+   6,
+   13,
+   2,
+   0,
+   17,
+   4,
+   7,
+   0,
+   3
   ],
   [
    "Chris Contrera",
@@ -871,18 +871,6 @@
    99
   ],
   [
-   "Erica Wall",
-   "TakingNamesTakingAim",
-   22.39,
-   56,
-   16,
-   10,
-   0,
-   0,
-   1,
-   115
-  ],
-  [
    "Scott Etter",
    "Scotts On The Rocks",
    22.39,
@@ -893,6 +881,18 @@
    0,
    2,
    82
+  ],
+  [
+   "Erica Wall",
+   "TakingNamesTakingAim",
+   22.39,
+   56,
+   16,
+   10,
+   0,
+   0,
+   1,
+   115
   ],
   [
    "Todd Wagner",
@@ -1138,12 +1138,6 @@
  "improved": {
   "c": [
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
-   ],
-   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1154,6 +1148,12 @@
     "Wags To Richs",
     1.71,
     1.77
+   ],
+   [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Jason Arena",
-    "Throwing Shade",
-    20.75,
-    21.06
+    "Mike Ronzo",
+    "Tag Team Tami",
+    19.43,
+    19.74
    ]
   ]
  },
