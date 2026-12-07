@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:44:09Z",
+ "updated": "2026-12-07T02:41:50Z",
  "standings": [
   [
    "No Clue",
@@ -1138,6 +1138,12 @@
  "improved": {
   "c": [
    [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
+   ],
+   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1148,12 +1154,6 @@
     "Wags To Richs",
     1.71,
     1.77
-   ],
-   [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
    ]
   ],
   "x": [

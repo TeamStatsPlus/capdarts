@@ -134,16 +134,16 @@
   ],
   "x": [
    [
-    "Tom Solorzano",
-    "4 Of Clubs",
-    14.82,
-    15.06
-   ],
-   [
     "Debbie Olyer",
     "Gettin Looped",
     14.99,
     15.23
+   ],
+   [
+    "Tom Solorzano",
+    "4 Of Clubs",
+    14.82,
+    15.06
    ],
    [
     "Rik Sawyer",
@@ -395,21 +395,6 @@
    0
   ],
   [
-   "Ben Vassallo",
-   "Lady And The Tramps",
-   1.73,
-   9,
-   4,
-   3,
-   0,
-   0,
-   3,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris DiStasio",
    "No Sleep",
    1.73,
@@ -422,6 +407,21 @@
    2,
    2,
    1,
+   0
+  ],
+  [
+   "Ben Vassallo",
+   "Lady And The Tramps",
+   1.73,
+   9,
+   4,
+   3,
+   0,
+   0,
+   3,
+   2,
+   0,
+   0,
    0
   ],
   [
@@ -515,6 +515,21 @@
    0
   ],
   [
+   "Jimmy Mietus",
+   "Team Name",
+   1.47,
+   24,
+   5,
+   3,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Emily Chard",
    "Thats Bullshoot",
    1.47,
@@ -545,17 +560,32 @@
    0
   ],
   [
-   "Jimmy Mietus",
-   "Team Name",
-   1.47,
-   24,
-   5,
+   "Mitch Jag",
+   "Thats Bullshoot",
+   1.45,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
    3,
    0,
    0,
-   2,
    0,
-   1,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -585,36 +615,6 @@
    0,
    5,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mitch Jag",
-   "Thats Bullshoot",
-   1.45,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-06T20:43:03Z"
+ "updated": "2026-12-07T02:40:40Z"
 }

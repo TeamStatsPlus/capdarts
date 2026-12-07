@@ -889,21 +889,6 @@
    0
   ],
   [
-   "Chester Mathis",
-   "Toasted Darts",
-   1.56,
-   27,
-   5,
-   12,
-   0,
-   0,
-   6,
-   1,
-   0,
-   0,
-   1
-  ],
-  [
    "Miguel Carmona",
    "RRP Crew",
    1.56,
@@ -917,6 +902,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Chester Mathis",
+   "Toasted Darts",
+   1.56,
+   27,
+   5,
+   12,
+   0,
+   0,
+   6,
+   1,
+   0,
+   0,
+   1
   ],
   [
    "Russ Baumbarger",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-06T12:13:21Z"
+ "updated": "2026-12-07T02:41:18Z"
 }

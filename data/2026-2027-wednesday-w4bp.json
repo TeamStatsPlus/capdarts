@@ -339,21 +339,6 @@
    0
   ],
   [
-   "Dashay Earlsey",
-   "Water Off",
-   2.62,
-   27,
-   8,
-   6,
-   1,
-   0,
-   11,
-   8,
-   4,
-   0,
-   0
-  ],
-  [
    "Nick Wahal",
    "Ryans Renegades",
    2.62,
@@ -367,6 +352,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Dashay Earlsey",
+   "Water Off",
+   2.62,
+   27,
+   8,
+   6,
+   1,
+   0,
+   11,
+   8,
+   4,
+   0,
+   0
   ],
   [
    "Luis Rodriguez",
@@ -1396,5 +1396,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-06T20:43:49Z"
+ "updated": "2026-12-07T02:41:29Z"
 }

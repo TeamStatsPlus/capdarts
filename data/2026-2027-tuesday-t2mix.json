@@ -230,10 +230,10 @@
     3.25
    ],
    [
-    "Katrina ReedMullen",
-    "Pointless",
-    1.67,
-    1.68
+    "Sue Dalton",
+    "Ya Know What I Mean",
+    1.7,
+    1.71
    ]
   ],
   "x": [
@@ -1098,18 +1098,6 @@
    58
   ],
   [
-   "Ashley Gault",
-   "Right There",
-   16.78,
-   63,
-   11,
-   4,
-   1,
-   0,
-   0,
-   43
-  ],
-  [
    "Mark Dalberth",
    "And Then There Was 2",
    16.78,
@@ -1120,6 +1108,18 @@
    0,
    0,
    47
+  ],
+  [
+   "Ashley Gault",
+   "Right There",
+   16.78,
+   63,
+   11,
+   4,
+   1,
+   0,
+   0,
+   43
   ],
   [
    "Brian Zicari",
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-06T20:42:53Z"
+ "updated": "2026-12-07T02:40:28Z"
 }

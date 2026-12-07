@@ -518,21 +518,6 @@
    1
   ],
   [
-   "Shawn Hodgeman",
-   "Here 4 The Beer",
-   2.11,
-   27,
-   8,
-   11,
-   1,
-   0,
-   7,
-   2,
-   3,
-   0,
-   0
-  ],
-  [
    "Alan Porteous",
    "Slow Mother Chuckers",
    2.11,
@@ -544,6 +529,21 @@
    13,
    5,
    1,
+   0,
+   0
+  ],
+  [
+   "Shawn Hodgeman",
+   "Here 4 The Beer",
+   2.11,
+   27,
+   8,
+   11,
+   1,
+   0,
+   7,
+   2,
+   3,
    0,
    0
   ],
@@ -728,6 +728,21 @@
    0
   ],
   [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Danny Zysman",
    "The Shockers",
    1.82,
@@ -758,19 +773,19 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
+   "Scott Musial",
+   "The Shockers",
+   1.77,
+   30,
+   6,
+   4,
    0,
    0,
    2,
-   1,
+   6,
    0,
    0,
-   0
+   1
   ],
   [
    "Jason Sherman",
@@ -786,21 +801,6 @@
    0,
    0,
    0
-  ],
-  [
-   "Scott Musial",
-   "The Shockers",
-   1.77,
-   30,
-   6,
-   4,
-   0,
-   0,
-   2,
-   6,
-   0,
-   0,
-   1
   ],
   [
    "Bill Greenough",
@@ -893,21 +893,6 @@
    0
   ],
   [
-   "Kevin Rowland",
-   "Off Target",
-   1.67,
-   27,
-   2,
-   5,
-   0,
-   0,
-   4,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "John Mitrano",
    "Here 4 The Beer",
    1.67,
@@ -919,6 +904,21 @@
    7,
    2,
    3,
+   0,
+   0
+  ],
+  [
+   "Kevin Rowland",
+   "Off Target",
+   1.67,
+   27,
+   2,
+   5,
+   0,
+   0,
+   4,
+   2,
+   2,
    0,
    0
   ],
@@ -1103,21 +1103,6 @@
    0
   ],
   [
-   "Adam Smith",
-   "Halluciminatin",
-   1.5,
-   30,
-   3,
-   6,
-   0,
-   0,
-   5,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Tyrell Carver",
    "IDF NightCaps",
    1.5,
@@ -1129,6 +1114,21 @@
    2,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Adam Smith",
+   "Halluciminatin",
+   1.5,
+   30,
+   3,
+   6,
+   0,
+   0,
+   5,
+   3,
+   1,
    0,
    0
   ],
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-06T20:42:39Z"
+ "updated": "2026-12-07T02:40:18Z"
 }

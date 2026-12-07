@@ -6,18 +6,18 @@
  "standings": [
   [
    "Pickled Turtles",
-   87,
-   18
+   99,
+   21
   ],
   [
    "Here For The BEER",
-   98,
-   37
+   112,
+   38
   ],
   [
    "Straight 2 The Point",
-   95,
-   55
+   107,
+   58
   ],
   [
    "Ghost Bear",
@@ -26,8 +26,8 @@
   ],
   [
    "Rich And Tom",
-   66,
-   54
+   75,
+   60
   ],
   [
    "Water Off",
@@ -36,39 +36,47 @@
   ],
   [
    "Box Chevy",
-   62,
-   73
+   68,
+   82
   ],
   [
    "Brown Viper",
-   63,
-   87
+   66,
+   99
   ],
   [
    "Black And Brown",
-   50,
-   85
+   53,
+   97
   ],
   [
    "Not Ready 4Primetime",
-   4,
-   146
+   5,
+   160
   ]
  ],
  "results": [
   [
-   "Pickled Turtles",
+   "Here For The BEER",
    "Not Ready 4Primetime",
-   "11/29/2026",
-   10,
-   15,
-   0
+   "12/06/2026",
+   11,
+   14,
+   1
+  ],
+  [
+   "Pickled Turtles",
+   "Brown Viper",
+   "12/06/2026",
+   11,
+   12,
+   3
   ],
   [
    "Straight 2 The Point",
-   "Brown Viper",
-   "11/29/2026",
-   10,
+   "Black And Brown",
+   "12/06/2026",
+   11,
    12,
    3
   ],
@@ -81,10 +89,10 @@
    4
   ],
   [
-   "Here For The BEER",
    "Rich And Tom",
-   "11/29/2026",
-   10,
+   "Box Chevy",
+   "12/06/2026",
+   11,
    9,
    6
   ],
@@ -95,87 +103,79 @@
    10,
    9,
    6
-  ],
-  [
-   "Black And Brown",
-   "Water Off",
-   "11/29/2026",
-   10,
-   6,
-   9
-  ],
-  [
-   "Rich And Tom",
-   "Here For The BEER",
-   "11/29/2026",
-   10,
-   6,
-   9
   ],
   [
    "Box Chevy",
-   "Ghost Bear",
-   "11/29/2026",
-   10,
-   4,
-   11
+   "Rich And Tom",
+   "12/06/2026",
+   11,
+   6,
+   9
+  ],
+  [
+   "Black And Brown",
+   "Straight 2 The Point",
+   "12/06/2026",
+   11,
+   3,
+   12
   ],
   [
    "Brown Viper",
-   "Straight 2 The Point",
-   "11/29/2026",
-   10,
+   "Pickled Turtles",
+   "12/06/2026",
+   11,
    3,
    12
   ],
   [
    "Not Ready 4Primetime",
-   "Pickled Turtles",
-   "11/29/2026",
-   10,
-   0,
-   15
+   "Here For The BEER",
+   "12/06/2026",
+   11,
+   1,
+   14
   ]
  ],
  "improved": {
   "c": [
    [
-    "Carlton Smith",
-    "Straight 2 The Point",
-    3.09,
-    3.15
+    "Chris Maloney",
+    "Pickled Turtles",
+    3.33,
+    3.41
    ],
    [
-    "Branden Daniels",
-    "Black And Brown",
-    2.12,
-    2.18
+    "Zach Morgan",
+    "Not Ready 4Primetime",
+    1.62,
+    1.67
    ],
    [
-    "Justin Smith",
-    "Box Chevy",
-    2.88,
-    2.93
+    "Devan Wilson",
+    "Here For The BEER",
+    3.27,
+    3.29
    ]
   ],
   "x": [
    [
-    "Ashton Maracle",
-    "Ghost Bear",
-    23.29,
-    23.7
+    "Andy Mitrano",
+    "Pickled Turtles",
+    18.78,
+    19.65
    ],
    [
-    "Fred James",
-    "Brown Viper",
-    22.96,
-    23.35
+    "Devan Wilson",
+    "Here For The BEER",
+    25.37,
+    25.8
    ],
    [
-    "Justin Smith",
-    "Box Chevy",
-    23.12,
-    23.48
+    "Tom Ralston",
+    "Rich And Tom",
+    22.27,
+    22.47
    ]
   ]
  },
@@ -226,6 +226,21 @@
    0
   ],
   [
+   "Chris Maloney",
+   "Pickled Turtles",
+   3.41,
+   48,
+   28,
+   14,
+   1,
+   0,
+   47,
+   21,
+   13,
+   3,
+   4
+  ],
+  [
    "Dave Wallace",
    "Ghost Bear",
    3.37,
@@ -241,77 +256,62 @@
    3
   ],
   [
-   "Chris Maloney",
-   "Pickled Turtles",
-   3.33,
-   42,
-   24,
-   13,
-   1,
-   0,
-   37,
-   19,
-   9,
-   3,
-   3
-  ],
-  [
    "Glenn Wilson",
    "Here For The BEER",
    3.31,
-   48,
-   24,
-   12,
+   54,
+   26,
+   16,
    5,
    1,
-   41,
+   47,
    18,
-   15,
+   16,
    1,
    4
   ],
   [
-   "Rich Allen",
-   "Rich And Tom",
+   "Devan Wilson",
+   "Here For The BEER",
    3.29,
-   48,
-   23,
-   6,
-   7,
+   60,
+   34,
+   13,
+   5,
    1,
-   35,
-   19,
-   14,
-   1,
+   45,
+   20,
+   25,
+   0,
    2
   ],
   [
-   "Devan Wilson",
-   "Here For The BEER",
-   3.27,
+   "Rich Allen",
+   "Rich And Tom",
+   3.23,
    54,
-   29,
-   13,
-   5,
-   0,
-   41,
-   18,
    25,
-   0,
-   1
+   7,
+   7,
+   1,
+   39,
+   19,
+   15,
+   1,
+   3
   ],
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   3.18,
-   60,
-   23,
+   3.19,
+   66,
+   28,
    13,
-   4,
+   5,
    2,
-   36,
-   18,
-   22,
+   37,
+   21,
+   26,
    0,
    4
   ],
@@ -319,16 +319,16 @@
    "Carlton Smith",
    "Straight 2 The Point",
    3.15,
-   60,
-   27,
-   12,
+   66,
+   28,
+   15,
    5,
    0,
-   41,
-   22,
-   18,
+   45,
+   24,
+   20,
    1,
-   1
+   2
   ],
   [
    "Cory Humphries",
@@ -363,14 +363,14 @@
   [
    "Justin Smith",
    "Box Chevy",
-   2.93,
-   48,
-   19,
+   2.91,
+   54,
+   23,
    5,
    5,
    1,
-   24,
-   21,
+   28,
+   22,
    18,
    0,
    1
@@ -378,14 +378,14 @@
   [
    "Fred James",
    "Brown Viper",
-   2.84,
-   60,
+   2.78,
+   66,
    20,
-   6,
+   7,
    4,
    0,
-   31,
-   21,
+   35,
+   22,
    14,
    0,
    1
@@ -438,59 +438,59 @@
   [
    "Tom Ralston",
    "Rich And Tom",
-   2.63,
-   48,
-   12,
-   12,
+   2.59,
+   54,
+   14,
+   13,
    2,
    0,
-   21,
+   22,
    15,
    5,
    0,
    2
   ],
   [
-   "Archie Donaldson",
-   "Box Chevy",
-   2.59,
-   48,
-   13,
-   6,
+   "Efrain Figueroa",
+   "Black And Brown",
+   2.58,
+   60,
+   17,
+   5,
    3,
-   1,
-   19,
+   0,
+   36,
+   13,
    9,
-   11,
    0,
    2
   ],
   [
-   "Efrain Figueroa",
-   "Black And Brown",
-   2.57,
+   "Archie Donaldson",
+   "Box Chevy",
+   2.56,
    54,
-   16,
-   4,
-   3,
-   0,
-   35,
-   12,
+   13,
    8,
+   3,
+   1,
+   22,
+   11,
+   11,
    0,
    2
   ],
   [
    "Judson Brown",
    "Brown Viper",
-   2.47,
-   60,
-   12,
+   2.48,
+   66,
+   13,
    10,
    3,
    0,
-   24,
-   13,
+   25,
+   16,
    9,
    1,
    1
@@ -499,13 +499,13 @@
    "Andy Mitrano",
    "Pickled Turtles",
    2.39,
-   18,
-   9,
-   6,
+   24,
+   12,
+   8,
    0,
    0,
-   10,
-   2,
+   13,
+   4,
    3,
    0,
    0
@@ -528,14 +528,14 @@
   [
    "Branden Daniels",
    "Black And Brown",
-   2.18,
-   36,
-   8,
+   2.19,
+   42,
+   9,
    5,
-   1,
+   2,
    0,
-   16,
-   4,
+   17,
+   6,
    2,
    0,
    0
@@ -543,13 +543,13 @@
   [
    "Micheal Morgan",
    "Not Ready 4Primetime",
-   1.78,
-   60,
+   1.75,
+   66,
    3,
    0,
    0,
    0,
-   12,
+   13,
    3,
    5,
    0,
@@ -558,9 +558,9 @@
   [
    "Zach Morgan",
    "Not Ready 4Primetime",
-   1.62,
-   60,
-   0,
+   1.67,
+   66,
+   1,
    2,
    2,
    0,
@@ -599,38 +599,38 @@
   [
    "Rich Allen",
    "Rich And Tom",
-   26.91,
-   56,
-   24,
-   31,
+   26.73,
+   63,
+   28,
+   34,
    0,
    0,
    3,
-   83
-  ],
-  [
-   "Chris Maloney",
-   "Pickled Turtles",
-   26.75,
-   49,
-   18,
-   12,
-   0,
-   1,
-   5,
-   90
+   95
   ],
   [
    "Carlton Smith",
    "Straight 2 The Point",
-   26.73,
-   70,
-   24,
-   25,
+   26.68,
+   77,
+   28,
+   28,
    0,
    0,
    2,
-   122
+   133
+  ],
+  [
+   "Chris Maloney",
+   "Pickled Turtles",
+   26.66,
+   56,
+   22,
+   15,
+   0,
+   1,
+   7,
+   101
   ],
   [
    "Ryan OFlynn",
@@ -645,40 +645,40 @@
    11
   ],
   [
+   "Devan Wilson",
+   "Here For The BEER",
+   25.8,
+   70,
+   29,
+   21,
+   0,
+   1,
+   7,
+   95
+  ],
+  [
    "Glenn Wilson",
    "Here For The BEER",
-   25.53,
-   56,
+   25.51,
+   63,
+   21,
    20,
-   18,
    0,
    2,
    5,
-   77
+   85
   ],
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   25.5,
-   70,
+   25.48,
+   77,
+   23,
    21,
-   20,
    0,
    0,
    1,
-   107
-  ],
-  [
-   "Devan Wilson",
-   "Here For The BEER",
-   25.37,
-   63,
-   23,
-   18,
-   0,
-   0,
-   5,
-   83
+   119
   ],
   [
    "Dave Wallace",
@@ -731,14 +731,14 @@
   [
    "Justin Smith",
    "Box Chevy",
-   23.48,
-   56,
-   13,
+   23.55,
+   63,
+   14,
    10,
    0,
    0,
    5,
-   72
+   85
   ],
   [
    "Chris Nesci",
@@ -755,14 +755,14 @@
   [
    "Fred James",
    "Brown Viper",
-   23.35,
-   70,
-   17,
-   23,
+   23.23,
+   77,
+   19,
+   25,
    0,
    0,
    1,
-   96
+   104
   ],
   [
    "Dashay Earlsey",
@@ -791,98 +791,98 @@
   [
    "Tom Ralston",
    "Rich And Tom",
-   22.27,
-   56,
-   7,
-   10,
+   22.47,
+   63,
+   8,
+   11,
    0,
    0,
-   0,
-   67
-  ],
-  [
-   "Archie Donaldson",
-   "Box Chevy",
-   22.23,
-   56,
-   12,
-   12,
-   0,
-   0,
-   3,
-   71
+   1,
+   76
   ],
   [
    "Judson Brown",
    "Brown Viper",
-   22.22,
-   70,
+   22.26,
+   77,
    14,
-   13,
+   14,
    1,
    0,
    2,
-   64
+   72
+  ],
+  [
+   "Archie Donaldson",
+   "Box Chevy",
+   22.19,
+   63,
+   13,
+   14,
+   0,
+   0,
+   3,
+   80
   ],
   [
    "Efrain Figueroa",
    "Black And Brown",
-   21.76,
-   63,
-   16,
+   21.68,
+   70,
+   17,
    13,
    0,
    0,
    1,
-   89
+   99
   ],
   [
    "Branden Daniels",
    "Black And Brown",
-   20.14,
-   42,
+   20.28,
+   49,
    6,
-   9,
+   10,
    0,
    0,
    1,
-   36
+   45
   ],
   [
    "Andy Mitrano",
    "Pickled Turtles",
-   18.78,
-   21,
-   5,
+   19.65,
+   28,
+   6,
    1,
    0,
    0,
    1,
-   21
+   33
   ],
   [
    "Micheal Morgan",
    "Not Ready 4Primetime",
-   16.01,
-   70,
+   15.86,
+   77,
    1,
-   2,
+   3,
    0,
    0,
    1,
-   30
+   32
   ],
   [
    "Zach Morgan",
    "Not Ready 4Primetime",
-   15.39,
-   70,
+   15.36,
+   77,
    0,
-   1,
+   2,
    0,
    0,
    0,
-   29
+   31
   ]
  ],
  "teams": [
@@ -1509,5 +1509,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-06T12:11:54Z"
+ "updated": "2026-12-07T02:39:56Z"
 }

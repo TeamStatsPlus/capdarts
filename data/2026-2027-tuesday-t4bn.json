@@ -166,16 +166,16 @@
  "improved": {
   "c": [
    [
-    "Zach Zeek Smith",
-    "Is It In",
-    2.17,
-    2.23
-   ],
-   [
     "Jasen Torres",
     "Trippin On Trips",
     1.98,
     2.04
+   ],
+   [
+    "Zach Zeek Smith",
+    "Is It In",
+    2.17,
+    2.23
    ],
    [
     "Tino Aiming Fluid",
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Michael Bell",
-   "Is It In",
-   2.12,
-   27,
-   7,
-   11,
-   2,
-   1,
-   4,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Jose Santiago",
    "Dartbags",
    2.12,
@@ -398,6 +383,21 @@
    6,
    6,
    2,
+   0,
+   0
+  ],
+  [
+   "Michael Bell",
+   "Is It In",
+   2.12,
+   27,
+   7,
+   11,
+   2,
+   1,
+   4,
+   3,
+   0,
    0,
    0
   ],
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   2.09,
-   24,
-   7,
-   7,
-   1,
-   0,
-   5,
-   1,
-   6,
-   0,
-   0
-  ],
-  [
    "Mike Tantalo",
    "AM Lumber",
    2.09,
@@ -443,6 +428,21 @@
    2,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   2.09,
+   24,
+   7,
+   7,
+   1,
+   0,
+   5,
+   1,
+   6,
    0,
    0
   ],
@@ -552,6 +552,21 @@
    0
   ],
   [
+   "Anthony Kelly",
+   "AM Lumber",
+   1.94,
+   3,
+   0,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Scott Tartaglia",
    "New Wave",
    1.94,
@@ -576,21 +591,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Anthony Kelly",
-   "AM Lumber",
-   1.94,
-   3,
-   0,
-   3,
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Jake Preston",
-   "Show Your Tips",
-   1.83,
-   24,
-   6,
-   7,
-   0,
-   1,
-   5,
-   5,
-   0,
-   0,
-   1
-  ],
-  [
    "Chris Laloggia",
    "Fat Bastards",
    1.83,
@@ -685,6 +670,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Jake Preston",
+   "Show Your Tips",
+   1.83,
+   24,
+   6,
+   7,
+   0,
+   1,
+   5,
+   5,
+   0,
+   0,
+   1
   ],
   [
    "Jamie Rialdi",
@@ -747,21 +747,6 @@
    1
   ],
   [
-   "Justin Ricci",
-   "Show Your Tips",
-   1.69,
-   3,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Coyle",
    "Fat Bastards",
    1.69,
@@ -777,12 +762,12 @@
    0
   ],
   [
-   "Chris New Wave",
-   "New Wave",
-   1.68,
+   "Justin Ricci",
+   "Show Your Tips",
+   1.69,
    3,
-   0,
-   0,
+   1,
+   1,
    0,
    0,
    0,
@@ -803,6 +788,21 @@
    6,
    5,
    2,
+   0,
+   0
+  ],
+  [
+   "Chris New Wave",
+   "New Wave",
+   1.68,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -957,21 +957,6 @@
    0
   ],
   [
-   "John Dole",
-   "Aiming Fluid",
-   1.46,
-   30,
-   1,
-   6,
-   0,
-   0,
-   8,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.46,
@@ -982,6 +967,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "John Dole",
+   "Aiming Fluid",
+   1.46,
+   30,
+   1,
+   6,
+   0,
+   0,
+   8,
+   2,
    0,
    0,
    0
@@ -1122,21 +1122,6 @@
    0
   ],
   [
-   "Billy Bradburn",
-   "Truckin Bulls",
-   1.18,
-   3,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Greg Cotchiti",
    "Peppers And Onions",
    1.18,
@@ -1146,6 +1131,21 @@
    0,
    0,
    3,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Billy Bradburn",
+   "Truckin Bulls",
+   1.18,
+   3,
+   0,
+   3,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-06T20:43:08Z"
+ "updated": "2026-12-07T02:40:45Z"
 }
