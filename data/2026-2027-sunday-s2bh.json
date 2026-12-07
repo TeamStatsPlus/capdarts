@@ -56,8 +56,8 @@
   ],
   [
    "Ones Are Closed",
-   51,
-   66
+   60,
+   70
   ],
   [
    "Double 1s",
@@ -71,8 +71,8 @@
   ],
   [
    "The Dartbags",
-   32,
-   59
+   36,
+   68
   ],
   [
    "Tires And Soda",
@@ -90,18 +90,10 @@
    2
   ],
   [
-   "The Dartbags",
-   "We Dem Boyz",
-   "11/22/2026",
-   9,
-   9,
-   4
-  ],
-  [
    "Ones Are Closed",
-   "Fing The Neighbors",
-   "11/29/2026",
-   10,
+   "The Dartbags",
+   "12/06/2026",
+   11,
    9,
    4
   ],
@@ -192,6 +184,14 @@
    11,
    5,
    8
+  ],
+  [
+   "The Dartbags",
+   "Ones Are Closed",
+   "12/06/2026",
+   11,
+   4,
+   9
   ],
   [
    "Talk Darty To Me",
@@ -261,21 +261,6 @@
    1
   ],
   [
-   "Dave Coin",
-   "We Dem Boyz",
-   2.45,
-   48,
-   15,
-   14,
-   1,
-   0,
-   18,
-   10,
-   5,
-   0,
-   0
-  ],
-  [
    "Andrew Williams",
    "One Hole Off",
    2.45,
@@ -289,6 +274,21 @@
    5,
    0,
    2
+  ],
+  [
+   "Dave Coin",
+   "We Dem Boyz",
+   2.45,
+   48,
+   15,
+   14,
+   1,
+   0,
+   18,
+   10,
+   5,
+   0,
+   0
   ],
   [
    "Enzo Maiola",
@@ -319,36 +319,6 @@
    7,
    0,
    1
-  ],
-  [
-   "James Davis",
-   "Ones Are Closed",
-   2.17,
-   54,
-   13,
-   5,
-   1,
-   0,
-   18,
-   4,
-   2,
-   0,
-   0
-  ],
-  [
-   "Sean Crowell",
-   "The Dartbags",
-   2.17,
-   42,
-   12,
-   2,
-   0,
-   0,
-   15,
-   2,
-   4,
-   0,
-   0
   ],
   [
    "Claude Yeoumas",
@@ -422,6 +392,36 @@
    13,
    5,
    2,
+   0,
+   1
+  ],
+  [
+   "James Davis",
+   "Ones Are Closed",
+   2.14,
+   60,
+   16,
+   7,
+   1,
+   0,
+   21,
+   4,
+   2,
+   0,
+   0
+  ],
+  [
+   "Sean Crowell",
+   "The Dartbags",
+   2.13,
+   48,
+   13,
+   2,
+   0,
+   0,
+   18,
+   2,
+   4,
    0,
    1
   ],
@@ -531,21 +531,6 @@
    0
   ],
   [
-   "Ethan Glashauser",
-   "Glass N Stache",
-   1.83,
-   42,
-   11,
-   11,
-   0,
-   0,
-   14,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Chaz Carley",
    "Night Shot",
    1.83,
@@ -571,6 +556,21 @@
    0,
    8,
    4,
+   1,
+   0,
+   0
+  ],
+  [
+   "Ethan Glashauser",
+   "Glass N Stache",
+   1.83,
+   42,
+   11,
+   11,
+   0,
+   0,
+   14,
+   3,
    1,
    0,
    0
@@ -728,31 +728,31 @@
   [
    "Jenna Roelle",
    "The Dartbags",
-   1.33,
-   36,
+   1.3,
+   42,
    1,
-   10,
+   11,
    0,
    0,
-   2,
+   4,
    0,
-   0,
+   1,
    0,
    0
   ],
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   1.31,
-   42,
-   5,
-   11,
+   1.29,
+   48,
+   7,
+   14,
    0,
    0,
    5,
    2,
    0,
-   0,
+   1,
    0
   ],
   [
@@ -859,26 +859,26 @@
   [
    "James Davis",
    "Ones Are Closed",
-   20.06,
-   63,
-   29,
+   19.89,
+   70,
+   32,
    4,
    0,
    0,
    0,
-   43
+   46
   ],
   [
    "Sean Crowell",
    "The Dartbags",
-   19.7,
-   49,
-   11,
-   2,
+   19.76,
+   56,
+   13,
+   3,
    0,
    0,
    0,
-   42
+   50
   ],
   [
    "Cameron Giles",
@@ -941,18 +941,6 @@
    15
   ],
   [
-   "Donovan Caraballo",
-   "Talk Darty To Me",
-   18.95,
-   56,
-   12,
-   4,
-   0,
-   0,
-   1,
-   27
-  ],
-  [
    "Adam Martinez",
    "Talk Darty To Me",
    18.95,
@@ -963,6 +951,18 @@
    0,
    0,
    39
+  ],
+  [
+   "Donovan Caraballo",
+   "Talk Darty To Me",
+   18.95,
+   56,
+   12,
+   4,
+   0,
+   0,
+   1,
+   27
   ],
   [
    "Claude Yeoumas",
@@ -1171,26 +1171,26 @@
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   13.57,
-   49,
+   13.67,
+   56,
    4,
    0,
    0,
    0,
    0,
-   6
+   7
   ],
   [
    "Jenna Roelle",
    "The Dartbags",
-   13.31,
-   42,
-   4,
+   13.3,
+   49,
+   5,
    0,
    0,
    0,
    0,
-   1
+   2
   ]
  ],
  "teams": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-07T02:39:52Z"
+ "updated": "2026-12-07T13:49:05Z"
 }

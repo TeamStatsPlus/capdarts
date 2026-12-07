@@ -518,21 +518,6 @@
    1
   ],
   [
-   "Alan Porteous",
-   "Slow Mother Chuckers",
-   2.11,
-   30,
-   8,
-   14,
-   0,
-   0,
-   13,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Shawn Hodgeman",
    "Here 4 The Beer",
    2.11,
@@ -544,6 +529,21 @@
    7,
    2,
    3,
+   0,
+   0
+  ],
+  [
+   "Alan Porteous",
+   "Slow Mother Chuckers",
+   2.11,
+   30,
+   8,
+   14,
+   0,
+   0,
+   13,
+   5,
+   1,
    0,
    0
   ],
@@ -1780,18 +1780,6 @@
    4
   ],
   [
-   "Darrin Costantini",
-   "Wired",
-   18.06,
-   28,
-   10,
-   2,
-   0,
-   0,
-   1,
-   7
-  ],
-  [
    "Taylor Koffenberger",
    "Tegridy",
    18.06,
@@ -1802,6 +1790,18 @@
    0,
    0,
    10
+  ],
+  [
+   "Darrin Costantini",
+   "Wired",
+   18.06,
+   28,
+   10,
+   2,
+   0,
+   0,
+   1,
+   7
   ],
   [
    "Rick Ernst",
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-07T02:40:18Z"
+ "updated": "2026-12-07T13:49:32Z"
 }

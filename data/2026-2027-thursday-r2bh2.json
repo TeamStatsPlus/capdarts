@@ -260,21 +260,6 @@
    2
   ],
   [
-   "Todd Palmer",
-   "Double Out",
-   2.15,
-   42,
-   4,
-   9,
-   0,
-   0,
-   10,
-   9,
-   2,
-   1,
-   1
-  ],
-  [
    "Tie Lightle",
    "Tie And Spye",
    2.15,
@@ -288,6 +273,21 @@
    3,
    0,
    0
+  ],
+  [
+   "Todd Palmer",
+   "Double Out",
+   2.15,
+   42,
+   4,
+   9,
+   0,
+   0,
+   10,
+   9,
+   2,
+   1,
+   1
   ],
   [
    "Rob Youdan",
@@ -1273,5 +1273,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-07T02:41:43Z"
+ "updated": "2026-12-07T13:50:52Z"
 }

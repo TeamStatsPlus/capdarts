@@ -127,16 +127,16 @@
  "improved": {
   "c": [
    [
-    "David Benwell",
-    "Top Shottas",
-    2.12,
-    2.15
-   ],
-   [
     "Matt Cortese",
     "2 Guys 1 Bull",
     1.78,
     1.81
+   ],
+   [
+    "David Benwell",
+    "Top Shottas",
+    2.12,
+    2.15
    ],
    [
     "Brian Palermo",
@@ -1527,5 +1527,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-06T20:43:58Z"
+ "updated": "2026-12-07T13:50:47Z"
 }

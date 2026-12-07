@@ -160,22 +160,22 @@
   ],
   "x": [
    [
-    "Melissa Cocchiara",
-    "Bulleye Bandits",
-    13.29,
-    13.54
-   ],
-   [
     "Zach Gooding",
     "Ballsagna",
     21.34,
     21.59
    ],
    [
-    "Chris Wagner",
-    "636ers",
-    18.3,
-    18.52
+    "Melissa Cocchiara",
+    "Bulleye Bandits",
+    13.29,
+    13.54
+   ],
+   [
+    "Jessica Zimmerman",
+    "Dark Sharts",
+    15.73,
+    15.95
    ]
   ]
  },
@@ -376,21 +376,6 @@
    0
   ],
   [
-   "Todd Cornell",
-   "Ballsagna",
-   1.48,
-   54,
-   13,
-   22,
-   0,
-   0,
-   12,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
    1.48,
@@ -402,6 +387,21 @@
    8,
    6,
    0,
+   0,
+   0
+  ],
+  [
+   "Todd Cornell",
+   "Ballsagna",
+   1.48,
+   54,
+   13,
+   22,
+   0,
+   0,
+   12,
+   4,
+   1,
    0,
    0
   ],
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-06T20:42:30Z"
+ "updated": "2026-12-07T13:49:22Z"
 }

@@ -230,10 +230,10 @@
     3.25
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.7,
-    1.71
+    "Chris Diaz",
+    "Better Together",
+    3.52,
+    3.53
    ]
   ],
   "x": [
@@ -1098,18 +1098,6 @@
    58
   ],
   [
-   "Mark Dalberth",
-   "And Then There Was 2",
-   16.78,
-   56,
-   11,
-   2,
-   0,
-   0,
-   0,
-   47
-  ],
-  [
    "Ashley Gault",
    "Right There",
    16.78,
@@ -1120,6 +1108,18 @@
    0,
    0,
    43
+  ],
+  [
+   "Mark Dalberth",
+   "And Then There Was 2",
+   16.78,
+   56,
+   11,
+   2,
+   0,
+   0,
+   0,
+   47
   ],
   [
    "Brian Zicari",
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-07T02:40:28Z"
+ "updated": "2026-12-07T13:49:45Z"
 }

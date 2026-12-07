@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.12,
-   27,
-   9,
-   6,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Michael Bell",
    "Is It In",
    2.12,
@@ -398,6 +383,21 @@
    4,
    3,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.12,
+   27,
+   9,
+   6,
+   2,
+   0,
+   6,
+   6,
+   2,
    0,
    0
   ],
@@ -552,6 +552,21 @@
    0
   ],
   [
+   "Kevin Adams",
+   "Aiming Fluid",
+   1.94,
+   9,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Anthony Kelly",
    "AM Lumber",
    1.94,
@@ -577,21 +592,6 @@
    0,
    6,
    5,
-   0,
-   0,
-   0
-  ],
-  [
-   "Kevin Adams",
-   "Aiming Fluid",
-   1.94,
-   9,
-   4,
-   2,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -747,6 +747,21 @@
    1
   ],
   [
+   "Justin Ricci",
+   "Show Your Tips",
+   1.69,
+   3,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Coyle",
    "Fat Bastards",
    1.69,
@@ -762,12 +777,12 @@
    0
   ],
   [
-   "Justin Ricci",
-   "Show Your Tips",
-   1.69,
+   "Chris New Wave",
+   "New Wave",
+   1.68,
    3,
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -792,17 +807,17 @@
    0
   ],
   [
-   "Chris New Wave",
-   "New Wave",
-   1.68,
+   "Jim Oneill",
+   "Points And Pints",
+   1.66,
+   27,
    3,
+   6,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   3,
+   3,
+   1,
    0,
    0
   ],
@@ -822,16 +837,16 @@
    0
   ],
   [
-   "Jim Oneill",
-   "Points And Pints",
-   1.66,
-   27,
-   3,
-   6,
+   "Dan Spencer",
+   "Peppers And Onions",
+   1.62,
+   24,
+   2,
+   2,
    0,
    0,
-   3,
-   3,
+   4,
+   2,
    1,
    0,
    0
@@ -850,21 +865,6 @@
    0,
    0,
    1
-  ],
-  [
-   "Dan Spencer",
-   "Peppers And Onions",
-   1.62,
-   24,
-   2,
-   2,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
   ],
   [
    "Joe Tortora",
@@ -957,21 +957,6 @@
    0
   ],
   [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.46,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "John Dole",
    "Aiming Fluid",
    1.46,
@@ -982,6 +967,21 @@
    0,
    8,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.46,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -1122,21 +1122,6 @@
    0
   ],
   [
-   "Greg Cotchiti",
-   "Peppers And Onions",
-   1.18,
-   27,
-   0,
-   2,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Billy Bradburn",
    "Truckin Bulls",
    1.18,
@@ -1146,6 +1131,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Greg Cotchiti",
+   "Peppers And Onions",
+   1.18,
+   27,
+   0,
+   2,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -1493,18 +1493,6 @@
    14
   ],
   [
-   "David Rogers",
-   "Truckin Bulls",
-   17.87,
-   40,
-   9,
-   0,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Dale Pickens",
    "Points And Pints",
    17.87,
@@ -1515,6 +1503,18 @@
    0,
    0,
    14
+  ],
+  [
+   "David Rogers",
+   "Truckin Bulls",
+   17.87,
+   40,
+   9,
+   0,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Brian Leach",
@@ -2769,5 +2769,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-07T02:40:45Z"
+ "updated": "2026-12-07T13:49:59Z"
 }
