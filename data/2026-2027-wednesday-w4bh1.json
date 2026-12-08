@@ -597,21 +597,6 @@
    0
   ],
   [
-   "Adam Fowles",
-   "Tips Dont Lie",
-   1.51,
-   27,
-   4,
-   10,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Philip Salvaggio",
    "Tips Dont Lie",
    1.51,
@@ -639,6 +624,21 @@
    1,
    0,
    2,
+   0
+  ],
+  [
+   "Adam Fowles",
+   "Tips Dont Lie",
+   1.51,
+   27,
+   4,
+   10,
+   0,
+   0,
+   7,
+   0,
+   1,
+   0,
    0
   ],
   [
@@ -747,21 +747,6 @@
    0
   ],
   [
-   "Tyler CannonBailey",
-   "Squeekertips",
-   1.39,
-   24,
-   8,
-   6,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Hathaway",
    "Closer To Zero",
    1.39,
@@ -775,6 +760,21 @@
    1,
    0,
    1
+  ],
+  [
+   "Tyler CannonBailey",
+   "Squeekertips",
+   1.39,
+   24,
+   8,
+   6,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Tyler Campbell",
@@ -807,21 +807,6 @@
    0
   ],
   [
-   "Josh Struggle Bus",
-   "Struggle Bus",
-   1.35,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Christa Herbst",
    "Cant Close",
    1.35,
@@ -831,6 +816,21 @@
    0,
    0,
    3,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Josh Struggle Bus",
+   "Struggle Bus",
+   1.35,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -1077,21 +1077,6 @@
    0
   ],
   [
-   "John Inzinna",
-   "Cant Close",
-   1.08,
-   24,
-   2,
-   11,
-   0,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0
-  ],
-  [
    "Katy Carges",
    "Throwgasms",
    1.08,
@@ -1107,11 +1092,41 @@
    0
   ],
   [
+   "John Inzinna",
+   "Cant Close",
+   1.08,
+   24,
+   2,
+   11,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
    "Jacob Post",
    "Struggle Bus",
    1.07,
    15,
    2,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Brandon Shampoe",
+   "Struggle Bus",
+   1.06,
+   15,
+   1,
    2,
    0,
    0,
@@ -1132,21 +1147,6 @@
    0,
    1,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Brandon Shampoe",
-   "Struggle Bus",
-   1.06,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0
@@ -1182,6 +1182,21 @@
    0
   ],
   [
+   "Ashley McLaughlin",
+   "Throwgasms",
+   1.0,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Lydia Wheeler",
    "Shart Shooters",
    1.0,
@@ -1197,11 +1212,11 @@
    0
   ],
   [
-   "Ashley McLaughlin",
-   "Throwgasms",
-   1.0,
-   15,
-   1,
+   "Jill Calvert",
+   "Squeekertips",
+   0.98,
+   18,
+   3,
    2,
    0,
    0,
@@ -1237,21 +1252,6 @@
    0,
    0,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Jill Calvert",
-   "Squeekertips",
-   0.98,
-   18,
-   3,
-   2,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0
@@ -1766,18 +1766,6 @@
    4
   ],
   [
-   "Jason Post",
-   "Struggle Bus",
-   14.36,
-   28,
-   6,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Howie Klick",
    "Emerald Society",
    14.36,
@@ -1788,6 +1776,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Jason Post",
+   "Struggle Bus",
+   14.36,
+   28,
+   6,
+   0,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "Golden Showr Squeekertips",
@@ -1838,8 +1838,8 @@
    5
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -1850,8 +1850,8 @@
    1
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1946,18 +1946,6 @@
    1
   ],
   [
-   "Jess Post",
-   "Closer To Zero",
-   13.74,
-   24,
-   2,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Bri Smith",
    "3some Plus 1",
    13.74,
@@ -1968,6 +1956,18 @@
    0,
    0,
    0
+  ],
+  [
+   "Jess Post",
+   "Closer To Zero",
+   13.74,
+   24,
+   2,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "John Waud",
@@ -2006,18 +2006,6 @@
    1
   ],
   [
-   "Christa Herbst",
-   "Cant Close",
-   13.51,
-   16,
-   1,
-   1,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Carly Kostiw",
    "Squeekertips",
    13.51,
@@ -2028,6 +2016,18 @@
    0,
    0,
    4
+  ],
+  [
+   "Christa Herbst",
+   "Cant Close",
+   13.51,
+   16,
+   1,
+   1,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Katy Carges",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-08T03:39:38Z"
+ "updated": "2026-12-08T15:41:18Z"
 }

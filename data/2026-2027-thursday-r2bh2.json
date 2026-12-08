@@ -120,16 +120,16 @@
     2.38
    ],
    [
-    "Joe Scharr",
-    "Pinky And The Brain",
-    2.72,
-    2.73
-   ],
-   [
     "Michael DAccursio",
     "Sticky Bandits",
     2.43,
     2.44
+   ],
+   [
+    "Timothy Kelly",
+    "DartBods",
+    2.18,
+    2.19
    ]
   ],
   "x": [
@@ -146,10 +146,10 @@
     19.58
    ],
    [
-    "Michael DAccursio",
-    "Sticky Bandits",
-    21.69,
-    21.79
+    "Rob Youdan",
+    "Paint It Black",
+    19.38,
+    19.48
    ]
   ]
  },
@@ -1273,5 +1273,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-08T03:40:07Z"
+ "updated": "2026-12-08T15:41:41Z"
 }

@@ -279,21 +279,6 @@
    0
   ],
   [
-   "Fred James",
-   "We Made The Cut",
-   2.76,
-   24,
-   8,
-   5,
-   1,
-   0,
-   13,
-   8,
-   6,
-   0,
-   2
-  ],
-  [
    "Jason Davis",
    "Bigg Darts",
    2.76,
@@ -307,6 +292,21 @@
    3,
    0,
    0
+  ],
+  [
+   "Fred James",
+   "We Made The Cut",
+   2.76,
+   24,
+   8,
+   5,
+   1,
+   0,
+   13,
+   8,
+   6,
+   0,
+   2
   ],
   [
    "Desmond Parris",
@@ -1396,5 +1396,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-08T03:39:53Z"
+ "updated": "2026-12-08T15:41:29Z"
 }

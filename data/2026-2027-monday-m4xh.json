@@ -410,21 +410,6 @@
    0
   ],
   [
-   "Keith West",
-   "Take It Out",
-   2.22,
-   30,
-   11,
-   5,
-   0,
-   0,
-   12,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Todd Palmer",
    "Take It Out",
    2.22,
@@ -436,6 +421,21 @@
    9,
    7,
    2,
+   0,
+   0
+  ],
+  [
+   "Keith West",
+   "Take It Out",
+   2.22,
+   30,
+   11,
+   5,
+   0,
+   0,
+   12,
+   4,
+   1,
    0,
    0
   ],
@@ -740,8 +740,8 @@
    0
   ],
   [
-   "STEVE PHILLIPS",
-   "{Substitutes}",
+   "Steve Phillips",
+   "Connor And The Jets",
    1.5,
    3,
    1,
@@ -1177,8 +1177,8 @@
    32
   ],
   [
-   "STEVE PHILLIPS",
-   "{Substitutes}",
+   "Steve Phillips",
+   "Connor And The Jets",
    16.55,
    4,
    1,
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-08T03:38:52Z"
+ "updated": "2026-12-08T15:40:38Z"
 }

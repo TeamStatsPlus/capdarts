@@ -205,16 +205,16 @@
  "improved": {
   "c": [
    [
-    "Andrew Williams",
-    "One Hole Off",
-    2.38,
-    2.45
-   ],
-   [
     "Steve Bauman",
     "Docs Crew",
     2.1,
     2.17
+   ],
+   [
+    "Andrew Williams",
+    "One Hole Off",
+    2.38,
+    2.45
    ],
    [
     "Karl Taylor",
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.17,
-   48,
-   11,
-   11,
-   0,
-   0,
-   8,
-   8,
-   8,
-   0,
-   2
-  ],
-  [
    "Claude Yeoumas",
    "Brothas",
    2.17,
@@ -362,6 +347,21 @@
    26,
    8,
    2,
+   0,
+   2
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.17,
+   48,
+   11,
+   11,
+   0,
+   0,
+   8,
+   8,
+   8,
    0,
    2
   ],
@@ -941,18 +941,6 @@
    15
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   18.95,
-   56,
-   12,
-   3,
-   0,
-   0,
-   0,
-   39
-  ],
-  [
    "Donovan Caraballo",
    "Talk Darty To Me",
    18.95,
@@ -963,6 +951,18 @@
    0,
    1,
    27
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   18.95,
+   56,
+   12,
+   3,
+   0,
+   0,
+   0,
+   39
   ],
   [
    "Claude Yeoumas",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-08T03:38:25Z"
+ "updated": "2026-12-08T15:40:14Z"
 }
