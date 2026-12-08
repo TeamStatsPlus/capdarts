@@ -6,23 +6,23 @@
  "standings": [
   [
    "Galactic Platypus",
-   71,
-   46
+   78,
+   52
   ],
   [
    "Oh Look Butterflies",
-   71,
-   46
+   84,
+   59
   ],
   [
    "Kookeez Krumble",
-   66,
-   51
+   74,
+   56
   ],
   [
    "CHEERS",
-   56,
-   48
+   61,
+   56
   ],
   [
    "ApologiseNow",
@@ -31,8 +31,8 @@
   ],
   [
    "APA",
-   41,
-   50
+   54,
+   63
   ],
   [
    "Snuggs Snipers",
@@ -41,50 +41,42 @@
   ],
   [
    "Game Of Throws",
-   37,
-   67
+   43,
+   74
   ]
  ],
  "results": [
   [
+   "Kookeez Krumble",
    "CHEERS",
-   "APA",
-   "11/16/2026",
-   8,
+   "12/07/2026",
+   11,
    8,
    5
   ],
   [
    "Galactic Platypus",
-   "Snuggs Snipers",
-   "11/23/2026",
-   9,
-   8,
-   5
-  ],
-  [
-   "APA",
    "Game Of Throws",
-   "11/30/2026",
-   10,
-   7,
-   6
-  ],
-  [
-   "Kookeez Krumble",
-   "Snuggs Snipers",
-   "11/30/2026",
-   10,
+   "12/07/2026",
+   11,
    7,
    6
   ],
   [
    "Oh Look Butterflies",
-   "ApologiseNow",
-   "11/30/2026",
-   10,
+   "APA",
+   "12/07/2026",
+   11,
    7,
    6
+  ],
+  [
+   "APA",
+   "Oh Look Butterflies",
+   "12/07/2026",
+   11,
+   6,
+   7
   ],
   [
    "ApologiseNow",
@@ -104,52 +96,60 @@
   ],
   [
    "Game Of Throws",
-   "APA",
-   "11/30/2026",
-   10,
+   "Galactic Platypus",
+   "12/07/2026",
+   11,
    6,
    7
+  ],
+  [
+   "CHEERS",
+   "Kookeez Krumble",
+   "12/07/2026",
+   11,
+   5,
+   8
   ]
  ],
  "improved": {
   "c": [
    [
-    "Jamie Rialdi",
-    "Game Of Throws",
-    1.92,
-    1.96
+    "Desmond Parris",
+    "Kookeez Krumble",
+    2.43,
+    2.48
    ],
    [
-    "Mian Saladeen",
-    "ApologiseNow",
-    2.16,
-    2.2
+    "Hector Hernandez",
+    "Kookeez Krumble",
+    2.47,
+    2.5
    ],
    [
     "Matt Ferugia",
     "APA",
-    2.07,
-    2.09
+    2.09,
+    2.12
    ]
   ],
   "x": [
    [
-    "Rowdy Woodworth",
-    "Snuggs Snipers",
-    18.84,
-    19.27
+    "Shaun Stocking",
+    "CHEERS",
+    28.05,
+    28.34
    ],
    [
-    "Jim Gangarossa",
+    "Dillen Malone",
     "Oh Look Butterflies",
-    24.86,
-    25.16
+    26.57,
+    26.71
    ],
    [
-    "Matt Ferugia",
-    "APA",
-    16.92,
-    17.09
+    "Todd Keller",
+    "CHEERS",
+    20.61,
+    20.73
    ]
   ]
  },
@@ -157,105 +157,105 @@
   [
    "Shaun Stocking",
    "CHEERS",
-   3.13,
-   48,
-   15,
+   3.16,
+   54,
+   16,
    12,
-   5,
+   7,
    0,
-   38,
-   17,
-   9,
+   42,
+   19,
+   12,
    1,
    1
   ],
   [
    "Dillen Malone",
    "Oh Look Butterflies",
-   2.9,
-   54,
-   20,
-   20,
+   2.89,
+   66,
+   26,
+   21,
    2,
    0,
-   27,
+   32,
    12,
-   13,
+   16,
    0,
-   2
+   3
   ],
   [
    "Mike Infantino",
    "Galactic Platypus",
    2.69,
-   54,
-   20,
+   60,
+   23,
    15,
    7,
    0,
-   26,
-   8,
-   8,
+   28,
+   9,
+   9,
    1,
    2
   ],
   [
    "Jim Gangarossa",
    "Oh Look Butterflies",
-   2.62,
-   54,
-   20,
-   20,
+   2.57,
+   66,
+   21,
+   26,
    3,
    0,
    21,
    12,
-   9,
-   0,
-   1
-  ],
-  [
-   "Zach Baker",
-   "APA",
-   2.5,
-   42,
-   11,
-   6,
-   5,
-   0,
-   17,
-   9,
-   11,
+   12,
    0,
    1
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
-   2.47,
-   54,
-   16,
-   13,
+   2.5,
+   60,
+   20,
+   14,
    0,
    0,
-   25,
-   7,
-   9,
+   27,
+   10,
+   10,
    0,
    0
   ],
   [
    "Desmond Parris",
    "Kookeez Krumble",
-   2.43,
-   54,
-   13,
-   16,
+   2.48,
+   60,
+   14,
+   20,
    1,
    0,
-   27,
-   14,
+   29,
+   19,
    2,
+   0,
+   2
+  ],
+  [
+   "Zach Baker",
+   "APA",
+   2.46,
+   54,
+   12,
+   10,
+   5,
+   0,
+   22,
+   11,
+   12,
    0,
    1
   ],
@@ -278,13 +278,13 @@
    "Will Zimmer",
    "Game Of Throws",
    2.34,
-   48,
-   6,
-   10,
+   54,
+   7,
+   12,
    3,
    0,
-   24,
-   8,
+   27,
+   9,
    7,
    0,
    0
@@ -292,14 +292,14 @@
   [
    "Todd Keller",
    "CHEERS",
-   2.26,
-   48,
+   2.23,
+   54,
    12,
-   15,
+   16,
    1,
    0,
    17,
-   6,
+   8,
    4,
    0,
    0
@@ -307,13 +307,13 @@
   [
    "Alli Distler",
    "Galactic Platypus",
-   2.21,
-   54,
+   2.22,
+   60,
    15,
-   20,
+   23,
    0,
    0,
-   20,
+   23,
    8,
    4,
    0,
@@ -337,15 +337,15 @@
   [
    "Matt Ferugia",
    "APA",
-   2.09,
-   42,
-   6,
-   11,
+   2.12,
+   54,
+   10,
+   12,
    0,
    0,
-   18,
-   3,
+   22,
    4,
+   5,
    0,
    0
   ],
@@ -367,14 +367,14 @@
   [
    "Jamie Rialdi",
    "Game Of Throws",
-   1.96,
-   48,
-   10,
-   6,
+   1.97,
+   54,
+   12,
+   7,
    0,
    0,
-   13,
-   6,
+   14,
+   8,
    3,
    0,
    0
@@ -399,98 +399,98 @@
   [
    "Shaun Stocking",
    "CHEERS",
-   28.05,
-   56,
-   22,
-   12,
+   28.34,
+   63,
+   24,
+   13,
    0,
    0,
-   4,
-   82
+   5,
+   95
   ],
   [
    "Dillen Malone",
    "Oh Look Butterflies",
-   26.65,
-   63,
-   18,
-   18,
+   26.71,
+   77,
+   21,
+   21,
    0,
    0,
-   0,
-   67
+   1,
+   88
   ],
   [
    "Mike Infantino",
    "Galactic Platypus",
-   25.73,
-   63,
-   18,
-   13,
+   25.76,
+   70,
+   19,
+   14,
    0,
    0,
    2,
-   77
+   83
   ],
   [
    "Desmond Parris",
    "Kookeez Krumble",
-   25.26,
-   63,
-   25,
-   11,
+   25.33,
+   70,
+   27,
+   12,
    0,
    0,
    0,
-   72
+   80
   ],
   [
    "Jim Gangarossa",
    "Oh Look Butterflies",
-   25.16,
-   63,
-   13,
-   19,
+   25.09,
+   77,
+   16,
+   23,
    1,
    0,
    3,
-   58
+   73
   ],
   [
    "Will Zimmer",
    "Game Of Throws",
-   24.27,
-   56,
-   13,
-   8,
+   24.06,
+   63,
+   15,
+   9,
    0,
    0,
    0,
-   54
+   57
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
-   23.23,
-   63,
-   12,
+   23.27,
+   70,
+   13,
    7,
    0,
    0,
    0,
-   63
+   66
   ],
   [
    "Zach Baker",
    "APA",
-   22.94,
-   49,
-   16,
-   10,
+   23.11,
+   63,
+   21,
+   15,
    0,
    0,
    0,
-   43
+   55
   ],
   [
    "Todd Guichard",
@@ -519,38 +519,38 @@
   [
    "Todd Keller",
    "CHEERS",
-   20.61,
-   56,
-   7,
-   3,
-   0,
-   0,
-   1,
-   37
-  ],
-  [
-   "Alli Distler",
-   "Galactic Platypus",
-   20.22,
+   20.73,
    63,
-   18,
-   7,
+   9,
+   4,
    0,
    0,
    1,
-   37
+   39
   ],
   [
    "Jamie Rialdi",
    "Game Of Throws",
-   20.02,
-   56,
+   19.77,
+   63,
+   9,
+   2,
+   0,
+   0,
+   0,
+   36
+  ],
+  [
+   "Alli Distler",
+   "Galactic Platypus",
+   19.76,
+   70,
+   21,
    8,
+   0,
+   0,
    1,
-   0,
-   0,
-   0,
-   34
+   38
   ],
   [
    "Rowdy Woodworth",
@@ -579,14 +579,14 @@
   [
    "Matt Ferugia",
    "APA",
-   17.09,
-   49,
-   8,
+   17.21,
+   63,
+   11,
    1,
    0,
    0,
    0,
-   17
+   24
   ]
  ],
  "teams": [
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-07T02:40:13Z"
+ "updated": "2026-12-08T03:38:44Z"
 }

@@ -11,43 +11,43 @@
   ],
   [
    "Ballsagna",
-   72,
-   45
+   83,
+   47
   ],
   [
    "Dark Sharts",
-   79,
-   51
-  ],
-  [
-   "636ers",
-   73,
+   86,
    57
   ],
   [
-   "Bulleye Bandits",
-   65,
+   "636ers",
+   78,
    65
   ],
   [
-   "Your In Treble",
-   64,
-   66
-  ],
-  [
-   "Double Trouble",
-   61,
+   "Bulleye Bandits",
+   74,
    69
   ],
   [
+   "Your In Treble",
+   70,
+   73
+  ],
+  [
+   "Double Trouble",
+   69,
+   74
+  ],
+  [
    "No Bulls",
-   59,
-   71
+   61,
+   82
   ],
   [
    "Couples Terapy",
-   46,
-   84
+   50,
+   93
   ],
   [
    "Girls Wanna Have Fun",
@@ -57,42 +57,34 @@
  ],
  "results": [
   [
-   "636ers",
-   "Couples Terapy",
-   "11/30/2026",
-   10,
-   10,
-   3
+   "Ballsagna",
+   "No Bulls",
+   "12/07/2026",
+   11,
+   11,
+   2
   ],
   [
    "Bulleye Bandits",
-   "Your In Treble",
-   "11/30/2026",
-   10,
-   10,
-   3
-  ],
-  [
-   "Dark Sharts",
-   "Girls Wanna Have Fun",
-   "11/30/2026",
-   10,
-   10,
-   3
-  ],
-  [
-   "Double Trouble",
-   "No Bulls",
-   "11/30/2026",
-   10,
+   "Couples Terapy",
+   "12/07/2026",
+   11,
    9,
    4
   ],
   [
-   "Ballsagna",
-   "Who Darted",
-   "11/30/2026",
-   10,
+   "Double Trouble",
+   "636ers",
+   "12/07/2026",
+   11,
+   8,
+   5
+  ],
+  [
+   "Dark Sharts",
+   "Your In Treble",
+   "12/07/2026",
+   11,
    7,
    6
   ],
@@ -105,20 +97,28 @@
    7
   ],
   [
-   "No Bulls",
+   "Your In Treble",
+   "Dark Sharts",
+   "12/07/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "636ers",
    "Double Trouble",
-   "11/30/2026",
-   10,
-   4,
-   9
+   "12/07/2026",
+   11,
+   5,
+   8
   ],
   [
    "Couples Terapy",
-   "636ers",
-   "11/30/2026",
-   10,
-   3,
-   10
+   "Bulleye Bandits",
+   "12/07/2026",
+   11,
+   4,
+   9
   ],
   [
    "Girls Wanna Have Fun",
@@ -129,53 +129,53 @@
    10
   ],
   [
-   "Your In Treble",
-   "Bulleye Bandits",
-   "11/30/2026",
-   10,
-   3,
-   10
+   "No Bulls",
+   "Ballsagna",
+   "12/07/2026",
+   11,
+   2,
+   11
   ]
  ],
  "improved": {
   "c": [
    [
-    "Alyssa Rank",
-    "Dark Sharts",
-    1.43,
-    1.49
+    "John Demott",
+    "636ers",
+    1.65,
+    1.7
    ],
    [
-    "Melissa Cocchiara",
-    "Bulleye Bandits",
-    1.22,
-    1.27
-   ],
-   [
-    "Pat Cocchiara",
-    "Bulleye Bandits",
-    1.88,
-    1.92
-   ]
-  ],
-  "x": [
-   [
-    "Zach Gooding",
-    "Ballsagna",
-    21.34,
-    21.59
-   ],
-   [
-    "Melissa Cocchiara",
-    "Bulleye Bandits",
-    13.29,
-    13.54
+    "Nick Gatti",
+    "Your In Treble",
+    1.76,
+    1.79
    ],
    [
     "Jessica Zimmerman",
     "Dark Sharts",
-    15.73,
-    15.95
+    1.43,
+    1.46
+   ]
+  ],
+  "x": [
+   [
+    "Todd Cornell",
+    "Ballsagna",
+    14.89,
+    15.12
+   ],
+   [
+    "Paul Humennyj",
+    "Couples Terapy",
+    12.99,
+    13.09
+   ],
+   [
+    "Shawn Thurley",
+    "Your In Treble",
+    16.66,
+    16.74
    ]
   ]
  },
@@ -196,6 +196,21 @@
    0
   ],
   [
+   "Zach Gooding",
+   "Ballsagna",
+   2.0,
+   60,
+   27,
+   14,
+   3,
+   0,
+   19,
+   2,
+   4,
+   0,
+   0
+  ],
+  [
    "Chris Wagner",
    "636ers",
    1.99,
@@ -211,30 +226,15 @@
    0
   ],
   [
-   "Zach Gooding",
-   "Ballsagna",
-   1.98,
-   54,
-   22,
-   13,
-   3,
-   0,
-   14,
-   2,
-   3,
-   0,
-   0
-  ],
-  [
    "Pat Cocchiara",
    "Bulleye Bandits",
    1.92,
-   60,
-   22,
+   66,
+   26,
    4,
    2,
    0,
-   18,
+   21,
    5,
    4,
    0,
@@ -243,16 +243,16 @@
   [
    "Shawn Thurley",
    "Your In Treble",
-   1.84,
-   60,
-   12,
-   13,
+   1.83,
+   66,
+   14,
+   14,
    0,
    0,
    11,
    11,
    3,
-   0,
+   1,
    0
   ],
   [
@@ -271,6 +271,21 @@
    0
   ],
   [
+   "Nick Gatti",
+   "Your In Treble",
+   1.79,
+   66,
+   14,
+   14,
+   1,
+   0,
+   9,
+   6,
+   3,
+   0,
+   1
+  ],
+  [
    "Benjamin Gill",
    "Who Darted",
    1.76,
@@ -286,25 +301,10 @@
    0
   ],
   [
-   "Nick Gatti",
-   "Your In Treble",
-   1.76,
-   60,
-   13,
-   12,
-   1,
-   0,
-   9,
-   5,
-   2,
-   0,
-   1
-  ],
-  [
    "Brian Zicari",
    "No Bulls",
-   1.75,
-   60,
+   1.73,
+   66,
    13,
    17,
    1,
@@ -318,28 +318,28 @@
   [
    "Jimmy Mietus",
    "Double Trouble",
-   1.74,
-   54,
-   19,
-   8,
+   1.73,
+   60,
+   20,
+   9,
    0,
    0,
-   14,
+   16,
    5,
-   2,
+   3,
    0,
    0
   ],
   [
    "John Demott",
    "636ers",
-   1.65,
-   12,
-   3,
+   1.7,
+   18,
    5,
+   7,
    0,
    0,
-   4,
+   5,
    1,
    1,
    0,
@@ -361,46 +361,46 @@
    0
   ],
   [
-   "Alyssa Rank",
-   "Dark Sharts",
-   1.49,
-   60,
-   26,
-   13,
-   0,
-   0,
-   8,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
-   1.48,
-   60,
-   13,
+   1.5,
+   66,
+   15,
    9,
    1,
    0,
-   8,
+   10,
    6,
    0,
    0,
    0
   ],
   [
+   "Alyssa Rank",
+   "Dark Sharts",
+   1.5,
+   66,
+   28,
+   14,
+   0,
+   0,
+   9,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
    "Todd Cornell",
    "Ballsagna",
-   1.48,
-   54,
+   1.49,
+   60,
+   14,
+   27,
+   0,
+   0,
    13,
-   22,
-   0,
-   0,
-   12,
-   4,
+   5,
    1,
    0,
    0
@@ -408,23 +408,23 @@
   [
    "Jessica Zimmerman",
    "Dark Sharts",
-   1.43,
-   60,
-   13,
-   26,
+   1.46,
+   66,
+   14,
+   28,
    0,
    0,
    8,
    2,
-   1,
+   2,
    0,
    0
   ],
   [
    "Ted Temple",
    "No Bulls",
-   1.43,
-   60,
+   1.42,
+   66,
    17,
    13,
    0,
@@ -469,12 +469,12 @@
    "Steve Gallwey",
    "636ers",
    1.33,
-   42,
-   6,
-   16,
+   48,
+   8,
+   18,
    0,
    0,
-   6,
+   7,
    2,
    0,
    0,
@@ -496,46 +496,31 @@
    0
   ],
   [
-   "Melissa Cocchiara",
-   "Bulleye Bandits",
-   1.27,
-   60,
-   4,
-   22,
-   0,
-   0,
-   11,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Lou Sanchez",
    "Double Trouble",
    1.27,
-   60,
-   8,
-   20,
+   66,
+   9,
+   21,
    0,
    0,
-   6,
+   7,
    1,
    2,
    0,
    0
   ],
   [
-   "Kristen Hall",
-   "Girls Wanna Have Fun",
-   1.21,
-   60,
-   9,
-   10,
+   "Melissa Cocchiara",
+   "Bulleye Bandits",
+   1.25,
+   66,
+   4,
+   26,
    0,
    0,
-   7,
-   3,
+   11,
+   2,
    1,
    0,
    0
@@ -556,17 +541,17 @@
    0
   ],
   [
-   "Paul Humennyj",
-   "Couples Terapy",
-   1.16,
-   54,
+   "Kristen Hall",
+   "Girls Wanna Have Fun",
+   1.21,
+   60,
    9,
-   13,
+   10,
    0,
    0,
-   6,
+   7,
    3,
-   2,
+   1,
    0,
    0
   ],
@@ -584,20 +569,35 @@
    0,
    0,
    0
+  ],
+  [
+   "Paul Humennyj",
+   "Couples Terapy",
+   1.15,
+   60,
+   9,
+   15,
+   0,
+   0,
+   7,
+   5,
+   2,
+   0,
+   0
   ]
  ],
  "x01": [
   [
    "Zach Gooding",
    "Ballsagna",
-   21.59,
-   63,
-   33,
+   21.47,
+   70,
+   36,
    13,
    0,
    0,
    0,
-   51
+   56
   ],
   [
    "Jeff Wagner",
@@ -624,28 +624,28 @@
    30
   ],
   [
-   "Nick Gatti",
-   "Your In Treble",
-   18.0,
-   70,
-   24,
-   3,
-   0,
-   0,
-   0,
-   40
-  ],
-  [
    "Pat Cocchiara",
    "Bulleye Bandits",
-   17.77,
-   70,
+   17.75,
+   77,
+   29,
+   4,
+   0,
+   0,
+   0,
+   44
+  ],
+  [
+   "Nick Gatti",
+   "Your In Treble",
+   17.72,
+   77,
    25,
    4,
    0,
    0,
    0,
-   43
+   41
   ],
   [
    "Benjamin Gill",
@@ -672,30 +672,6 @@
    28
   ],
   [
-   "John Demott",
-   "636ers",
-   17.31,
-   14,
-   1,
-   0,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
-   "Alyssa Rank",
-   "Dark Sharts",
-   17.16,
-   70,
-   24,
-   0,
-   0,
-   0,
-   0,
-   28
-  ],
-  [
    "Jason Miles",
    "Who Darted",
    17.13,
@@ -708,40 +684,64 @@
    1
   ],
   [
-   "Jimmy Mietus",
-   "Double Trouble",
-   16.89,
-   63,
-   22,
-   2,
+   "Alyssa Rank",
+   "Dark Sharts",
+   17.05,
+   77,
+   27,
+   0,
    0,
    0,
    0,
    31
   ],
   [
+   "Jimmy Mietus",
+   "Double Trouble",
+   16.9,
+   70,
+   25,
+   2,
+   0,
+   0,
+   0,
+   34
+  ],
+  [
+   "John Demott",
+   "636ers",
+   16.9,
+   21,
+   2,
+   0,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
    "Shawn Thurley",
    "Your In Treble",
-   16.66,
-   70,
-   14,
+   16.74,
+   77,
+   16,
    0,
    1,
    0,
    1,
-   32
+   36
   ],
   [
    "Brian Zicari",
    "No Bulls",
-   16.64,
-   70,
-   19,
+   16.69,
+   77,
+   20,
    3,
    0,
    0,
    1,
-   19
+   22
   ],
   [
    "Kendra Loya",
@@ -770,21 +770,21 @@
   [
    "Jessica Zimmerman",
    "Dark Sharts",
-   15.95,
-   70,
-   16,
+   15.9,
+   77,
+   17,
    0,
    0,
    0,
    2,
-   22
+   24
   ],
   [
    "Ted Temple",
    "No Bulls",
-   15.93,
-   70,
-   10,
+   15.89,
+   77,
+   11,
    0,
    0,
    0,
@@ -804,6 +804,18 @@
    2
   ],
   [
+   "Todd Cornell",
+   "Ballsagna",
+   15.12,
+   70,
+   6,
+   2,
+   0,
+   0,
+   0,
+   16
+  ],
+  [
    "Rob Hall",
    "Girls Wanna Have Fun",
    14.93,
@@ -816,34 +828,10 @@
    5
   ],
   [
-   "Todd Cornell",
-   "Ballsagna",
-   14.89,
-   63,
-   4,
-   1,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
-   "Steve Gallwey",
-   "636ers",
-   14.55,
-   49,
-   5,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
-   14.32,
-   70,
+   14.3,
+   77,
    14,
    1,
    0,
@@ -852,11 +840,23 @@
    13
   ],
   [
+   "Steve Gallwey",
+   "636ers",
+   14.14,
+   56,
+   5,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  [
    "Lou Sanchez",
    "Double Trouble",
-   14.03,
-   70,
-   7,
+   14.06,
+   77,
+   10,
    0,
    0,
    0,
@@ -867,13 +867,13 @@
    "Melissa Cocchiara",
    "Bulleye Bandits",
    13.54,
-   70,
-   14,
+   77,
+   15,
    0,
    0,
    0,
    0,
-   9
+   10
   ],
   [
    "Georgia Ennis",
@@ -888,6 +888,18 @@
    0
   ],
   [
+   "Paul Humennyj",
+   "Couples Terapy",
+   13.09,
+   70,
+   11,
+   0,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
    "Kristen Hall",
    "Girls Wanna Have Fun",
    13.02,
@@ -898,18 +910,6 @@
    0,
    0,
    13
-  ],
-  [
-   "Paul Humennyj",
-   "Couples Terapy",
-   12.99,
-   63,
-   9,
-   0,
-   0,
-   0,
-   0,
-   8
   ]
  ],
  "teams": [
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-07T13:49:22Z"
+ "updated": "2026-12-08T03:38:38Z"
 }

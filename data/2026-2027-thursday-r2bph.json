@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:50:58Z",
+ "updated": "2026-12-08T03:40:14Z",
  "standings": [
   [
    "No Clue",
@@ -323,21 +323,6 @@
    3
   ],
   [
-   "Daniel Purpura",
-   "Retreat",
-   2.69,
-   48,
-   18,
-   4,
-   1,
-   0,
-   28,
-   14,
-   6,
-   0,
-   1
-  ],
-  [
    "Mike Georgetti",
    "No Clue",
    2.69,
@@ -351,6 +336,21 @@
    7,
    2,
    0
+  ],
+  [
+   "Daniel Purpura",
+   "Retreat",
+   2.69,
+   48,
+   18,
+   4,
+   1,
+   0,
+   28,
+   14,
+   6,
+   0,
+   1
   ],
   [
    "Kirk Santelli",
@@ -488,21 +488,6 @@
    0
   ],
   [
-   "Jason Bateman",
-   "Retreat",
-   2.44,
-   6,
-   1,
-   0,
-   1,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Eric Porte",
    "Never Trust A Dart",
    2.44,
@@ -516,6 +501,21 @@
    4,
    1,
    1
+  ],
+  [
+   "Jason Bateman",
+   "Retreat",
+   2.44,
+   6,
+   1,
+   0,
+   1,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Archie Donaldson",
@@ -1138,12 +1138,6 @@
  "improved": {
   "c": [
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
-   ],
-   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1154,6 +1148,12 @@
     "Wags To Richs",
     1.71,
     1.77
+   ],
+   [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Jason Arena",
-    "Throwing Shade",
-    20.75,
-    21.06
+    "Mike Ronzo",
+    "Tag Team Tami",
+    19.43,
+    19.74
    ]
   ]
  },

@@ -279,21 +279,6 @@
    0
   ],
   [
-   "Jason Davis",
-   "Bigg Darts",
-   2.76,
-   9,
-   4,
-   0,
-   1,
-   0,
-   5,
-   4,
-   3,
-   0,
-   0
-  ],
-  [
    "Fred James",
    "We Made The Cut",
    2.76,
@@ -307,6 +292,21 @@
    6,
    0,
    2
+  ],
+  [
+   "Jason Davis",
+   "Bigg Darts",
+   2.76,
+   9,
+   4,
+   0,
+   1,
+   0,
+   5,
+   4,
+   3,
+   0,
+   0
   ],
   [
    "Desmond Parris",
@@ -369,21 +369,6 @@
    1
   ],
   [
-   "Justin Burdett",
-   "We Made The Cut",
-   2.58,
-   24,
-   6,
-   7,
-   0,
-   0,
-   16,
-   6,
-   5,
-   0,
-   0
-  ],
-  [
    "Luis Rodriguez",
    "We Made The Cut",
    2.58,
@@ -397,6 +382,21 @@
    2,
    0,
    2
+  ],
+  [
+   "Justin Burdett",
+   "We Made The Cut",
+   2.58,
+   24,
+   6,
+   7,
+   0,
+   0,
+   16,
+   6,
+   5,
+   0,
+   0
   ],
   [
    "Scott Ingham",
@@ -429,21 +429,6 @@
    0
   ],
   [
-   "Alan Porteous",
-   "Ryans Renegades",
-   2.3,
-   24,
-   5,
-   4,
-   1,
-   0,
-   13,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Hofstetter",
    "Satchel Of Richards",
    2.3,
@@ -457,6 +442,21 @@
    3,
    0,
    2
+  ],
+  [
+   "Alan Porteous",
+   "Ryans Renegades",
+   2.3,
+   24,
+   5,
+   4,
+   1,
+   0,
+   13,
+   6,
+   2,
+   0,
+   0
   ],
   [
    "Joe Dibernardo",
@@ -1396,5 +1396,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-07T13:50:38Z"
+ "updated": "2026-12-08T03:39:53Z"
 }
