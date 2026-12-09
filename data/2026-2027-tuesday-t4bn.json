@@ -6,13 +6,18 @@
  "standings": [
   [
    "AM Lumber",
-   74,
-   30
+   83,
+   34
   ],
   [
    "Trippin On Trips",
    92,
    38
+  ],
+  [
+   "Fat Bastards",
+   87,
+   43
   ],
   [
    "Is It In",
@@ -25,24 +30,14 @@
    44
   ],
   [
-   "Fat Bastards",
-   77,
-   40
-  ],
-  [
    "New Wave",
-   55,
-   62
+   62,
+   68
   ],
   [
    "Chicks And Dicks",
-   39,
-   52
-  ],
-  [
-   "Truckin Bulls",
-   55,
-   75
+   45,
+   59
   ],
   [
    "Show Your Tips",
@@ -51,34 +46,47 @@
   ],
   [
    "Aiming Fluid",
-   50,
-   80
+   59,
+   84
+  ],
+  [
+   "Truckin Bulls",
+   59,
+   84
   ],
   [
    "Points And Pints",
-   42,
-   75
+   45,
+   85
   ],
   [
    "Peppers And Onions",
-   16,
-   114
+   20,
+   123
   ]
  ],
  "results": [
   [
    "Fat Bastards",
-   "Truckin Bulls",
-   "12/01/2026",
+   "Points And Pints",
+   "12/08/2026",
+   11,
    10,
-   13,
-   0
+   3
   ],
   [
    "AM Lumber",
+   "Truckin Bulls",
+   "12/08/2026",
+   11,
+   9,
+   4
+  ],
+  [
    "Aiming Fluid",
-   "12/01/2026",
-   10,
+   "Peppers And Onions",
+   "12/08/2026",
+   11,
    9,
    4
   ],
@@ -99,6 +107,22 @@
    6
   ],
   [
+   "New Wave",
+   "Chicks And Dicks",
+   "12/08/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Chicks And Dicks",
+   "New Wave",
+   "12/08/2026",
+   11,
+   6,
+   7
+  ],
+  [
    "Is It In",
    "Trippin On Trips",
    "12/08/2026",
@@ -107,10 +131,18 @@
    7
   ],
   [
+   "Peppers And Onions",
    "Aiming Fluid",
+   "12/08/2026",
+   11,
+   4,
+   9
+  ],
+  [
+   "Truckin Bulls",
    "AM Lumber",
-   "12/01/2026",
-   10,
+   "12/08/2026",
+   11,
    4,
    9
   ],
@@ -123,48 +155,22 @@
    9
   ],
   [
-   "Chicks And Dicks",
-   "Dartbags",
-   "12/01/2026",
-   10,
-   2,
-   11
-  ],
-  [
-   "Peppers And Onions",
-   "Show Your Tips",
-   "12/01/2026",
-   10,
-   2,
-   11
-  ],
-  [
-   "New Wave",
-   "Is It In",
-   "12/01/2026",
-   10,
-   2,
-   11
-  ],
-  [
    "Points And Pints",
-   "Trippin On Trips",
-   "12/01/2026",
-   10,
-   1,
-   12
-  ],
-  [
-   "Truckin Bulls",
    "Fat Bastards",
-   "12/01/2026",
-   10,
-   0,
-   13
+   "12/08/2026",
+   11,
+   3,
+   10
   ]
  ],
  "improved": {
   "c": [
+   [
+    "Luke Leach",
+    "Truckin Bulls",
+    1.46,
+    1.54
+   ],
    [
     "Zach Zeek Smith",
     "Is It In",
@@ -172,36 +178,30 @@
     2.3
    ],
    [
-    "Mike Fischer",
-    "Show Your Tips",
-    1.2,
-    1.25
-   ],
-   [
-    "Brad Paradise",
-    "Dartbags",
-    1.96,
-    1.99
+    "Julie Stipulski",
+    "Chicks And Dicks",
+    1.36,
+    1.43
    ]
   ],
   "x": [
    [
-    "Jose Santiago",
-    "Dartbags",
-    19.04,
-    19.4
+    "Luke Leach",
+    "Truckin Bulls",
+    13.07,
+    14.88
    ],
    [
-    "Zack Fee",
-    "Trippin On Trips",
-    19.33,
-    19.55
+    "Kevin Welling",
+    "Chicks And Dicks",
+    16.69,
+    18.43
    ],
    [
-    "Jake Preston",
-    "Show Your Tips",
-    17.29,
-    17.49
+    "Chris Contrera",
+    "AM Lumber",
+    20.78,
+    21.44
    ]
   ]
  },
@@ -225,14 +225,14 @@
    "Andy Horton",
    "AM Lumber",
    2.49,
-   24,
-   8,
-   13,
+   27,
+   9,
+   14,
    0,
    1,
-   9,
+   11,
    8,
-   3,
+   4,
    0,
    0
   ],
@@ -267,16 +267,31 @@
    0
   ],
   [
+   "Hector Hernandez",
+   "Fat Bastards",
+   2.34,
+   30,
+   16,
+   7,
+   1,
+   0,
+   12,
+   4,
+   3,
+   0,
+   0
+  ],
+  [
    "Will Zimmer",
    "AM Lumber",
-   2.35,
-   24,
-   11,
+   2.33,
+   27,
+   12,
    9,
    3,
    0,
    16,
-   6,
+   7,
    1,
    0,
    0
@@ -300,43 +315,28 @@
    "Chris Contrera",
    "AM Lumber",
    2.3,
-   18,
+   21,
    8,
-   4,
-   1,
-   0,
-   4,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
-   "Hector Hernandez",
-   "Fat Bastards",
-   2.29,
-   27,
-   14,
    6,
    1,
    0,
-   11,
-   2,
+   5,
    3,
+   0,
    0,
    0
   ],
   [
    "Desmond Parris",
    "Fat Bastards",
-   2.27,
-   27,
-   7,
-   10,
+   2.26,
+   30,
+   9,
+   11,
    0,
    0,
    9,
-   2,
+   3,
    1,
    0,
    0
@@ -353,21 +353,6 @@
    6,
    2,
    3,
-   0,
-   0
-  ],
-  [
-   "Kevin Welling",
-   "Chicks And Dicks",
-   2.16,
-   3,
-   2,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
    0,
    0
   ],
@@ -405,9 +390,9 @@
    "Alex Riley",
    "New Wave",
    2.09,
-   24,
-   7,
-   7,
+   27,
+   8,
+   8,
    1,
    0,
    5,
@@ -447,21 +432,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.02,
-   30,
-   10,
-   7,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Mike Bisig",
    "Trippin On Trips",
    2.02,
@@ -492,6 +462,21 @@
    0
   ],
   [
+   "Jose Santiago",
+   "Dartbags",
+   2.02,
+   30,
+   10,
+   7,
+   2,
+   0,
+   6,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Barry Barklund",
    "Dartbags",
    2.01,
@@ -507,21 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   18,
-   3,
-   5,
-   0,
-   0,
-   6,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "John Bailey",
    "Chicks And Dicks",
    2.0,
@@ -532,6 +502,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
    1,
    0,
    0
@@ -555,28 +540,43 @@
    "David Rogers",
    "Truckin Bulls",
    1.97,
-   30,
+   33,
+   11,
+   5,
+   0,
+   0,
    9,
-   5,
-   0,
-   0,
-   8,
-   5,
+   6,
    2,
    0,
    0
   ],
   [
-   "Kevin Adams",
-   "Aiming Fluid",
-   1.94,
-   9,
-   4,
-   2,
+   "Kevin Welling",
+   "Chicks And Dicks",
+   1.95,
+   6,
+   3,
+   1,
    0,
    0,
+   1,
+   1,
    0,
    0,
+   0
+  ],
+  [
+   "Scott Tartaglia",
+   "New Wave",
+   1.95,
+   30,
+   6,
+   7,
+   0,
+   0,
+   6,
+   5,
    0,
    0,
    0
@@ -597,47 +597,32 @@
    0
   ],
   [
-   "Scott Tartaglia",
-   "New Wave",
-   1.94,
-   27,
-   6,
-   7,
-   0,
-   0,
-   6,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
-   "Paul Cottingham",
-   "AM Lumber",
-   1.88,
-   15,
-   5,
-   3,
-   0,
-   0,
-   3,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
-   1.87,
-   21,
-   6,
-   2,
+   1.92,
+   24,
+   8,
+   3,
    0,
    0,
-   7,
+   8,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Dubz Points And Pints",
+   "Points And Pints",
+   1.85,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
    0,
    0
   ],
@@ -657,17 +642,47 @@
    1
   ],
   [
+   "Kevin Adams",
+   "Aiming Fluid",
+   1.82,
+   12,
+   7,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Chris Laloggia",
    "Fat Bastards",
-   1.83,
-   27,
-   6,
-   11,
-   0,
+   1.8,
+   30,
+   7,
+   12,
+   1,
    0,
    4,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Kevin Moses",
+   "Is It In",
+   1.8,
+   30,
+   2,
+   14,
+   1,
+   0,
+   5,
+   3,
+   2,
    0,
    0
   ],
@@ -702,17 +717,17 @@
    0
   ],
   [
-   "Kevin Moses",
-   "Is It In",
-   1.8,
-   30,
-   2,
-   14,
-   1,
+   "Paul Cottingham",
+   "AM Lumber",
+   1.79,
+   18,
+   7,
+   4,
    0,
-   5,
+   0,
    3,
-   2,
+   5,
+   0,
    0,
    0
   ],
@@ -732,6 +747,21 @@
    0
   ],
   [
+   "Dale Pickens",
+   "Points And Pints",
+   1.74,
+   30,
+   5,
+   9,
+   0,
+   0,
+   2,
+   1,
+   2,
+   0,
+   1
+  ],
+  [
    "Pat Turco",
    "Trippin On Trips",
    1.73,
@@ -745,21 +775,6 @@
    2,
    1,
    0
-  ],
-  [
-   "Dale Pickens",
-   "Points And Pints",
-   1.7,
-   27,
-   4,
-   9,
-   0,
-   0,
-   1,
-   1,
-   2,
-   0,
-   1
   ],
   [
    "Justin Ricci",
@@ -779,30 +794,15 @@
   [
    "Mike Coyle",
    "Fat Bastards",
-   1.69,
-   27,
+   1.68,
+   30,
    6,
-   6,
+   8,
    0,
    0,
    4,
    5,
    0,
-   0,
-   0
-  ],
-  [
-   "TJ Leverett",
-   "New Wave",
-   1.68,
-   27,
-   8,
-   5,
-   0,
-   0,
-   6,
-   5,
-   2,
    0,
    0
   ],
@@ -822,17 +822,17 @@
    0
   ],
   [
-   "Jim Oneill",
-   "Points And Pints",
-   1.66,
-   27,
-   3,
+   "TJ Leverett",
+   "New Wave",
+   1.67,
+   30,
+   9,
    6,
    0,
    0,
-   3,
-   3,
-   1,
+   7,
+   5,
+   2,
    0,
    0
   ],
@@ -840,13 +840,43 @@
    "Brian Leach",
    "Truckin Bulls",
    1.66,
-   30,
+   33,
    6,
    7,
    0,
    0,
+   4,
    3,
+   2,
+   0,
+   0
+  ],
+  [
+   "Jim Oneill",
+   "Points And Pints",
+   1.65,
+   30,
    3,
+   7,
+   0,
+   0,
+   4,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dan Spencer",
+   "Peppers And Onions",
+   1.63,
+   27,
+   3,
+   2,
+   0,
+   0,
+   4,
+   2,
    2,
    0,
    0
@@ -867,21 +897,6 @@
    1
   ],
   [
-   "Dan Spencer",
-   "Peppers And Onions",
-   1.62,
-   24,
-   2,
-   2,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Joe Tortora",
    "Points And Pints",
    1.61,
@@ -892,6 +907,21 @@
    0,
    0,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Christopher Welling",
+   "Chicks And Dicks",
+   1.59,
+   9,
+   0,
+   4,
+   0,
+   0,
+   1,
+   0,
    1,
    0,
    0
@@ -912,17 +942,32 @@
    0
   ],
   [
-   "Christopher Welling",
-   "Chicks And Dicks",
-   1.55,
-   6,
+   "Bill Bradburn",
+   "Truckin Bulls",
+   1.54,
+   30,
+   2,
+   4,
    0,
-   3,
+   0,
+   5,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.54,
+   6,
+   1,
+   2,
    0,
    0,
    1,
-   0,
-   0,
+   1,
+   1,
    0,
    0
   ],
@@ -957,31 +1002,16 @@
    0
   ],
   [
-   "Bill Bradburn",
-   "Truckin Bulls",
-   1.51,
-   27,
-   2,
-   3,
-   0,
-   0,
-   5,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
-   "Luke Leach",
-   "Truckin Bulls",
+   "Jennifer Wright",
+   "Aiming Fluid",
    1.46,
+   33,
+   6,
+   6,
+   1,
+   0,
    3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   1,
+   3,
    0,
    0,
    0
@@ -989,29 +1019,14 @@
   [
    "John Dole",
    "Aiming Fluid",
-   1.46,
-   30,
+   1.45,
+   33,
    1,
-   6,
+   7,
    0,
    0,
-   8,
+   10,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Jennifer Wright",
-   "Aiming Fluid",
-   1.44,
-   30,
-   6,
-   4,
-   1,
-   0,
-   2,
-   3,
    0,
    0,
    0
@@ -1032,48 +1047,48 @@
    0
   ],
   [
+   "Julie Stipulski",
+   "Chicks And Dicks",
+   1.43,
+   24,
+   1,
+   7,
+   0,
+   0,
+   2,
+   0,
+   1,
+   1,
+   0
+  ],
+  [
    "Joey Tortora",
    "Points And Pints",
-   1.41,
-   27,
+   1.4,
+   30,
    6,
    4,
    1,
    0,
    3,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Tricia Busardo",
-   "Aiming Fluid",
-   1.37,
-   30,
-   2,
-   6,
-   0,
-   0,
-   4,
-   2,
    1,
    0,
    0
   ],
   [
-   "Julie Stipulski",
-   "Chicks And Dicks",
+   "Rob Earl",
+   "Peppers And Onions",
    1.36,
-   21,
-   1,
-   6,
+   33,
+   3,
+   3,
    0,
    0,
-   1,
+   7,
    0,
-   1,
-   1,
+   0,
+   0,
    0
   ],
   [
@@ -1092,17 +1107,17 @@
    0
   ],
   [
-   "Rob Earl",
-   "Peppers And Onions",
-   1.34,
-   30,
+   "Tricia Busardo",
+   "Aiming Fluid",
+   1.35,
+   33,
+   3,
+   7,
+   0,
+   0,
+   4,
    2,
-   2,
-   0,
-   0,
-   6,
-   0,
-   0,
+   1,
    0,
    0
   ],
@@ -1124,28 +1139,13 @@
   [
    "Lauri Earle",
    "Peppers And Onions",
-   1.23,
-   27,
+   1.24,
+   30,
    2,
    0,
    0,
    0,
    2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Greg Cotchiti",
-   "Peppers And Onions",
-   1.18,
-   27,
-   0,
-   2,
-   0,
-   0,
-   3,
    0,
    0,
    0,
@@ -1161,6 +1161,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Greg Cotchiti",
+   "Peppers And Onions",
+   1.14,
+   30,
+   0,
+   3,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -1198,14 +1213,14 @@
   [
    "Desmond Parris",
    "Fat Bastards",
-   24.29,
-   36,
-   19,
+   23.93,
+   40,
+   21,
    6,
    0,
    0,
    0,
-   37
+   41
   ],
   [
    "Tino Aiming Fluid",
@@ -1220,16 +1235,16 @@
    24
   ],
   [
-   "Hector Hernandez",
-   "Fat Bastards",
-   22.09,
+   "Andy Horton",
+   "AM Lumber",
+   22.17,
    36,
-   7,
-   6,
+   13,
+   3,
    0,
    0,
    0,
-   20
+   22
   ],
   [
    "Tyler Giorgione",
@@ -1244,16 +1259,16 @@
    15
   ],
   [
-   "Andy Horton",
-   "AM Lumber",
-   21.89,
-   32,
-   11,
-   2,
+   "Hector Hernandez",
+   "Fat Bastards",
+   21.93,
+   40,
+   8,
+   7,
    0,
    0,
    0,
-   19
+   22
   ],
   [
    "Ricky Karre",
@@ -1268,16 +1283,16 @@
    30
   ],
   [
-   "Will Zimmer",
+   "Chris Contrera",
    "AM Lumber",
-   21.16,
-   32,
-   11,
-   2,
+   21.44,
+   28,
+   10,
+   4,
    0,
    0,
    0,
-   17
+   12
   ],
   [
    "John Bailey",
@@ -1292,16 +1307,16 @@
    9
   ],
   [
-   "Chris Contrera",
+   "Will Zimmer",
    "AM Lumber",
-   20.78,
-   24,
-   9,
-   3,
+   20.83,
+   36,
+   13,
+   2,
    0,
    0,
    0,
-   10
+   19
   ],
   [
    "Michael Bell",
@@ -1328,28 +1343,16 @@
    2
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   20.2,
-   32,
-   9,
-   2,
-   0,
-   0,
-   1,
-   17
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    20.09,
-   28,
-   11,
+   32,
+   12,
    1,
    0,
    0,
    0,
-   15
+   17
   ],
   [
    "Mike Mucci",
@@ -1362,6 +1365,18 @@
    0,
    0,
    22
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   19.82,
+   36,
+   11,
+   2,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Jasen Torres",
@@ -1412,18 +1427,6 @@
    4
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   19.44,
-   16,
-   2,
-   1,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
    "Ken Geer",
    "Chicks And Dicks",
    19.44,
@@ -1434,6 +1437,18 @@
    0,
    0,
    0
+  ],
+  [
+   "Mike Tantalo",
+   "AM Lumber",
+   19.44,
+   16,
+   2,
+   1,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Jose Santiago",
@@ -1460,16 +1475,16 @@
    15
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   18.5,
-   24,
+   "Kevin Welling",
+   "Chicks And Dicks",
+   18.43,
    8,
+   3,
    1,
    0,
    0,
    0,
-   12
+   1
   ],
   [
    "Brad Paradise",
@@ -1484,48 +1499,12 @@
    15
   ],
   [
-   "Mike Coyle",
-   "Fat Bastards",
-   18.02,
-   36,
-   10,
-   0,
-   0,
-   0,
-   0,
-   13
-  ],
-  [
-   "Scott Tartaglia",
-   "New Wave",
-   17.91,
-   36,
-   7,
-   0,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
-   "Dale Pickens",
-   "Points And Pints",
-   17.87,
-   36,
-   8,
-   0,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
    "David Rogers",
    "Truckin Bulls",
-   17.87,
-   40,
-   9,
-   0,
+   18.07,
+   44,
+   10,
+   1,
    0,
    0,
    0,
@@ -1534,26 +1513,38 @@
   [
    "Brian Leach",
    "Truckin Bulls",
-   17.82,
-   40,
+   18.04,
+   44,
    11,
+   1,
    0,
    0,
    0,
+   19
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   18.01,
+   28,
+   9,
+   1,
    0,
-   17
+   0,
+   0,
+   14
   ],
   [
    "Paul Cottingham",
    "AM Lumber",
-   17.8,
-   20,
+   17.82,
+   24,
    5,
    0,
    0,
    0,
    0,
-   5
+   8
   ],
   [
    "Barry Barklund",
@@ -1580,6 +1571,42 @@
    11
   ],
   [
+   "Scott Tartaglia",
+   "New Wave",
+   17.68,
+   40,
+   7,
+   0,
+   0,
+   0,
+   0,
+   16
+  ],
+  [
+   "Dale Pickens",
+   "Points And Pints",
+   17.63,
+   40,
+   8,
+   0,
+   0,
+   0,
+   0,
+   15
+  ],
+  [
+   "Mike Coyle",
+   "Fat Bastards",
+   17.58,
+   40,
+   11,
+   0,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
    "Jake Preston",
    "Show Your Tips",
    17.49,
@@ -1602,6 +1629,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Chris Laloggia",
+   "Fat Bastards",
+   17.04,
+   40,
+   9,
+   3,
+   0,
+   0,
+   0,
+   14
   ],
   [
    "Eric Smith",
@@ -1628,76 +1667,52 @@
    15
   ],
   [
-   "Chris Laloggia",
-   "Fat Bastards",
-   16.91,
-   36,
-   8,
-   3,
-   0,
-   0,
-   0,
-   11
-  ],
-  [
-   "Kevin Welling",
-   "Chicks And Dicks",
-   16.69,
-   4,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jennifer Wright",
    "Aiming Fluid",
-   16.54,
-   40,
+   16.55,
+   44,
    7,
    0,
    0,
    0,
    0,
-   12
-  ],
-  [
-   "Bill Bradburn",
-   "Truckin Bulls",
-   16.45,
-   36,
-   5,
-   0,
-   0,
-   0,
-   0,
-   6
+   14
   ],
   [
    "Dan Spencer",
    "Peppers And Onions",
-   16.44,
-   32,
-   5,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
-   "Jim Oneill",
-   "Points And Pints",
-   16.31,
+   16.45,
    36,
-   5,
+   7,
    0,
    0,
    0,
    0,
    11
+  ],
+  [
+   "Jim Oneill",
+   "Points And Pints",
+   16.44,
+   40,
+   6,
+   0,
+   0,
+   0,
+   0,
+   14
+  ],
+  [
+   "Bill Bradburn",
+   "Truckin Bulls",
+   16.41,
+   40,
+   6,
+   0,
+   0,
+   0,
+   0,
+   7
   ],
   [
    "Joe Tortora",
@@ -1724,30 +1739,6 @@
    10
   ],
   [
-   "Christopher Welling",
-   "Chicks And Dicks",
-   15.97,
-   8,
-   0,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
-   "TJ Leverett",
-   "New Wave",
-   15.84,
-   36,
-   3,
-   1,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Chris New Wave",
    "New Wave",
    15.76,
@@ -1758,6 +1749,18 @@
    0,
    0,
    1
+  ],
+  [
+   "TJ Leverett",
+   "New Wave",
+   15.57,
+   40,
+   4,
+   1,
+   0,
+   0,
+   0,
+   7
   ],
   [
    "Pal New Wave",
@@ -1774,7 +1777,19 @@
   [
    "John Dole",
    "Aiming Fluid",
-   15.33,
+   15.35,
+   44,
+   6,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  [
+   "Joey Tortora",
+   "Points And Pints",
+   15.23,
    40,
    4,
    0,
@@ -1782,6 +1797,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Christopher Welling",
+   "Chicks And Dicks",
+   15.23,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "Kevin Moses",
@@ -1796,23 +1823,11 @@
    6
   ],
   [
-   "Joey Tortora",
-   "Points And Pints",
-   14.93,
-   36,
-   3,
+   "Luke Leach",
+   "Truckin Bulls",
+   14.88,
+   8,
    0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
-   "Julie Stipulski",
-   "Chicks And Dicks",
-   14.73,
-   28,
-   1,
    0,
    0,
    0,
@@ -1834,26 +1849,50 @@
   [
    "Tricia Busardo",
    "Aiming Fluid",
-   14.48,
-   40,
-   2,
+   14.56,
+   44,
+   4,
    1,
    0,
    0,
    0,
-   6
+   7
+  ],
+  [
+   "Julie Stipulski",
+   "Chicks And Dicks",
+   14.42,
+   32,
+   2,
+   0,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Rob Earl",
    "Peppers And Onions",
-   14.18,
-   40,
+   14.13,
+   44,
    3,
    0,
    0,
    0,
    0,
-   1
+   2
+  ],
+  [
+   "Kevin Adams",
+   "Aiming Fluid",
+   13.98,
+   16,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Kev Peppers And Onions",
@@ -1870,10 +1909,34 @@
   [
    "Lauri Earle",
    "Peppers And Onions",
-   13.89,
-   36,
+   13.86,
+   40,
    1,
    1,
+   0,
+   0,
+   0,
+   4
+  ],
+  [
+   "Dubz Points And Pints",
+   "Points And Pints",
+   13.73,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Greg Cotchiti",
+   "Peppers And Onions",
+   13.65,
+   40,
+   1,
+   0,
    0,
    0,
    0,
@@ -1892,18 +1955,6 @@
    2
   ],
   [
-   "Greg Cotchiti",
-   "Peppers And Onions",
-   13.51,
-   36,
-   1,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Sean New Wave",
    "New Wave",
    13.49,
@@ -1919,30 +1970,6 @@
    "Justin Ricci",
    "Show Your Tips",
    13.47,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Kevin Adams",
-   "Aiming Fluid",
-   13.39,
-   12,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Luke Leach",
-   "Truckin Bulls",
-   13.07,
    4,
    0,
    0,
@@ -2796,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-09T01:56:55Z"
+ "updated": "2026-12-09T15:04:18Z"
 }

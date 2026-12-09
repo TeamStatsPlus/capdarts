@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:57:53Z",
+ "updated": "2026-12-09T15:05:13Z",
  "standings": [
   [
    "No Clue",
@@ -1138,6 +1138,12 @@
  "improved": {
   "c": [
    [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
+   ],
+   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1148,12 +1154,6 @@
     "Wags To Richs",
     1.71,
     1.77
-   ],
-   [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
    ]
   ],
   "x": [
@@ -1807,7 +1807,7 @@
   },
   {
    "name": "Dougies",
-   "machines": 3,
+   "machines": 2,
    "phone": "585-430-1250",
    "address": "80 N Main St., Fairport, NY 14450"
   },

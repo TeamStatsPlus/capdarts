@@ -6,150 +6,150 @@
  "standings": [
   [
    "3 Guys And A Girl",
-   70,
-   47
+   80,
+   50
   ],
   [
    "Sloppy Darts",
-   65,
-   52
+   73,
+   57
   ],
   [
    "Dirty O Boys",
+   76,
+   67
+  ],
+  [
+   "Caps N Plaids",
    69,
    61
   ],
   [
    "Bad Boys",
-   62,
-   55
-  ],
-  [
-   "Caps N Plaids",
-   60,
-   57
+   68,
+   62
   ],
   [
    "Bulls And Brews",
-   52,
-   65
-  ],
-  [
-   "Bad News Beers",
    55,
    75
   ],
   [
+   "Bad News Beers",
+   59,
+   84
+  ],
+  [
    "Goodlife",
-   48,
-   69
+   53,
+   77
   ]
  ],
  "results": [
   [
-   "Goodlife",
-   "Caps N Plaids",
-   "12/01/2026",
-   10,
-   8,
-   5
-  ],
-  [
-   "Bad News Beers",
-   "Bad Boys",
-   "12/01/2026",
-   10,
-   8,
-   5
-  ],
-  [
    "3 Guys And A Girl",
-   "Dirty O Boys",
-   "12/03/2026",
+   "Bulls And Brews",
+   "12/08/2026",
+   11,
    10,
-   7,
-   6
+   3
+  ],
+  [
+   "Caps N Plaids",
+   "Bad News Beers",
+   "12/08/2026",
+   11,
+   9,
+   4
   ],
   [
    "Sloppy Darts",
-   "Caps N Plaids",
-   "11/24/2026",
-   9,
+   "Goodlife",
+   "12/08/2026",
+   11,
+   8,
+   5
+  ],
+  [
+   "Dirty O Boys",
+   "Bad Boys",
+   "12/08/2026",
+   11,
    7,
    6
   ],
   [
+   "Bad Boys",
    "Dirty O Boys",
-   "3 Guys And A Girl",
-   "12/03/2026",
-   10,
+   "12/08/2026",
+   11,
    6,
    7
   ],
   [
-   "Bulls And Brews",
-   "Dirty O Boys",
-   "11/24/2026",
-   9,
-   5,
-   8
-  ],
-  [
-   "Caps N Plaids",
    "Goodlife",
-   "12/01/2026",
-   10,
+   "Sloppy Darts",
+   "12/08/2026",
+   11,
    5,
    8
   ],
   [
-   "Bad Boys",
    "Bad News Beers",
-   "12/01/2026",
-   10,
-   5,
-   8
+   "Caps N Plaids",
+   "12/08/2026",
+   11,
+   4,
+   9
+  ],
+  [
+   "Bulls And Brews",
+   "3 Guys And A Girl",
+   "12/08/2026",
+   11,
+   3,
+   10
   ]
  ],
  "improved": {
   "c": [
    [
-    "Norberto Cervantes",
-    "Dirty O Boys",
-    2.32,
-    2.49
-   ],
-   [
-    "Chebo Goodlife",
-    "Goodlife",
-    1.67,
-    1.74
+    "Bryan McCarrell",
+    "Bulls And Brews",
+    1.38,
+    1.45
    ],
    [
     "Robin Guerrieri",
     "3 Guys And A Girl",
-    1.63,
-    1.68
+    1.68,
+    1.74
+   ],
+   [
+    "Andrew Bochetto",
+    "Sloppy Darts",
+    1.57,
+    1.62
    ]
   ],
   "x": [
    [
-    "Jeff Hunt",
-    "Bad News Beers",
-    22.16,
-    22.56
+    "Sara Williams",
+    "Bulls And Brews",
+    18.15,
+    18.7
    ],
    [
-    "Robin Guerrieri",
+    "Robert Gare",
     "3 Guys And A Girl",
-    16.1,
-    16.47
+    17.39,
+    17.89
    ],
    [
-    "Goel Adinoel",
+    "Hernandez Michael",
     "Goodlife",
-    16.58,
-    16.91
+    15.35,
+    15.8
    ]
   ]
  },
@@ -157,32 +157,17 @@
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   2.65,
-   27,
+   2.63,
+   30,
+   19,
+   8,
+   2,
+   0,
    17,
-   7,
-   0,
-   0,
-   15,
    10,
-   6,
+   7,
    1,
    1
-  ],
-  [
-   "Norberto Cervantes",
-   "Dirty O Boys",
-   2.49,
-   15,
-   8,
-   1,
-   1,
-   0,
-   4,
-   0,
-   2,
-   1,
-   0
   ],
   [
    "Colin Sprague",
@@ -202,11 +187,11 @@
   [
    "Jeff Hunt",
    "Bad News Beers",
-   2.42,
-   30,
+   2.43,
+   33,
    11,
+   4,
    3,
-   1,
    0,
    15,
    6,
@@ -217,89 +202,89 @@
   [
    "AJ Perry",
    "Caps N Plaids",
-   2.41,
-   27,
-   9,
+   2.42,
+   30,
+   12,
    8,
    0,
    1,
-   8,
+   10,
    6,
+   3,
+   0,
+   0
+  ],
+  [
+   "Norberto Cervantes",
+   "Dirty O Boys",
+   2.4,
+   18,
+   10,
+   1,
+   1,
+   0,
+   4,
+   0,
+   3,
+   1,
+   0
+  ],
+  [
+   "Fredo Martinez",
+   "Sloppy Darts",
+   2.27,
+   27,
+   10,
+   7,
+   1,
+   0,
+   9,
    2,
+   4,
    0,
    0
   ],
   [
    "Peter Rogers",
    "Bad Boys",
-   2.3,
-   24,
+   2.26,
+   27,
+   9,
    8,
-   7,
    1,
    0,
-   14,
+   15,
    3,
    2,
-   0,
-   0
-  ],
-  [
-   "Fredo Martinez",
-   "Sloppy Darts",
-   2.25,
-   24,
-   8,
-   7,
-   1,
-   0,
-   9,
-   1,
-   3,
    0,
    0
   ],
   [
    "Erick Ramos",
    "Goodlife",
-   2.18,
-   24,
-   13,
-   2,
-   0,
-   0,
-   9,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
-   "Sara Williams",
-   "Bulls And Brews",
    2.17,
-   21,
-   8,
-   4,
-   0,
-   0,
-   8,
+   27,
+   14,
    2,
+   0,
+   0,
+   10,
    4,
+   0,
    0,
    0
   ],
   [
    "Richard Pecorino",
    "Caps N Plaids",
-   2.16,
-   27,
+   2.15,
+   30,
    7,
-   6,
+   8,
    1,
    0,
+   8,
    7,
-   6,
    3,
    0,
    0
@@ -320,32 +305,17 @@
    0
   ],
   [
-   "Brian Harrington",
-   "Sloppy Darts",
-   2.12,
+   "Sara Williams",
+   "Bulls And Brews",
+   2.08,
    24,
-   6,
+   8,
    4,
    0,
    0,
    8,
+   2,
    4,
-   1,
-   0,
-   0
-  ],
-  [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   2.07,
-   24,
-   9,
-   10,
-   1,
-   0,
-   3,
-   9,
-   0,
    0,
    0
   ],
@@ -360,6 +330,36 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Brian Harrington",
+   "Sloppy Darts",
+   2.07,
+   27,
+   8,
+   5,
+   0,
+   0,
+   8,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   2.05,
+   27,
+   9,
+   12,
+   1,
+   0,
+   4,
+   9,
    0,
    0,
    0
@@ -382,13 +382,13 @@
   [
    "Robert Gare",
    "3 Guys And A Girl",
-   2.02,
-   27,
-   7,
-   10,
-   0,
-   0,
+   2.04,
+   30,
+   8,
    12,
+   0,
+   0,
+   13,
    2,
    2,
    0,
@@ -397,11 +397,11 @@
   [
    "Queron Jenkins",
    "Bulls And Brews",
-   2.01,
-   27,
+   1.99,
+   30,
    6,
    7,
-   0,
+   1,
    0,
    3,
    2,
@@ -425,6 +425,21 @@
    0
   ],
   [
+   "Goel Adinoel",
+   "Goodlife",
+   1.92,
+   27,
+   4,
+   6,
+   0,
+   0,
+   7,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Jonathan Ling",
    "Caps N Plaids",
    1.91,
@@ -440,33 +455,33 @@
    0
   ],
   [
-   "Goel Adinoel",
-   "Goodlife",
-   1.9,
-   24,
-   4,
-   6,
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   1.88,
+   33,
+   10,
+   15,
    0,
    0,
-   6,
-   2,
+   16,
+   1,
    1,
    0,
    0
   ],
   [
-   "Andrew Phelps",
-   "Bad News Beers",
-   1.89,
-   21,
-   4,
+   "Ed Goodell",
+   "Caps N Plaids",
+   1.87,
+   24,
+   5,
    5,
    0,
    0,
-   5,
-   5,
+   6,
    1,
-   1,
+   3,
+   0,
    0
   ],
   [
@@ -485,33 +500,18 @@
    0
   ],
   [
-   "Ed Goodell",
-   "Caps N Plaids",
+   "Andrew Phelps",
+   "Bad News Beers",
    1.84,
-   21,
-   3,
-   4,
+   24,
+   5,
+   5,
    0,
    0,
-   3,
+   6,
+   5,
    1,
-   3,
-   0,
-   0
-  ],
-  [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   1.84,
-   30,
-   8,
-   14,
-   0,
-   0,
-   16,
    1,
-   0,
-   0,
    0
   ],
   [
@@ -525,6 +525,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Chuck Marchbanks",
+   "Bad Boys",
+   1.78,
+   27,
+   7,
+   1,
+   1,
+   0,
+   8,
+   5,
    0,
    0,
    0
@@ -547,31 +562,16 @@
   [
    "Jake Boudrez",
    "Bulls And Brews",
-   1.76,
-   27,
+   1.77,
+   30,
    6,
    8,
    0,
    0,
-   6,
-   2,
-   0,
-   1,
-   0
-  ],
-  [
-   "Chuck Marchbanks",
-   "Bad Boys",
-   1.74,
-   24,
-   6,
-   1,
-   1,
-   0,
    7,
-   4,
+   3,
    0,
-   0,
+   1,
    0
   ],
   [
@@ -590,32 +590,32 @@
    0
   ],
   [
-   "Chebo Goodlife",
-   "Goodlife",
+   "Robin Guerrieri",
+   "3 Guys And A Girl",
    1.74,
-   15,
-   3,
-   4,
+   30,
+   6,
+   13,
+   0,
+   0,
+   8,
+   1,
    1,
    0,
-   1,
-   1,
-   1,
-   0,
-   0
+   1
   ],
   [
-   "Chris Philbin",
-   "Dirty O Boys",
+   "Pete Guerrieri",
+   "3 Guys And A Girl",
    1.73,
    30,
    8,
-   7,
+   8,
+   2,
    0,
+   3,
+   2,
    0,
-   5,
-   4,
-   1,
    0,
    0
   ],
@@ -623,7 +623,7 @@
    "Darrin Costantini",
    "Bad Boys",
    1.71,
-   9,
+   12,
    1,
    0,
    0,
@@ -635,17 +635,32 @@
    0
   ],
   [
-   "Pete Guerrieri",
-   "3 Guys And A Girl",
+   "Chris Philbin",
+   "Dirty O Boys",
+   1.71,
+   33,
+   8,
+   9,
+   0,
+   0,
+   5,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
    1.7,
-   27,
-   6,
-   7,
-   2,
-   0,
+   18,
    3,
-   2,
+   5,
+   1,
    0,
+   1,
+   1,
+   1,
    0,
    0
   ],
@@ -653,9 +668,9 @@
    "Matthew Griffin",
    "Dirty O Boys",
    1.69,
-   30,
+   33,
    6,
-   10,
+   11,
    0,
    0,
    8,
@@ -665,17 +680,17 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "3 Guys And A Girl",
-   1.68,
-   27,
+   "Andrew Bochetto",
+   "Sloppy Darts",
+   1.62,
+   30,
    5,
-   11,
+   10,
    0,
    0,
    8,
-   1,
-   1,
+   3,
+   0,
    0,
    0
   ],
@@ -710,16 +725,16 @@
    0
   ],
   [
-   "Andrew Bochetto",
-   "Sloppy Darts",
-   1.57,
-   27,
-   4,
-   8,
-   0,
-   0,
-   6,
+   "Michelle Nguyen",
+   "Bad News Beers",
+   1.52,
    3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -770,31 +785,31 @@
    0
   ],
   [
-   "Jake Ference",
-   "Caps N Plaids",
-   1.44,
-   27,
-   3,
-   2,
-   0,
-   0,
+   "Bryan McCarrell",
+   "Bulls And Brews",
+   1.45,
+   30,
    5,
-   4,
+   7,
+   0,
+   1,
+   5,
+   3,
    1,
    0,
    0
   ],
   [
-   "Chuck Coates",
-   "Bad Boys",
-   1.42,
-   18,
-   1,
-   6,
+   "Jake Ference",
+   "Caps N Plaids",
+   1.43,
+   30,
+   3,
+   4,
    0,
    0,
-   1,
-   1,
+   5,
+   5,
    1,
    0,
    0
@@ -815,16 +830,16 @@
    0
   ],
   [
-   "Bryan McCarrell",
-   "Bulls And Brews",
-   1.38,
-   27,
-   5,
+   "Chuck Coates",
+   "Bad Boys",
+   1.35,
+   21,
+   1,
    7,
    0,
    0,
-   3,
-   3,
+   1,
+   1,
    1,
    0,
    0
@@ -832,8 +847,8 @@
   [
    "Hernandez Michael",
    "Goodlife",
-   1.33,
-   24,
+   1.3,
+   27,
    2,
    8,
    0,
@@ -848,7 +863,7 @@
    "Jamey Trembley",
    "Bad News Beers",
    1.11,
-   21,
+   24,
    0,
    3,
    0,
@@ -879,38 +894,50 @@
   [
    "Norberto Cervantes",
    "Dirty O Boys",
-   25.46,
-   20,
-   11,
-   7,
+   24.38,
+   24,
+   12,
+   8,
    0,
    0,
    0,
-   19
+   21
+  ],
+  [
+   "Michelle Nguyen",
+   "Bad News Beers",
+   24.35,
+   4,
+   1,
+   1,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   23.75,
-   36,
-   17,
-   7,
+   23.86,
+   40,
+   19,
+   8,
    0,
    0,
    4,
-   24
+   27
   ],
   [
    "Jeff Hunt",
    "Bad News Beers",
-   22.56,
-   40,
-   18,
+   22.48,
+   44,
+   20,
    7,
    0,
    0,
    0,
-   35
+   37
   ],
   [
    "Jon Novitsky",
@@ -927,14 +954,14 @@
   [
    "AJ Perry",
    "Caps N Plaids",
-   21.45,
-   36,
+   21.24,
+   40,
    16,
    1,
    0,
    0,
    0,
-   28
+   29
   ],
   [
    "Jonahs Chadsey",
@@ -963,74 +990,62 @@
   [
    "Fredo Martinez",
    "Sloppy Darts",
-   20.45,
-   32,
-   13,
+   20.42,
+   36,
+   14,
    1,
    0,
    0,
    1,
-   26
+   28
   ],
   [
    "Peter Rogers",
    "Bad Boys",
-   20.4,
-   32,
-   9,
-   3,
-   0,
-   0,
-   0,
-   17
-  ],
-  [
-   "Brian Harrington",
-   "Sloppy Darts",
-   19.71,
-   32,
-   9,
-   0,
-   0,
-   0,
-   1,
-   18
-  ],
-  [
-   "Erick Ramos",
-   "Goodlife",
-   19.62,
-   32,
+   20.36,
+   36,
    11,
-   2,
+   4,
    0,
    0,
    0,
    19
   ],
   [
-   "Richard Pecorino",
-   "Caps N Plaids",
-   19.48,
+   "Erick Ramos",
+   "Goodlife",
+   20.06,
    36,
-   10,
+   12,
    2,
    0,
    0,
    0,
-   16
+   22
   ],
   [
-   "Darrin Costantini",
-   "Bad Boys",
-   19.1,
+   "Brian Harrington",
+   "Sloppy Darts",
+   20.02,
+   36,
+   11,
+   0,
+   0,
+   0,
+   1,
+   21
+  ],
+  [
+   "Richard Pecorino",
+   "Caps N Plaids",
+   19.92,
+   40,
    12,
-   3,
+   2,
    0,
    0,
    0,
-   0,
-   5
+   20
   ],
   [
    "Bill Fitzgerald",
@@ -1045,6 +1060,18 @@
    5
   ],
   [
+   "Darrin Costantini",
+   "Bad Boys",
+   18.92,
+   16,
+   5,
+   0,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
    "Dun Goodlife",
    "Goodlife",
    18.85,
@@ -1057,28 +1084,28 @@
    3
   ],
   [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   18.83,
-   32,
-   6,
+   "Queron Jenkins",
+   "Bulls And Brews",
+   18.71,
+   40,
+   9,
+   2,
    0,
    0,
    0,
-   1,
-   18
+   21
   ],
   [
-   "Ed Goodell",
-   "Caps N Plaids",
-   18.82,
-   28,
-   9,
+   "Sara Williams",
+   "Bulls And Brews",
+   18.7,
+   32,
+   11,
+   5,
    0,
    0,
    0,
-   0,
-   13
+   6
   ],
   [
    "Steve Wright",
@@ -1093,40 +1120,52 @@
    1
   ],
   [
-   "Queron Jenkins",
-   "Bulls And Brews",
-   18.4,
+   "Ed Goodell",
+   "Caps N Plaids",
+   18.43,
+   32,
+   9,
+   0,
+   0,
+   0,
+   0,
+   14
+  ],
+  [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   18.24,
    36,
+   6,
+   0,
+   0,
+   0,
+   1,
+   18
+  ],
+  [
+   "Robert Gare",
+   "3 Guys And A Girl",
+   17.89,
+   40,
    9,
    1,
    0,
    0,
    0,
-   19
-  ],
-  [
-   "Sara Williams",
-   "Bulls And Brews",
-   18.15,
-   28,
-   11,
-   3,
-   0,
-   0,
-   0,
-   5
+   13
   ],
   [
    "Chuck Marchbanks",
    "Bad Boys",
-   17.77,
-   32,
+   17.63,
+   36,
    5,
    0,
    0,
    0,
    0,
-   8
+   12
   ],
   [
    "Jonathan Ling",
@@ -1141,28 +1180,16 @@
    2
   ],
   [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   17.44,
+   "Jake Boudrez",
+   "Bulls And Brews",
+   17.47,
    40,
-   8,
-   0,
-   0,
-   0,
+   7,
    2,
-   19
-  ],
-  [
-   "Robert Gare",
-   "3 Guys And A Girl",
-   17.39,
-   36,
-   8,
    0,
    0,
    0,
-   0,
-   12
+   8
   ],
   [
    "Tim Rogers",
@@ -1177,23 +1204,23 @@
    2
   ],
   [
-   "Jake Boudrez",
-   "Bulls And Brews",
-   17.06,
-   36,
-   5,
-   1,
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   17.1,
+   44,
+   9,
    0,
    0,
    0,
-   6
+   2,
+   20
   ],
   [
    "Goel Adinoel",
    "Goodlife",
-   16.91,
-   32,
-   7,
+   17.08,
+   36,
+   8,
    0,
    0,
    0,
@@ -1203,38 +1230,26 @@
   [
    "Pete Guerrieri",
    "3 Guys And A Girl",
-   16.9,
-   36,
+   16.98,
+   40,
    5,
-   1,
-   0,
-   0,
-   1,
-   13
-  ],
-  [
-   "Andrew Phelps",
-   "Bad News Beers",
-   16.54,
-   28,
    2,
    0,
    0,
-   0,
-   0,
-   8
+   1,
+   14
   ],
   [
    "Robin Guerrieri",
    "3 Guys And A Girl",
-   16.47,
-   36,
-   5,
-   1,
+   16.91,
+   40,
+   6,
+   3,
    0,
    0,
    0,
-   10
+   11
   ],
   [
    "Ashley Samuelson",
@@ -1249,11 +1264,35 @@
    11
   ],
   [
+   "Andrew Phelps",
+   "Bad News Beers",
+   16.32,
+   32,
+   2,
+   1,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   16.18,
+   24,
+   3,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  [
    "Matthew Griffin",
    "Dirty O Boys",
-   16.21,
-   40,
-   2,
+   16.15,
+   44,
+   3,
    0,
    0,
    0,
@@ -1263,26 +1302,26 @@
   [
    "Andrew Bochetto",
    "Sloppy Darts",
-   16.13,
-   36,
+   16.04,
+   40,
    3,
    0,
    0,
    0,
    0,
-   12
+   13
   ],
   [
-   "Chebo Goodlife",
+   "Hernandez Michael",
    "Goodlife",
-   15.96,
-   20,
-   3,
+   15.8,
+   36,
+   7,
    0,
    0,
    0,
-   0,
-   3
+   1,
+   9
   ],
   [
    "Marty Cordy",
@@ -1297,40 +1336,40 @@
    1
   ],
   [
-   "Chuck Coates",
-   "Bad Boys",
-   15.67,
-   24,
-   5,
-   0,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
-   "Hernandez Michael",
-   "Goodlife",
-   15.35,
-   32,
-   5,
-   0,
-   0,
-   0,
-   1,
-   7
-  ],
-  [
    "Jake Ference",
    "Caps N Plaids",
-   15.34,
-   36,
-   2,
+   15.54,
+   40,
+   4,
    1,
    0,
    0,
    0,
-   8
+   9
+  ],
+  [
+   "Chuck Coates",
+   "Bad Boys",
+   15.41,
+   28,
+   5,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  [
+   "Chris Philbin",
+   "Dirty O Boys",
+   15.18,
+   44,
+   5,
+   0,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "Patrick Reilly",
@@ -1343,18 +1382,6 @@
    0,
    0,
    1
-  ],
-  [
-   "Chris Philbin",
-   "Dirty O Boys",
-   15.05,
-   40,
-   5,
-   0,
-   0,
-   0,
-   0,
-   11
   ],
   [
    "Hannah Mayne",
@@ -1383,14 +1410,14 @@
   [
    "Jamey Trembley",
    "Bad News Beers",
-   13.93,
-   28,
+   13.96,
+   32,
    2,
    0,
    0,
    0,
    0,
-   5
+   6
   ],
   [
    "Chyanel Adinoel",
@@ -1407,10 +1434,10 @@
   [
    "Bryan McCarrell",
    "Bulls And Brews",
-   13.57,
-   36,
+   13.8,
+   40,
+   2,
    1,
-   0,
    0,
    0,
    0,
@@ -2056,5 +2083,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-09T01:56:47Z"
+ "updated": "2026-12-09T15:04:09Z"
 }

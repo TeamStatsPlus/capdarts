@@ -256,21 +256,6 @@
    0
   ],
   [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   1.79,
-   48,
-   10,
-   8,
-   0,
-   0,
-   7,
-   6,
-   3,
-   1,
-   0
-  ],
-  [
    "Nick Gatti",
    "Your In Treble",
    1.79,
@@ -284,6 +269,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   1.79,
+   48,
+   10,
+   8,
+   0,
+   0,
+   7,
+   6,
+   3,
+   1,
+   0
   ],
   [
    "Benjamin Gill",
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Alyssa Rank",
-   "Dark Sharts",
-   1.5,
-   66,
-   28,
-   14,
-   0,
-   0,
-   9,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
    1.5,
@@ -387,6 +372,21 @@
    10,
    6,
    0,
+   0,
+   0
+  ],
+  [
+   "Alyssa Rank",
+   "Dark Sharts",
+   1.5,
+   66,
+   28,
+   14,
+   0,
+   0,
+   9,
+   2,
+   2,
    0,
    0
   ],
@@ -526,21 +526,6 @@
    0
   ],
   [
-   "Kristen Hall",
-   "Girls Wanna Have Fun",
-   1.21,
-   60,
-   9,
-   10,
-   0,
-   0,
-   7,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Rob Hall",
    "Girls Wanna Have Fun",
    1.21,
@@ -551,6 +536,21 @@
    0,
    2,
    0,
+   1,
+   0,
+   0
+  ],
+  [
+   "Kristen Hall",
+   "Girls Wanna Have Fun",
+   1.21,
+   60,
+   9,
+   10,
+   0,
+   0,
+   7,
+   3,
    1,
    0,
    0
@@ -696,18 +696,6 @@
    31
   ],
   [
-   "John Demott",
-   "636ers",
-   16.9,
-   21,
-   2,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
    "Jimmy Mietus",
    "Double Trouble",
    16.9,
@@ -718,6 +706,18 @@
    0,
    0,
    34
+  ],
+  [
+   "John Demott",
+   "636ers",
+   16.9,
+   21,
+   2,
+   0,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Shawn Thurley",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-09T01:56:21Z"
+ "updated": "2026-12-09T15:03:48Z"
 }

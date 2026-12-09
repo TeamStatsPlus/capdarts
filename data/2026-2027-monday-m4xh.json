@@ -470,6 +470,21 @@
    0
   ],
   [
+   "Brian Faucher",
+   "RamRod",
+   2.06,
+   6,
+   3,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Seann McArdle",
    "Wrong Hole",
    2.06,
@@ -498,21 +513,6 @@
    1,
    0,
    3
-  ],
-  [
-   "Brian Faucher",
-   "RamRod",
-   2.06,
-   6,
-   3,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
   ],
   [
    "Steve Wehry",
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-09T01:56:36Z"
+ "updated": "2026-12-09T15:04:03Z"
 }
