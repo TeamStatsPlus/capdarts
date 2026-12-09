@@ -146,16 +146,16 @@
     1.7
    ],
    [
-    "Jessica Zimmerman",
-    "Dark Sharts",
-    1.43,
-    1.46
-   ],
-   [
     "Nick Gatti",
     "Your In Treble",
     1.76,
     1.79
+   ],
+   [
+    "Jessica Zimmerman",
+    "Dark Sharts",
+    1.43,
+    1.46
    ]
   ],
   "x": [
@@ -256,21 +256,6 @@
    0
   ],
   [
-   "Nick Gatti",
-   "Your In Treble",
-   1.79,
-   66,
-   14,
-   14,
-   1,
-   0,
-   9,
-   6,
-   3,
-   0,
-   1
-  ],
-  [
    "Jordyn Sullivan",
    "Girls Wanna Have Fun",
    1.79,
@@ -284,6 +269,21 @@
    3,
    1,
    0
+  ],
+  [
+   "Nick Gatti",
+   "Your In Treble",
+   1.79,
+   66,
+   14,
+   14,
+   1,
+   0,
+   9,
+   6,
+   3,
+   0,
+   1
   ],
   [
    "Benjamin Gill",
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Carrie Shaw",
-   "Couples Terapy",
-   1.5,
-   66,
-   15,
-   9,
-   1,
-   0,
-   10,
-   6,
-   0,
-   0,
-   0
-  ],
-  [
    "Alyssa Rank",
    "Dark Sharts",
    1.5,
@@ -387,6 +372,21 @@
    9,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Carrie Shaw",
+   "Couples Terapy",
+   1.5,
+   66,
+   15,
+   9,
+   1,
+   0,
+   10,
+   6,
+   0,
    0,
    0
   ],
@@ -556,21 +556,6 @@
    0
   ],
   [
-   "Paul Humennyj",
-   "Couples Terapy",
-   1.15,
-   60,
-   9,
-   15,
-   0,
-   0,
-   7,
-   5,
-   2,
-   0,
-   0
-  ],
-  [
    "Ruth Jackson",
    "Couples Terapy",
    1.15,
@@ -582,6 +567,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Paul Humennyj",
+   "Couples Terapy",
+   1.15,
+   60,
+   9,
+   15,
+   0,
+   0,
+   7,
+   5,
+   2,
    0,
    0
   ]
@@ -696,18 +696,6 @@
    31
   ],
   [
-   "Jimmy Mietus",
-   "Double Trouble",
-   16.9,
-   70,
-   25,
-   2,
-   0,
-   0,
-   0,
-   34
-  ],
-  [
    "John Demott",
    "636ers",
    16.9,
@@ -718,6 +706,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Jimmy Mietus",
+   "Double Trouble",
+   16.9,
+   70,
+   25,
+   2,
+   0,
+   0,
+   0,
+   34
   ],
   [
    "Shawn Thurley",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-08T15:40:29Z"
+ "updated": "2026-12-09T01:56:21Z"
 }

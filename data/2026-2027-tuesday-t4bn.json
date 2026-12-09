@@ -5,27 +5,27 @@
  },
  "standings": [
   [
-   "Trippin On Trips",
-   85,
-   32
-  ],
-  [
    "AM Lumber",
    74,
    30
   ],
   [
-   "Is It In",
-   81,
-   36
+   "Trippin On Trips",
+   92,
+   38
   ],
   [
-   "Fat Bastards",
-   77,
-   40
+   "Is It In",
+   87,
+   43
   ],
   [
    "Dartbags",
+   86,
+   44
+  ],
+  [
+   "Fat Bastards",
    77,
    40
   ],
@@ -35,17 +35,17 @@
    62
   ],
   [
-   "Show Your Tips",
-   51,
-   66
-  ],
-  [
    "Chicks And Dicks",
    39,
    52
   ],
   [
    "Truckin Bulls",
+   55,
+   75
+  ],
+  [
+   "Show Your Tips",
    55,
    75
   ],
@@ -75,38 +75,6 @@
    0
   ],
   [
-   "Trippin On Trips",
-   "Points And Pints",
-   "12/01/2026",
-   10,
-   12,
-   1
-  ],
-  [
-   "Is It In",
-   "New Wave",
-   "12/01/2026",
-   10,
-   11,
-   2
-  ],
-  [
-   "Show Your Tips",
-   "Peppers And Onions",
-   "12/01/2026",
-   10,
-   11,
-   2
-  ],
-  [
-   "Dartbags",
-   "Chicks And Dicks",
-   "12/01/2026",
-   10,
-   11,
-   2
-  ],
-  [
    "AM Lumber",
    "Aiming Fluid",
    "12/01/2026",
@@ -115,10 +83,42 @@
    4
   ],
   [
+   "Dartbags",
+   "Show Your Tips",
+   "12/08/2026",
+   11,
+   9,
+   4
+  ],
+  [
+   "Trippin On Trips",
+   "Is It In",
+   "12/08/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Is It In",
+   "Trippin On Trips",
+   "12/08/2026",
+   11,
+   6,
+   7
+  ],
+  [
    "Aiming Fluid",
    "AM Lumber",
    "12/01/2026",
    10,
+   4,
+   9
+  ],
+  [
+   "Show Your Tips",
+   "Dartbags",
+   "12/08/2026",
+   11,
    4,
    9
   ],
@@ -168,40 +168,40 @@
    [
     "Zach Zeek Smith",
     "Is It In",
-    2.17,
-    2.23
+    2.23,
+    2.3
    ],
    [
-    "Tino Aiming Fluid",
-    "Aiming Fluid",
-    2.31,
-    2.37
+    "Mike Fischer",
+    "Show Your Tips",
+    1.2,
+    1.25
    ],
    [
-    "Jasen Torres",
-    "Trippin On Trips",
-    1.98,
-    2.04
+    "Brad Paradise",
+    "Dartbags",
+    1.96,
+    1.99
    ]
   ],
   "x": [
    [
-    "Pat Turco",
+    "Jose Santiago",
+    "Dartbags",
+    19.04,
+    19.4
+   ],
+   [
+    "Zack Fee",
     "Trippin On Trips",
-    16.97,
-    17.67
+    19.33,
+    19.55
    ],
    [
-    "Dave Grouse",
-    "New Wave",
-    17.85,
-    18.5
-   ],
-   [
-    "Hector Hernandez",
-    "Fat Bastards",
-    21.49,
-    22.09
+    "Jake Preston",
+    "Show Your Tips",
+    17.29,
+    17.49
    ]
   ]
  },
@@ -222,21 +222,6 @@
    0
   ],
   [
-   "Ricky Karre",
-   "Is It In",
-   2.5,
-   27,
-   11,
-   8,
-   1,
-   0,
-   16,
-   4,
-   4,
-   0,
-   0
-  ],
-  [
    "Andy Horton",
    "AM Lumber",
    2.49,
@@ -248,6 +233,21 @@
    9,
    8,
    3,
+   0,
+   0
+  ],
+  [
+   "Ricky Karre",
+   "Is It In",
+   2.46,
+   30,
+   12,
+   10,
+   1,
+   0,
+   16,
+   5,
+   4,
    0,
    0
   ],
@@ -278,6 +278,21 @@
    16,
    6,
    1,
+   0,
+   0
+  ],
+  [
+   "Zach Zeek Smith",
+   "Is It In",
+   2.3,
+   30,
+   17,
+   5,
+   0,
+   0,
+   8,
+   4,
+   3,
    0,
    0
   ],
@@ -327,31 +342,16 @@
    0
   ],
   [
-   "Zach Zeek Smith",
-   "Is It In",
-   2.23,
-   27,
-   16,
-   4,
-   0,
-   0,
-   5,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Mike Mucci",
    "Dartbags",
    2.17,
-   27,
-   13,
-   8,
+   30,
+   14,
+   9,
    1,
    1,
-   5,
-   1,
+   6,
+   2,
    3,
    0,
    0
@@ -374,60 +374,15 @@
   [
    "Michael Bell",
    "Is It In",
-   2.12,
-   27,
-   7,
+   2.15,
+   30,
+   9,
    11,
    2,
    1,
+   6,
    4,
-   3,
    0,
-   0,
-   0
-  ],
-  [
-   "Jose Santiago",
-   "Dartbags",
-   2.12,
-   27,
-   9,
-   6,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.11,
-   21,
-   9,
-   8,
-   2,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Alex Riley",
-   "New Wave",
-   2.09,
-   24,
-   7,
-   7,
-   1,
-   0,
-   5,
-   1,
-   6,
    0,
    0
   ],
@@ -447,32 +402,62 @@
    0
   ],
   [
-   "Jasen Torres",
-   "Trippin On Trips",
-   2.04,
-   27,
-   14,
-   8,
+   "Alex Riley",
+   "New Wave",
+   2.09,
+   24,
+   7,
+   7,
+   1,
    0,
-   0,
-   2,
-   4,
-   3,
+   5,
+   1,
+   6,
    0,
    0
   ],
   [
-   "Barry Barklund",
-   "Dartbags",
-   2.04,
-   27,
-   6,
-   11,
-   0,
-   0,
-   5,
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.09,
+   24,
+   9,
+   9,
    2,
+   0,
+   7,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bobby Giorgione",
+   "Show Your Tips",
+   2.05,
    3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.02,
+   30,
+   10,
+   7,
+   2,
+   0,
+   6,
+   6,
+   2,
    0,
    0
   ],
@@ -492,17 +477,32 @@
    0
   ],
   [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
+   "Jasen Torres",
+   "Trippin On Trips",
+   2.02,
+   30,
+   16,
+   8,
    0,
+   0,
+   2,
+   5,
    3,
-   1,
-   1,
+   0,
+   0
+  ],
+  [
+   "Barry Barklund",
+   "Dartbags",
+   2.01,
+   30,
+   6,
+   12,
+   0,
+   0,
+   6,
+   3,
+   3,
    0,
    0
   ],
@@ -522,6 +522,36 @@
    0
   ],
   [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   1.99,
+   30,
+   11,
+   13,
+   0,
+   0,
+   8,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "David Rogers",
    "Truckin Bulls",
    1.97,
@@ -533,36 +563,6 @@
    8,
    5,
    2,
-   0,
-   0
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   1.96,
-   27,
-   9,
-   12,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
-   "Scott Tartaglia",
-   "New Wave",
-   1.94,
-   27,
-   6,
-   7,
-   0,
-   0,
-   6,
-   5,
-   0,
    0,
    0
   ],
@@ -597,6 +597,21 @@
    0
   ],
   [
+   "Scott Tartaglia",
+   "New Wave",
+   1.94,
+   27,
+   6,
+   7,
+   0,
+   0,
+   6,
+   5,
+   0,
+   0,
+   0
+  ],
+  [
    "Paul Cottingham",
    "AM Lumber",
    1.88,
@@ -607,21 +622,6 @@
    0,
    3,
    5,
-   0,
-   0,
-   0
-  ],
-  [
-   "Zack Fee",
-   "Trippin On Trips",
-   1.87,
-   12,
-   3,
-   6,
-   0,
-   0,
-   2,
-   4,
    0,
    0,
    0
@@ -642,30 +642,15 @@
    0
   ],
   [
-   "Kevin Moses",
-   "Is It In",
-   1.85,
-   27,
-   2,
-   13,
-   0,
-   0,
-   5,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Jake Preston",
    "Show Your Tips",
    1.83,
-   24,
+   27,
    6,
-   7,
+   8,
    0,
    1,
-   5,
+   6,
    5,
    0,
    0,
@@ -687,11 +672,26 @@
    0
   ],
   [
+   "Zack Fee",
+   "Trippin On Trips",
+   1.8,
+   15,
+   3,
+   6,
+   0,
+   0,
+   2,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
    "Jamie Rialdi",
    "Show Your Tips",
-   1.81,
-   27,
-   3,
+   1.8,
+   30,
+   5,
    8,
    0,
    0,
@@ -702,18 +702,18 @@
    0
   ],
   [
-   "Pat Turco",
-   "Trippin On Trips",
-   1.75,
-   21,
-   6,
-   12,
+   "Kevin Moses",
+   "Is It In",
+   1.8,
+   30,
+   2,
+   14,
    1,
    0,
+   5,
    3,
-   1,
    2,
-   1,
+   0,
    0
   ],
   [
@@ -729,6 +729,21 @@
    1,
    0,
    0,
+   0
+  ],
+  [
+   "Pat Turco",
+   "Trippin On Trips",
+   1.73,
+   24,
+   6,
+   13,
+   1,
+   0,
+   3,
+   1,
+   2,
+   1,
    0
   ],
   [
@@ -807,21 +822,6 @@
    0
   ],
   [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.66,
-   30,
-   6,
-   7,
-   0,
-   0,
-   3,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Jim Oneill",
    "Points And Pints",
    1.66,
@@ -833,6 +833,21 @@
    3,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.66,
+   30,
+   6,
+   7,
+   0,
+   0,
+   3,
+   3,
+   2,
    0,
    0
   ],
@@ -957,21 +972,6 @@
    0
   ],
   [
-   "John Dole",
-   "Aiming Fluid",
-   1.46,
-   30,
-   1,
-   6,
-   0,
-   0,
-   8,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.46,
@@ -982,6 +982,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "John Dole",
+   "Aiming Fluid",
+   1.46,
+   30,
+   1,
+   6,
+   0,
+   0,
+   8,
+   2,
    0,
    0,
    0
@@ -1092,6 +1107,21 @@
    0
   ],
   [
+   "Mike Fischer",
+   "Show Your Tips",
+   1.25,
+   24,
+   2,
+   6,
+   0,
+   0,
+   3,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Lauri Earle",
    "Peppers And Onions",
    1.23,
@@ -1103,21 +1133,6 @@
    2,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Mike Fischer",
-   "Show Your Tips",
-   1.2,
-   21,
-   2,
-   5,
-   0,
-   0,
-   3,
-   0,
-   1,
    0,
    0
   ],
@@ -1205,30 +1220,6 @@
    24
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   22.15,
-   28,
-   11,
-   4,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
-   "Ricky Karre",
-   "Is It In",
-   22.14,
-   36,
-   15,
-   3,
-   0,
-   0,
-   0,
-   27
-  ],
-  [
    "Hector Hernandez",
    "Fat Bastards",
    22.09,
@@ -1241,6 +1232,18 @@
    20
   ],
   [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   21.98,
+   32,
+   14,
+   4,
+   0,
+   0,
+   0,
+   15
+  ],
+  [
    "Andy Horton",
    "AM Lumber",
    21.89,
@@ -1251,6 +1254,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Ricky Karre",
+   "Is It In",
+   21.79,
+   40,
+   15,
+   3,
+   0,
+   0,
+   0,
+   30
   ],
   [
    "Will Zimmer",
@@ -1291,26 +1306,26 @@
   [
    "Michael Bell",
    "Is It In",
-   20.58,
-   36,
+   20.7,
+   40,
    11,
    3,
    0,
    0,
-   1,
-   20
+   2,
+   23
   ],
   [
-   "Mike Mucci",
-   "Dartbags",
-   20.23,
-   36,
-   14,
-   2,
+   "Bobby Giorgione",
+   "Show Your Tips",
+   20.46,
+   4,
+   1,
    0,
    0,
    0,
-   20
+   0,
+   2
   ],
   [
    "Alex Riley",
@@ -1337,12 +1352,72 @@
    15
   ],
   [
+   "Mike Mucci",
+   "Dartbags",
+   19.96,
+   40,
+   16,
+   2,
+   0,
+   0,
+   0,
+   22
+  ],
+  [
+   "Jasen Torres",
+   "Trippin On Trips",
+   19.61,
+   40,
+   8,
+   6,
+   0,
+   0,
+   0,
+   20
+  ],
+  [
+   "Zack Fee",
+   "Trippin On Trips",
+   19.55,
+   20,
+   4,
+   0,
+   0,
+   0,
+   0,
+   10
+  ],
+  [
+   "Zach Zeek Smith",
+   "Is It In",
+   19.46,
+   40,
+   15,
+   1,
+   0,
+   0,
+   0,
+   21
+  ],
+  [
    "Rudy Latta",
    "Show Your Tips",
    19.46,
    4,
    1,
    0,
+   0,
+   0,
+   0,
+   4
+  ],
+  [
+   "Mike Tantalo",
+   "AM Lumber",
+   19.44,
+   16,
+   2,
+   1,
    0,
    0,
    0,
@@ -1361,52 +1436,16 @@
    0
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   19.44,
-   16,
-   2,
-   1,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
-   "Jasen Torres",
-   "Trippin On Trips",
-   19.43,
-   36,
+   "Jose Santiago",
+   "Dartbags",
+   19.4,
+   40,
    8,
-   4,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
-   "Zach Zeek Smith",
-   "Is It In",
-   19.37,
-   36,
-   13,
    1,
    0,
    0,
    0,
-   18
-  ],
-  [
-   "Zack Fee",
-   "Trippin On Trips",
-   19.33,
-   16,
-   3,
-   0,
-   0,
-   0,
-   0,
-   8
+   17
   ],
   [
    "Mike Bisig",
@@ -1421,30 +1460,6 @@
    15
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   19.04,
-   36,
-   8,
-   1,
-   0,
-   0,
-   0,
-   13
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   18.52,
-   36,
-   8,
-   2,
-   0,
-   0,
-   0,
-   13
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    18.5,
@@ -1457,16 +1472,16 @@
    12
   ],
   [
-   "Barry Barklund",
+   "Brad Paradise",
    "Dartbags",
-   18.07,
-   36,
+   18.41,
+   40,
    10,
-   1,
+   2,
    0,
    0,
    0,
-   18
+   15
   ],
   [
    "Mike Coyle",
@@ -1493,18 +1508,6 @@
    14
   ],
   [
-   "David Rogers",
-   "Truckin Bulls",
-   17.87,
-   40,
-   9,
-   0,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Dale Pickens",
    "Points And Pints",
    17.87,
@@ -1515,6 +1518,18 @@
    0,
    0,
    14
+  ],
+  [
+   "David Rogers",
+   "Truckin Bulls",
+   17.87,
+   40,
+   9,
+   0,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Brian Leach",
@@ -1541,40 +1556,40 @@
    5
   ],
   [
-   "Pat Turco",
-   "Trippin On Trips",
-   17.67,
-   28,
-   7,
+   "Barry Barklund",
+   "Dartbags",
+   17.7,
+   40,
+   11,
    1,
    0,
    0,
-   1,
-   10
+   0,
+   18
   ],
   [
-   "Jamie Rialdi",
-   "Show Your Tips",
-   17.32,
-   36,
-   7,
+   "Pat Turco",
+   "Trippin On Trips",
+   17.68,
+   32,
+   8,
    1,
    0,
    0,
-   0,
-   15
+   1,
+   11
   ],
   [
    "Jake Preston",
    "Show Your Tips",
-   17.29,
-   32,
-   7,
+   17.49,
+   36,
+   8,
    1,
    0,
    0,
    0,
-   9
+   11
   ],
   [
    "Chris Show Your Tips",
@@ -1599,6 +1614,18 @@
    0,
    0,
    13
+  ],
+  [
+   "Jamie Rialdi",
+   "Show Your Tips",
+   17.0,
+   40,
+   7,
+   1,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Chris Laloggia",
@@ -1733,18 +1760,6 @@
    1
   ],
   [
-   "Kevin Moses",
-   "Is It In",
-   15.5,
-   36,
-   6,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Pal New Wave",
    "New Wave",
    15.47,
@@ -1762,6 +1777,18 @@
    15.33,
    40,
    4,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  [
+   "Kevin Moses",
+   "Is It In",
+   15.06,
+   40,
+   6,
    0,
    0,
    0,
@@ -1795,14 +1822,14 @@
   [
    "Mike Fischer",
    "Show Your Tips",
-   14.65,
-   28,
+   14.61,
+   32,
    4,
    0,
    0,
    0,
    0,
-   4
+   5
   ],
   [
    "Tricia Busardo",
@@ -2769,5 +2796,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-08T15:40:54Z"
+ "updated": "2026-12-09T01:56:55Z"
 }

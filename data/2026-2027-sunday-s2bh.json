@@ -205,16 +205,16 @@
  "improved": {
   "c": [
    [
-    "Steve Bauman",
-    "Docs Crew",
-    2.1,
-    2.17
-   ],
-   [
     "Andrew Williams",
     "One Hole Off",
     2.38,
     2.45
+   ],
+   [
+    "Steve Bauman",
+    "Docs Crew",
+    2.1,
+    2.17
    ],
    [
     "Karl Taylor",
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.17,
-   60,
-   17,
-   16,
-   1,
-   1,
-   15,
-   11,
-   4,
-   0,
-   0
-  ],
-  [
    "Kenny Williams",
    "Glass N Stache",
    2.17,
@@ -364,6 +349,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Claude Yeoumas",
+   "Brothas",
+   2.17,
+   60,
+   17,
+   16,
+   1,
+   1,
+   15,
+   11,
+   4,
+   0,
+   0
   ],
   [
    "David Caesar",
@@ -905,18 +905,6 @@
    39
   ],
   [
-   "Tony Maiola",
-   "Docs Crew",
-   19.26,
-   7,
-   0,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "David Caesar",
    "Night Shot",
    19.26,
@@ -927,6 +915,18 @@
    0,
    0,
    38
+  ],
+  [
+   "Tony Maiola",
+   "Docs Crew",
+   19.26,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "TJ Vay",
@@ -941,18 +941,6 @@
    15
   ],
   [
-   "Donovan Caraballo",
-   "Talk Darty To Me",
-   18.95,
-   56,
-   12,
-   4,
-   0,
-   0,
-   1,
-   27
-  ],
-  [
    "Adam Martinez",
    "Talk Darty To Me",
    18.95,
@@ -963,6 +951,18 @@
    0,
    0,
    39
+  ],
+  [
+   "Donovan Caraballo",
+   "Talk Darty To Me",
+   18.95,
+   56,
+   12,
+   4,
+   0,
+   0,
+   1,
+   27
   ],
   [
    "Claude Yeoumas",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-08T15:40:14Z"
+ "updated": "2026-12-09T01:56:05Z"
 }

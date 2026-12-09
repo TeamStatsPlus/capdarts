@@ -6,8 +6,8 @@
  "standings": [
   [
    "Better Together",
-   96,
-   39
+   106,
+   44
   ],
   [
    "Pusc Paninis",
@@ -45,14 +45,14 @@
    63
   ],
   [
-   "Ya Know What I Mean",
-   71,
-   64
-  ],
-  [
    "One Hole Away",
    69,
    66
+  ],
+  [
+   "Ya Know What I Mean",
+   76,
+   74
   ],
   [
    "BetR WallaceMaloney",
@@ -111,6 +111,14 @@
    2
   ],
   [
+   "Better Together",
+   "Ya Know What I Mean",
+   "12/08/2026",
+   11,
+   10,
+   5
+  ],
+  [
    "BetR WallaceMaloney",
    "Right There",
    "12/01/2026",
@@ -151,14 +159,6 @@
    6
   ],
   [
-   "Better Together",
-   "Pusc Paninis",
-   "12/01/2026",
-   10,
-   8,
-   7
-  ],
-  [
    "Pusc Paninis",
    "Better Together",
    "12/01/2026",
@@ -175,18 +175,18 @@
    9
   ],
   [
-   "Ya Know What I Mean",
-   "Pointless",
-   "12/01/2026",
-   10,
-   6,
-   9
-  ],
-  [
    "Right There",
    "BetR WallaceMaloney",
    "12/01/2026",
    10,
+   5,
+   10
+  ],
+  [
+   "Ya Know What I Mean",
+   "Better Together",
+   "12/08/2026",
+   11,
    5,
    10
   ],
@@ -218,42 +218,36 @@
  "improved": {
   "c": [
    [
-    "John Andolsek",
-    "Pusc Paninis",
-    3.44,
-    3.51
+    "Chris Diaz",
+    "Better Together",
+    3.53,
+    3.58
    ],
    [
-    "Dave Wallace",
-    "BetR WallaceMaloney",
-    3.19,
-    3.25
-   ],
-   [
-    "Katrina ReedMullen",
-    "Pointless",
-    1.67,
-    1.68
+    "Jamie Labbate",
+    "Ya Know What I Mean",
+    2.45,
+    2.5
    ]
   ],
   "x": [
    [
-    "Dave Wallace",
-    "BetR WallaceMaloney",
-    24.52,
-    25.04
+    "Jamie Labbate",
+    "Ya Know What I Mean",
+    21.56,
+    21.74
    ],
    [
     "Chris Diaz",
     "Better Together",
-    28.03,
-    28.44
+    28.44,
+    28.52
    ],
    [
-    "John Andolsek",
-    "Pusc Paninis",
-    28.47,
-    28.76
+    "Sue Dalton",
+    "Ya Know What I Mean",
+    15.51,
+    15.58
    ]
   ]
  },
@@ -261,15 +255,15 @@
   [
    "Chris Diaz",
    "Better Together",
-   3.53,
-   54,
-   32,
-   8,
+   3.58,
+   60,
+   36,
+   9,
    7,
    1,
-   52,
-   24,
-   25,
+   60,
+   29,
+   32,
    0,
    2
   ],
@@ -426,17 +420,17 @@
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   2.45,
-   54,
-   23,
+   2.5,
+   60,
+   25,
    7,
-   3,
+   5,
    0,
-   31,
+   37,
    15,
-   7,
+   10,
    0,
-   0
+   1
   ],
   [
    "Tom Ralston",
@@ -562,12 +556,12 @@
    "Danae Diaz",
    "Better Together",
    2.01,
-   54,
-   16,
-   19,
+   60,
+   18,
+   21,
    3,
    0,
-   14,
+   16,
    6,
    3,
    0,
@@ -682,14 +676,14 @@
    "Sue Dalton",
    "Ya Know What I Mean",
    1.71,
-   54,
+   60,
    14,
-   15,
+   16,
    1,
    0,
-   22,
+   24,
    3,
-   3,
+   4,
    0,
    0
   ],
@@ -858,28 +852,28 @@
    118
   ],
   [
-   "Tashawn Rucker",
-   "Big And Little",
-   28.48,
-   49,
-   25,
-   43,
-   0,
-   0,
-   1,
-   129
-  ],
-  [
    "Chris Diaz",
    "Better Together",
-   28.44,
-   63,
-   43,
-   76,
+   28.52,
+   70,
+   46,
+   82,
    0,
    0,
    2,
-   128
+   148
+  ],
+  [
+   "Tashawn Rucker",
+   "Big And Little",
+   28.42,
+   56,
+   27,
+   50,
+   0,
+   0,
+   1,
+   143
   ],
   [
    "Chris Maloney",
@@ -908,14 +902,14 @@
   [
    "Rich Allen",
    "Wags To Richs",
-   26.67,
-   63,
-   34,
-   47,
+   26.75,
+   70,
+   37,
+   52,
    0,
    1,
    2,
-   154
+   169
   ],
   [
    "Dave Wallace",
@@ -980,14 +974,14 @@
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   21.56,
-   63,
-   30,
-   22,
+   21.74,
+   70,
+   33,
+   24,
    0,
    0,
    0,
-   104
+   117
   ],
   [
    "Michael Ryder",
@@ -1040,14 +1034,14 @@
   [
    "Danae Diaz",
    "Better Together",
-   18.24,
-   63,
-   5,
+   18.27,
+   70,
+   6,
    6,
    0,
    0,
    0,
-   54
+   60
   ],
   [
    "Kelly Kilmer",
@@ -1098,18 +1092,6 @@
    58
   ],
   [
-   "Mark Dalberth",
-   "And Then There Was 2",
-   16.78,
-   56,
-   11,
-   2,
-   0,
-   0,
-   0,
-   47
-  ],
-  [
    "Ashley Gault",
    "Right There",
    16.78,
@@ -1120,6 +1102,18 @@
    0,
    0,
    43
+  ],
+  [
+   "Mark Dalberth",
+   "And Then There Was 2",
+   16.78,
+   56,
+   11,
+   2,
+   0,
+   0,
+   0,
+   47
   ],
   [
    "Brian Zicari",
@@ -1148,14 +1142,14 @@
   [
    "Sue Dalton",
    "Ya Know What I Mean",
-   15.51,
-   63,
+   15.58,
+   70,
    4,
    5,
    0,
    0,
    0,
-   41
+   45
   ],
   [
    "Katrina ReedMullen",
@@ -1182,6 +1176,18 @@
    3
   ],
   [
+   "Carol Bartell",
+   "Wags To Richs",
+   14.5,
+   70,
+   7,
+   0,
+   0,
+   0,
+   0,
+   41
+  ],
+  [
    "James Shell",
    "Dartaholicz",
    14.46,
@@ -1194,28 +1200,16 @@
    47
   ],
   [
-   "Carol Bartell",
-   "Wags To Richs",
-   14.4,
-   63,
-   6,
-   0,
-   0,
-   0,
-   0,
-   37
-  ],
-  [
    "Grace Maracle",
    "Big And Little",
-   14.32,
-   49,
-   3,
+   14.39,
+   56,
+   4,
    2,
    0,
    0,
    0,
-   17
+   19
   ],
   [
    "Alyssa Ham",
@@ -2121,5 +2115,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-08T03:38:56Z"
+ "updated": "2026-12-09T01:56:44Z"
 }

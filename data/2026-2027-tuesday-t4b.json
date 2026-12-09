@@ -126,10 +126,10 @@
     1.74
    ],
    [
-    "Hannah Mayne",
-    "Bad News Beers",
-    1.41,
-    1.46
+    "Robin Guerrieri",
+    "3 Guys And A Girl",
+    1.63,
+    1.68
    ]
   ],
   "x": [
@@ -560,6 +560,21 @@
    0
   ],
   [
+   "Chuck Marchbanks",
+   "Bad Boys",
+   1.74,
+   24,
+   6,
+   1,
+   1,
+   0,
+   7,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
    "Dun Goodlife",
    "Goodlife",
    1.74,
@@ -586,21 +601,6 @@
    1,
    1,
    1,
-   0,
-   0
-  ],
-  [
-   "Chuck Marchbanks",
-   "Bad Boys",
-   1.74,
-   24,
-   6,
-   1,
-   1,
-   0,
-   7,
-   4,
-   0,
    0,
    0
   ],
@@ -2056,5 +2056,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-08T15:40:46Z"
+ "updated": "2026-12-09T01:56:47Z"
 }

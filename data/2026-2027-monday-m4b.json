@@ -548,21 +548,6 @@
    0
   ],
   [
-   "Neal Kenyon",
-   "The Happy Accidents",
-   2.06,
-   27,
-   9,
-   3,
-   1,
-   0,
-   6,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Joe Rowland",
    "ChJokers",
    2.06,
@@ -593,6 +578,21 @@
    0
   ],
   [
+   "Neal Kenyon",
+   "The Happy Accidents",
+   2.06,
+   27,
+   9,
+   3,
+   1,
+   0,
+   6,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "Joe Scalise",
    "Off Target",
    2.05,
@@ -602,6 +602,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mischa Herendeen",
+   "Good Smoke BBQ",
+   1.97,
+   3,
+   1,
+   1,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -619,21 +634,6 @@
    4,
    3,
    4,
-   0,
-   0
-  ],
-  [
-   "Mischa Herendeen",
-   "Good Smoke BBQ",
-   1.97,
-   3,
-   1,
-   1,
-   0,
-   0,
-   3,
-   0,
-   0,
    0,
    0
   ],
@@ -743,21 +743,6 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Danny Zysman",
    "The Shockers",
    1.82,
@@ -768,6 +753,21 @@
    0,
    10,
    3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -878,21 +878,6 @@
    0
   ],
   [
-   "Mike Wemett",
-   "Good Smoke BBQ",
-   1.68,
-   30,
-   5,
-   11,
-   0,
-   0,
-   7,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    1.68,
@@ -903,6 +888,21 @@
    0,
    3,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Wemett",
+   "Good Smoke BBQ",
+   1.68,
+   30,
+   5,
+   11,
+   0,
+   0,
+   7,
+   5,
    0,
    0,
    0
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Kevin Rowland",
    "Off Target",
    1.66,
@@ -965,6 +950,21 @@
    2,
    2,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -998,21 +998,6 @@
    1
   ],
   [
-   "Judson Brown",
-   "Wired",
-   1.61,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Michelle Nguyen",
    "Bad News Beers",
    1.61,
@@ -1024,6 +1009,21 @@
    6,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Judson Brown",
+   "Wired",
+   1.61,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1088,21 +1088,6 @@
    0
   ],
   [
-   "Chuck Coates",
-   "Wired",
-   1.52,
-   30,
-   4,
-   10,
-   0,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam Smith",
    "Halluciminatin",
    1.52,
@@ -1118,15 +1103,15 @@
    0
   ],
   [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.47,
-   27,
-   3,
-   9,
+   "Chuck Coates",
+   "Wired",
+   1.52,
+   30,
+   4,
+   10,
    0,
    0,
-   3,
+   6,
    1,
    0,
    0,
@@ -1143,6 +1128,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.47,
+   27,
+   3,
+   9,
+   0,
+   0,
+   3,
+   1,
    0,
    0,
    0
@@ -1516,18 +1516,6 @@
    25
   ],
   [
-   "Matt Greenough",
-   "Slow Mother Chuckers",
-   20.51,
-   16,
-   4,
-   2,
-   0,
-   0,
-   0,
-   11
-  ],
-  [
    "Brian Wemett",
    "Good Smoke BBQ",
    20.51,
@@ -1538,6 +1526,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Matt Greenough",
+   "Slow Mother Chuckers",
+   20.51,
+   16,
+   4,
+   2,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "David Wills",
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-08T15:40:35Z"
+ "updated": "2026-12-09T01:56:32Z"
 }
