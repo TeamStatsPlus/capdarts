@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.17,
-   60,
-   17,
-   16,
-   1,
-   1,
-   15,
-   11,
-   4,
-   0,
-   0
-  ],
-  [
    "Kenny Williams",
    "Glass N Stache",
    2.17,
@@ -364,6 +349,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Claude Yeoumas",
+   "Brothas",
+   2.17,
+   60,
+   17,
+   16,
+   1,
+   1,
+   15,
+   11,
+   4,
+   0,
+   0
   ],
   [
    "David Caesar",
@@ -531,21 +531,6 @@
    0
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   1.83,
-   48,
-   9,
-   10,
-   3,
-   0,
-   8,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Ethan Glashauser",
    "Glass N Stache",
    1.83,
@@ -572,6 +557,21 @@
    12,
    6,
    2,
+   0,
+   0
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   1.83,
+   48,
+   9,
+   10,
+   3,
+   0,
+   8,
+   4,
+   1,
    0,
    0
   ],
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-10T05:48:31Z"
+ "updated": "2026-12-10T23:04:46Z"
 }

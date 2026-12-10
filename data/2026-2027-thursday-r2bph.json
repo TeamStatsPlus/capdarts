@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:50:22Z",
+ "updated": "2026-12-10T23:06:44Z",
  "standings": [
   [
    "No Clue",
@@ -323,21 +323,6 @@
    3
   ],
   [
-   "Mike Georgetti",
-   "No Clue",
-   2.69,
-   54,
-   24,
-   13,
-   1,
-   0,
-   27,
-   13,
-   7,
-   2,
-   0
-  ],
-  [
    "Daniel Purpura",
    "Retreat",
    2.69,
@@ -351,6 +336,21 @@
    6,
    0,
    1
+  ],
+  [
+   "Mike Georgetti",
+   "No Clue",
+   2.69,
+   54,
+   24,
+   13,
+   1,
+   0,
+   27,
+   13,
+   7,
+   2,
+   0
   ],
   [
    "Kevin DeHollander",
@@ -1138,6 +1138,12 @@
  "improved": {
   "c": [
    [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
+   ],
+   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1148,12 +1154,6 @@
     "Wags To Richs",
     1.71,
     1.77
-   ],
-   [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
    ]
   ],
   "x": [

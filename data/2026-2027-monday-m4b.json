@@ -443,21 +443,6 @@
    1
   ],
   [
-   "Tim Smith",
-   "ChJokers",
-   2.14,
-   24,
-   6,
-   13,
-   0,
-   0,
-   5,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Darrin Costantini",
    "Wired",
    2.14,
@@ -483,6 +468,21 @@
    0,
    2,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tim Smith",
+   "ChJokers",
+   2.14,
+   24,
+   6,
+   13,
+   0,
+   0,
+   5,
+   4,
    0,
    0,
    0
@@ -638,21 +638,6 @@
    0
   ],
   [
-   "Dean Nicosia",
-   "Money Shot",
-   1.95,
-   6,
-   2,
-   4,
-   0,
-   0,
-   2,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Rory Doran",
    "Bad News Beers",
    1.95,
@@ -666,6 +651,21 @@
    1,
    0,
    1
+  ],
+  [
+   "Dean Nicosia",
+   "Money Shot",
+   1.95,
+   6,
+   2,
+   4,
+   0,
+   0,
+   2,
+   1,
+   1,
+   0,
+   0
   ],
   [
    "Matt Cortese",
@@ -863,15 +863,15 @@
    0
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
+   "Chuck Marchbanks",
+   "Wired",
    1.68,
-   12,
-   4,
-   6,
-   0,
-   0,
    3,
+   1,
+   2,
+   0,
+   0,
+   1,
    1,
    0,
    0,
@@ -893,15 +893,15 @@
    0
   ],
   [
-   "Chuck Marchbanks",
-   "Wired",
+   "Alex Todisco",
+   "Slow Mother Chuckers",
    1.68,
+   12,
+   4,
+   6,
+   0,
+   0,
    3,
-   1,
-   2,
-   0,
-   0,
-   1,
    1,
    0,
    0,
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Kevin Rowland",
-   "Off Target",
-   1.66,
-   30,
-   3,
-   5,
-   0,
-   0,
-   4,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Vedro",
    "Wired",
    1.66,
@@ -965,6 +950,21 @@
    1,
    0,
    1,
+   0
+  ],
+  [
+   "Kevin Rowland",
+   "Off Target",
+   1.66,
+   30,
+   3,
+   5,
+   0,
+   0,
+   4,
+   2,
+   2,
+   0,
    0
   ],
   [
@@ -998,21 +998,6 @@
    1
   ],
   [
-   "Michelle Nguyen",
-   "Bad News Beers",
-   1.61,
-   30,
-   8,
-   12,
-   0,
-   0,
-   6,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Judson Brown",
    "Wired",
    1.61,
@@ -1024,6 +1009,21 @@
    1,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Michelle Nguyen",
+   "Bad News Beers",
+   1.61,
+   30,
+   8,
+   12,
+   0,
+   0,
+   6,
+   2,
+   1,
    0,
    0
   ],
@@ -1088,21 +1088,6 @@
    0
   ],
   [
-   "Adam Smith",
-   "Halluciminatin",
-   1.52,
-   33,
-   3,
-   6,
-   0,
-   0,
-   6,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Chuck Coates",
    "Wired",
    1.52,
@@ -1114,6 +1099,21 @@
    6,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Adam Smith",
+   "Halluciminatin",
+   1.52,
+   33,
+   3,
+   6,
+   0,
+   0,
+   6,
+   3,
+   1,
    0,
    0
   ],
@@ -1612,18 +1612,6 @@
    12
   ],
   [
-   "Ben Kulikowski",
-   "Good Smoke BBQ",
-   19.81,
-   40,
-   11,
-   0,
-   0,
-   0,
-   1,
-   26
-  ],
-  [
    "Steve Wright",
    "Wired",
    19.81,
@@ -1634,6 +1622,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Ben Kulikowski",
+   "Good Smoke BBQ",
+   19.81,
+   40,
+   11,
+   0,
+   0,
+   0,
+   1,
+   26
   ],
   [
    "Leonardo Silva",
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-10T05:48:59Z"
+ "updated": "2026-12-10T23:05:12Z"
 }

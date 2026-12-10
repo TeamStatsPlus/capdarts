@@ -604,21 +604,6 @@
    0
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
-   9,
-   8,
-   0,
-   0,
-   5,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Jay Jaz",
    "Ask Bobby",
    1.83,
@@ -629,6 +614,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
    0,
    0,
    0
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-10T05:49:54Z"
+ "updated": "2026-12-10T23:06:14Z"
 }

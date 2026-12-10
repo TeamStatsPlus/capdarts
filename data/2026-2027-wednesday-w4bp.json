@@ -48,7 +48,7 @@
    "Fingerblasters",
    "Satchel Of Richards",
    "12/09/2026",
-   5,
+   10,
    9,
    6
   ],
@@ -64,7 +64,7 @@
    "Satchel Of Richards",
    "Fingerblasters",
    "12/09/2026",
-   5,
+   10,
    6,
    9
   ],
@@ -88,6 +88,12 @@
  "improved": {
   "c": [
    [
+    "Jeff Childs",
+    "Fingerblasters",
+    3.31,
+    3.4
+   ],
+   [
     "Fred James",
     "We Made The Cut",
     2.76,
@@ -98,32 +104,26 @@
     "Bigg Darts",
     1.85,
     1.91
-   ],
-   [
-    "Dashay Earlsey",
-    "Water Off",
-    2.62,
-    2.66
    ]
   ],
   "x": [
+   [
+    "Jeff Childs",
+    "Fingerblasters",
+    29.91,
+    30.66
+   ],
+   [
+    "Justin Southwick",
+    "Satchel Of Richards",
+    21.83,
+    22.48
+   ],
    [
     "Luis Rodriguez",
     "We Made The Cut",
     21.25,
     21.82
-   ],
-   [
-    "Scott Ingham",
-    "Bigg Darts",
-    18.72,
-    19.27
-   ],
-   [
-    "Nick Wahal",
-    "Ryans Renegades",
-    20.73,
-    21.12
    ]
   ]
  },
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-10T05:50:03Z"
+ "updated": "2026-12-10T23:06:23Z"
 }

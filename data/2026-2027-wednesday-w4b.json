@@ -120,16 +120,16 @@
     1.86
    ],
    [
-    "Brent Ayers",
-    "OGs",
-    2.14,
-    2.2
-   ],
-   [
     "Jim Gates",
     "Gameday",
     1.64,
     1.7
+   ],
+   [
+    "Brent Ayers",
+    "OGs",
+    2.14,
+    2.2
    ]
   ],
   "x": [
@@ -455,21 +455,6 @@
    0
   ],
   [
-   "Mike Ribis",
-   "Gameday",
-   1.92,
-   30,
-   7,
-   6,
-   1,
-   0,
-   8,
-   5,
-   0,
-   0,
-   1
-  ],
-  [
    "Tom Clark",
    "Yearoff",
    1.92,
@@ -483,6 +468,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Mike Ribis",
+   "Gameday",
+   1.92,
+   30,
+   7,
+   6,
+   1,
+   0,
+   8,
+   5,
+   0,
+   0,
+   1
   ],
   [
    "Jake Calabrese",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-10T05:49:44Z"
+ "updated": "2026-12-10T23:06:02Z"
 }

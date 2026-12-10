@@ -172,16 +172,16 @@
     1.54
    ],
    [
-    "Julie Stipulski",
-    "Chicks And Dicks",
-    1.36,
-    1.43
-   ],
-   [
     "Zach Zeek Smith",
     "Is It In",
     2.23,
     2.3
+   ],
+   [
+    "Julie Stipulski",
+    "Chicks And Dicks",
+    1.36,
+    1.43
    ]
   ],
   "x": [
@@ -297,21 +297,6 @@
    0
   ],
   [
-   "Zach Zeek Smith",
-   "Is It In",
-   2.3,
-   30,
-   17,
-   5,
-   0,
-   0,
-   8,
-   4,
-   3,
-   0,
-   0
-  ],
-  [
    "Chris Contrera",
    "AM Lumber",
    2.3,
@@ -323,6 +308,21 @@
    5,
    3,
    0,
+   0,
+   0
+  ],
+  [
+   "Zach Zeek Smith",
+   "Is It In",
+   2.3,
+   30,
+   17,
+   5,
+   0,
+   0,
+   8,
+   4,
+   3,
    0,
    0
   ],
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    2.0,
@@ -517,6 +502,21 @@
    0,
    8,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
    1,
    0,
    0
@@ -1559,18 +1559,6 @@
    18
   ],
   [
-   "Scott Tartaglia",
-   "New Wave",
-   17.68,
-   40,
-   7,
-   0,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Pat Turco",
    "Trippin On Trips",
    17.68,
@@ -1581,6 +1569,18 @@
    0,
    1,
    11
+  ],
+  [
+   "Scott Tartaglia",
+   "New Wave",
+   17.68,
+   40,
+   7,
+   0,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Dale Pickens",
@@ -1787,18 +1787,6 @@
    7
   ],
   [
-   "Christopher Welling",
-   "Chicks And Dicks",
-   15.23,
-   12,
-   0,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Joey Tortora",
    "Points And Pints",
    15.23,
@@ -1809,6 +1797,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Christopher Welling",
+   "Chicks And Dicks",
+   15.23,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "Kevin Moses",
@@ -2823,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-10T05:49:26Z"
+ "updated": "2026-12-10T23:05:41Z"
 }
