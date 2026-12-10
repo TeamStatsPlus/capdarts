@@ -114,42 +114,42 @@
  "improved": {
   "c": [
    [
-    "Bryan McCarrell",
-    "Bulls And Brews",
-    1.38,
-    1.45
-   ],
-   [
-    "Robin Guerrieri",
-    "3 Guys And A Girl",
-    1.68,
-    1.74
-   ],
-   [
     "Andrew Bochetto",
     "Sloppy Darts",
     1.57,
     1.62
+   ],
+   [
+    "Brendan Sheerwood",
+    "Dirty O Boys",
+    1.84,
+    1.88
+   ],
+   [
+    "Chuck Marchbanks",
+    "Bad Boys",
+    1.74,
+    1.78
    ]
   ],
   "x": [
-   [
-    "Sara Williams",
-    "Bulls And Brews",
-    18.15,
-    18.7
-   ],
-   [
-    "Robert Gare",
-    "3 Guys And A Girl",
-    17.39,
-    17.89
-   ],
    [
     "Hernandez Michael",
     "Goodlife",
     15.35,
     15.8
+   ],
+   [
+    "Richard Pecorino",
+    "Caps N Plaids",
+    19.48,
+    19.92
+   ],
+   [
+    "Erick Ramos",
+    "Goodlife",
+    19.62,
+    20.06
    ]
   ]
  },
@@ -157,7 +157,7 @@
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   2.63,
+   2.6,
    30,
    19,
    8,
@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Steve Wright",
-   "Bad Boys",
-   2.07,
-   3,
-   0,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Brian Harrington",
    "Sloppy Darts",
    2.07,
@@ -350,16 +335,16 @@
    0
   ],
   [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   2.05,
-   27,
-   9,
-   12,
+   "Steve Wright",
+   "Bad Boys",
+   2.07,
+   3,
+   0,
    1,
    0,
-   4,
-   9,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -375,6 +360,21 @@
    0,
    2,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   2.05,
+   27,
+   9,
+   12,
+   1,
+   0,
+   4,
+   9,
    0,
    0,
    0
@@ -397,7 +397,7 @@
   [
    "Queron Jenkins",
    "Bulls And Brews",
-   1.99,
+   1.98,
    30,
    6,
    7,
@@ -590,21 +590,6 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "3 Guys And A Girl",
-   1.74,
-   30,
-   6,
-   13,
-   0,
-   0,
-   8,
-   1,
-   1,
-   0,
-   1
-  ],
-  [
    "Pete Guerrieri",
    "3 Guys And A Girl",
    1.73,
@@ -615,21 +600,6 @@
    0,
    3,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Darrin Costantini",
-   "Bad Boys",
-   1.71,
-   12,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
    0,
    0,
    0
@@ -646,6 +616,21 @@
    5,
    4,
    1,
+   0,
+   0
+  ],
+  [
+   "Darrin Costantini",
+   "Bad Boys",
+   1.71,
+   12,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
    0,
    0
   ],
@@ -680,19 +665,19 @@
    0
   ],
   [
-   "Andrew Bochetto",
-   "Sloppy Darts",
-   1.62,
+   "Robin Guerrieri",
+   "3 Guys And A Girl",
+   1.68,
    30,
-   5,
-   10,
+   6,
+   13,
    0,
    0,
    8,
-   3,
+   1,
+   1,
    0,
-   0,
-   0
+   1
   ],
   [
    "Ashley Samuelson",
@@ -705,6 +690,21 @@
    0,
    6,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Andrew Bochetto",
+   "Sloppy Darts",
+   1.62,
+   30,
+   5,
+   10,
+   0,
+   0,
+   8,
+   3,
    0,
    0,
    0
@@ -785,21 +785,6 @@
    0
   ],
   [
-   "Bryan McCarrell",
-   "Bulls And Brews",
-   1.45,
-   30,
-   5,
-   7,
-   0,
-   1,
-   5,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Jake Ference",
    "Caps N Plaids",
    1.43,
@@ -826,6 +811,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Bryan McCarrell",
+   "Bulls And Brews",
+   1.41,
+   30,
+   5,
+   7,
+   0,
+   1,
+   5,
+   3,
+   1,
    0,
    0
   ],
@@ -918,7 +918,7 @@
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   23.86,
+   23.69,
    40,
    19,
    8,
@@ -1086,7 +1086,7 @@
   [
    "Queron Jenkins",
    "Bulls And Brews",
-   18.71,
+   18.59,
    40,
    9,
    2,
@@ -1094,18 +1094,6 @@
    0,
    0,
    21
-  ],
-  [
-   "Sara Williams",
-   "Bulls And Brews",
-   18.7,
-   32,
-   11,
-   5,
-   0,
-   0,
-   0,
-   6
   ],
   [
    "Steve Wright",
@@ -1118,6 +1106,18 @@
    0,
    0,
    1
+  ],
+  [
+   "Sara Williams",
+   "Bulls And Brews",
+   18.46,
+   32,
+   11,
+   5,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "Ed Goodell",
@@ -1146,7 +1146,7 @@
   [
    "Robert Gare",
    "3 Guys And A Girl",
-   17.89,
+   17.68,
    40,
    9,
    1,
@@ -1154,18 +1154,6 @@
    0,
    0,
    13
-  ],
-  [
-   "Chuck Marchbanks",
-   "Bad Boys",
-   17.63,
-   36,
-   5,
-   0,
-   0,
-   0,
-   0,
-   12
   ],
   [
    "Jonathan Ling",
@@ -1180,16 +1168,16 @@
    2
   ],
   [
-   "Jake Boudrez",
-   "Bulls And Brews",
-   17.47,
-   40,
-   7,
-   2,
+   "Chuck Marchbanks",
+   "Bad Boys",
+   17.63,
+   36,
+   5,
    0,
    0,
    0,
-   8
+   0,
+   12
   ],
   [
    "Tim Rogers",
@@ -1202,6 +1190,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Jake Boudrez",
+   "Bulls And Brews",
+   17.15,
+   40,
+   7,
+   2,
+   0,
+   0,
+   0,
+   8
   ],
   [
    "Brendan Sheerwood",
@@ -1230,7 +1230,7 @@
   [
    "Pete Guerrieri",
    "3 Guys And A Girl",
-   16.98,
+   16.85,
    40,
    5,
    2,
@@ -1242,7 +1242,7 @@
   [
    "Robin Guerrieri",
    "3 Guys And A Girl",
-   16.91,
+   16.71,
    40,
    6,
    3,
@@ -1434,7 +1434,7 @@
   [
    "Bryan McCarrell",
    "Bulls And Brews",
-   13.8,
+   13.57,
    40,
    2,
    1,
@@ -2083,5 +2083,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-09T15:04:09Z"
+ "updated": "2026-12-10T05:49:18Z"
 }

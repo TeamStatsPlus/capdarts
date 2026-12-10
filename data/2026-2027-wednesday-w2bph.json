@@ -6,150 +6,150 @@
  "standings": [
   [
    "Cheers For Bad Darts",
-   86,
-   49
+   95,
+   55
   ],
   [
    "Dem BOYZ",
-   74,
-   46
+   83,
+   52
   ],
   [
    "Carpet Cleaners",
-   66,
-   54
+   72,
+   63
   ],
   [
    "Brighton Bruins",
-   71,
-   64
-  ],
-  [
-   "Squishy Business",
-   52,
-   53
+   77,
+   73
   ],
   [
    "Where The Bacon",
-   52,
-   53
+   61,
+   59
+  ],
+  [
+   "Squishy Business",
+   60,
+   60
   ],
   [
    "We Dem Boyz",
-   66,
-   69
+   73,
+   77
   ],
   [
    "Tony And Julian",
-   28,
-   107
+   34,
+   116
   ]
  ],
  "results": [
   [
-   "We Dem Boyz",
-   "Tony And Julian",
-   "12/02/2026",
-   9,
-   13,
-   2
-  ],
-  [
    "Cheers For Bad Darts",
-   "Brighton Bruins",
-   "12/02/2026",
+   "Tony And Julian",
+   "12/09/2026",
+   10,
    9,
-   12,
-   3
+   6
   ],
   [
-   "Carpet Cleaners",
    "Dem BOYZ",
-   "12/02/2026",
+   "Brighton Bruins",
+   "12/09/2026",
+   10,
    9,
+   6
+  ],
+  [
+   "Where The Bacon",
+   "Carpet Cleaners",
+   "12/09/2026",
+   10,
+   9,
+   6
+  ],
+  [
+   "Squishy Business",
+   "We Dem Boyz",
+   "12/09/2026",
+   10,
    8,
    7
   ],
   [
-   "Dem BOYZ",
-   "Carpet Cleaners",
-   "12/02/2026",
-   9,
-   7,
-   8
-  ],
-  [
-   "Squishy Business",
-   "Dem BOYZ",
-   "11/18/2026",
-   8,
-   7,
-   8
-  ],
-  [
-   "Where The Bacon",
    "We Dem Boyz",
-   "11/18/2026",
-   8,
-   4,
-   11
+   "Squishy Business",
+   "12/09/2026",
+   10,
+   7,
+   8
   ],
   [
    "Brighton Bruins",
-   "Cheers For Bad Darts",
-   "12/02/2026",
-   9,
-   3,
-   12
+   "Dem BOYZ",
+   "12/09/2026",
+   10,
+   6,
+   9
+  ],
+  [
+   "Carpet Cleaners",
+   "Where The Bacon",
+   "12/09/2026",
+   10,
+   6,
+   9
   ],
   [
    "Tony And Julian",
-   "We Dem Boyz",
-   "12/02/2026",
-   9,
-   2,
-   13
+   "Cheers For Bad Darts",
+   "12/09/2026",
+   10,
+   6,
+   9
   ]
  ],
  "improved": {
   "c": [
    [
-    "William Lupiani",
-    "Cheers For Bad Darts",
-    2.24,
-    2.44
+    "Carlton Smith",
+    "Where The Bacon",
+    3.6,
+    3.66
    ],
    [
-    "James Mitchell",
-    "Dem BOYZ",
-    2.78,
-    2.83
+    "Julian Diaz",
+    "Tony And Julian",
+    1.34,
+    1.37
    ],
    [
-    "Steven Haag",
-    "Carpet Cleaners",
-    2.3,
-    2.35
+    "Erika Mardo",
+    "Squishy Business",
+    3.27,
+    3.3
    ]
   ],
   "x": [
    [
-    "William Lupiani",
-    "Cheers For Bad Darts",
-    17.43,
-    18.35
+    "Julian Diaz",
+    "Tony And Julian",
+    12.71,
+    12.87
    ],
    [
     "Dave Coin",
     "We Dem Boyz",
-    20.75,
-    21.32
+    21.32,
+    21.46
    ],
    [
-    "Robyn Ralston",
-    "We Dem Boyz",
-    17.07,
-    17.54
+    "Archie Donaldson",
+    "Dem BOYZ",
+    21.33,
+    21.42
    ]
   ]
  },
@@ -157,30 +157,30 @@
   [
    "Carlton Smith",
    "Where The Bacon",
-   3.6,
-   6,
+   3.66,
+   12,
+   5,
    2,
    1,
-   1,
    0,
-   6,
-   1,
-   2,
+   10,
+   5,
+   5,
    0,
-   1
+   2
   ],
   [
    "Erika Mardo",
    "Squishy Business",
-   3.27,
-   42,
-   25,
+   3.3,
+   48,
+   29,
    1,
    5,
    0,
-   37,
+   46,
    19,
-   14,
+   18,
    3,
    3
   ],
@@ -202,14 +202,14 @@
   [
    "Shaun Stocking",
    "Cheers For Bad Darts",
-   2.96,
-   54,
-   28,
-   9,
+   2.94,
+   60,
+   31,
+   10,
    9,
    0,
-   40,
-   18,
+   49,
+   20,
    14,
    0,
    3
@@ -217,15 +217,15 @@
   [
    "James Mitchell",
    "Dem BOYZ",
-   2.83,
-   48,
-   18,
-   11,
+   2.79,
+   54,
+   21,
+   12,
    6,
    0,
-   23,
+   25,
    21,
-   8,
+   10,
    0,
    3
   ],
@@ -247,60 +247,60 @@
   [
    "Mark Sennett",
    "Brighton Bruins",
-   2.66,
-   48,
-   15,
-   13,
+   2.63,
+   54,
+   16,
+   14,
    5,
    0,
-   20,
+   22,
    10,
-   9,
+   10,
    0,
    1
   ],
   [
+   "Archie Donaldson",
+   "Dem BOYZ",
+   2.6,
+   54,
+   25,
+   7,
+   0,
+   0,
+   28,
+   14,
+   11,
+   0,
+   0
+  ],
+  [
    "Tom Ralston",
    "Carpet Cleaners",
-   2.6,
-   48,
-   19,
-   7,
-   2,
+   2.55,
+   54,
+   20,
+   9,
+   3,
    1,
-   27,
+   28,
    10,
    8,
    1,
    3
   ],
   [
-   "Archie Donaldson",
-   "Dem BOYZ",
-   2.6,
-   48,
-   23,
-   5,
-   0,
-   0,
-   25,
-   13,
-   9,
-   0,
-   0
-  ],
-  [
    "Dave Coin",
    "We Dem Boyz",
-   2.51,
-   54,
-   18,
-   10,
+   2.52,
+   60,
+   20,
+   11,
    2,
    0,
-   21,
-   13,
-   5,
+   25,
+   16,
+   7,
    0,
    1
   ],
@@ -322,15 +322,15 @@
   [
    "Travis Perry",
    "Brighton Bruins",
-   2.42,
-   54,
-   22,
+   2.4,
+   60,
+   24,
    8,
-   4,
+   5,
    0,
-   23,
+   24,
    13,
-   6,
+   7,
    0,
    0
   ],
@@ -352,14 +352,14 @@
   [
    "Steven Haag",
    "Carpet Cleaners",
-   2.35,
-   48,
-   16,
+   2.36,
+   54,
+   19,
    11,
    1,
    0,
-   22,
-   7,
+   24,
+   9,
    6,
    0,
    1
@@ -367,13 +367,13 @@
   [
    "Anthony Mineo",
    "Tony And Julian",
-   2.24,
-   54,
-   10,
+   2.22,
+   60,
+   13,
    0,
    2,
    0,
-   22,
+   26,
    9,
    6,
    0,
@@ -382,14 +382,14 @@
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   2.04,
-   48,
-   15,
-   11,
+   2.01,
+   54,
+   17,
+   12,
    2,
    0,
-   13,
-   8,
+   15,
+   9,
    5,
    0,
    1
@@ -397,14 +397,14 @@
   [
    "Jason Miles",
    "Cheers For Bad Darts",
-   2.03,
-   42,
-   15,
-   12,
+   1.99,
+   48,
+   17,
+   13,
    1,
    0,
-   16,
-   5,
+   17,
+   6,
    0,
    0,
    1
@@ -412,25 +412,25 @@
   [
    "Kelli Nash",
    "Where The Bacon",
-   1.91,
-   42,
-   11,
-   7,
+   1.9,
+   48,
+   12,
+   8,
    0,
    1,
    10,
-   5,
-   1,
+   6,
+   2,
    1,
    0
   ],
   [
    "Julie DiGrazia",
    "Squishy Business",
-   1.45,
-   42,
+   1.41,
+   48,
    2,
-   13,
+   15,
    0,
    0,
    7,
@@ -442,13 +442,13 @@
   [
    "Julian Diaz",
    "Tony And Julian",
-   1.34,
-   54,
+   1.37,
+   60,
    0,
-   2,
+   4,
    0,
    0,
-   10,
+   11,
    1,
    2,
    0,
@@ -459,38 +459,38 @@
   [
    "Erika Mardo",
    "Squishy Business",
-   28.04,
-   49,
-   24,
-   32,
+   28.08,
+   56,
+   28,
+   35,
    0,
    0,
-   6,
-   129
+   8,
+   146
   ],
   [
    "Carlton Smith",
    "Where The Bacon",
-   27.61,
+   27.0,
+   14,
    7,
+   6,
+   0,
+   0,
    2,
-   1,
-   0,
-   0,
-   1,
-   15
+   31
   ],
   [
    "Shaun Stocking",
    "Cheers For Bad Darts",
-   26.81,
-   63,
-   27,
-   22,
+   26.54,
+   70,
+   31,
+   25,
    0,
    0,
    15,
-   154
+   175
   ],
   [
    "Dave Wallace",
@@ -531,86 +531,86 @@
   [
    "Mark Sennett",
    "Brighton Bruins",
-   23.69,
-   56,
-   12,
-   18,
+   23.71,
+   63,
+   15,
+   20,
    0,
    0,
    1,
-   98
+   107
   ],
   [
    "James Mitchell",
    "Dem BOYZ",
-   23.14,
-   56,
+   23.13,
+   63,
    20,
-   9,
+   10,
    0,
    0,
    4,
-   117
+   128
   ],
   [
    "Tom Ralston",
    "Carpet Cleaners",
-   22.57,
-   56,
-   18,
+   22.29,
+   63,
+   20,
    19,
    0,
    0,
    0,
-   84
-  ],
-  [
-   "Archie Donaldson",
-   "Dem BOYZ",
-   21.33,
-   56,
-   13,
-   4,
-   0,
-   0,
-   2,
-   84
+   97
   ],
   [
    "Dave Coin",
    "We Dem Boyz",
-   21.32,
-   63,
-   21,
+   21.46,
+   70,
+   23,
    16,
    0,
    0,
    0,
-   98
+   110
+  ],
+  [
+   "Archie Donaldson",
+   "Dem BOYZ",
+   21.42,
+   63,
+   17,
+   5,
+   0,
+   0,
+   2,
+   90
   ],
   [
    "Steven Haag",
    "Carpet Cleaners",
-   20.7,
-   56,
+   20.73,
+   63,
    13,
    11,
    0,
    0,
    2,
-   64
+   74
   ],
   [
    "Travis Perry",
    "Brighton Bruins",
-   20.66,
-   63,
+   20.59,
+   70,
    18,
-   8,
+   11,
    0,
    0,
    0,
-   82
+   84
   ],
   [
    "William Lupiani",
@@ -625,76 +625,76 @@
    10
   ],
   [
-   "Jason Miles",
-   "Cheers For Bad Darts",
-   17.96,
-   49,
-   8,
-   4,
-   0,
-   0,
-   1,
-   36
-  ],
-  [
    "Anthony Mineo",
    "Tony And Julian",
-   17.95,
-   63,
+   17.88,
+   70,
    15,
    6,
    0,
    0,
    0,
-   59
+   66
+  ],
+  [
+   "Jason Miles",
+   "Cheers For Bad Darts",
+   17.79,
+   56,
+   8,
+   4,
+   0,
+   0,
+   2,
+   43
   ],
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   17.54,
-   56,
-   6,
-   3,
+   17.48,
+   63,
+   7,
+   5,
    0,
    0,
    0,
-   48
+   51
   ],
   [
    "Kelli Nash",
    "Where The Bacon",
-   16.88,
-   49,
+   16.8,
+   56,
    9,
    6,
    0,
    0,
    0,
-   40
+   46
   ],
   [
    "Julie DiGrazia",
    "Squishy Business",
-   13.51,
-   49,
+   13.43,
+   56,
    1,
    0,
    0,
    0,
    0,
-   14
+   15
   ],
   [
    "Julian Diaz",
    "Tony And Julian",
-   12.71,
-   63,
-   3,
+   12.87,
+   70,
+   6,
    0,
    0,
    0,
    0,
-   14
+   15
   ]
  ],
  "teams": [
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-09T15:04:33Z"
+ "updated": "2026-12-10T05:49:40Z"
 }

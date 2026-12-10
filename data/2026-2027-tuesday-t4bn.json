@@ -172,16 +172,16 @@
     1.54
    ],
    [
-    "Zach Zeek Smith",
-    "Is It In",
-    2.23,
-    2.3
-   ],
-   [
     "Julie Stipulski",
     "Chicks And Dicks",
     1.36,
     1.43
+   ],
+   [
+    "Zach Zeek Smith",
+    "Is It In",
+    2.23,
+    2.3
    ]
   ],
   "x": [
@@ -432,6 +432,21 @@
    0
   ],
   [
+   "Jose Santiago",
+   "Dartbags",
+   2.02,
+   30,
+   10,
+   7,
+   2,
+   0,
+   6,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Mike Bisig",
    "Trippin On Trips",
    2.02,
@@ -458,21 +473,6 @@
    2,
    5,
    3,
-   0,
-   0
-  ],
-  [
-   "Jose Santiago",
-   "Dartbags",
-   2.02,
-   30,
-   10,
-   7,
-   2,
-   0,
-   6,
-   6,
-   2,
    0,
    0
   ],
@@ -942,6 +942,21 @@
    0
   ],
   [
+   "Sean New Wave",
+   "New Wave",
+   1.54,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Bill Bradburn",
    "Truckin Bulls",
    1.54,
@@ -968,21 +983,6 @@
    1,
    1,
    1,
-   0,
-   0
-  ],
-  [
-   "Sean New Wave",
-   "New Wave",
-   1.54,
-   3,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ],
@@ -1559,18 +1559,6 @@
    18
   ],
   [
-   "Pat Turco",
-   "Trippin On Trips",
-   17.68,
-   32,
-   8,
-   1,
-   0,
-   0,
-   1,
-   11
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    17.68,
@@ -1581,6 +1569,18 @@
    0,
    0,
    16
+  ],
+  [
+   "Pat Turco",
+   "Trippin On Trips",
+   17.68,
+   32,
+   8,
+   1,
+   0,
+   0,
+   1,
+   11
   ],
   [
    "Dale Pickens",
@@ -1787,18 +1787,6 @@
    7
   ],
   [
-   "Joey Tortora",
-   "Points And Pints",
-   15.23,
-   40,
-   4,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Christopher Welling",
    "Chicks And Dicks",
    15.23,
@@ -1809,6 +1797,18 @@
    0,
    0,
    3
+  ],
+  [
+   "Joey Tortora",
+   "Points And Pints",
+   15.23,
+   40,
+   4,
+   0,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "Kevin Moses",
@@ -2823,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-09T15:04:18Z"
+ "updated": "2026-12-10T05:49:26Z"
 }

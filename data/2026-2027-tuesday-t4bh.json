@@ -530,21 +530,6 @@
    0
   ],
   [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mitch Jag",
    "Thats Bullshoot",
    1.45,
@@ -555,6 +540,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -605,6 +605,21 @@
    0
   ],
   [
+   "Jimmy Mietus",
+   "Team Name",
+   1.42,
+   27,
+   5,
+   3,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Debbie Olyer",
    "Gettin Looped",
    1.42,
@@ -631,21 +646,6 @@
    6,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Jimmy Mietus",
-   "Team Name",
-   1.42,
-   27,
-   5,
-   3,
-   0,
-   0,
-   2,
-   0,
-   1,
    0,
    0
   ],
@@ -1282,18 +1282,6 @@
    1
   ],
   [
-   "Debbie Lillie",
-   "Lady And The Tramps",
-   14.14,
-   36,
-   4,
-   0,
-   0,
-   0,
-   0,
-   7
-  ],
-  [
    "Rik Sawyer",
    "The Critters",
    14.14,
@@ -1304,6 +1292,18 @@
    0,
    1,
    8
+  ],
+  [
+   "Debbie Lillie",
+   "Lady And The Tramps",
+   14.14,
+   36,
+   4,
+   0,
+   0,
+   0,
+   0,
+   7
   ],
   [
    "Fiona Nelson",
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-09T15:04:15Z"
+ "updated": "2026-12-10T05:49:21Z"
 }

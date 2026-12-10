@@ -120,16 +120,16 @@
     2.48
    ],
    [
-    "Matt Ferugia",
-    "APA",
-    2.09,
-    2.12
-   ],
-   [
     "Hector Hernandez",
     "Kookeez Krumble",
     2.47,
     2.5
+   ],
+   [
+    "Shaun Stocking",
+    "CHEERS",
+    3.13,
+    3.16
    ]
   ],
   "x": [
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-09T01:56:27Z"
+ "updated": "2026-12-10T05:48:53Z"
 }

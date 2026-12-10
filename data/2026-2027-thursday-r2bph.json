@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:05:13Z",
+ "updated": "2026-12-10T05:50:22Z",
  "standings": [
   [
    "No Clue",
@@ -353,21 +353,6 @@
    1
   ],
   [
-   "Kirk Santelli",
-   "DoubleIn StumbleOut",
-   2.68,
-   48,
-   18,
-   7,
-   5,
-   0,
-   35,
-   6,
-   6,
-   0,
-   2
-  ],
-  [
    "Kevin DeHollander",
    "Draw Two",
    2.68,
@@ -381,6 +366,21 @@
    9,
    0,
    0
+  ],
+  [
+   "Kirk Santelli",
+   "DoubleIn StumbleOut",
+   2.68,
+   48,
+   18,
+   7,
+   5,
+   0,
+   35,
+   6,
+   6,
+   0,
+   2
   ],
   [
    "Anthony Kelly",
@@ -548,21 +548,6 @@
    1
   ],
   [
-   "Jamie Love",
-   "Draw Two",
-   2.38,
-   42,
-   6,
-   13,
-   2,
-   0,
-   17,
-   4,
-   7,
-   0,
-   3
-  ],
-  [
    "Scott King",
    "Scotts On The Rocks",
    2.38,
@@ -576,6 +561,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Jamie Love",
+   "Draw Two",
+   2.38,
+   42,
+   6,
+   13,
+   2,
+   0,
+   17,
+   4,
+   7,
+   0,
+   3
   ],
   [
    "Chris Contrera",
@@ -1138,12 +1138,6 @@
  "improved": {
   "c": [
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
-   ],
-   [
     "Carlton Smith",
     "Revenge",
     3.19,
@@ -1154,6 +1148,12 @@
     "Wags To Richs",
     1.71,
     1.77
+   ],
+   [
+    "Kevin DeHollander",
+    "Draw Two",
+    2.62,
+    2.68
    ]
   ],
   "x": [
@@ -1170,10 +1170,10 @@
     24.3
    ],
    [
-    "Mike Ronzo",
-    "Tag Team Tami",
-    19.43,
-    19.74
+    "Jason Arena",
+    "Throwing Shade",
+    20.75,
+    21.06
    ]
   ]
  },
