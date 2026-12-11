@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:06:44Z",
+ "updated": "2026-12-11T12:09:05Z",
  "standings": [
   [
    "No Clue",
@@ -8,13 +8,18 @@
   ],
   [
    "DoubleIn StumbleOut",
-   69,
-   51
+   77,
+   58
   ],
   [
    "Revenge",
-   76,
-   59
+   85,
+   65
+  ],
+  [
+   "Draw Two",
+   68,
+   52
   ],
   [
    "Scotts On The Rocks",
@@ -23,111 +28,114 @@
   ],
   [
    "Dart Bags T",
-   72,
-   63
-  ],
-  [
-   "Draw Two",
-   55,
-   50
+   79,
+   71
   ],
   [
    "Handjobs4thehomeless",
-   69,
-   66
+   79,
+   71
   ],
   [
    "Throwing Shade",
-   67,
-   68
-  ],
-  [
-   "Throw Bros",
-   66,
-   69
+   75,
+   75
   ],
   [
    "Wags To Richs",
-   66,
-   69
+   73,
+   77
   ],
   [
-   "Tag Team Tami",
-   51,
-   69
-  ],
-  [
-   "Never Trust A Dart",
-   57,
+   "Throw Bros",
+   72,
    78
   ],
   [
    "Retreat",
-   49,
-   71
+   56,
+   79
+  ],
+  [
+   "Tag Team Tami",
+   56,
+   79
+  ],
+  [
+   "Never Trust A Dart",
+   59,
+   91
   ],
   [
    "TakingNamesTakingAim",
-   44,
-   76
+   52,
+   83
   ]
  ],
  "results": [
   [
-   "Revenge",
-   "Retreat",
-   "12/03/2026",
-   9,
-   11,
-   4
-  ],
-  [
-   "Wags To Richs",
-   "Never Trust A Dart",
-   "12/03/2026",
-   9,
-   10,
-   5
-  ],
-  [
    "Draw Two",
-   "Dart Bags T",
-   "12/03/2026",
-   9,
+   "Never Trust A Dart",
+   "12/10/2026",
+   10,
+   13,
+   2
+  ],
+  [
+   "Handjobs4thehomeless",
+   "Tag Team Tami",
+   "12/10/2026",
+   10,
    10,
    5
   ],
   [
-   "Tag Team Tami",
-   "No Clue",
-   "12/03/2026",
-   9,
-   9,
-   6
-  ],
-  [
-   "Throwing Shade",
-   "TakingNamesTakingAim",
-   "12/03/2026",
-   9,
+   "Revenge",
+   "Throw Bros",
+   "12/10/2026",
+   10,
    9,
    6
   ],
   [
    "DoubleIn StumbleOut",
-   "Scotts On The Rocks",
-   "12/03/2026",
-   9,
+   "Dart Bags T",
+   "12/10/2026",
+   10,
    8,
    7
   ],
   [
-   "Throw Bros",
-   "Handjobs4thehomeless",
-   "12/03/2026",
-   9,
+   "Throwing Shade",
+   "Wags To Richs",
+   "12/10/2026",
+   10,
    8,
    7
+  ],
+  [
+   "TakingNamesTakingAim",
+   "Retreat",
+   "12/10/2026",
+   10,
+   8,
+   7
+  ],
+  [
+   "Dart Bags T",
+   "DoubleIn StumbleOut",
+   "12/10/2026",
+   10,
+   7,
+   8
+  ],
+  [
+   "Retreat",
+   "TakingNamesTakingAim",
+   "12/10/2026",
+   10,
+   7,
+   8
   ],
   [
    "Scotts On The Rocks",
@@ -138,10 +146,10 @@
    8
   ],
   [
-   "Handjobs4thehomeless",
-   "Throw Bros",
-   "12/03/2026",
-   9,
+   "Wags To Richs",
+   "Throwing Shade",
+   "12/10/2026",
+   10,
    7,
    8
   ],
@@ -154,36 +162,28 @@
    9
   ],
   [
-   "TakingNamesTakingAim",
-   "Throwing Shade",
-   "12/03/2026",
-   9,
+   "Throw Bros",
+   "Revenge",
+   "12/10/2026",
+   10,
    6,
    9
   ],
   [
-   "Dart Bags T",
-   "Draw Two",
-   "12/03/2026",
-   9,
+   "Tag Team Tami",
+   "Handjobs4thehomeless",
+   "12/10/2026",
+   10,
    5,
    10
   ],
   [
    "Never Trust A Dart",
-   "Wags To Richs",
-   "12/03/2026",
-   9,
-   5,
-   10
-  ],
-  [
-   "Retreat",
-   "Revenge",
-   "12/03/2026",
-   9,
-   4,
-   11
+   "Draw Two",
+   "12/10/2026",
+   10,
+   2,
+   13
   ]
  ],
  "cricket": [
@@ -205,32 +205,62 @@
   [
    "Carlton Smith",
    "Revenge",
-   3.25,
-   54,
-   27,
+   3.27,
+   60,
+   32,
    10,
    4,
    2,
-   42,
-   21,
-   16,
+   48,
+   25,
+   18,
    0,
    3
   ],
   [
+   "Tim Hayes",
+   "Handjobs4thehomeless",
+   3.15,
+   6,
+   3,
+   0,
+   2,
+   0,
+   4,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
    "Rich Allen",
    "Wags To Richs",
-   3.13,
-   54,
-   24,
+   3.1,
+   60,
+   27,
    5,
    10,
    1,
-   42,
+   45,
+   17,
    14,
-   13,
    0,
    3
+  ],
+  [
+   "Jamie Labbate",
+   "DoubleIn StumbleOut",
+   3.08,
+   6,
+   3,
+   1,
+   1,
+   0,
+   3,
+   3,
+   4,
+   0,
+   0
   ],
   [
    "Kieron Bussom",
@@ -265,15 +295,15 @@
   [
    "Matt Wagner",
    "Handjobs4thehomeless",
-   2.86,
-   48,
-   15,
-   10,
+   2.88,
+   54,
+   17,
+   12,
    2,
    0,
-   26,
-   18,
-   7,
+   31,
+   19,
+   8,
    0,
    0
   ],
@@ -308,6 +338,21 @@
    1
   ],
   [
+   "Kevin DeHollander",
+   "Draw Two",
+   2.72,
+   48,
+   27,
+   1,
+   1,
+   1,
+   27,
+   10,
+   13,
+   0,
+   0
+  ],
+  [
    "Scott Etter",
    "Scotts On The Rocks",
    2.72,
@@ -321,21 +366,6 @@
    10,
    2,
    3
-  ],
-  [
-   "Daniel Purpura",
-   "Retreat",
-   2.69,
-   48,
-   18,
-   4,
-   1,
-   0,
-   28,
-   14,
-   6,
-   0,
-   1
   ],
   [
    "Mike Georgetti",
@@ -353,34 +383,49 @@
    0
   ],
   [
-   "Kevin DeHollander",
-   "Draw Two",
-   2.68,
-   42,
-   22,
-   0,
-   1,
-   1,
-   22,
-   9,
-   9,
-   0,
-   0
-  ],
-  [
    "Kirk Santelli",
    "DoubleIn StumbleOut",
-   2.68,
-   48,
-   18,
-   7,
+   2.67,
+   54,
+   20,
+   8,
    5,
    0,
-   35,
-   6,
+   41,
+   8,
    6,
    0,
    2
+  ],
+  [
+   "Erica Wall",
+   "TakingNamesTakingAim",
+   2.66,
+   54,
+   21,
+   3,
+   4,
+   0,
+   37,
+   14,
+   7,
+   2,
+   1
+  ],
+  [
+   "Daniel Purpura",
+   "Retreat",
+   2.65,
+   54,
+   20,
+   5,
+   1,
+   0,
+   30,
+   16,
+   6,
+   0,
+   1
   ],
   [
    "Anthony Kelly",
@@ -398,34 +443,34 @@
    2
   ],
   [
-   "Erica Wall",
-   "TakingNamesTakingAim",
-   2.63,
-   48,
-   19,
-   2,
-   3,
-   0,
-   32,
-   13,
-   7,
-   2,
-   0
-  ],
-  [
    "Shawn Bentley",
    "Throwing Shade",
-   2.62,
-   54,
-   22,
-   11,
+   2.58,
+   60,
+   24,
+   12,
    4,
    1,
-   31,
+   36,
    14,
    15,
    0,
    0
+  ],
+  [
+   "Mark Sennett",
+   "Dart Bags T",
+   2.57,
+   54,
+   24,
+   6,
+   4,
+   0,
+   35,
+   11,
+   9,
+   1,
+   1
   ],
   [
    "Todd Wagner",
@@ -458,49 +503,19 @@
    0
   ],
   [
-   "Mark Sennett",
-   "Dart Bags T",
-   2.54,
-   48,
-   23,
-   5,
-   2,
-   0,
-   30,
-   8,
-   5,
-   1,
-   0
-  ],
-  [
    "Will Zimmer",
    "Throw Bros",
-   2.46,
-   12,
-   4,
-   0,
-   0,
-   0,
+   2.51,
+   18,
    5,
-   2,
+   1,
+   1,
+   0,
+   8,
    3,
+   6,
    1,
    0
-  ],
-  [
-   "Eric Porte",
-   "Never Trust A Dart",
-   2.44,
-   54,
-   19,
-   7,
-   3,
-   1,
-   30,
-   10,
-   4,
-   1,
-   1
   ],
   [
    "Jason Bateman",
@@ -518,34 +533,49 @@
    0
   ],
   [
-   "Archie Donaldson",
-   "Revenge",
-   2.42,
-   54,
-   19,
-   12,
-   1,
-   1,
-   24,
-   7,
-   6,
-   1,
-   0
-  ],
-  [
    "Alexander Blake",
    "Dart Bags T",
-   2.4,
-   54,
-   16,
-   13,
+   2.41,
+   60,
+   18,
+   14,
    2,
    0,
    22,
-   12,
-   8,
+   13,
+   9,
    0,
    1
+  ],
+  [
+   "Archie Donaldson",
+   "Revenge",
+   2.39,
+   60,
+   19,
+   15,
+   1,
+   1,
+   24,
+   8,
+   7,
+   1,
+   1
+  ],
+  [
+   "Jamie Love",
+   "Draw Two",
+   2.38,
+   48,
+   9,
+   16,
+   3,
+   0,
+   20,
+   5,
+   8,
+   0,
+   3
   ],
   [
    "Scott King",
@@ -563,76 +593,76 @@
    1
   ],
   [
-   "Jamie Love",
-   "Draw Two",
-   2.38,
-   42,
-   6,
-   13,
-   2,
-   0,
-   17,
-   4,
+   "Eric Porte",
+   "Never Trust A Dart",
+   2.37,
+   60,
+   19,
    7,
-   0,
-   3
-  ],
-  [
-   "Chris Contrera",
-   "Throw Bros",
-   2.23,
-   42,
-   7,
-   7,
-   2,
-   0,
-   16,
-   6,
-   2,
-   0,
-   0
+   3,
+   1,
+   32,
+   10,
+   5,
+   1,
+   1
   ],
   [
    "Jason Arena",
    "Throwing Shade",
-   2.2,
-   54,
-   17,
+   2.28,
+   60,
+   20,
    12,
    2,
    0,
-   15,
-   9,
-   8,
+   19,
+   11,
+   10,
    0,
    1
   ],
   [
-   "John Salamone",
+   "Mike Ronzo",
    "Tag Team Tami",
-   2.19,
+   2.25,
    48,
+   10,
+   6,
+   4,
+   0,
+   19,
    13,
-   5,
-   0,
-   0,
-   18,
-   11,
-   8,
+   10,
    0,
    0
   ],
   [
-   "Mike Ronzo",
-   "Tag Team Tami",
-   2.18,
-   42,
+   "Chris Contrera",
+   "Throw Bros",
+   2.24,
+   48,
    9,
-   5,
+   7,
+   2,
+   0,
+   18,
+   7,
    3,
    0,
-   16,
-   13,
+   0
+  ],
+  [
+   "John Salamone",
+   "Tag Team Tami",
+   2.22,
+   54,
+   15,
+   6,
+   0,
+   0,
+   18,
+   14,
    8,
    0,
    0
@@ -640,13 +670,13 @@
   [
    "Brandon Wheeler",
    "Never Trust A Dart",
-   2.16,
-   54,
+   2.15,
+   60,
    15,
    8,
-   2,
+   3,
    0,
-   23,
+   24,
    13,
    5,
    0,
@@ -670,15 +700,15 @@
   [
    "Alyxandria Weaver",
    "Retreat",
-   1.89,
-   42,
-   4,
-   9,
+   1.93,
+   48,
+   6,
+   10,
    0,
    0,
-   21,
+   22,
    3,
-   0,
+   1,
    0,
    1
   ],
@@ -686,9 +716,9 @@
    "Carol Bartell",
    "Wags To Richs",
    1.77,
-   54,
+   60,
    8,
-   12,
+   15,
    0,
    0,
    11,
@@ -700,14 +730,14 @@
   [
    "Jessica Mitrano",
    "TakingNamesTakingAim",
-   1.47,
-   36,
-   2,
-   7,
+   1.48,
+   42,
+   4,
+   8,
    0,
    0,
    5,
-   0,
+   1,
    1,
    0,
    0
@@ -717,26 +747,26 @@
   [
    "Carlton Smith",
    "Revenge",
-   28.21,
-   63,
-   24,
-   37,
+   28.28,
+   70,
+   25,
+   42,
    1,
    1,
-   5,
-   132
+   6,
+   143
   ],
   [
    "Rich Allen",
    "Wags To Richs",
-   28.1,
-   63,
-   27,
-   57,
+   27.83,
+   70,
+   30,
+   59,
    0,
    0,
    2,
-   155
+   176
   ],
   [
    "Kieron Bussom",
@@ -763,6 +793,18 @@
    12
   ],
   [
+   "Matt Wagner",
+   "Handjobs4thehomeless",
+   24.42,
+   63,
+   20,
+   1,
+   0,
+   0,
+   14,
+   134
+  ],
+  [
    "Anthony Kelly",
    "Throw Bros",
    24.3,
@@ -775,40 +817,16 @@
    102
   ],
   [
-   "Matt Wagner",
-   "Handjobs4thehomeless",
-   24.23,
-   56,
-   16,
-   1,
-   0,
-   0,
-   12,
-   115
-  ],
-  [
    "Kirk Santelli",
    "DoubleIn StumbleOut",
-   24.21,
-   56,
-   21,
-   17,
+   24.24,
+   63,
+   23,
+   19,
    0,
    0,
    1,
-   98
-  ],
-  [
-   "Will Zimmer",
-   "Throw Bros",
-   24.08,
-   14,
-   3,
-   5,
-   0,
-   0,
-   1,
-   20
+   112
   ],
   [
    "Andy Georgetti",
@@ -825,14 +843,38 @@
   [
    "Daniel Purpura",
    "Retreat",
-   23.79,
-   56,
-   14,
-   11,
+   23.39,
+   63,
+   15,
+   12,
    0,
    0,
+   6,
+   120
+  ],
+  [
+   "Will Zimmer",
+   "Throw Bros",
+   23.33,
+   21,
+   4,
    5,
-   109
+   0,
+   0,
+   2,
+   27
+  ],
+  [
+   "Jamie Labbate",
+   "DoubleIn StumbleOut",
+   22.98,
+   7,
+   1,
+   1,
+   0,
+   0,
+   0,
+   14
   ],
   [
    "Sean Liddle",
@@ -849,38 +891,50 @@
   [
    "Mark Sennett",
    "Dart Bags T",
-   22.77,
-   56,
-   11,
-   23,
+   22.79,
+   63,
+   13,
+   25,
    0,
    0,
    0,
-   85
+   96
   ],
   [
    "Alexander Blake",
    "Dart Bags T",
-   22.42,
-   63,
-   19,
-   15,
+   22.53,
+   70,
+   21,
+   17,
    0,
    0,
-   0,
-   99
+   1,
+   110
   ],
   [
    "Erica Wall",
    "TakingNamesTakingAim",
-   22.39,
-   56,
-   16,
-   10,
+   22.45,
+   63,
+   19,
+   12,
    0,
    0,
+   2,
+   129
+  ],
+  [
+   "Tim Hayes",
+   "Handjobs4thehomeless",
+   22.45,
+   7,
    1,
-   115
+   0,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "Scott Etter",
@@ -921,14 +975,26 @@
   [
    "Shawn Bentley",
    "Throwing Shade",
-   21.95,
-   63,
-   12,
+   21.89,
+   70,
+   13,
    6,
    1,
    0,
    5,
-   83
+   96
+  ],
+  [
+   "Kevin DeHollander",
+   "Draw Two",
+   21.65,
+   56,
+   11,
+   10,
+   0,
+   0,
+   1,
+   71
   ],
   [
    "Andy Horton",
@@ -943,16 +1009,16 @@
    8
   ],
   [
-   "Kevin DeHollander",
+   "Jamie Love",
    "Draw Two",
-   21.34,
-   49,
-   9,
-   8,
+   21.37,
+   56,
+   16,
+   7,
    0,
    0,
    1,
-   58
+   68
   ],
   [
    "Scott King",
@@ -967,52 +1033,52 @@
    83
   ],
   [
-   "Jamie Love",
-   "Draw Two",
-   21.11,
-   49,
-   13,
-   4,
+   "Archie Donaldson",
+   "Revenge",
+   21.13,
+   70,
+   14,
+   8,
    0,
    0,
-   1,
-   56
+   2,
+   98
   ],
   [
    "Jason Arena",
    "Throwing Shade",
-   21.06,
-   63,
-   16,
+   21.09,
+   70,
+   18,
    3,
    0,
    0,
-   4,
-   90
+   5,
+   105
   ],
   [
-   "Archie Donaldson",
-   "Revenge",
-   20.99,
-   63,
+   "Chris Contrera",
+   "Throw Bros",
+   20.96,
+   56,
+   12,
    11,
-   7,
    0,
    0,
-   2,
-   87
+   0,
+   67
   ],
   [
    "John Salamone",
    "Tag Team Tami",
-   20.92,
-   56,
-   13,
-   14,
+   20.95,
+   63,
+   15,
+   15,
    0,
    0,
    0,
-   74
+   83
   ],
   [
    "Travis Perry",
@@ -1027,52 +1093,40 @@
    9
   ],
   [
-   "Chris Contrera",
-   "Throw Bros",
-   20.69,
-   49,
-   10,
-   9,
-   0,
-   0,
-   0,
-   58
-  ],
-  [
    "Mike Ronzo",
    "Tag Team Tami",
-   19.74,
-   49,
+   19.63,
+   56,
    9,
-   7,
+   9,
    0,
    0,
    0,
-   50
+   55
   ],
   [
    "Eric Porte",
    "Never Trust A Dart",
-   19.67,
-   63,
-   13,
+   19.53,
+   70,
+   14,
    3,
    0,
    0,
    1,
-   59
+   63
   ],
   [
    "Brandon Wheeler",
    "Never Trust A Dart",
-   18.74,
-   63,
-   10,
+   18.76,
+   70,
+   11,
    6,
    0,
    0,
-   5,
-   61
+   6,
+   68
   ],
   [
    "Jason Bateman",
@@ -1089,14 +1143,14 @@
   [
    "Alyxandria Weaver",
    "Retreat",
-   16.28,
-   49,
-   10,
+   16.48,
+   56,
+   12,
+   1,
    0,
    0,
    0,
-   0,
-   35
+   40
   ],
   [
    "Chris Dote",
@@ -1113,67 +1167,67 @@
   [
    "Carol Bartell",
    "Wags To Richs",
-   15.31,
-   63,
-   7,
+   15.24,
+   70,
+   8,
    3,
    0,
    0,
    0,
-   34
+   37
   ],
   [
    "Jessica Mitrano",
    "TakingNamesTakingAim",
-   13.67,
-   42,
-   0,
+   13.6,
+   49,
+   1,
    1,
    0,
    0,
    0,
-   14
+   17
   ]
  ],
  "improved": {
   "c": [
    [
-    "Kevin DeHollander",
-    "Draw Two",
-    2.62,
-    2.68
+    "Jason Arena",
+    "Throwing Shade",
+    2.2,
+    2.28
    ],
    [
-    "Carlton Smith",
-    "Revenge",
-    3.19,
-    3.25
+    "Mike Ronzo",
+    "Tag Team Tami",
+    2.18,
+    2.25
    ],
    [
-    "Carol Bartell",
-    "Wags To Richs",
-    1.71,
-    1.77
+    "Will Zimmer",
+    "Throw Bros",
+    2.46,
+    2.51
    ]
   ],
   "x": [
    [
-    "John Salamone",
-    "Tag Team Tami",
-    20.59,
-    20.92
+    "Kevin DeHollander",
+    "Draw Two",
+    21.34,
+    21.65
    ],
    [
-    "Anthony Kelly",
+    "Chris Contrera",
     "Throw Bros",
-    23.98,
-    24.3
+    20.69,
+    20.96
    ],
    [
-    "Jason Arena",
-    "Throwing Shade",
-    20.75,
-    21.06
+    "Jamie Love",
+    "Draw Two",
+    21.11,
+    21.37
    ]
   ]
  },

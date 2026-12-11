@@ -6,8 +6,8 @@
  "standings": [
   [
    "Who Darted",
-   76,
-   41
+   87,
+   43
   ],
   [
    "Ballsagna",
@@ -51,11 +51,19 @@
   ],
   [
    "Girls Wanna Have Fun",
-   42,
-   88
+   44,
+   99
   ]
  ],
  "results": [
+  [
+   "Who Darted",
+   "Girls Wanna Have Fun",
+   "12/10/2026",
+   11,
+   11,
+   2
+  ],
   [
    "Ballsagna",
    "No Bulls",
@@ -89,14 +97,6 @@
    6
   ],
   [
-   "Who Darted",
-   "Ballsagna",
-   "11/30/2026",
-   10,
-   6,
-   7
-  ],
-  [
    "Your In Treble",
    "Dark Sharts",
    "12/07/2026",
@@ -122,11 +122,11 @@
   ],
   [
    "Girls Wanna Have Fun",
-   "Dark Sharts",
-   "11/30/2026",
-   10,
-   3,
-   10
+   "Who Darted",
+   "12/10/2026",
+   11,
+   2,
+   11
   ],
   [
    "No Bulls",
@@ -160,6 +160,12 @@
   ],
   "x": [
    [
+    "Kendra Loya",
+    "Who Darted",
+    16.53,
+    17.16
+   ],
+   [
     "Todd Cornell",
     "Ballsagna",
     14.89,
@@ -170,12 +176,6 @@
     "Couples Terapy",
     12.99,
     13.09
-   ],
-   [
-    "Shawn Thurley",
-    "Your In Treble",
-    16.66,
-    16.74
    ]
   ]
  },
@@ -256,21 +256,6 @@
    0
   ],
   [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   1.79,
-   48,
-   10,
-   8,
-   0,
-   0,
-   7,
-   6,
-   3,
-   1,
-   0
-  ],
-  [
    "Nick Gatti",
    "Your In Treble",
    1.79,
@@ -288,16 +273,31 @@
   [
    "Benjamin Gill",
    "Who Darted",
-   1.76,
-   48,
+   1.75,
+   54,
+   19,
    18,
+   0,
+   0,
    14,
-   0,
-   0,
-   10,
    4,
    2,
    0,
+   0
+  ],
+  [
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   1.73,
+   54,
+   11,
+   8,
+   0,
+   0,
+   8,
+   6,
+   3,
+   1,
    0
   ],
   [
@@ -348,13 +348,13 @@
   [
    "Kendra Loya",
    "Who Darted",
-   1.57,
-   54,
-   15,
-   20,
+   1.54,
+   60,
+   19,
+   21,
    0,
    0,
-   9,
+   10,
    7,
    2,
    0,
@@ -526,6 +526,21 @@
    0
   ],
   [
+   "Kristen Hall",
+   "Girls Wanna Have Fun",
+   1.23,
+   66,
+   9,
+   11,
+   0,
+   0,
+   7,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
    "Rob Hall",
    "Girls Wanna Have Fun",
    1.21,
@@ -536,21 +551,6 @@
    0,
    2,
    0,
-   1,
-   0,
-   0
-  ],
-  [
-   "Kristen Hall",
-   "Girls Wanna Have Fun",
-   1.21,
-   60,
-   9,
-   10,
-   0,
-   0,
-   7,
-   3,
    1,
    0,
    0
@@ -648,28 +648,40 @@
    41
   ],
   [
-   "Benjamin Gill",
-   "Who Darted",
-   17.61,
-   56,
-   20,
-   3,
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   17.41,
+   63,
+   14,
+   0,
    0,
    0,
    0,
    31
   ],
   [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   17.45,
-   56,
-   14,
+   "Benjamin Gill",
+   "Who Darted",
+   17.39,
+   63,
+   21,
+   3,
    0,
    0,
    0,
+   33
+  ],
+  [
+   "Kendra Loya",
+   "Who Darted",
+   17.16,
+   70,
+   23,
+   4,
    0,
-   28
+   0,
+   0,
+   33
   ],
   [
    "Jason Miles",
@@ -742,18 +754,6 @@
    0,
    1,
    22
-  ],
-  [
-   "Kendra Loya",
-   "Who Darted",
-   16.53,
-   63,
-   18,
-   1,
-   0,
-   0,
-   0,
-   27
   ],
   [
    "Ed Rowland",
@@ -902,9 +902,9 @@
   [
    "Kristen Hall",
    "Girls Wanna Have Fun",
-   13.02,
-   70,
-   9,
+   12.89,
+   77,
+   10,
    0,
    0,
    0,
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-10T23:05:03Z"
+ "updated": "2026-12-11T12:07:25Z"
 }

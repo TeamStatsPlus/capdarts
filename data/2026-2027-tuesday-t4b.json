@@ -500,21 +500,6 @@
    0
   ],
   [
-   "Bill Fitzgerald",
-   "Bad Boys",
-   1.84,
-   6,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Andrew Phelps",
    "Bad News Beers",
    1.84,
@@ -527,6 +512,21 @@
    5,
    1,
    1,
+   0
+  ],
+  [
+   "Bill Fitzgerald",
+   "Bad Boys",
+   1.84,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -2083,5 +2083,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-10T23:05:31Z"
+ "updated": "2026-12-11T12:07:54Z"
 }

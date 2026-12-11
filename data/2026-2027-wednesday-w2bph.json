@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Travis Perry",
-   "Brighton Bruins",
-   2.4,
-   60,
-   24,
-   8,
-   5,
-   0,
-   24,
-   13,
-   7,
-   0,
-   0
-  ],
-  [
    "Alexander Blake",
    "Brighton Bruins",
    2.4,
@@ -346,6 +331,21 @@
    3,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Travis Perry",
+   "Brighton Bruins",
+   2.4,
+   60,
+   24,
+   8,
+   5,
+   0,
+   24,
+   13,
+   7,
    0,
    0
   ],
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-10T05:49:40Z"
+ "updated": "2026-12-11T12:08:20Z"
 }

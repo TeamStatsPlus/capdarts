@@ -548,6 +548,21 @@
    0
   ],
   [
+   "Steve Wright",
+   "Wired",
+   2.06,
+   27,
+   12,
+   5,
+   1,
+   0,
+   7,
+   4,
+   1,
+   0,
+   0
+  ],
+  [
    "Neal Kenyon",
    "The Happy Accidents",
    2.06,
@@ -578,21 +593,6 @@
    1
   ],
   [
-   "Steve Wright",
-   "Wired",
-   2.06,
-   27,
-   12,
-   5,
-   1,
-   0,
-   7,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Joe Scalise",
    "Off Target",
    2.05,
@@ -602,6 +602,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mischa Herendeen",
+   "Good Smoke BBQ",
+   1.97,
+   3,
+   1,
+   1,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -619,21 +634,6 @@
    4,
    3,
    4,
-   0,
-   0
-  ],
-  [
-   "Mischa Herendeen",
-   "Good Smoke BBQ",
-   1.97,
-   3,
-   1,
-   1,
-   0,
-   0,
-   3,
-   0,
-   0,
    0,
    0
   ],
@@ -998,21 +998,6 @@
    1
   ],
   [
-   "Judson Brown",
-   "Wired",
-   1.61,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Michelle Nguyen",
    "Bad News Beers",
    1.61,
@@ -1024,6 +1009,21 @@
    6,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Judson Brown",
+   "Wired",
+   1.61,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1118,21 +1118,6 @@
    0
   ],
   [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.47,
-   27,
-   3,
-   9,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Ed Rowland",
    "ChJokers",
    1.47,
@@ -1143,6 +1128,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.47,
+   27,
+   3,
+   9,
+   0,
+   0,
+   3,
+   1,
    0,
    0,
    0
@@ -1516,18 +1516,6 @@
    25
   ],
   [
-   "Matt Greenough",
-   "Slow Mother Chuckers",
-   20.51,
-   16,
-   4,
-   2,
-   0,
-   0,
-   0,
-   11
-  ],
-  [
    "Brian Wemett",
    "Good Smoke BBQ",
    20.51,
@@ -1538,6 +1526,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Matt Greenough",
+   "Slow Mother Chuckers",
+   20.51,
+   16,
+   4,
+   2,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "David Wills",
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-10T23:05:12Z"
+ "updated": "2026-12-11T12:07:36Z"
 }

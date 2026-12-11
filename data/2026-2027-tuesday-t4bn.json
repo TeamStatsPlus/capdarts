@@ -297,21 +297,6 @@
    0
   ],
   [
-   "Chris Contrera",
-   "AM Lumber",
-   2.3,
-   21,
-   8,
-   6,
-   1,
-   0,
-   5,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Zach Zeek Smith",
    "Is It In",
    2.3,
@@ -323,6 +308,21 @@
    8,
    4,
    3,
+   0,
+   0
+  ],
+  [
+   "Chris Contrera",
+   "AM Lumber",
+   2.3,
+   21,
+   8,
+   6,
+   1,
+   0,
+   5,
+   3,
+   0,
    0,
    0
   ],
@@ -372,6 +372,21 @@
    0
   ],
   [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.09,
+   24,
+   9,
+   9,
+   2,
+   0,
+   7,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Tantalo",
    "AM Lumber",
    2.09,
@@ -398,21 +413,6 @@
    5,
    1,
    6,
-   0,
-   0
-  ],
-  [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.09,
-   24,
-   9,
-   9,
-   2,
-   0,
-   7,
-   1,
-   0,
    0,
    0
   ],
@@ -552,21 +552,6 @@
    0
   ],
   [
-   "Kevin Welling",
-   "Chicks And Dicks",
-   1.95,
-   6,
-   3,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    1.95,
@@ -577,6 +562,21 @@
    0,
    6,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kevin Welling",
+   "Chicks And Dicks",
+   1.95,
+   6,
+   3,
+   1,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -657,36 +657,6 @@
    0
   ],
   [
-   "Chris Laloggia",
-   "Fat Bastards",
-   1.8,
-   30,
-   7,
-   12,
-   1,
-   0,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Kevin Moses",
-   "Is It In",
-   1.8,
-   30,
-   2,
-   14,
-   1,
-   0,
-   5,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Zack Fee",
    "Trippin On Trips",
    1.8,
@@ -714,6 +684,36 @@
    3,
    1,
    1,
+   0
+  ],
+  [
+   "Chris Laloggia",
+   "Fat Bastards",
+   1.8,
+   30,
+   7,
+   12,
+   1,
+   0,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kevin Moses",
+   "Is It In",
+   1.8,
+   30,
+   2,
+   14,
+   1,
+   0,
+   5,
+   3,
+   2,
+   0,
    0
   ],
   [
@@ -942,6 +942,21 @@
    0
   ],
   [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.54,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "Sean New Wave",
    "New Wave",
    1.54,
@@ -966,21 +981,6 @@
    0,
    0,
    5,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.54,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
    1,
    1,
    0,
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Pal New Wave",
-   "New Wave",
-   1.35,
-   6,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Tricia Busardo",
    "Aiming Fluid",
    1.35,
@@ -1118,6 +1103,21 @@
    4,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Pal New Wave",
+   "New Wave",
+   1.35,
+   6,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -1559,18 +1559,6 @@
    18
   ],
   [
-   "Pat Turco",
-   "Trippin On Trips",
-   17.68,
-   32,
-   8,
-   1,
-   0,
-   0,
-   1,
-   11
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    17.68,
@@ -1581,6 +1569,18 @@
    0,
    0,
    16
+  ],
+  [
+   "Pat Turco",
+   "Trippin On Trips",
+   17.68,
+   32,
+   8,
+   1,
+   0,
+   0,
+   1,
+   11
   ],
   [
    "Dale Pickens",
@@ -1787,18 +1787,6 @@
    7
   ],
   [
-   "Joey Tortora",
-   "Points And Pints",
-   15.23,
-   40,
-   4,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Christopher Welling",
    "Chicks And Dicks",
    15.23,
@@ -1809,6 +1797,18 @@
    0,
    0,
    3
+  ],
+  [
+   "Joey Tortora",
+   "Points And Pints",
+   15.23,
+   40,
+   4,
+   0,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "Kevin Moses",
@@ -2823,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-10T23:05:41Z"
+ "updated": "2026-12-11T12:08:03Z"
 }

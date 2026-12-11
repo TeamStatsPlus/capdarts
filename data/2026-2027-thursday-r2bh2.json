@@ -6,33 +6,33 @@
  "standings": [
   [
    "Pinky And The Brain",
-   71,
-   46
+   79,
+   51
   ],
   [
    "DartBods",
-   59,
-   45
+   64,
+   53
   ],
   [
    "Bacon Titz",
-   40,
-   38
+   48,
+   43
   ],
   [
    "Sticky Bandits",
-   52,
-   52
-  ],
-  [
-   "Tie And Spye",
-   51,
-   53
+   60,
+   57
   ],
   [
    "Paint It Black",
    50,
    54
+  ],
+  [
+   "Tie And Spye",
+   56,
+   61
   ],
   [
    "Thats An Out",
@@ -41,26 +41,34 @@
   ],
   [
    "Double Out",
-   35,
-   56
+   40,
+   64
   ]
  ],
  "results": [
   [
-   "Pinky And The Brain",
+   "Bacon Titz",
    "Double Out",
-   "12/03/2026",
-   9,
-   11,
-   2
+   "12/10/2026",
+   10,
+   8,
+   5
   ],
   [
+   "Sticky Bandits",
+   "Tie And Spye",
+   "12/10/2026",
+   10,
+   8,
+   5
+  ],
+  [
+   "Pinky And The Brain",
    "DartBods",
-   "Thats An Out",
-   "12/03/2026",
-   9,
-   9,
-   4
+   "12/10/2026",
+   10,
+   8,
+   5
   ],
   [
    "Paint It Black",
@@ -71,26 +79,26 @@
    6
   ],
   [
-   "Bacon Titz",
+   "DartBods",
    "Pinky And The Brain",
-   "11/19/2026",
-   8,
-   6,
-   7
-  ],
-  [
-   "Sticky Bandits",
-   "Paint It Black",
-   "12/03/2026",
-   9,
-   6,
-   7
+   "12/10/2026",
+   10,
+   5,
+   8
   ],
   [
    "Tie And Spye",
-   "Paint It Black",
-   "11/19/2026",
-   8,
+   "Sticky Bandits",
+   "12/10/2026",
+   10,
+   5,
+   8
+  ],
+  [
+   "Double Out",
+   "Bacon Titz",
+   "12/10/2026",
+   10,
    5,
    8
   ],
@@ -101,55 +109,35 @@
    9,
    4,
    9
-  ],
-  [
-   "Double Out",
-   "Pinky And The Brain",
-   "12/03/2026",
-   9,
-   2,
-   11
   ]
  ],
  "improved": {
   "c": [
    [
-    "Bryan Chatterton",
-    "Paint It Black",
-    2.33,
-    2.38
-   ],
-   [
-    "Joe Scharr",
-    "Pinky And The Brain",
-    2.72,
-    2.73
-   ],
-   [
-    "Michael DAccursio",
-    "Sticky Bandits",
-    2.43,
-    2.44
+    "Patrick OReilly",
+    "DartBods",
+    1.87,
+    1.89
    ]
   ],
   "x": [
    [
-    "Patrick Lutz",
-    "Thats An Out",
-    19.11,
-    19.38
+    "Joe Scharr",
+    "Pinky And The Brain",
+    22.93,
+    23.19
    ],
    [
-    "Timothy Kelly",
-    "DartBods",
-    19.35,
-    19.58
+    "Michael Walton",
+    "Sticky Bandits",
+    21.97,
+    22.12
    ],
    [
-    "Rob Youdan",
-    "Paint It Black",
-    19.38,
-    19.48
+    "Ian Conyers",
+    "Tie And Spye",
+    19.07,
+    19.12
    ]
   ]
  },
@@ -157,14 +145,14 @@
   [
    "Joe Scharr",
    "Pinky And The Brain",
-   2.73,
-   54,
-   22,
+   2.68,
+   60,
+   26,
    15,
    1,
    0,
-   33,
-   14,
+   36,
+   15,
    7,
    0,
    0
@@ -172,15 +160,15 @@
   [
    "Michael DAccursio",
    "Sticky Bandits",
-   2.44,
-   48,
-   15,
+   2.42,
+   54,
+   18,
    9,
    1,
    0,
    13,
    9,
-   5,
+   6,
    0,
    1
   ],
@@ -202,13 +190,13 @@
   [
    "Michael Walton",
    "Sticky Bandits",
-   2.32,
-   48,
+   2.3,
+   54,
    9,
-   15,
+   18,
    1,
    0,
-   19,
+   20,
    6,
    2,
    1,
@@ -218,13 +206,13 @@
    "Brandon Bacon",
    "Bacon Titz",
    2.28,
-   36,
-   11,
-   7,
+   42,
+   12,
+   10,
    1,
    0,
-   18,
-   7,
+   20,
+   9,
    0,
    0,
    0
@@ -245,49 +233,34 @@
    0
   ],
   [
-   "Timothy Kelly",
-   "DartBods",
-   2.19,
-   48,
-   19,
-   9,
-   1,
-   0,
-   13,
-   5,
-   6,
-   0,
-   2
-  ],
-  [
-   "Todd Palmer",
-   "Double Out",
-   2.15,
-   42,
-   4,
-   9,
-   0,
-   0,
-   10,
-   9,
-   2,
-   1,
-   1
-  ],
-  [
    "Tie Lightle",
    "Tie And Spye",
    2.15,
-   48,
-   16,
-   10,
+   54,
+   18,
+   11,
    1,
    0,
    16,
-   5,
+   7,
    3,
    0,
    0
+  ],
+  [
+   "Timothy Kelly",
+   "DartBods",
+   2.14,
+   54,
+   20,
+   10,
+   1,
+   0,
+   13,
+   7,
+   6,
+   0,
+   2
   ],
   [
    "Rob Youdan",
@@ -302,6 +275,21 @@
    7,
    1,
    0,
+   1
+  ],
+  [
+   "Todd Palmer",
+   "Double Out",
+   2.07,
+   48,
+   6,
+   9,
+   0,
+   0,
+   11,
+   9,
+   2,
+   1,
    1
   ],
   [
@@ -337,45 +325,45 @@
   [
    "Sarah Szewczyk",
    "Pinky And The Brain",
-   1.93,
-   54,
+   1.92,
+   60,
    15,
-   22,
-   1,
+   26,
+   2,
    0,
-   15,
-   6,
-   0,
-   1,
-   0
-  ],
-  [
-   "Ian Conyers",
-   "Tie And Spye",
-   1.89,
-   48,
-   10,
    16,
-   1,
+   8,
    0,
-   11,
-   5,
    1,
-   0,
    0
   ],
   [
    "Patrick OReilly",
    "DartBods",
-   1.87,
-   48,
-   9,
-   19,
+   1.89,
+   54,
+   10,
+   20,
    1,
    0,
-   12,
+   14,
    2,
-   2,
+   3,
+   0,
+   1
+  ],
+  [
+   "Ian Conyers",
+   "Tie And Spye",
+   1.88,
+   54,
+   11,
+   18,
+   1,
+   0,
+   11,
+   6,
+   1,
    0,
    0
   ],
@@ -398,12 +386,12 @@
    "Sarah McKnight",
    "Double Out",
    1.64,
-   42,
+   48,
    9,
-   4,
+   6,
    0,
    0,
-   7,
+   8,
    0,
    0,
    0,
@@ -420,6 +408,21 @@
    0,
    2,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Alyssa Ham",
+   "Bacon Titz",
+   1.51,
+   6,
+   3,
+   1,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -456,14 +459,14 @@
   [
    "Joe Scharr",
    "Pinky And The Brain",
-   22.93,
-   63,
-   28,
-   3,
+   23.19,
+   70,
+   30,
+   4,
    0,
    0,
    5,
-   50
+   60
   ],
   [
    "Mike Loucks",
@@ -478,76 +481,64 @@
    5
   ],
   [
-   "Brandon Bacon",
-   "Bacon Titz",
-   22.28,
-   42,
-   15,
-   3,
-   0,
-   0,
-   0,
-   31
-  ],
-  [
    "Michael Walton",
    "Sticky Bandits",
-   21.97,
-   56,
-   9,
+   22.12,
+   63,
+   10,
    11,
    0,
    0,
    0,
-   42
+   48
   ],
   [
    "Michael DAccursio",
    "Sticky Bandits",
-   21.79,
-   56,
+   21.68,
+   63,
+   22,
+   9,
+   0,
+   0,
+   0,
+   52
+  ],
+  [
+   "Brandon Bacon",
+   "Bacon Titz",
+   21.46,
+   49,
    18,
-   8,
+   3,
    0,
    0,
    0,
-   49
+   34
   ],
   [
    "Todd Palmer",
    "Double Out",
-   20.72,
-   49,
-   11,
+   20.59,
+   56,
+   12,
    4,
    0,
    0,
    0,
-   42
+   48
   ],
   [
    "Tie Lightle",
    "Tie And Spye",
-   20.33,
-   56,
-   17,
+   20.0,
+   63,
+   18,
    5,
    0,
    0,
    1,
-   36
-  ],
-  [
-   "Timothy Kelly",
-   "DartBods",
-   19.58,
-   56,
-   18,
-   2,
-   0,
-   0,
-   0,
-   38
+   39
   ],
   [
    "Ethan Burnham Fay",
@@ -560,6 +551,18 @@
    0,
    1,
    27
+  ],
+  [
+   "Timothy Kelly",
+   "DartBods",
+   19.54,
+   63,
+   21,
+   3,
+   0,
+   0,
+   0,
+   41
   ],
   [
    "Rob Youdan",
@@ -588,14 +591,14 @@
   [
    "Ian Conyers",
    "Tie And Spye",
-   19.07,
-   56,
-   8,
+   19.12,
+   63,
+   9,
    2,
    0,
    0,
    0,
-   25
+   28
   ],
   [
    "Kelli Nash",
@@ -610,11 +613,23 @@
    17
   ],
   [
+   "Patrick OReilly",
+   "DartBods",
+   17.66,
+   63,
+   11,
+   2,
+   0,
+   0,
+   0,
+   26
+  ],
+  [
    "Sarah McKnight",
    "Double Out",
-   17.96,
-   49,
-   11,
+   17.43,
+   56,
+   13,
    3,
    0,
    0,
@@ -622,28 +637,16 @@
    16
   ],
   [
-   "Patrick OReilly",
-   "DartBods",
-   17.88,
-   56,
-   11,
-   2,
-   0,
-   0,
-   0,
-   25
-  ],
-  [
    "Sarah Szewczyk",
    "Pinky And The Brain",
-   17.68,
-   63,
-   6,
+   17.34,
+   70,
+   8,
    4,
    0,
    0,
    0,
-   20
+   22
   ],
   [
    "Maria Pirrami",
@@ -668,6 +671,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Alyssa Ham",
+   "Bacon Titz",
+   14.37,
+   7,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2
   ]
  ],
  "teams": [
@@ -1273,5 +1288,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-10T23:06:38Z"
+ "updated": "2026-12-11T12:09:01Z"
 }
