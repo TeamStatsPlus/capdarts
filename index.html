@@ -82,6 +82,9 @@ nav{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -12px 22px;paddin
 th,td{padding:12px 10px;font-size:14px}h2{font-size:24px;margin:34px 0 12px}.tools>*{flex:1 1 100%}.tools .seg,.tools label{flex:none}
 .card{padding:18px;border-radius:20px}.scroll{border-radius:20px}.theme{padding:8px 14px}button,select,input{min-height:44px}
 dialog{margin:auto 0 0;width:100%;max-width:none;border-radius:28px 28px 0 0}.stats{grid-template-columns:repeat(2,1fr)}}
+.stw{position:relative}.sth{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--navh,48px));z-index:4;overflow-x:auto;scrollbar-width:none;background:var(--card);border-radius:22px 22px 0 0;box-shadow:0 1px 0 var(--line)}.sth::-webkit-scrollbar{display:none}.sth.stuck{border-radius:0}
+.sth table{table-layout:fixed}.sth th{box-sizing:border-box;border-bottom:0}.sth th:first-child{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}
+.subs{background:var(--soft);border:0;border-radius:12px;padding:10px 16px;font-weight:600}.subs.on{background:var(--blue);color:#fff}
 .rkn{display:inline-block;min-width:28px;color:var(--mute);font-weight:500;font-size:13px}
 </style></head><body><div class="wrap">
 <header><div><h1 id="h1">Cap Darts Stats</h1><div class="sub" id="s1"></div><div class="sub" id="s2"></div></div>
@@ -101,7 +104,7 @@ let standings,standings_,T,cr,xr,results,improved,TM,WK,SITES,D;const S={c:"MPR"
 const pw=(m,r)=>r[3]?r[4]/r[3]*100:0;
 const f=(n,d=0)=>Number(n).toFixed(d);
 const dot=t=>`<span class="dot" style="background:${T[t]}"></span>`;
-let sorts={c:{c:2,d:-1},x:{c:2,d:-1}},q="",team="",myTeam="",curWk=0;
+let sorts={c:{c:2,d:-1},x:{c:2,d:-1}},q="",team="",myTeam="",curWk=0,noSubs=false,SUBS=new Set(),subMax=0;
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const medals=["🥇","🥈","🥉"],mine=t=>t&&t==myTeam?"mine":"";
 const todayS=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
@@ -116,6 +119,13 @@ tb.onclick=()=>{document.documentElement.dataset.theme=isDark()?"light":"dark";s
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",setLbl);setLbl();
 const who=n=>`<span class="who" data-p="${n}" style="cursor:pointer;font-weight:600">${n}</span>`;
 const tbl=(head,body)=>`<div class="scroll"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
+/* Subs: players who have thrown in 2 matches or fewer. Games per match is
+   estimated from the busiest player (games / weeks played). Early in the
+   season the limit drops so regulars who missed a week are not hidden. */
+function findSubs(){const tot={},add=(a,i)=>a.forEach(r=>tot[r[0]+"|"+r[1]]=(tot[r[0]+"|"+r[1]]||0)+r[3]);add(cr,0);add(xr,1);
+ const v=Object.values(tot),per=curWk?Math.max(0,...v)/curWk:0;subMax=Math.max(0,Math.min(2,curWk-2));
+ SUBS=new Set(per&&subMax?Object.keys(tot).filter(k=>tot[k]<=per*subMax+.5):[])}
+const isSub=r=>noSubs&&SUBS.has(r[0]+"|"+r[1]);
 function standingsV(){
  return `<h2 id="sec-standings" style="margin-top:0">Team standings</h2><div class="sub" style="margin:-6px 0 10px">Sorted by win %</div>`+tbl(["Team","Win %","Games","Wins","Losses","Forfeits"].map(h=>`<th>${h}</th>`).join(""),
  standings.map((s,i)=>`<tr class="${mine(s[0])}" style="cursor:default"><td>${i<3?medals[i]+" ":""}${dot(s[0])}${s[0]}</td><td><b>${f(s[1]/(s[1]+s[2])*100,1)}</b></td><td>${s[1]+s[2]}</td><td>${s[1]}</td><td>${s[2]}</td><td>0</td></tr>`).join(""))}
@@ -126,10 +136,10 @@ function improvedV(m){
  if(!improved[m].length){if(m=="x"||improved.x.length)return "";return `<h2 id="sec-imp-c">Most improved players</h2><div class="card sub">Most improved players will show up here starting with the second week of results, once there is a previous week to compare against.</div>`}
  const l=m=="c"?["MPR","Cricket"]:["PPD","X01"];
  return `<h2 id="sec-imp-${m}">Most improved players${curWk?", week "+curWk:""}: all ${l[1]} games</h2>`+tbl(["Player","Team","Previous "+l[0],l[0],l[0]+" improvement"].map((h,i)=>`<th class="${i<2?"l":""}">${h}</th>`).join(""),
- improved[m].map(r=>`<tr data-p="${r[0]}" class="${mine(r[1])}"><td>${r[0]}</td><td class="l">${dot(r[1])}${r[1]}</td><td>${f(r[2],2)}</td><td>${f(r[3],2)}</td><td class="win">+${f(r[3]-r[2],2)}</td></tr>`).join(""))}
+ improved[m].filter(r=>!isSub(r)).map(r=>`<tr data-p="${r[0]}" class="${mine(r[1])}"><td>${r[0]}</td><td class="l">${dot(r[1])}${r[1]}</td><td>${f(r[2],2)}</td><td>${f(r[3],2)}</td><td class="win">+${f(r[3]-r[2],2)}</td></tr>`).join(""))}
 function playersV(m){
  const cs=cols[m],st=sorts[m],val=(r,c)=>c[1]===-1?pw(0,r):r[c[1]];
- const data=D[m].filter(r=>r[0].toLowerCase().includes(q)&&(!team||r[1]==team)),sc=cs[st.c];
+ const data=D[m].filter(r=>r[0].toLowerCase().includes(q)&&(!team||r[1]==team)&&!isSub(r)),sc=cs[st.c];
  data.sort((a,b)=>{const x=val(a,sc),y=val(b,sc);return (typeof x=="string"?x.localeCompare(y):x-y)*st.d});
  return `<h2 id="sec-${m}">All ${m=="c"?"Cricket":"X01"} games, sorted by ${S[m]}</h2>`+tbl(cs.map((c,i)=>`<th data-t="${m}" data-s="${i}" class="${i==st.c?"s":""}" data-d="${st.d<0?" ▼":" ▲"}">${c[0]}</th>`).join(""),
  data.map(r=>`<tr data-p="${r[0]}" class="${mine(r[1])}">${cs.map((c,i)=>{const v=val(r,c);return `<td>${i==1?dot(v)+v:c[1]===-1?f(v,1)+"%":c[1]===2?`<b>${f(v,2)}</b>`:v}</td>`}).join("")}</tr>`).join("")||`<tr><td colspan="14">No players match. Clear the search or team filter.</td></tr>`)}
@@ -138,10 +148,10 @@ function compareV(){
  const a=window.A||"Carlton Smith",b=window.B||"Rich Allen",g=(n,m)=>D[m].find(r=>r[0]==n);
  const L=[["MPR",r=>g(r,"c")[2],2],["PPD",r=>g(r,"x")[2],2],["Cricket win %",r=>pw(0,g(r,"c")),1],["X01 win %",r=>pw(0,g(r,"x")),1],["Cricket hats",r=>g(r,"c")[6],0],["X01 hats",r=>g(r,"x")[5],0],["9-mark rounds",r=>g(r,"c")[12],0],["High tons",r=>g(r,"x")[8],0],["Assists",r=>g(r,"c")[5],0]];
  return `<h2>Compare players</h2><div class="tools">${sel("pa",a)}<span style="align-self:center">vs</span>${sel("pb",b)}</div><div class="card cmp"><b>${a}</b><span></span><b>${b}</b>${L.map(([k,fn,d])=>{const x=fn(a),y=fn(b),m=Math.max(x,y)||1;return `<div class="v">${f(x,d)}</div><small>${k}</small><div class="v">${f(y,d)}</div><div class="a"><i style="width:${x/m*100}%"></i></div><span></span><div class="b"><i style="width:${y/m*100}%"></i></div>`}).join("")}</div>`}
-function filterV(){return `<div class="tools" style="margin-top:28px"><input id="q" placeholder="Search players" value="${q}"><select id="tf"><option value="">All teams</option>${Object.keys(T).map(t=>`<option ${t==team?"selected":""}>${t}</option>`).join("")}</select><span class="sub" style="align-self:center">Filters the player tables below. Click a player for their profile.</span></div>`}
+function filterV(){return `<div class="tools" style="margin-top:28px"><input id="q" placeholder="Search players" value="${q}"><select id="tf"><option value="">All teams</option>${Object.keys(T).map(t=>`<option ${t==team?"selected":""}>${t}</option>`).join("")}</select>${subMax?`<button class="subs${noSubs?" on":""}" id="ns" aria-pressed="${noSubs}">${noSubs?"Subs hidden":"Hide subs"}</button>`:""}<span class="sub" style="align-self:center">Filters the player tables below. Click a player for their profile.${noSubs&&SUBS.size?` ${SUBS.size} sub${SUBS.size>1?"s":""} hidden (played ${subMax} match${subMax>1?"es":""} or fewer).`:""}</span></div>`}
 const tabs=["My Team","Stats","Schedule","Locations","Captains","All Players"];let tab=1,stTeam="",showPast=false,cq="";
-function loadState(){team=ls.get("dt_tf")||"";stTeam=ls.get("dt_st")||"";showPast=ls.get("dt_sp")=="1";const t=parseInt(ls.get("dt_tab"));tab=t>=0&&t<=5?t:1}
-function saveState(){ls.set("dt_tab",tab);if(divId)ls.set("dt_my_"+divId,myTeam);ls.set("dt_tf",team);ls.set("dt_st",stTeam);ls.set("dt_sp",showPast?1:0)}
+function loadState(){team=ls.get("dt_tf")||"";noSubs=ls.get("dt_ns")=="1";stTeam=ls.get("dt_st")||"";showPast=ls.get("dt_sp")=="1";const t=parseInt(ls.get("dt_tab"));tab=t>=0&&t<=5?t:1}
+function saveState(){ls.set("dt_tab",tab);if(divId)ls.set("dt_my_"+divId,myTeam);ls.set("dt_tf",team);ls.set("dt_st",stTeam);ls.set("dt_sp",showPast?1:0);ls.set("dt_ns",noSubs?1:0)}
 let cat=null,byId={},cur=null,curData=null,divId="",pins=[],selOpen=false;
 const nav=document.getElementById("nav");
 nav.innerHTML=tabs.map((t,i)=>`<button data-i="${i}">${t}</button>`).join("");
@@ -189,7 +199,8 @@ function render(){
  main.innerHTML=[myV,statsV,scheduleV,locationsV,captainsV,leagueV][tab]();
  if(tab==0)document.getElementById("mt").onchange=e=>{myTeam=e.target.value;render()};
  if(tab==1){document.getElementById("q").oninput=e=>{q=e.target.value.toLowerCase();render()};
-  document.getElementById("tf").onchange=e=>{team=e.target.value;render()}}
+  document.getElementById("tf").onchange=e=>{team=e.target.value;render()};
+  const ns=document.getElementById("ns");if(ns)ns.onclick=()=>{noSubs=!noSubs;render()}}
  if(tab==2){document.getElementById("st").onchange=e=>{stTeam=e.target.value;render()};document.getElementById("sp").onchange=e=>{showPast=e.target.checked;render()}}
  if(tab==4)document.getElementById("cq").oninput=e=>{cq=e.target.value.toLowerCase();render()};
  if(tab==5&&players){const g=id=>document.getElementById(id);
@@ -197,8 +208,24 @@ function render(){
   g("lnight").onchange=e=>{lg.night=e.target.value;lg.div="";lg.limit=100;render()};
   g("ldiv").onchange=e=>{lg.div=e.target.value;lg.limit=100;render()};
   g("lmin").onchange=e=>{lg.min=+e.target.value;lg.limit=100;render()}}
- saveState();
+ saveState();stick();
  const el=fid&&document.getElementById(fid);if(el&&(fid=="q"||fid=="cq"||fid=="lq")){el.focus();el.setSelectionRange(99,99)}scrollTo(0,y)}
+/* Sticky table headers: tables sit in a sideways-scrolling box, which stops
+   position:sticky on the real header, so each long table gets a copy of its
+   header that sticks under the tab bar and scrolls sideways with the table. */
+function stick(){document.documentElement.style.setProperty("--navh",nav.offsetHeight-1+"px");
+ main.querySelectorAll(".scroll").forEach(sc=>{const hd=sc.querySelector("thead");if(!hd||sc.querySelectorAll("tbody tr").length<6)return;
+  const h=document.createElement("div"),t=document.createElement("table"),w=document.createElement("div");
+  h.className="sth";h.setAttribute("aria-hidden","true");t.appendChild(hd.cloneNode(true));h.appendChild(t);w.className="stw";sc.before(w);w.append(h,sc);
+  let lock=0;const mv=(a,b)=>()=>{if(lock)return;lock=1;b.scrollLeft=a.scrollLeft;requestAnimationFrame(()=>lock=0)};
+  sc.addEventListener("scroll",mv(sc,h),{passive:true});h.addEventListener("scroll",mv(h,sc),{passive:true})});
+ fitHeads();stuck()}
+function fitHeads(){main.querySelectorAll(".stw").forEach(w=>{const h=w.firstChild,sc=w.lastChild,o=sc.querySelectorAll("thead th"),c=h.querySelectorAll("th");
+ h.firstChild.style.width=sc.querySelector("table").offsetWidth+"px";o.forEach((th,i)=>{if(c[i])c[i].style.width=th.getBoundingClientRect().width+"px"});
+ sc.style.marginTop=-sc.querySelector("thead").offsetHeight+"px";sc.style.position="relative";h.scrollLeft=sc.scrollLeft})}
+const stuck=()=>{const y=nav.getBoundingClientRect().bottom+1;main.querySelectorAll(".sth").forEach(h=>{const w=h.parentNode.getBoundingClientRect();h.classList.toggle("stuck",w.top<y&&w.bottom>y)})};
+addEventListener("scroll",stuck,{passive:true});
+addEventListener("resize",()=>{document.documentElement.style.setProperty("--navh",nav.offsetHeight-1+"px");fitHeads()});
 main.onclick=e=>{const lm=e.target.closest("[data-lm]");if(lm){lg.mode=lm.dataset.lm;lg.limit=100;return render()}
  const lk=e.target.closest("th[data-lk]");if(lk){const m=lg.mode,k=lk.dataset.lk,o=lg.sort[m];lg.sort[m]=o[0]==k?[k,-o[1]]:[k,(k=="n"||k=="t"||k=="dv")?1:-1];return render()}
  if(e.target.closest("[data-more]")){lg.limit+=100;return render()}
@@ -251,7 +278,7 @@ function init(d){
  WK=(d.schedule||[]).map(w=>[w.week,w.date,w.matches,w.note||""]);SITES=(d.sites||[]).map(s=>[s.name,s.machines,s.phone,s.address]);
  const all=[...new Set([...standings.map(x=>x[0]),...Object.keys(TM)])];standings_=all;
  T=Object.fromEntries(all.map((n,i)=>[n,`hsl(${Math.round(i*360/all.length)} 55% 45%)`]));
- const wk=Math.max(0,...results.map(r=>r[3]));curWk=wk;
+ const wk=Math.max(0,...results.map(r=>r[3]));curWk=wk;findSubs();
  if(myTeam&&!all.includes(myTeam))myTeam="";if(team&&!all.includes(team))team="";if(stTeam&&!all.includes(stTeam))stTeam="";
  setHead();
  const u=new Date(d.updated),old=Date.now()-u>14*864e5;
