@@ -277,21 +277,6 @@
    0
   ],
   [
-   "Mario Herman",
-   "One For The Ditch",
-   2.25,
-   9,
-   3,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Marc Hinds",
    "Pig Roasters",
    2.25,
@@ -305,6 +290,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Mario Herman",
+   "One For The Ditch",
+   2.25,
+   9,
+   3,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Kevin Welling",
@@ -1687,7 +1687,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-11T12:08:42Z"
+ "updated": "2026-12-11T19:04:19Z"
 }

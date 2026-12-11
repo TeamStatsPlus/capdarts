@@ -531,6 +531,21 @@
    0
   ],
   [
+   "Chaz Carley",
+   "Night Shot",
+   1.83,
+   60,
+   16,
+   18,
+   1,
+   0,
+   12,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Adam Martinez",
    "Talk Darty To Me",
    1.83,
@@ -557,21 +572,6 @@
    14,
    3,
    1,
-   0,
-   0
-  ],
-  [
-   "Chaz Carley",
-   "Night Shot",
-   1.83,
-   60,
-   16,
-   18,
-   1,
-   0,
-   12,
-   6,
-   2,
    0,
    0
   ],
@@ -905,18 +905,6 @@
    39
   ],
   [
-   "David Caesar",
-   "Night Shot",
-   19.26,
-   70,
-   20,
-   5,
-   0,
-   0,
-   0,
-   38
-  ],
-  [
    "Tony Maiola",
    "Docs Crew",
    19.26,
@@ -927,6 +915,18 @@
    0,
    0,
    6
+  ],
+  [
+   "David Caesar",
+   "Night Shot",
+   19.26,
+   70,
+   20,
+   5,
+   0,
+   0,
+   0,
+   38
   ],
   [
    "TJ Vay",
@@ -2244,7 +2244,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-11T12:07:07Z"
+ "updated": "2026-12-11T19:02:49Z"
 }

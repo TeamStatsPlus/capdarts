@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Michael Justis",
-   "4 Of Clubs",
-   1.82,
-   33,
-   9,
-   9,
-   0,
-   0,
-   9,
-   2,
-   1,
-   1,
-   0
-  ],
-  [
    "Steve Strowbridge",
    "Team Name",
    1.82,
@@ -347,6 +332,21 @@
    0,
    0,
    0,
+   0
+  ],
+  [
+   "Michael Justis",
+   "4 Of Clubs",
+   1.82,
+   33,
+   9,
+   9,
+   0,
+   0,
+   9,
+   2,
+   1,
+   1,
    0
   ],
   [
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-11T12:08:00Z"
+ "updated": "2026-12-11T19:03:39Z"
 }

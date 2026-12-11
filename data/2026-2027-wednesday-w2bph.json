@@ -1265,7 +1265,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-11T12:08:20Z"
+ "updated": "2026-12-11T19:03:59Z"
 }

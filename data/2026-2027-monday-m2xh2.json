@@ -126,10 +126,10 @@
     3.16
    ],
    [
-    "Hector Hernandez",
-    "Kookeez Krumble",
-    2.47,
-    2.5
+    "Matt Ferugia",
+    "APA",
+    2.09,
+    2.12
    ]
   ],
   "x": [
@@ -1175,7 +1175,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-11T12:07:31Z"
+ "updated": "2026-12-11T19:03:10Z"
 }

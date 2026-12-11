@@ -139,10 +139,10 @@
     1.64
    ],
    [
-    "Brian Pintagro",
-    "Dave N Buster",
-    1.8,
-    1.82
+    "Peter Patall",
+    "Not These Guys Again",
+    1.82,
+    1.84
    ]
   ],
   "x": [
@@ -1531,7 +1531,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1554,5 +1554,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-11T12:08:56Z"
+ "updated": "2026-12-11T19:04:28Z"
 }

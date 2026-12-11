@@ -574,21 +574,6 @@
    0
   ],
   [
-   "Robyn Ralston",
-   "Sprinkles On Top",
-   1.96,
-   48,
-   16,
-   11,
-   1,
-   0,
-   8,
-   10,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler CannonBailey",
    "Squeaky Wheel",
    1.96,
@@ -600,6 +585,21 @@
    2,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Robyn Ralston",
+   "Sprinkles On Top",
+   1.96,
+   48,
+   16,
+   11,
+   1,
+   0,
+   8,
+   10,
+   2,
    0,
    0
   ],
@@ -634,21 +634,6 @@
    0
   ],
   [
-   "Mark Dalberth",
-   "And Then There Was 2",
-   1.87,
-   54,
-   11,
-   2,
-   1,
-   0,
-   7,
-   5,
-   2,
-   0,
-   0
-  ],
-  [
    "Kelli Nash",
    "One Hole Away",
    1.87,
@@ -662,6 +647,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Mark Dalberth",
+   "And Then There Was 2",
+   1.87,
+   54,
+   11,
+   2,
+   1,
+   0,
+   7,
+   5,
+   2,
+   0,
+   0
   ],
   [
    "Carol Bartell",
@@ -2104,7 +2104,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-11T12:07:49Z"
+ "updated": "2026-12-11T19:03:30Z"
 }

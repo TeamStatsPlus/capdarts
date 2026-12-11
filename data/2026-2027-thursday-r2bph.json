@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:09:05Z",
+ "updated": "2026-12-11T19:04:40Z",
  "standings": [
   [
    "No Clue",
@@ -913,18 +913,6 @@
    110
   ],
   [
-   "Erica Wall",
-   "TakingNamesTakingAim",
-   22.45,
-   63,
-   19,
-   12,
-   0,
-   0,
-   2,
-   129
-  ],
-  [
    "Tim Hayes",
    "Handjobs4thehomeless",
    22.45,
@@ -935,6 +923,18 @@
    0,
    0,
    11
+  ],
+  [
+   "Erica Wall",
+   "TakingNamesTakingAim",
+   22.45,
+   63,
+   19,
+   12,
+   0,
+   0,
+   2,
+   129
   ],
   [
    "Scott Etter",
@@ -1879,7 +1879,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },

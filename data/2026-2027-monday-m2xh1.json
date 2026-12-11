@@ -286,6 +286,21 @@
    0
   ],
   [
+   "Jimmy Mietus",
+   "Double Trouble",
+   1.73,
+   60,
+   20,
+   9,
+   0,
+   0,
+   16,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
    "Jordyn Sullivan",
    "Girls Wanna Have Fun",
    1.73,
@@ -310,21 +325,6 @@
    1,
    0,
    17,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
-   "Jimmy Mietus",
-   "Double Trouble",
-   1.73,
-   60,
-   20,
-   9,
-   0,
-   0,
-   16,
    5,
    3,
    0,
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Carrie Shaw",
-   "Couples Terapy",
-   1.5,
-   66,
-   15,
-   9,
-   1,
-   0,
-   10,
-   6,
-   0,
-   0,
-   0
-  ],
-  [
    "Alyssa Rank",
    "Dark Sharts",
    1.5,
@@ -387,6 +372,21 @@
    9,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Carrie Shaw",
+   "Couples Terapy",
+   1.5,
+   66,
+   15,
+   9,
+   1,
+   0,
+   10,
+   6,
+   0,
    0,
    0
   ],
@@ -556,21 +556,6 @@
    0
   ],
   [
-   "Ruth Jackson",
-   "Couples Terapy",
-   1.15,
-   6,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Humennyj",
    "Couples Terapy",
    1.15,
@@ -582,6 +567,21 @@
    7,
    5,
    2,
+   0,
+   0
+  ],
+  [
+   "Ruth Jackson",
+   "Couples Terapy",
+   1.15,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ]
@@ -1621,7 +1621,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-11T12:07:25Z"
+ "updated": "2026-12-11T19:03:05Z"
 }

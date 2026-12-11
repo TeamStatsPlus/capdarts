@@ -166,22 +166,22 @@
  "improved": {
   "c": [
    [
-    "Grace Maracle",
-    "Shared Brain Cell",
-    1.48,
-    1.52
-   ],
-   [
     "Oscar Wheeler",
     "Two Furry Dudes",
     1.98,
     2.02
    ],
    [
-    "Vinny Cardinale",
-    "Bull Shitters",
-    1.72,
-    1.75
+    "Grace Maracle",
+    "Shared Brain Cell",
+    1.48,
+    1.52
+   ],
+   [
+    "Matthew Sutherland",
+    "Darts Deep",
+    2.28,
+    2.31
    ]
   ],
   "x": [
@@ -447,21 +447,6 @@
    0
   ],
   [
-   "Amy Poltorak",
-   "In Whiskey We Trust",
-   1.52,
-   24,
-   4,
-   10,
-   0,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Grace Maracle",
    "Shared Brain Cell",
    1.52,
@@ -473,6 +458,21 @@
    7,
    6,
    3,
+   0,
+   0
+  ],
+  [
+   "Amy Poltorak",
+   "In Whiskey We Trust",
+   1.52,
+   24,
+   4,
+   10,
+   0,
+   0,
+   3,
+   1,
+   1,
    0,
    0
   ],
@@ -803,18 +803,6 @@
    31
   ],
   [
-   "Jim Cox",
-   "Methodical Missers",
-   16.58,
-   63,
-   10,
-   1,
-   0,
-   0,
-   0,
-   29
-  ],
-  [
    "Syrica Story",
    "Two Girls One Bull",
    16.58,
@@ -825,6 +813,18 @@
    0,
    0,
    30
+  ],
+  [
+   "Jim Cox",
+   "Methodical Missers",
+   16.58,
+   63,
+   10,
+   1,
+   0,
+   0,
+   0,
+   29
   ],
   [
    "Zach Morgan",
@@ -1816,7 +1816,7 @@
   },
   {
    "name": "My Apartment Bar",
-   "machines": 7,
+   "machines": 8,
    "phone": "585-865-0375",
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-11T12:08:09Z"
+ "updated": "2026-12-11T19:03:49Z"
 }
