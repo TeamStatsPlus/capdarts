@@ -277,21 +277,6 @@
    0
   ],
   [
-   "Marc Hinds",
-   "Pig Roasters",
-   2.25,
-   6,
-   3,
-   1,
-   0,
-   0,
-   0,
-   2,
-   0,
-   0,
-   1
-  ],
-  [
    "Mario Herman",
    "One For The Ditch",
    2.25,
@@ -305,6 +290,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Marc Hinds",
+   "Pig Roasters",
+   2.25,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1
   ],
   [
    "Kevin Welling",
@@ -502,21 +502,6 @@
    0
   ],
   [
-   "Jeff Brown",
-   "Flight Phucked",
-   1.81,
-   24,
-   3,
-   11,
-   1,
-   0,
-   3,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Ron Pierce",
    "TQMB",
    1.81,
@@ -528,6 +513,21 @@
    6,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jeff Brown",
+   "Flight Phucked",
+   1.81,
+   24,
+   3,
+   11,
+   1,
+   0,
+   3,
+   3,
+   1,
    0,
    0
   ],
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-12T05:59:05Z"
+ "updated": "2026-12-12T22:29:26Z"
 }

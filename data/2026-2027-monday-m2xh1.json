@@ -286,21 +286,6 @@
    0
   ],
   [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   1.73,
-   54,
-   11,
-   8,
-   0,
-   0,
-   8,
-   6,
-   3,
-   1,
-   0
-  ],
-  [
    "Brian Zicari",
    "No Bulls",
    1.73,
@@ -328,6 +313,21 @@
    5,
    3,
    0,
+   0
+  ],
+  [
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   1.73,
+   54,
+   11,
+   8,
+   0,
+   0,
+   8,
+   6,
+   3,
+   1,
    0
   ],
   [
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Carrie Shaw",
-   "Couples Terapy",
-   1.5,
-   66,
-   15,
-   9,
-   1,
-   0,
-   10,
-   6,
-   0,
-   0,
-   0
-  ],
-  [
    "Alyssa Rank",
    "Dark Sharts",
    1.5,
@@ -387,6 +372,21 @@
    9,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Carrie Shaw",
+   "Couples Terapy",
+   1.5,
+   66,
+   15,
+   9,
+   1,
+   0,
+   10,
+   6,
+   0,
    0,
    0
   ],
@@ -708,18 +708,6 @@
    31
   ],
   [
-   "Jimmy Mietus",
-   "Double Trouble",
-   16.9,
-   70,
-   25,
-   2,
-   0,
-   0,
-   0,
-   34
-  ],
-  [
    "John Demott",
    "636ers",
    16.9,
@@ -730,6 +718,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Jimmy Mietus",
+   "Double Trouble",
+   16.9,
+   70,
+   25,
+   2,
+   0,
+   0,
+   0,
+   34
   ],
   [
    "Shawn Thurley",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-12T05:57:44Z"
+ "updated": "2026-12-12T22:28:02Z"
 }
