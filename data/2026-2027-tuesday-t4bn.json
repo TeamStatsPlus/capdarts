@@ -172,16 +172,16 @@
     1.54
    ],
    [
-    "Julie Stipulski",
-    "Chicks And Dicks",
-    1.36,
-    1.43
-   ],
-   [
     "Zach Zeek Smith",
     "Is It In",
     2.23,
     2.3
+   ],
+   [
+    "Julie Stipulski",
+    "Chicks And Dicks",
+    1.36,
+    1.43
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   2.09,
-   12,
-   4,
-   4,
-   0,
-   0,
-   2,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Alex Riley",
    "New Wave",
    2.09,
@@ -413,6 +398,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Mike Tantalo",
+   "AM Lumber",
+   2.09,
+   12,
+   4,
+   4,
+   0,
+   0,
+   2,
+   2,
+   1,
    0,
    0
   ],
@@ -657,6 +657,21 @@
    0
   ],
   [
+   "Kevin Moses",
+   "Is It In",
+   1.8,
+   30,
+   2,
+   14,
+   1,
+   0,
+   5,
+   3,
+   2,
+   0,
+   0
+  ],
+  [
    "Zack Fee",
    "Trippin On Trips",
    1.8,
@@ -702,21 +717,6 @@
    0
   ],
   [
-   "Kevin Moses",
-   "Is It In",
-   1.8,
-   30,
-   2,
-   14,
-   1,
-   0,
-   5,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Paul Cottingham",
    "AM Lumber",
    1.79,
@@ -727,6 +727,21 @@
    0,
    3,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rudy Latta",
+   "Show Your Tips",
+   1.74,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -745,21 +760,6 @@
    2,
    0,
    1
-  ],
-  [
-   "Rudy Latta",
-   "Show Your Tips",
-   1.74,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
   ],
   [
    "Pat Turco",
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Kathy Bailey",
-   "Chicks And Dicks",
-   1.43,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Julie Stipulski",
    "Chicks And Dicks",
    1.43,
@@ -1059,6 +1044,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Kathy Bailey",
+   "Chicks And Dicks",
+   1.43,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Tricia Busardo",
-   "Aiming Fluid",
-   1.35,
-   33,
-   3,
-   7,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Pal New Wave",
    "New Wave",
    1.35,
@@ -1118,6 +1103,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Tricia Busardo",
+   "Aiming Fluid",
+   1.35,
+   33,
+   3,
+   7,
+   0,
+   0,
+   4,
+   2,
+   1,
    0,
    0
   ],
@@ -1403,18 +1403,6 @@
    10
   ],
   [
-   "Zach Zeek Smith",
-   "Is It In",
-   19.46,
-   40,
-   15,
-   1,
-   0,
-   0,
-   0,
-   21
-  ],
-  [
    "Rudy Latta",
    "Show Your Tips",
    19.46,
@@ -1427,16 +1415,16 @@
    4
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   19.44,
-   16,
-   2,
+   "Zach Zeek Smith",
+   "Is It In",
+   19.46,
+   40,
+   15,
    1,
    0,
    0,
    0,
-   4
+   21
   ],
   [
    "Ken Geer",
@@ -1449,6 +1437,18 @@
    0,
    0,
    0
+  ],
+  [
+   "Mike Tantalo",
+   "AM Lumber",
+   19.44,
+   16,
+   2,
+   1,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Jose Santiago",
@@ -2823,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-11T19:03:44Z"
+ "updated": "2026-12-12T05:58:24Z"
 }

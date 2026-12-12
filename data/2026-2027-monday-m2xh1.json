@@ -286,21 +286,6 @@
    0
   ],
   [
-   "Jimmy Mietus",
-   "Double Trouble",
-   1.73,
-   60,
-   20,
-   9,
-   0,
-   0,
-   16,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
    "Jordyn Sullivan",
    "Girls Wanna Have Fun",
    1.73,
@@ -325,6 +310,21 @@
    1,
    0,
    17,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
+   "Jimmy Mietus",
+   "Double Trouble",
+   1.73,
+   60,
+   20,
+   9,
+   0,
+   0,
+   16,
    5,
    3,
    0,
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Alyssa Rank",
-   "Dark Sharts",
-   1.5,
-   66,
-   28,
-   14,
-   0,
-   0,
-   9,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
    1.5,
@@ -387,6 +372,21 @@
    10,
    6,
    0,
+   0,
+   0
+  ],
+  [
+   "Alyssa Rank",
+   "Dark Sharts",
+   1.5,
+   66,
+   28,
+   14,
+   0,
+   0,
+   9,
+   2,
+   2,
    0,
    0
   ],
@@ -556,21 +556,6 @@
    0
   ],
   [
-   "Paul Humennyj",
-   "Couples Terapy",
-   1.15,
-   60,
-   9,
-   15,
-   0,
-   0,
-   7,
-   5,
-   2,
-   0,
-   0
-  ],
-  [
    "Ruth Jackson",
    "Couples Terapy",
    1.15,
@@ -582,6 +567,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Paul Humennyj",
+   "Couples Terapy",
+   1.15,
+   60,
+   9,
+   15,
+   0,
+   0,
+   7,
+   5,
+   2,
    0,
    0
   ]
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-11T19:03:05Z"
+ "updated": "2026-12-12T05:57:44Z"
 }

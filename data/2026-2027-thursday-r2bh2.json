@@ -16,8 +16,8 @@
   ],
   [
    "Bacon Titz",
-   48,
-   43
+   55,
+   49
   ],
   [
    "Sticky Bandits",
@@ -31,8 +31,8 @@
   ],
   [
    "Tie And Spye",
-   56,
-   61
+   62,
+   68
   ],
   [
    "Thats An Out",
@@ -47,14 +47,6 @@
  ],
  "results": [
   [
-   "Bacon Titz",
-   "Double Out",
-   "12/10/2026",
-   10,
-   8,
-   5
-  ],
-  [
    "Sticky Bandits",
    "Tie And Spye",
    "12/10/2026",
@@ -69,6 +61,14 @@
    10,
    8,
    5
+  ],
+  [
+   "Bacon Titz",
+   "Tie And Spye",
+   "12/11/2026",
+   9,
+   7,
+   6
   ],
   [
    "Paint It Black",
@@ -79,16 +79,16 @@
    6
   ],
   [
-   "DartBods",
-   "Pinky And The Brain",
-   "12/10/2026",
-   10,
-   5,
-   8
+   "Tie And Spye",
+   "Bacon Titz",
+   "12/11/2026",
+   9,
+   6,
+   7
   ],
   [
-   "Tie And Spye",
-   "Sticky Bandits",
+   "DartBods",
+   "Pinky And The Brain",
    "12/10/2026",
    10,
    5,
@@ -136,8 +136,8 @@
    [
     "Ian Conyers",
     "Tie And Spye",
-    19.07,
-    19.12
+    18.76,
+    18.84
    ]
   ]
  },
@@ -203,21 +203,6 @@
    0
   ],
   [
-   "Brandon Bacon",
-   "Bacon Titz",
-   2.28,
-   42,
-   12,
-   10,
-   1,
-   0,
-   20,
-   9,
-   0,
-   0,
-   0
-  ],
-  [
    "Patrick Lutz",
    "Thats An Out",
    2.25,
@@ -233,16 +218,31 @@
    0
   ],
   [
-   "Tie Lightle",
-   "Tie And Spye",
-   2.15,
-   54,
-   18,
+   "Brandon Bacon",
+   "Bacon Titz",
+   2.21,
+   48,
+   13,
    11,
    1,
    0,
-   16,
-   7,
+   20,
+   11,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tie Lightle",
+   "Tie And Spye",
+   2.18,
+   60,
+   18,
+   15,
+   1,
+   0,
+   19,
+   10,
    3,
    0,
    0
@@ -293,6 +293,21 @@
    1
   ],
   [
+   "Kelli Nash",
+   "Bacon Titz",
+   2.01,
+   36,
+   7,
+   11,
+   1,
+   0,
+   9,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
    "Ethan Burnham Fay",
    "Thats An Out",
    2.0,
@@ -306,21 +321,6 @@
    4,
    1,
    1
-  ],
-  [
-   "Kelli Nash",
-   "Bacon Titz",
-   1.99,
-   30,
-   6,
-   10,
-   1,
-   0,
-   9,
-   4,
-   2,
-   0,
-   0
   ],
   [
    "Sarah Szewczyk",
@@ -355,13 +355,13 @@
   [
    "Ian Conyers",
    "Tie And Spye",
-   1.88,
-   54,
-   11,
+   1.87,
+   60,
+   15,
    18,
    1,
    0,
-   11,
+   12,
    6,
    1,
    0,
@@ -507,14 +507,14 @@
   [
    "Brandon Bacon",
    "Bacon Titz",
-   21.46,
-   49,
-   18,
+   20.8,
+   56,
+   20,
    3,
    0,
    0,
    0,
-   34
+   37
   ],
   [
    "Todd Palmer",
@@ -531,14 +531,14 @@
   [
    "Tie Lightle",
    "Tie And Spye",
-   20.0,
-   63,
-   18,
+   19.86,
+   70,
+   19,
    5,
    0,
    0,
    1,
-   39
+   41
   ],
   [
    "Ethan Burnham Fay",
@@ -591,9 +591,9 @@
   [
    "Ian Conyers",
    "Tie And Spye",
-   19.12,
-   63,
-   9,
+   18.84,
+   70,
+   10,
    2,
    0,
    0,
@@ -603,14 +603,14 @@
   [
    "Kelli Nash",
    "Bacon Titz",
-   18.02,
-   35,
-   6,
+   17.99,
+   42,
+   9,
    1,
    0,
    0,
    0,
-   17
+   24
   ],
   [
    "Patrick OReilly",
@@ -1288,5 +1288,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-11T12:09:01Z"
+ "updated": "2026-12-12T05:59:25Z"
 }

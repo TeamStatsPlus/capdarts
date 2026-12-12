@@ -492,21 +492,6 @@
    0
   ],
   [
-   "Dan Berger",
-   "Emerald Society",
-   1.59,
-   27,
-   6,
-   6,
-   0,
-   0,
-   8,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "John Brennan",
    "Emerald Society",
    1.59,
@@ -522,16 +507,16 @@
    0
   ],
   [
-   "Brian Cassidy",
+   "Dan Berger",
    "Emerald Society",
-   1.56,
-   12,
-   3,
+   1.59,
+   27,
+   6,
+   6,
+   0,
+   0,
+   8,
    2,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0
@@ -547,6 +532,21 @@
    0,
    6,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Brian Cassidy",
+   "Emerald Society",
+   1.56,
+   12,
+   3,
+   2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -1212,21 +1212,6 @@
    0
   ],
   [
-   "Carly Kostiw",
-   "Squeekertips",
-   0.99,
-   24,
-   2,
-   5,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Lydia Wheeler",
    "Shart Shooters",
    0.99,
@@ -1237,6 +1222,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Carly Kostiw",
+   "Squeekertips",
+   0.99,
+   24,
+   2,
+   5,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -1526,16 +1526,16 @@
    2
   ],
   [
-   "Justine Moore",
-   "ProjectileDysfncion",
+   "Chris Murgatroyd",
+   "Double Deuces",
    16.3,
-   36,
-   12,
-   1,
+   32,
+   9,
    0,
    0,
    0,
-   13
+   0,
+   9
   ],
   [
    "Brent Flynn",
@@ -1550,16 +1550,16 @@
    20
   ],
   [
-   "Chris Murgatroyd",
-   "Double Deuces",
+   "Justine Moore",
+   "ProjectileDysfncion",
    16.3,
-   32,
-   9,
+   36,
+   12,
+   1,
    0,
    0,
    0,
-   0,
-   9
+   13
   ],
   [
    "Graham Wheeler",
@@ -1934,18 +1934,6 @@
    1
   ],
   [
-   "Chuck Hathaway",
-   "Closer To Zero",
-   13.86,
-   28,
-   4,
-   0,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
    "Aaron Struggle Bus",
    "Struggle Bus",
    13.86,
@@ -1956,6 +1944,18 @@
    0,
    0,
    1
+  ],
+  [
+   "Chuck Hathaway",
+   "Closer To Zero",
+   13.86,
+   28,
+   4,
+   0,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Brian Cassidy",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-11T19:04:11Z"
+ "updated": "2026-12-12T05:58:53Z"
 }

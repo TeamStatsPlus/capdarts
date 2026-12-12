@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Steve Wright",
-   "Bad Boys",
-   2.07,
-   3,
-   0,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Brian Harrington",
    "Sloppy Darts",
    2.07,
@@ -346,6 +331,21 @@
    8,
    4,
    1,
+   0,
+   0
+  ],
+  [
+   "Steve Wright",
+   "Bad Boys",
+   2.07,
+   3,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
    0,
    0
   ],
@@ -500,21 +500,6 @@
    0
   ],
   [
-   "Bill Fitzgerald",
-   "Bad Boys",
-   1.84,
-   6,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Andrew Phelps",
    "Bad News Beers",
    1.84,
@@ -527,6 +512,21 @@
    5,
    1,
    1,
+   0
+  ],
+  [
+   "Bill Fitzgerald",
+   "Bad Boys",
+   1.84,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -605,21 +605,6 @@
    0
   ],
   [
-   "Darrin Costantini",
-   "Bad Boys",
-   1.71,
-   12,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris Philbin",
    "Dirty O Boys",
    1.71,
@@ -631,6 +616,21 @@
    5,
    4,
    1,
+   0,
+   0
+  ],
+  [
+   "Darrin Costantini",
+   "Bad Boys",
+   1.71,
+   12,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
    0,
    0
   ],
@@ -680,21 +680,6 @@
    1
   ],
   [
-   "Andrew Bochetto",
-   "Sloppy Darts",
-   1.62,
-   30,
-   5,
-   10,
-   0,
-   0,
-   8,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Ashley Samuelson",
    "Bad News Beers",
    1.62,
@@ -705,6 +690,21 @@
    0,
    6,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Andrew Bochetto",
+   "Sloppy Darts",
+   1.62,
+   30,
+   5,
+   10,
+   0,
+   0,
+   8,
+   3,
    0,
    0,
    0
@@ -1156,18 +1156,6 @@
    13
   ],
   [
-   "Chuck Marchbanks",
-   "Bad Boys",
-   17.63,
-   36,
-   5,
-   0,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
    "Jonathan Ling",
    "Caps N Plaids",
    17.63,
@@ -1178,6 +1166,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Chuck Marchbanks",
+   "Bad Boys",
+   17.63,
+   36,
+   5,
+   0,
+   0,
+   0,
+   0,
+   12
   ],
   [
    "Tim Rogers",
@@ -2083,5 +2083,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-11T19:03:34Z"
+ "updated": "2026-12-12T05:58:14Z"
 }

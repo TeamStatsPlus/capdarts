@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Tony Maiola",
-    "Tre Stronzi",
-    2.01,
-    2.02
-   ],
-   [
     "Enzo Maiola",
     "Tre Stronzi",
     2.49,
     2.5
+   ],
+   [
+    "Tony Maiola",
+    "Tre Stronzi",
+    2.01,
+    2.02
    ]
   ],
   "x": [
@@ -1294,5 +1294,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-11T19:03:54Z"
+ "updated": "2026-12-12T05:58:35Z"
 }

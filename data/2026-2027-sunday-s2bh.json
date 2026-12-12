@@ -205,16 +205,16 @@
  "improved": {
   "c": [
    [
-    "Steve Bauman",
-    "Docs Crew",
-    2.1,
-    2.17
-   ],
-   [
     "Andrew Williams",
     "One Hole Off",
     2.38,
     2.45
+   ],
+   [
+    "Steve Bauman",
+    "Docs Crew",
+    2.1,
+    2.17
    ],
    [
     "Karl Taylor",
@@ -531,21 +531,6 @@
    0
   ],
   [
-   "Chaz Carley",
-   "Night Shot",
-   1.83,
-   60,
-   16,
-   18,
-   1,
-   0,
-   12,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Adam Martinez",
    "Talk Darty To Me",
    1.83,
@@ -572,6 +557,21 @@
    14,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Chaz Carley",
+   "Night Shot",
+   1.83,
+   60,
+   16,
+   18,
+   1,
+   0,
+   12,
+   6,
+   2,
    0,
    0
   ],
@@ -905,18 +905,6 @@
    39
   ],
   [
-   "Tony Maiola",
-   "Docs Crew",
-   19.26,
-   7,
-   0,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "David Caesar",
    "Night Shot",
    19.26,
@@ -927,6 +915,18 @@
    0,
    0,
    38
+  ],
+  [
+   "Tony Maiola",
+   "Docs Crew",
+   19.26,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "TJ Vay",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-11T19:02:49Z"
+ "updated": "2026-12-12T05:57:26Z"
 }
