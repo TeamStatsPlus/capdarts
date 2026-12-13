@@ -146,16 +146,16 @@
     1.7
    ],
    [
-    "Nick Gatti",
-    "Your In Treble",
-    1.76,
-    1.79
-   ],
-   [
     "Jessica Zimmerman",
     "Dark Sharts",
     1.43,
     1.46
+   ],
+   [
+    "Nick Gatti",
+    "Your In Treble",
+    1.76,
+    1.79
    ]
   ],
   "x": [
@@ -286,6 +286,21 @@
    0
   ],
   [
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   1.73,
+   54,
+   11,
+   8,
+   0,
+   0,
+   8,
+   6,
+   3,
+   1,
+   0
+  ],
+  [
    "Brian Zicari",
    "No Bulls",
    1.73,
@@ -313,21 +328,6 @@
    5,
    3,
    0,
-   0
-  ],
-  [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   1.73,
-   54,
-   11,
-   8,
-   0,
-   0,
-   8,
-   6,
-   3,
-   1,
    0
   ],
   [
@@ -708,18 +708,6 @@
    31
   ],
   [
-   "John Demott",
-   "636ers",
-   16.9,
-   21,
-   2,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
    "Jimmy Mietus",
    "Double Trouble",
    16.9,
@@ -730,6 +718,18 @@
    0,
    0,
    34
+  ],
+  [
+   "John Demott",
+   "636ers",
+   16.9,
+   21,
+   2,
+   0,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Shawn Thurley",
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-12T22:28:02Z"
+ "updated": "2026-12-13T10:04:02Z"
 }

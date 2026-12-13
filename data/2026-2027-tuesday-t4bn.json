@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   2.09,
-   12,
-   4,
-   4,
-   0,
-   0,
-   2,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Alex Riley",
    "New Wave",
    2.09,
@@ -417,6 +402,21 @@
    0
   ],
   [
+   "Mike Tantalo",
+   "AM Lumber",
+   2.09,
+   12,
+   4,
+   4,
+   0,
+   0,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Bobby Giorgione",
    "Show Your Tips",
    2.05,
@@ -428,6 +428,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.02,
+   30,
+   10,
+   7,
+   2,
+   0,
+   6,
+   6,
+   2,
    0,
    0
   ],
@@ -462,21 +477,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.02,
-   30,
-   10,
-   7,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Barry Barklund",
    "Dartbags",
    2.01,
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    2.0,
@@ -517,6 +502,21 @@
    0,
    8,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
    1,
    0,
    0
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Chris Laloggia",
-   "Fat Bastards",
-   1.8,
-   30,
-   7,
-   12,
-   1,
-   0,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Kevin Moses",
    "Is It In",
    1.8,
@@ -714,6 +699,21 @@
    3,
    1,
    1,
+   0
+  ],
+  [
+   "Chris Laloggia",
+   "Fat Bastards",
+   1.8,
+   30,
+   7,
+   12,
+   1,
+   0,
+   4,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -792,21 +792,6 @@
    0
   ],
   [
-   "Chris New Wave",
-   "New Wave",
-   1.68,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Coyle",
    "Fat Bastards",
    1.68,
@@ -817,6 +802,21 @@
    0,
    4,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Chris New Wave",
+   "New Wave",
+   1.68,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Bill Bradburn",
-   "Truckin Bulls",
-   1.54,
-   30,
-   2,
-   4,
-   0,
-   0,
-   5,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.54,
@@ -983,6 +968,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Bill Bradburn",
+   "Truckin Bulls",
+   1.54,
+   30,
+   2,
+   4,
+   0,
+   0,
+   5,
+   1,
+   1,
    0,
    0
   ],
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Kathy Bailey",
-   "Chicks And Dicks",
-   1.43,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Julie Stipulski",
    "Chicks And Dicks",
    1.43,
@@ -1059,6 +1044,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Kathy Bailey",
+   "Chicks And Dicks",
+   1.43,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -1403,18 +1403,6 @@
    10
   ],
   [
-   "Zach Zeek Smith",
-   "Is It In",
-   19.46,
-   40,
-   15,
-   1,
-   0,
-   0,
-   0,
-   21
-  ],
-  [
    "Rudy Latta",
    "Show Your Tips",
    19.46,
@@ -1425,6 +1413,18 @@
    0,
    0,
    4
+  ],
+  [
+   "Zach Zeek Smith",
+   "Is It In",
+   19.46,
+   40,
+   15,
+   1,
+   0,
+   0,
+   0,
+   21
   ],
   [
    "Ken Geer",
@@ -2823,5 +2823,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-12T22:28:45Z"
+ "updated": "2026-12-13T10:04:44Z"
 }

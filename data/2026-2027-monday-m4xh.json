@@ -335,21 +335,6 @@
    0
   ],
   [
-   "Scott Prince",
-   "The Four Horseman",
-   2.32,
-   33,
-   4,
-   10,
-   2,
-   0,
-   12,
-   7,
-   4,
-   0,
-   1
-  ],
-  [
    "Chris Jones",
    "Right There",
    2.32,
@@ -363,6 +348,21 @@
    2,
    0,
    0
+  ],
+  [
+   "Scott Prince",
+   "The Four Horseman",
+   2.32,
+   33,
+   4,
+   10,
+   2,
+   0,
+   12,
+   7,
+   4,
+   0,
+   1
   ],
   [
    "Chris Nesci",
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-12T22:28:20Z"
+ "updated": "2026-12-13T10:04:20Z"
 }

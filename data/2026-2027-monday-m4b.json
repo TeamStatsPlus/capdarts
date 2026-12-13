@@ -443,21 +443,6 @@
    1
   ],
   [
-   "Tim Smith",
-   "ChJokers",
-   2.14,
-   24,
-   6,
-   13,
-   0,
-   0,
-   5,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Darrin Costantini",
    "Wired",
    2.14,
@@ -483,6 +468,21 @@
    0,
    2,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tim Smith",
+   "ChJokers",
+   2.14,
+   24,
+   6,
+   13,
+   0,
+   0,
+   5,
+   4,
    0,
    0,
    0
@@ -548,21 +548,6 @@
    0
   ],
   [
-   "Neal Kenyon",
-   "The Happy Accidents",
-   2.06,
-   27,
-   9,
-   3,
-   1,
-   0,
-   6,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Joe Rowland",
    "ChJokers",
    2.06,
@@ -593,6 +578,21 @@
    0
   ],
   [
+   "Neal Kenyon",
+   "The Happy Accidents",
+   2.06,
+   27,
+   9,
+   3,
+   1,
+   0,
+   6,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "Joe Scalise",
    "Off Target",
    2.05,
@@ -602,6 +602,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mischa Herendeen",
+   "Good Smoke BBQ",
+   1.97,
+   3,
+   1,
+   1,
+   0,
+   0,
+   3,
    0,
    0,
    0,
@@ -623,19 +638,19 @@
    0
   ],
   [
-   "Mischa Herendeen",
-   "Good Smoke BBQ",
-   1.97,
+   "Rory Doran",
+   "Bad News Beers",
+   1.95,
+   30,
+   12,
+   13,
+   2,
+   0,
+   4,
    3,
    1,
-   1,
    0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
+   1
   ],
   [
    "Dean Nicosia",
@@ -651,21 +666,6 @@
    1,
    0,
    0
-  ],
-  [
-   "Rory Doran",
-   "Bad News Beers",
-   1.95,
-   30,
-   12,
-   13,
-   2,
-   0,
-   4,
-   3,
-   1,
-   0,
-   1
   ],
   [
    "Matt Cortese",
@@ -743,21 +743,6 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Danny Zysman",
    "The Shockers",
    1.82,
@@ -768,6 +753,21 @@
    0,
    10,
    3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -863,6 +863,21 @@
    0
   ],
   [
+   "Chuck Marchbanks",
+   "Wired",
+   1.68,
+   3,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Wemett",
    "Good Smoke BBQ",
    1.68,
@@ -887,21 +902,6 @@
    0,
    0,
    3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Chuck Marchbanks",
-   "Wired",
-   1.68,
-   3,
-   1,
-   2,
-   0,
-   0,
-   1,
    1,
    0,
    0,
@@ -1118,21 +1118,6 @@
    0
   ],
   [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.47,
-   27,
-   3,
-   9,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Ed Rowland",
    "ChJokers",
    1.47,
@@ -1143,6 +1128,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.47,
+   27,
+   3,
+   9,
+   0,
+   0,
+   3,
+   1,
    0,
    0,
    0
@@ -1516,18 +1516,6 @@
    25
   ],
   [
-   "Matt Greenough",
-   "Slow Mother Chuckers",
-   20.51,
-   16,
-   4,
-   2,
-   0,
-   0,
-   0,
-   11
-  ],
-  [
    "Brian Wemett",
    "Good Smoke BBQ",
    20.51,
@@ -1538,6 +1526,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Matt Greenough",
+   "Slow Mother Chuckers",
+   20.51,
+   16,
+   4,
+   2,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "David Wills",
@@ -1612,18 +1612,6 @@
    12
   ],
   [
-   "Ben Kulikowski",
-   "Good Smoke BBQ",
-   19.81,
-   40,
-   11,
-   0,
-   0,
-   0,
-   1,
-   26
-  ],
-  [
    "Steve Wright",
    "Wired",
    19.81,
@@ -1634,6 +1622,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Ben Kulikowski",
+   "Good Smoke BBQ",
+   19.81,
+   40,
+   11,
+   0,
+   0,
+   0,
+   1,
+   26
   ],
   [
    "Leonardo Silva",
@@ -3141,5 +3141,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-12T05:57:55Z"
+ "updated": "2026-12-13T10:04:14Z"
 }
