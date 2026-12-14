@@ -522,21 +522,6 @@
    0
   ],
   [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.56,
-   12,
-   3,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Loucks",
    "3some Plus 1",
    1.56,
@@ -552,16 +537,16 @@
    0
   ],
   [
-   "Matt Goldman",
-   "Double Deuces",
-   1.55,
-   15,
+   "Brian Cassidy",
+   "Emerald Society",
+   1.56,
+   12,
    3,
-   4,
+   2,
    0,
    0,
-   2,
-   2,
+   1,
+   0,
    0,
    0,
    0
@@ -578,6 +563,21 @@
    3,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Matt Goldman",
+   "Double Deuces",
+   1.55,
+   15,
+   3,
+   4,
+   0,
+   0,
+   2,
+   2,
+   0,
    0,
    0
   ],
@@ -762,21 +762,6 @@
    0
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
-   1.38,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Double Deuces",
    "Double Deuces",
    1.38,
@@ -788,6 +773,21 @@
    0,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyler Campbell",
+   "Throwgasms",
+   1.38,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -852,21 +852,6 @@
    0
   ],
   [
-   "Sammy Boy Closer To Zero",
-   "Closer To Zero",
-   1.33,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Geoff Milunich",
    "Tips Dont Lie",
    1.33,
@@ -879,6 +864,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Sammy Boy Closer To Zero",
+   "Closer To Zero",
+   1.33,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Katy Carges",
-   "Throwgasms",
-   1.07,
-   21,
-   1,
-   5,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jacob Post",
    "Struggle Bus",
    1.07,
@@ -1116,6 +1101,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Katy Carges",
+   "Throwgasms",
+   1.07,
+   21,
+   1,
+   5,
+   0,
+   0,
+   2,
    0,
    0,
    0,
@@ -1526,18 +1526,6 @@
    2
   ],
   [
-   "Justine Moore",
-   "ProjectileDysfncion",
-   16.3,
-   36,
-   12,
-   1,
-   0,
-   0,
-   0,
-   13
-  ],
-  [
    "Brent Flynn",
    "Tips Dont Lie",
    16.3,
@@ -1560,6 +1548,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Justine Moore",
+   "ProjectileDysfncion",
+   16.3,
+   36,
+   12,
+   1,
+   0,
+   0,
+   0,
+   13
   ],
   [
    "Graham Wheeler",
@@ -1994,18 +1994,6 @@
    1
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   13.74,
-   22,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Nancy Miller",
    "3some Plus 1",
    13.74,
@@ -2016,6 +2004,18 @@
    0,
    0,
    1
+  ],
+  [
+   "Bri Smith",
+   "3some Plus 1",
+   13.74,
+   22,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "John Waud",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-12T22:29:14Z"
+ "updated": "2026-12-14T02:01:08Z"
 }

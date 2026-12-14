@@ -146,16 +146,16 @@
     1.7
    ],
    [
-    "Jessica Zimmerman",
-    "Dark Sharts",
-    1.43,
-    1.46
-   ],
-   [
     "Nick Gatti",
     "Your In Treble",
     1.76,
     1.79
+   ],
+   [
+    "Jessica Zimmerman",
+    "Dark Sharts",
+    1.43,
+    1.46
    ]
   ],
   "x": [
@@ -361,21 +361,6 @@
    0
   ],
   [
-   "Alyssa Rank",
-   "Dark Sharts",
-   1.5,
-   66,
-   28,
-   14,
-   0,
-   0,
-   9,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Carrie Shaw",
    "Couples Terapy",
    1.5,
@@ -387,6 +372,21 @@
    10,
    6,
    0,
+   0,
+   0
+  ],
+  [
+   "Alyssa Rank",
+   "Dark Sharts",
+   1.5,
+   66,
+   28,
+   14,
+   0,
+   0,
+   9,
+   2,
+   2,
    0,
    0
   ],
@@ -1650,5 +1650,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-13T10:04:02Z"
+ "updated": "2026-12-14T02:00:01Z"
 }

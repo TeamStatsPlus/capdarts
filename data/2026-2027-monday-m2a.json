@@ -21,8 +21,8 @@
   ],
   [
    "Straight 2 The Point",
-   101,
-   52
+   113,
+   57
   ],
   [
    "Gingers Unite",
@@ -41,8 +41,8 @@
   ],
   [
    "Water Off",
-   56,
-   97
+   61,
+   109
   ],
   [
    "Dirty Kids MFWs",
@@ -95,19 +95,11 @@
   ],
   [
    "Straight 2 The Point",
-   "Dirty Draws",
-   "12/06/2026",
-   11,
-   11,
-   6
-  ],
-  [
    "Water Off",
-   "Gingers Unite",
-   "11/30/2026",
-   10,
-   9,
-   8
+   "12/13/2026",
+   12,
+   12,
+   5
   ],
   [
    "Dirty Draws",
@@ -122,6 +114,14 @@
    "RCE",
    "12/07/2026",
    11,
+   5,
+   12
+  ],
+  [
+   "Water Off",
+   "Straight 2 The Point",
+   "12/13/2026",
+   12,
    5,
    12
   ],
@@ -153,42 +153,30 @@
  "improved": {
   "c": [
    [
-    "JohnnyLee Jenkins",
-    "The Regulators",
-    3.69,
-    3.76
+    "Cory Humphries",
+    "Water Off",
+    3.01,
+    3.03
    ],
    [
-    "Dave Wallace",
-    "Dave And Rich",
-    3.14,
-    3.18
+    "Carlton Smith",
+    "Straight 2 The Point",
+    3.37,
+    3.39
    ],
    [
-    "Steve Dailor",
-    "Dirty Draws",
-    3.83,
-    3.86
+    "Dashay Earlsey",
+    "Water Off",
+    2.9,
+    2.91
    ]
   ],
   "x": [
    [
-    "Ashton Maracle",
-    "Gingers Unite",
-    23.75,
-    24.14
-   ],
-   [
-    "Rich Allen",
-    "Dave And Rich",
-    26.81,
-    27.15
-   ],
-   [
-    "Jeff Childs",
-    "Off In Church",
-    30.58,
-    30.91
+    "Carlton Smith",
+    "Straight 2 The Point",
+    27.51,
+    27.59
    ]
   ]
  },
@@ -224,21 +212,6 @@
    1
   ],
   [
-   "Steve Dailor",
-   "Dirty Draws",
-   3.86,
-   64,
-   27,
-   10,
-   10,
-   1,
-   51,
-   34,
-   34,
-   1,
-   6
-  ],
-  [
    "Alex Brant",
    "RCE",
    3.86,
@@ -251,6 +224,21 @@
    16,
    30,
    2,
+   6
+  ],
+  [
+   "Steve Dailor",
+   "Dirty Draws",
+   3.86,
+   64,
+   27,
+   10,
+   10,
+   1,
+   51,
+   34,
+   34,
+   1,
    6
   ],
   [
@@ -286,15 +274,15 @@
   [
    "Carlton Smith",
    "Straight 2 The Point",
-   3.37,
-   72,
-   30,
-   20,
+   3.39,
+   80,
+   33,
+   22,
    5,
    3,
-   45,
-   28,
+   51,
    29,
+   38,
    1,
    6
   ],
@@ -361,15 +349,15 @@
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   3.15,
-   72,
-   32,
-   15,
+   3.12,
+   80,
+   34,
+   16,
    5,
    0,
-   62,
-   22,
-   18,
+   67,
+   24,
+   19,
    2,
    6
   ],
@@ -436,15 +424,15 @@
   [
    "Cory Humphries",
    "Water Off",
-   3.01,
-   72,
-   18,
-   9,
+   3.03,
+   80,
+   21,
+   10,
    4,
    0,
-   45,
-   17,
-   19,
+   49,
+   21,
+   21,
    0,
    3
   ],
@@ -466,15 +454,15 @@
   [
    "Dashay Earlsey",
    "Water Off",
-   2.9,
-   64,
+   2.91,
+   72,
+   16,
+   12,
+   0,
+   0,
+   37,
    14,
-   10,
-   0,
-   0,
-   31,
-   11,
-   17,
+   18,
    1,
    2
   ],
@@ -509,21 +497,6 @@
    1
   ],
   [
-   "Amy DeBruyne",
-   "Dirty Kids MFWs",
-   2.61,
-   64,
-   7,
-   10,
-   3,
-   0,
-   37,
-   14,
-   9,
-   0,
-   1
-  ],
-  [
    "Archie Donaldson",
    "IGY6",
    2.61,
@@ -536,6 +509,21 @@
    14,
    8,
    1,
+   1
+  ],
+  [
+   "Amy DeBruyne",
+   "Dirty Kids MFWs",
+   2.61,
+   64,
+   7,
+   10,
+   3,
+   0,
+   37,
+   14,
+   9,
+   0,
    1
   ],
   [
@@ -688,6 +676,18 @@
    82
   ],
   [
+   "Carlton Smith",
+   "Straight 2 The Point",
+   27.59,
+   70,
+   31,
+   33,
+   0,
+   0,
+   9,
+   135
+  ],
+  [
    "Chris Maloney",
    "RCE",
    27.53,
@@ -698,18 +698,6 @@
    1,
    4,
    94
-  ],
-  [
-   "Carlton Smith",
-   "Straight 2 The Point",
-   27.51,
-   63,
-   27,
-   30,
-   0,
-   0,
-   8,
-   119
   ],
   [
    "Rich Allen",
@@ -748,18 +736,6 @@
    24
   ],
   [
-   "Cory Humphries",
-   "Water Off",
-   25.9,
-   63,
-   19,
-   20,
-   0,
-   0,
-   5,
-   104
-  ],
-  [
    "Joe Gillett",
    "Off In Church",
    25.86,
@@ -770,6 +746,18 @@
    0,
    0,
    90
+  ],
+  [
+   "Cory Humphries",
+   "Water Off",
+   25.77,
+   70,
+   19,
+   23,
+   0,
+   0,
+   5,
+   113
   ],
   [
    "Alex Hoestermann",
@@ -798,14 +786,14 @@
   [
    "Tashawn Rucker",
    "Straight 2 The Point",
-   24.16,
-   63,
-   12,
-   18,
+   24.15,
+   70,
+   15,
+   21,
    0,
    0,
    1,
-   100
+   106
   ],
   [
    "Ashton Maracle",
@@ -835,13 +823,13 @@
    "Dashay Earlsey",
    "Water Off",
    23.0,
-   56,
+   63,
    5,
    15,
    0,
    0,
    2,
-   80
+   92
   ],
   [
    "Archie Donaldson",
@@ -1678,5 +1666,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-13T10:03:56Z"
+ "updated": "2026-12-14T01:59:55Z"
 }

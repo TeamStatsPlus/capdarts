@@ -6,23 +6,28 @@
  "standings": [
   [
    "One Hole Off",
-   86,
-   31
+   95,
+   35
   ],
   [
    "Tintins",
-   74,
-   43
+   83,
+   47
   ],
   [
    "We Dem Boyz",
-   71,
-   46
+   76,
+   54
   ],
   [
    "Docs Crew",
    64,
    53
+  ],
+  [
+   "Glass N Stache",
+   63,
+   54
   ],
   [
    "Team Titos",
@@ -45,24 +50,19 @@
    64
   ],
   [
-   "Glass N Stache",
-   52,
-   52
+   "Ones Are Closed",
+   64,
+   79
   ],
   [
    "Fing The Neighbors",
-   48,
-   56
-  ],
-  [
-   "Ones Are Closed",
-   60,
-   70
+   52,
+   65
   ],
   [
    "Double 1s",
-   46,
-   71
+   54,
+   76
   ],
   [
    "Talk Darty To Me",
@@ -70,110 +70,94 @@
    74
   ],
   [
-   "The Dartbags",
-   36,
-   68
-  ],
-  [
    "Tires And Soda",
    45,
    85
+  ],
+  [
+   "The Dartbags",
+   38,
+   79
   ]
  ],
  "results": [
   [
-   "One Hole Off",
-   "Talk Darty To Me",
-   "12/06/2026",
-   11,
+   "Glass N Stache",
+   "The Dartbags",
+   "12/13/2026",
+   12,
    11,
    2
   ],
   [
+   "One Hole Off",
    "Ones Are Closed",
-   "The Dartbags",
-   "12/06/2026",
-   11,
+   "12/13/2026",
+   12,
    9,
    4
   ],
   [
-   "Docs Crew",
-   "Brothas",
-   "12/06/2026",
-   11,
-   8,
-   5
-  ],
-  [
    "Tintins",
-   "TWINS",
-   "12/06/2026",
-   11,
-   8,
-   5
-  ],
-  [
-   "Glass N Stache",
    "Fing The Neighbors",
-   "12/06/2026",
-   11,
-   7,
-   6
-  ],
-  [
-   "Team Titos",
-   "Night Shot",
-   "12/06/2026",
-   11,
-   7,
-   6
-  ],
-  [
-   "We Dem Boyz",
-   "Tires And Soda",
-   "12/06/2026",
-   11,
-   7,
-   6
-  ],
-  [
-   "Fing The Neighbors",
-   "Glass N Stache",
-   "12/06/2026",
-   11,
-   6,
-   7
-  ],
-  [
-   "Tires And Soda",
-   "We Dem Boyz",
-   "12/06/2026",
-   11,
-   6,
-   7
-  ],
-  [
-   "Night Shot",
-   "Team Titos",
-   "12/06/2026",
-   11,
-   6,
-   7
+   "12/13/2026",
+   12,
+   9,
+   4
   ],
   [
    "Double 1s",
+   "We Dem Boyz",
+   "12/13/2026",
+   12,
+   8,
+   5
+  ],
+  [
    "Docs Crew",
-   "11/22/2026",
-   9,
-   5,
-   8
+   "Brothas",
+   "12/06/2026",
+   11,
+   8,
+   5
+  ],
+  [
+   "Team Titos",
+   "Night Shot",
+   "12/06/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Tires And Soda",
+   "We Dem Boyz",
+   "12/06/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "Night Shot",
+   "Team Titos",
+   "12/06/2026",
+   11,
+   6,
+   7
   ],
   [
    "TWINS",
    "Tintins",
    "12/06/2026",
    11,
+   5,
+   8
+  ],
+  [
+   "We Dem Boyz",
+   "Double 1s",
+   "12/13/2026",
+   12,
    5,
    8
   ],
@@ -186,10 +170,18 @@
    8
   ],
   [
-   "The Dartbags",
+   "Fing The Neighbors",
+   "Tintins",
+   "12/13/2026",
+   12,
+   4,
+   9
+  ],
+  [
    "Ones Are Closed",
-   "12/06/2026",
-   11,
+   "One Hole Off",
+   "12/13/2026",
+   12,
    4,
    9
   ],
@@ -200,47 +192,55 @@
    11,
    2,
    11
+  ],
+  [
+   "The Dartbags",
+   "Glass N Stache",
+   "12/13/2026",
+   12,
+   2,
+   11
   ]
  ],
  "improved": {
   "c": [
    [
-    "Andrew Williams",
-    "One Hole Off",
-    2.38,
-    2.45
+    "James Lee",
+    "Double 1s",
+    1.68,
+    1.71
    ],
    [
-    "Steve Bauman",
-    "Docs Crew",
-    2.1,
-    2.17
-   ],
-   [
-    "Karl Taylor",
-    "Tires And Soda",
-    1.87,
-    1.92
-   ]
-  ],
-  "x": [
-   [
-    "Enzo Maiola",
-    "Docs Crew",
-    24.72,
-    25.08
+    "Tyler Bishop",
+    "Double 1s",
+    1.48,
+    1.51
    ],
    [
     "Neal Kenyon",
     "One Hole Off",
-    19.16,
-    19.46
+    2.15,
+    2.18
+   ]
+  ],
+  "x": [
+   [
+    "Ethan Glashauser",
+    "Glass N Stache",
+    16.14,
+    16.53
    ],
    [
-    "Claude Yeoumas",
-    "Brothas",
-    18.7,
-    18.92
+    "Kristin Southwick",
+    "Tintins",
+    14.68,
+    15.04
+   ],
+   [
+    "Jenna Roelle",
+    "The Dartbags",
+    13.3,
+    13.48
    ]
   ]
  },
@@ -248,45 +248,45 @@
   [
    "Justin Southwick",
    "Tintins",
-   2.74,
-   54,
-   23,
+   2.73,
+   60,
+   26,
    10,
    8,
    0,
-   27,
-   10,
-   12,
+   30,
+   11,
+   13,
    0,
    1
   ],
   [
    "Andrew Williams",
    "One Hole Off",
-   2.45,
-   48,
-   16,
-   19,
+   2.44,
+   54,
+   20,
+   20,
    1,
    2,
-   10,
    11,
-   5,
+   11,
+   6,
    0,
    2
   ],
   [
    "Dave Coin",
    "We Dem Boyz",
-   2.45,
-   48,
+   2.41,
+   54,
+   18,
    15,
-   14,
    1,
    0,
    18,
-   10,
-   5,
+   11,
+   7,
    0,
    0
   ],
@@ -321,34 +321,34 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.17,
-   60,
-   17,
-   16,
-   1,
-   1,
-   15,
-   11,
-   4,
-   0,
-   0
-  ],
-  [
    "Kenny Williams",
    "Glass N Stache",
-   2.17,
-   48,
-   12,
-   13,
+   2.19,
+   54,
+   15,
+   16,
    0,
    0,
-   26,
-   8,
+   29,
+   11,
    2,
    0,
    2
+  ],
+  [
+   "Neal Kenyon",
+   "One Hole Off",
+   2.18,
+   54,
+   20,
+   20,
+   0,
+   0,
+   14,
+   7,
+   3,
+   0,
+   1
   ],
   [
    "Steve Bauman",
@@ -366,6 +366,21 @@
    2
   ],
   [
+   "Claude Yeoumas",
+   "Brothas",
+   2.17,
+   60,
+   17,
+   16,
+   1,
+   1,
+   15,
+   11,
+   4,
+   0,
+   0
+  ],
+  [
    "David Caesar",
    "Night Shot",
    2.16,
@@ -381,46 +396,31 @@
    0
   ],
   [
-   "Neal Kenyon",
-   "One Hole Off",
-   2.15,
-   48,
-   19,
-   16,
-   0,
-   0,
-   13,
-   5,
-   2,
-   0,
-   1
-  ],
-  [
    "James Davis",
    "Ones Are Closed",
-   2.14,
-   60,
-   16,
+   2.15,
+   66,
+   17,
    7,
-   1,
+   3,
    0,
-   21,
+   24,
    4,
-   2,
+   3,
    0,
    0
   ],
   [
    "Sean Crowell",
    "The Dartbags",
-   2.13,
-   48,
+   2.08,
+   54,
    13,
    2,
    0,
    0,
    18,
-   2,
+   4,
    4,
    0,
    1
@@ -428,15 +428,15 @@
   [
    "Robyn Ralston",
    "We Dem Boyz",
-   2.03,
-   48,
-   14,
+   2.04,
+   54,
    15,
+   18,
    1,
    0,
-   15,
-   1,
-   5,
+   19,
+   2,
+   6,
    1,
    0
   ],
@@ -444,12 +444,12 @@
    "Jason Miles",
    "Fing The Neighbors",
    1.98,
-   48,
-   13,
+   54,
+   16,
    12,
    0,
    0,
-   12,
+   14,
    4,
    1,
    0,
@@ -518,29 +518,14 @@
   [
    "Dave Heschke",
    "Fing The Neighbors",
-   1.84,
-   48,
+   1.85,
+   54,
    12,
-   13,
+   16,
    0,
    0,
-   8,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   1.83,
-   48,
    9,
-   10,
-   3,
-   0,
-   8,
-   4,
+   2,
    1,
    0,
    0
@@ -548,15 +533,15 @@
   [
    "Ethan Glashauser",
    "Glass N Stache",
-   1.83,
-   42,
-   11,
-   11,
-   0,
-   0,
+   1.85,
+   48,
    14,
+   14,
+   0,
+   0,
+   15,
    3,
-   1,
+   2,
    0,
    0
   ],
@@ -572,6 +557,21 @@
    12,
    6,
    2,
+   0,
+   0
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   1.83,
+   48,
+   9,
+   10,
+   3,
+   0,
+   8,
+   4,
+   1,
    0,
    0
   ],
@@ -636,6 +636,21 @@
    0
   ],
   [
+   "James Lee",
+   "Double 1s",
+   1.71,
+   48,
+   14,
+   4,
+   0,
+   0,
+   8,
+   4,
+   2,
+   0,
+   0
+  ],
+  [
    "Charles Adger",
    "Team Titos",
    1.7,
@@ -666,21 +681,6 @@
    0
   ],
   [
-   "James Lee",
-   "Double 1s",
-   1.68,
-   42,
-   12,
-   4,
-   0,
-   0,
-   7,
-   4,
-   2,
-   0,
-   0
-  ],
-  [
    "Nolan Manahan",
    "Glass N Stache",
    1.66,
@@ -698,25 +698,25 @@
   [
    "Tyler Bishop",
    "Double 1s",
-   1.48,
-   42,
+   1.51,
+   48,
    4,
-   12,
+   14,
    0,
    0,
-   6,
-   2,
-   0,
+   7,
+   3,
+   1,
    0,
    0
   ],
   [
    "Kristin Southwick",
    "Tintins",
-   1.41,
-   24,
+   1.42,
+   30,
    2,
-   12,
+   15,
    0,
    0,
    4,
@@ -728,13 +728,13 @@
   [
    "Jenna Roelle",
    "The Dartbags",
-   1.3,
-   42,
+   1.32,
+   48,
    1,
    11,
    0,
    0,
-   4,
+   5,
    0,
    1,
    0,
@@ -743,10 +743,10 @@
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   1.29,
-   48,
+   1.28,
+   54,
    7,
-   14,
+   15,
    0,
    0,
    5,
@@ -787,14 +787,14 @@
   [
    "Justin Southwick",
    "Tintins",
-   24.88,
-   63,
-   32,
+   24.87,
+   70,
+   35,
    7,
    0,
    3,
    4,
-   71
+   80
   ],
   [
    "Evan Caufield",
@@ -823,14 +823,14 @@
   [
    "Andrew Williams",
    "One Hole Off",
-   21.92,
-   56,
-   20,
+   21.66,
+   63,
+   21,
    8,
    0,
    0,
    1,
-   43
+   47
   ],
   [
    "Steve Bauman",
@@ -847,38 +847,38 @@
   [
    "Dave Coin",
    "We Dem Boyz",
-   21.02,
-   56,
+   20.76,
+   63,
    16,
    7,
    0,
    0,
    0,
-   40
+   45
   ],
   [
    "James Davis",
    "Ones Are Closed",
-   19.89,
-   70,
-   32,
+   19.77,
+   77,
+   33,
    4,
    0,
    0,
    0,
-   46
+   50
   ],
   [
    "Sean Crowell",
    "The Dartbags",
-   19.76,
-   56,
-   13,
-   3,
+   19.7,
+   63,
+   15,
+   4,
    0,
    0,
    0,
-   50
+   54
   ],
   [
    "Cameron Giles",
@@ -895,26 +895,14 @@
   [
    "Neal Kenyon",
    "One Hole Off",
-   19.46,
-   56,
-   18,
+   19.4,
+   63,
+   21,
    5,
    0,
    0,
    1,
-   39
-  ],
-  [
-   "Tony Maiola",
-   "Docs Crew",
-   19.26,
-   7,
-   0,
-   0,
-   0,
-   0,
-   0,
-   6
+   45
   ],
   [
    "David Caesar",
@@ -929,6 +917,18 @@
    38
   ],
   [
+   "Tony Maiola",
+   "Docs Crew",
+   19.26,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  [
    "TJ Vay",
    "Tintins",
    19.22,
@@ -939,6 +939,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Kenny Williams",
+   "Glass N Stache",
+   18.99,
+   63,
+   20,
+   8,
+   0,
+   0,
+   0,
+   41
   ],
   [
    "Adam Martinez",
@@ -977,18 +989,6 @@
    38
   ],
   [
-   "Kenny Williams",
-   "Glass N Stache",
-   18.88,
-   56,
-   17,
-   7,
-   0,
-   0,
-   0,
-   38
-  ],
-  [
    "Brian Kea",
    "TWINS",
    18.61,
@@ -1013,18 +1013,6 @@
    20
   ],
   [
-   "Robyn Ralston",
-   "We Dem Boyz",
-   17.67,
-   56,
-   13,
-   3,
-   0,
-   0,
-   0,
-   25
-  ],
-  [
    "Jeff Bush",
    "Tires And Soda",
    17.59,
@@ -1035,6 +1023,18 @@
    0,
    0,
    23
+  ],
+  [
+   "Robyn Ralston",
+   "We Dem Boyz",
+   17.54,
+   63,
+   14,
+   3,
+   0,
+   0,
+   0,
+   28
   ],
   [
    "Karl Taylor",
@@ -1052,25 +1052,25 @@
    "Jason Miles",
    "Fing The Neighbors",
    17.31,
-   56,
+   63,
    16,
    1,
    0,
    0,
    2,
-   17
+   19
   ],
   [
    "Dave Heschke",
    "Fing The Neighbors",
-   16.7,
-   56,
-   7,
+   16.69,
+   63,
+   8,
    3,
    0,
    0,
    1,
-   17
+   19
   ],
   [
    "Chaz Carley",
@@ -1087,14 +1087,14 @@
   [
    "Ethan Glashauser",
    "Glass N Stache",
-   16.14,
-   49,
-   10,
-   2,
+   16.53,
+   56,
+   12,
+   3,
    0,
    0,
    0,
-   22
+   26
   ],
   [
    "Charles Adger",
@@ -1123,38 +1123,38 @@
   [
    "James Lee",
    "Double 1s",
-   15.64,
-   49,
-   15,
+   15.67,
+   56,
+   20,
    0,
    0,
    0,
    0,
-   10
+   11
   ],
   [
    "Tyler Bishop",
    "Double 1s",
-   15.14,
-   49,
-   15,
+   15.22,
+   56,
+   16,
    0,
    0,
    0,
    1,
-   8
+   10
   ],
   [
    "Kristin Southwick",
    "Tintins",
-   14.68,
-   28,
-   2,
+   15.04,
+   35,
+   5,
    0,
    0,
    0,
    0,
-   5
+   8
   ],
   [
    "Aaron Davis",
@@ -1171,26 +1171,26 @@
   [
    "Ken Azzarello",
    "Ones Are Closed",
-   13.67,
-   56,
-   4,
+   13.84,
+   63,
+   6,
    0,
    0,
    0,
    0,
-   7
+   10
   ],
   [
    "Jenna Roelle",
    "The Dartbags",
-   13.3,
-   49,
+   13.48,
+   56,
    5,
    0,
    0,
    0,
    0,
-   2
+   4
   ]
  ],
  "teams": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-13T10:03:44Z"
+ "updated": "2026-12-14T01:59:46Z"
 }

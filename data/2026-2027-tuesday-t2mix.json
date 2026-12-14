@@ -250,10 +250,10 @@
     17.19
    ],
    [
-    "Jill Calvert",
-    "Squeaky Wheel",
-    12.92,
-    13.31
+    "Justin Burdett",
+    "Highmark Hitters",
+    24.36,
+    24.75
    ]
   ]
  },
@@ -574,21 +574,6 @@
    0
   ],
   [
-   "Tyler CannonBailey",
-   "Squeaky Wheel",
-   1.96,
-   12,
-   2,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Robyn Ralston",
    "Sprinkles On Top",
    1.96,
@@ -600,6 +585,21 @@
    8,
    10,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler CannonBailey",
+   "Squeaky Wheel",
+   1.96,
+   12,
+   2,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
    0,
    0
   ],
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-12T22:28:28Z"
+ "updated": "2026-12-14T02:00:25Z"
 }
