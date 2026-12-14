@@ -730,7 +730,7 @@
   },
   {
    "name": "Tie And Spye",
-   "site": "Boot Room",
+   "site": "Dougies",
    "captain": "Ian Conyers",
    "phone": "680-290-0566"
   }
@@ -1264,6 +1264,12 @@
    "address": "198 WINTON RD N, Rochester, NY 14610"
   },
   {
+   "name": "Dougies",
+   "machines": 2,
+   "phone": "585-430-1250",
+   "address": "80 N Main St., Fairport, NY 14450"
+  },
+  {
    "name": "Drs Inn",
    "machines": 3,
    "phone": "271-0820",
@@ -1288,5 +1294,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-12T05:59:25Z"
+ "updated": "2026-12-14T17:42:06Z"
 }

@@ -166,16 +166,16 @@
  "improved": {
   "c": [
    [
-    "Grace Maracle",
-    "Shared Brain Cell",
-    1.48,
-    1.52
-   ],
-   [
     "Oscar Wheeler",
     "Two Furry Dudes",
     1.98,
     2.02
+   ],
+   [
+    "Grace Maracle",
+    "Shared Brain Cell",
+    1.48,
+    1.52
    ],
    [
     "Matthew Sutherland",
@@ -522,21 +522,6 @@
    0
   ],
   [
-   "Joe Martinez",
-   "Darts Deep",
-   1.38,
-   54,
-   12,
-   18,
-   0,
-   0,
-   3,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Mike Kolberg",
    "In Whiskey We Trust",
    1.38,
@@ -548,6 +533,21 @@
    3,
    3,
    0,
+   0,
+   0
+  ],
+  [
+   "Joe Martinez",
+   "Darts Deep",
+   1.38,
+   54,
+   12,
+   18,
+   0,
+   0,
+   3,
+   3,
+   2,
    0,
    0
   ],
@@ -803,18 +803,6 @@
    31
   ],
   [
-   "Jim Cox",
-   "Methodical Missers",
-   16.58,
-   63,
-   10,
-   1,
-   0,
-   0,
-   0,
-   29
-  ],
-  [
    "Syrica Story",
    "Two Girls One Bull",
    16.58,
@@ -825,6 +813,18 @@
    0,
    0,
    30
+  ],
+  [
+   "Jim Cox",
+   "Methodical Missers",
+   16.58,
+   63,
+   10,
+   1,
+   0,
+   0,
+   0,
+   29
   ],
   [
    "Zach Morgan",
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-14T02:00:46Z"
+ "updated": "2026-12-14T17:41:15Z"
 }

@@ -36,8 +36,8 @@
   ],
   [
    "Box Chevy",
-   68,
-   82
+   82,
+   83
   ],
   [
    "Brown Viper",
@@ -51,11 +51,19 @@
   ],
   [
    "Not Ready 4Primetime",
-   5,
-   160
+   6,
+   174
   ]
  ],
  "results": [
+  [
+   "Box Chevy",
+   "Not Ready 4Primetime",
+   "12/13/2026",
+   12,
+   14,
+   1
+  ],
   [
    "Here For The BEER",
    "Black And Brown",
@@ -84,7 +92,7 @@
    "Pickled Turtles",
    "Black And Brown",
    "12/13/2026",
-   3,
+   12,
    8,
    7
   ],
@@ -95,14 +103,6 @@
    12,
    7,
    8
-  ],
-  [
-   "Box Chevy",
-   "Rich And Tom",
-   "12/06/2026",
-   11,
-   6,
-   9
   ],
   [
    "Water Off",
@@ -130,9 +130,9 @@
   ],
   [
    "Not Ready 4Primetime",
-   "Here For The BEER",
-   "12/06/2026",
-   11,
+   "Box Chevy",
+   "12/13/2026",
+   12,
    1,
    14
   ]
@@ -324,17 +324,17 @@
   [
    "Justin Smith",
    "Box Chevy",
-   2.91,
-   54,
-   23,
-   5,
+   3.02,
+   60,
+   26,
+   8,
    5,
    1,
-   28,
-   22,
-   18,
+   33,
+   25,
+   19,
    0,
-   1
+   3
   ],
   [
    "Ashton Maracle",
@@ -365,21 +365,6 @@
    17,
    0,
    1
-  ],
-  [
-   "Mike Nicholls",
-   "Here For The BEER",
-   2.71,
-   6,
-   1,
-   3,
-   0,
-   0,
-   5,
-   1,
-   1,
-   0,
-   0
   ],
   [
    "Ryan OFlynn",
@@ -429,14 +414,14 @@
   [
    "Archie Donaldson",
    "Box Chevy",
-   2.56,
-   54,
-   13,
-   8,
-   3,
+   2.53,
+   60,
+   18,
+   9,
+   4,
    1,
-   22,
-   11,
+   26,
+   12,
    11,
    0,
    2
@@ -470,6 +455,36 @@
    9,
    1,
    1
+  ],
+  [
+   "Mike Nicholls",
+   "Brown Viper",
+   2.42,
+   12,
+   2,
+   3,
+   0,
+   0,
+   5,
+   2,
+   3,
+   0,
+   0
+  ],
+  [
+   "Oscar Not Ready 4Primetime",
+   "Not Ready 4Primetime",
+   2.36,
+   6,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   1,
+   0,
+   0
   ],
   [
    "Andy Mitrano",
@@ -517,30 +532,15 @@
    0
   ],
   [
-   "MIKE NICHOLLS",
-   "{Substitutes}",
-   2.11,
-   6,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Micheal Morgan",
    "Not Ready 4Primetime",
-   1.75,
-   66,
+   1.73,
+   72,
    3,
    0,
    0,
    0,
-   13,
+   15,
    3,
    5,
    0,
@@ -672,18 +672,6 @@
    104
   ],
   [
-   "Dave Wallace",
-   "Ghost Bear",
-   24.72,
-   77,
-   18,
-   20,
-   0,
-   1,
-   5,
-   118
-  ],
-  [
    "Cory Humphries",
    "Water Off",
    24.72,
@@ -694,6 +682,18 @@
    0,
    5,
    112
+  ],
+  [
+   "Dave Wallace",
+   "Ghost Bear",
+   24.72,
+   77,
+   18,
+   20,
+   0,
+   1,
+   5,
+   118
   ],
   [
    "Erika Mardo",
@@ -710,14 +710,14 @@
   [
    "Justin Smith",
    "Box Chevy",
-   23.55,
-   63,
-   14,
-   10,
+   23.67,
+   70,
+   20,
+   11,
    0,
    0,
-   5,
-   85
+   6,
+   97
   ],
   [
    "Ashton Maracle",
@@ -768,18 +768,6 @@
    95
   ],
   [
-   "Mike Nicholls",
-   "Here For The BEER",
-   22.48,
-   7,
-   1,
-   2,
-   0,
-   0,
-   0,
-   13
-  ],
-  [
    "Tom Ralston",
    "Rich And Tom",
    22.45,
@@ -806,14 +794,14 @@
   [
    "Archie Donaldson",
    "Box Chevy",
-   22.19,
-   63,
+   21.82,
+   70,
    13,
    14,
    0,
    0,
-   3,
-   80
+   4,
+   86
   ],
   [
    "Efrain Figueroa",
@@ -826,6 +814,18 @@
    0,
    1,
    118
+  ],
+  [
+   "Mike Nicholls",
+   "Brown Viper",
+   20.01,
+   14,
+   1,
+   2,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Branden Daniels",
@@ -852,28 +852,28 @@
    39
   ],
   [
-   "MIKE NICHOLLS",
-   "{Substitutes}",
-   17.3,
+   "Oscar Not Ready 4Primetime",
+   "Not Ready 4Primetime",
+   17.65,
    7,
    0,
    0,
    0,
    0,
    0,
-   2
+   5
   ],
   [
    "Micheal Morgan",
    "Not Ready 4Primetime",
-   15.86,
-   77,
-   1,
+   16.02,
+   84,
+   2,
    3,
    0,
    0,
    1,
-   32
+   35
   ],
   [
    "Zach Morgan",
@@ -1512,5 +1512,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-14T01:59:50Z"
+ "updated": "2026-12-14T17:40:20Z"
 }

@@ -492,6 +492,21 @@
    0
   ],
   [
+   "Dan Berger",
+   "Emerald Society",
+   1.59,
+   27,
+   6,
+   6,
+   0,
+   0,
+   8,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "John Brennan",
    "Emerald Society",
    1.59,
@@ -507,16 +522,16 @@
    0
   ],
   [
-   "Dan Berger",
+   "Brian Cassidy",
    "Emerald Society",
-   1.59,
-   27,
-   6,
-   6,
-   0,
-   0,
-   8,
+   1.56,
+   12,
+   3,
    2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -537,16 +552,16 @@
    0
   ],
   [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.56,
-   12,
+   "Matt Goldman",
+   "Double Deuces",
+   1.55,
+   15,
    3,
+   4,
+   0,
+   0,
    2,
-   0,
-   0,
-   1,
-   0,
+   2,
    0,
    0,
    0
@@ -563,21 +578,6 @@
    3,
    2,
    1,
-   0,
-   0
-  ],
-  [
-   "Matt Goldman",
-   "Double Deuces",
-   1.55,
-   15,
-   3,
-   4,
-   0,
-   0,
-   2,
-   2,
-   0,
    0,
    0
   ],
@@ -852,21 +852,6 @@
    0
   ],
   [
-   "Geoff Milunich",
-   "Tips Dont Lie",
-   1.33,
-   24,
-   9,
-   4,
-   1,
-   0,
-   3,
-   0,
-   1,
-   1,
-   0
-  ],
-  [
    "Sammy Boy Closer To Zero",
    "Closer To Zero",
    1.33,
@@ -879,6 +864,21 @@
    0,
    0,
    0,
+   0
+  ],
+  [
+   "Geoff Milunich",
+   "Tips Dont Lie",
+   1.33,
+   24,
+   9,
+   4,
+   1,
+   0,
+   3,
+   0,
+   1,
+   1,
    0
   ],
   [
@@ -1122,21 +1122,6 @@
    0
   ],
   [
-   "Ashley McLaughlin",
-   "Throwgasms",
-   1.06,
-   18,
-   1,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Brandon Shampoe",
    "Struggle Bus",
    1.06,
@@ -1147,6 +1132,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Ashley McLaughlin",
+   "Throwgasms",
+   1.06,
+   18,
+   1,
+   2,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -1287,21 +1287,6 @@
    0
   ],
   [
-   "Tracy Waud",
-   "Shart Shooters",
-   0.89,
-   27,
-   2,
-   8,
-   0,
-   0,
-   4,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Aaron Struggle Bus",
    "Struggle Bus",
    0.89,
@@ -1311,6 +1296,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tracy Waud",
+   "Shart Shooters",
+   0.89,
+   27,
+   2,
+   8,
+   0,
+   0,
+   4,
    0,
    0,
    0,
@@ -1526,6 +1526,18 @@
    2
   ],
   [
+   "Justine Moore",
+   "ProjectileDysfncion",
+   16.3,
+   36,
+   12,
+   1,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
    "Brent Flynn",
    "Tips Dont Lie",
    16.3,
@@ -1548,18 +1560,6 @@
    0,
    0,
    9
-  ],
-  [
-   "Justine Moore",
-   "ProjectileDysfncion",
-   16.3,
-   36,
-   12,
-   1,
-   0,
-   0,
-   0,
-   13
   ],
   [
    "Graham Wheeler",
@@ -1790,8 +1790,8 @@
    0
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1802,8 +1802,8 @@
    1
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-14T02:01:08Z"
+ "updated": "2026-12-14T17:41:36Z"
 }

@@ -773,18 +773,6 @@
    19
   ],
   [
-   "Nick Wahal",
-   "Ryans Renegades",
-   21.12,
-   28,
-   2,
-   2,
-   0,
-   0,
-   0,
-   29
-  ],
-  [
    "Desmond Parris",
    "Water Off",
    21.12,
@@ -795,6 +783,18 @@
    0,
    0,
    46
+  ],
+  [
+   "Nick Wahal",
+   "Ryans Renegades",
+   21.12,
+   28,
+   2,
+   2,
+   0,
+   0,
+   0,
+   29
   ],
   [
    "Jake Maracle",
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-14T02:01:24Z"
+ "updated": "2026-12-14T17:41:52Z"
 }
