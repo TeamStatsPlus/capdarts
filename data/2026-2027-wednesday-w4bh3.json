@@ -113,10 +113,10 @@
     2.38
    ],
    [
-    "Chris Marquis",
-    "Wasted Talent",
-    2.99,
-    3.05
+    "Aaron Lindenberg",
+    "Pig Roasters",
+    1.79,
+    1.85
    ]
   ],
   "x": [
@@ -277,21 +277,6 @@
    0
   ],
   [
-   "Mario Herman",
-   "One For The Ditch",
-   2.25,
-   9,
-   3,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Marc Hinds",
    "Pig Roasters",
    2.25,
@@ -305,6 +290,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Mario Herman",
+   "One For The Ditch",
+   2.25,
+   9,
+   3,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Kevin Welling",
@@ -502,21 +502,6 @@
    0
   ],
   [
-   "Ron Pierce",
-   "TQMB",
-   1.81,
-   21,
-   4,
-   1,
-   1,
-   0,
-   6,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jeff Brown",
    "Flight Phucked",
    1.81,
@@ -528,6 +513,21 @@
    3,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Ron Pierce",
+   "TQMB",
+   1.81,
+   21,
+   4,
+   1,
+   1,
+   0,
+   6,
+   1,
+   0,
    0,
    0
   ],
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-14T02:01:19Z"
+ "updated": "2026-12-15T14:10:18Z"
 }
