@@ -447,21 +447,6 @@
    0
   ],
   [
-   "Grace Maracle",
-   "Shared Brain Cell",
-   1.52,
-   48,
-   10,
-   10,
-   0,
-   0,
-   7,
-   6,
-   3,
-   0,
-   0
-  ],
-  [
    "Amy Poltorak",
    "In Whiskey We Trust",
    1.52,
@@ -473,6 +458,21 @@
    3,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Grace Maracle",
+   "Shared Brain Cell",
+   1.52,
+   48,
+   10,
+   10,
+   0,
+   0,
+   7,
+   6,
+   3,
    0,
    0
   ],
@@ -803,18 +803,6 @@
    31
   ],
   [
-   "Syrica Story",
-   "Two Girls One Bull",
-   16.58,
-   63,
-   19,
-   2,
-   0,
-   0,
-   0,
-   30
-  ],
-  [
    "Jim Cox",
    "Methodical Missers",
    16.58,
@@ -825,6 +813,18 @@
    0,
    0,
    29
+  ],
+  [
+   "Syrica Story",
+   "Two Girls One Bull",
+   16.58,
+   63,
+   19,
+   2,
+   0,
+   0,
+   0,
+   30
   ],
   [
    "Zach Morgan",
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-16T07:03:06Z"
+ "updated": "2026-12-16T18:06:38Z"
 }

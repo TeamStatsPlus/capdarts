@@ -545,21 +545,6 @@
    0
   ],
   [
-   "Donovan Caraballo",
-   "BullsHitters",
-   1.73,
-   30,
-   3,
-   7,
-   1,
-   0,
-   8,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "John Frazer",
    "Tip Deep",
    1.73,
@@ -570,6 +555,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Donovan Caraballo",
+   "BullsHitters",
+   1.73,
+   30,
+   3,
+   7,
+   1,
+   0,
+   8,
+   3,
    0,
    0,
    0
@@ -620,21 +620,6 @@
    0
   ],
   [
-   "David Gagliano",
-   "Tip Deep",
-   1.67,
-   21,
-   3,
-   10,
-   0,
-   0,
-   4,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Pete Guerrieri",
    "Gameday",
    1.67,
@@ -646,6 +631,21 @@
    5,
    0,
    3,
+   0,
+   0
+  ],
+  [
+   "David Gagliano",
+   "Tip Deep",
+   1.67,
+   21,
+   3,
+   10,
+   0,
+   0,
+   4,
+   2,
+   1,
    0,
    0
   ],
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-16T07:03:23Z"
+ "updated": "2026-12-16T18:06:51Z"
 }

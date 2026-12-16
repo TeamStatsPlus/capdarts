@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Tony Maiola",
-    "Tre Stronzi",
-    2.01,
-    2.02
-   ],
-   [
     "Enzo Maiola",
     "Tre Stronzi",
     2.49,
     2.5
+   ],
+   [
+    "Tony Maiola",
+    "Tre Stronzi",
+    2.01,
+    2.02
    ]
   ],
   "x": [
@@ -338,21 +338,6 @@
    1
   ],
   [
-   "Patrick Reilly",
-   "Aiming Fluid Needed",
-   1.79,
-   42,
-   7,
-   11,
-   1,
-   0,
-   3,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Ruben Lowery",
    "BYE INCOMPLETE",
    1.79,
@@ -364,6 +349,21 @@
    2,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Patrick Reilly",
+   "Aiming Fluid Needed",
+   1.79,
+   42,
+   7,
+   11,
+   1,
+   0,
+   3,
+   4,
+   1,
    0,
    0
   ],
@@ -1294,5 +1294,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-14T02:00:51Z"
+ "updated": "2026-12-16T18:06:43Z"
 }

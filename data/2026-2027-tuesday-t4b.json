@@ -126,10 +126,10 @@
     2.02
    ],
    [
-    "Jeff Hunt",
-    "Bad News Beers",
-    2.43,
-    2.49
+    "Pete Guerrieri",
+    "3 Guys And A Girl",
+    1.73,
+    1.79
    ]
   ],
   "x": [
@@ -425,21 +425,6 @@
    0
   ],
   [
-   "Jonathan Ling",
-   "Caps N Plaids",
-   1.91,
-   6,
-   0,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Brendan Sheerwood",
    "Dirty O Boys",
    1.91,
@@ -452,6 +437,21 @@
    1,
    1,
    1,
+   0
+  ],
+  [
+   "Jonathan Ling",
+   "Caps N Plaids",
+   1.91,
+   6,
+   0,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -605,21 +605,6 @@
    0
   ],
   [
-   "Chris Philbin",
-   "Dirty O Boys",
-   1.71,
-   36,
-   8,
-   9,
-   0,
-   0,
-   6,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Darrin Costantini",
    "Bad Boys",
    1.71,
@@ -631,6 +616,21 @@
    1,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Chris Philbin",
+   "Dirty O Boys",
+   1.71,
+   36,
+   8,
+   9,
+   0,
+   0,
+   6,
+   5,
+   1,
    0,
    0
   ],
@@ -890,8 +890,8 @@
    0
   ],
   [
-   "MATT SHAPIRO",
-   "{Substitutes}",
+   "Matt Shapiro",
+   "Bulls And Brews",
    1.0,
    3,
    0,
@@ -1303,18 +1303,6 @@
    12
   ],
   [
-   "Chebo Goodlife",
-   "Goodlife",
-   16.24,
-   28,
-   3,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Matthew Griffin",
    "Dirty O Boys",
    16.24,
@@ -1325,6 +1313,18 @@
    0,
    2,
    10
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   16.24,
+   28,
+   3,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Ashley Samuelson",
@@ -1447,8 +1447,8 @@
    2
   ],
   [
-   "MATT SHAPIRO",
-   "{Substitutes}",
+   "Matt Shapiro",
+   "Bulls And Brews",
    13.72,
    4,
    1,
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-16T07:02:48Z"
+ "updated": "2026-12-16T18:06:27Z"
 }

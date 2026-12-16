@@ -5,14 +5,14 @@
  },
  "standings": [
   [
-   "Better Together",
-   118,
-   47
+   "Pusc Paninis",
+   109,
+   41
   ],
   [
-   "Pusc Paninis",
-   94,
-   41
+   "Better Together",
+   119,
+   46
   ],
   [
    "Turtle Time",
@@ -26,8 +26,13 @@
   ],
   [
    "Highmark Hitters",
-   81,
-   54
+   82,
+   53
+  ],
+  [
+   "Wags To Richs",
+   98,
+   67
   ],
   [
    "Big And Little",
@@ -35,57 +40,84 @@
    61
   ],
   [
-   "Wags To Richs",
-   97,
-   68
-  ],
-  [
    "Right There",
-   86,
-   79
+   93,
+   72
   ],
   [
    "Ya Know What I Mean",
-   85,
+   100,
    80
   ],
   [
    "One Hole Away",
-   83,
+   98,
    82
   ],
   [
    "BetR WallaceMaloney",
-   77,
+   92,
    88
   ],
   [
    "Drunken Squids",
-   72,
+   87,
    93
   ],
   [
    "Pointless",
-   64,
-   101
+   69,
+   96
   ],
   [
    "Dartaholicz",
-   48,
+   63,
    117
   ],
   [
    "And Then There Was 2",
-   37,
+   52,
    128
   ],
   [
-   "Squeaky Wheel",
-   15,
-   105
+   "BYE INCOMPLETE",
+   0,
+   225
   ]
  ],
  "results": [
+  [
+   "Pusc Paninis",
+   "BYE INCOMPLETE",
+   "12/15/2026",
+   12,
+   15,
+   0
+  ],
+  [
+   "Drunken Squids",
+   "BYE INCOMPLETE",
+   "12/16/2026",
+   14,
+   15,
+   0
+  ],
+  [
+   "Ya Know What I Mean",
+   "BYE INCOMPLETE",
+   "12/16/2026",
+   13,
+   15,
+   0
+  ],
+  [
+   "One Hole Away",
+   "BYE INCOMPLETE",
+   "12/16/2026",
+   15,
+   15,
+   0
+  ],
   [
    "Big And Little",
    "Dartaholicz",
@@ -101,14 +133,6 @@
    12,
    12,
    3
-  ],
-  [
-   "Pusc Paninis",
-   "BetR WallaceMaloney",
-   "12/08/2026",
-   11,
-   11,
-   4
   ],
   [
    "Highmark Hitters",
@@ -127,24 +151,8 @@
    6
   ],
   [
-   "Ya Know What I Mean",
-   "BetR WallaceMaloney",
-   "12/15/2026",
-   12,
-   9,
-   6
-  ],
-  [
    "Wags To Richs",
    "Turtle Time",
-   "12/15/2026",
-   12,
-   8,
-   7
-  ],
-  [
-   "One Hole Away",
-   "Pointless",
    "12/15/2026",
    12,
    8,
@@ -163,14 +171,6 @@
    "One Hole Away",
    "12/15/2026",
    12,
-   7,
-   8
-  ],
-  [
-   "Squeaky Wheel",
-   "Right There",
-   "12/08/2026",
-   11,
    7,
    8
   ],
@@ -199,20 +199,20 @@
    10
   ],
   [
-   "Drunken Squids",
-   "Better Together",
-   "12/15/2026",
-   12,
-   3,
-   12
-  ],
-  [
    "Dartaholicz",
    "Big And Little",
    "12/15/2026",
    12,
    2,
    13
+  ],
+  [
+   "BYE INCOMPLETE",
+   "Ya Know What I Mean",
+   "12/16/2026",
+   13,
+   0,
+   15
   ]
  ],
  "improved": {
@@ -530,7 +530,7 @@
   ],
   [
    "Taylor Koffenberger",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    2.1,
    6,
    0,
@@ -559,6 +559,21 @@
    0
   ],
   [
+   "Tyler CannonBailey",
+   "BYE INCOMPLETE",
+   1.96,
+   12,
+   2,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Robyn Ralston",
    "Sprinkles On Top",
    1.96,
@@ -570,21 +585,6 @@
    10,
    11,
    2,
-   0,
-   0
-  ],
-  [
-   "Tyler CannonBailey",
-   "Squeaky Wheel",
-   1.96,
-   12,
-   2,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
    0,
    0
   ],
@@ -740,7 +740,7 @@
   ],
   [
    "Sylvan Hemingway",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    1.49,
    6,
    0,
@@ -800,7 +800,7 @@
   ],
   [
    "Luke Barry",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    1.35,
    12,
    0,
@@ -830,7 +830,7 @@
   ],
   [
    "Jill Calvert",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    1.24,
    36,
    6,
@@ -1063,7 +1063,7 @@
   ],
   [
    "Taylor Koffenberger",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    18.01,
    7,
    0,
@@ -1219,7 +1219,7 @@
   ],
   [
    "Tyler CannonBailey",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    14.4,
    14,
    0,
@@ -1255,7 +1255,7 @@
   ],
   [
    "Jill Calvert",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    13.31,
    42,
    4,
@@ -1267,7 +1267,7 @@
   ],
   [
    "Luke Barry",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    12.87,
    14,
    2,
@@ -1276,18 +1276,6 @@
    0,
    0,
    8
-  ],
-  [
-   "Shaunna Maloney",
-   "BetR WallaceMaloney",
-   12.69,
-   70,
-   1,
-   1,
-   0,
-   0,
-   0,
-   19
   ],
   [
    "Julie DiGrazia",
@@ -1302,8 +1290,20 @@
    15
   ],
   [
+   "Shaunna Maloney",
+   "BetR WallaceMaloney",
+   12.69,
+   70,
+   1,
+   1,
+   0,
+   0,
+   0,
+   19
+  ],
+  [
    "Sylvan Hemingway",
-   "Squeaky Wheel",
+   "BYE INCOMPLETE",
    11.96,
    7,
    0,
@@ -1338,6 +1338,12 @@
    "site": "My Apartment Bar",
    "captain": "Tashawn Rucker",
    "phone": "585-369-2207"
+  },
+  {
+   "name": "BYE INCOMPLETE",
+   "site": "Bye Incomplete",
+   "captain": "Jill Calvert",
+   "phone": "585-259-2545"
   },
   {
    "name": "Dartaholicz",
@@ -1388,12 +1394,6 @@
    "phone": "585-734-0565"
   },
   {
-   "name": "Squeaky Wheel",
-   "site": "Drs Inn",
-   "captain": "Jill Calvert",
-   "phone": "585-259-2545"
-  },
-  {
    "name": "Turtle Time",
    "site": "My Apartment Bar",
    "captain": "Chris Maloney",
@@ -1436,7 +1436,7 @@
     ],
     [
      "And Then There Was 2",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "One Hole Away",
@@ -1474,7 +1474,7 @@
      "And Then There Was 2"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "Wags To Richs"
     ],
     [
@@ -1510,7 +1510,7 @@
     ],
     [
      "Big And Little",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "Wags To Richs",
@@ -1556,7 +1556,7 @@
      "Big And Little"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "Turtle Time"
     ],
     [
@@ -1584,7 +1584,7 @@
     ],
     [
      "Highmark Hitters",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "Turtle Time",
@@ -1638,7 +1638,7 @@
      "Highmark Hitters"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "Pointless"
     ],
     [
@@ -1658,7 +1658,7 @@
     ],
     [
      "Better Together",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "Pointless",
@@ -1720,7 +1720,7 @@
      "Better Together"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "BetR WallaceMaloney"
     ]
    ]
@@ -1732,7 +1732,7 @@
    "matches": [
     [
      "Dartaholicz",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "BetR WallaceMaloney",
@@ -1799,7 +1799,7 @@
     ],
     [
      "Sprinkles On Top",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ]
    ]
   },
@@ -1813,7 +1813,7 @@
      "Sprinkles On Top"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "Right There"
     ],
     [
@@ -1873,7 +1873,7 @@
     ],
     [
      "Pusc Paninis",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "Right There",
@@ -1895,7 +1895,7 @@
      "Pusc Paninis"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "Ya Know What I Mean"
     ],
     [
@@ -1947,7 +1947,7 @@
     ],
     [
      "Drunken Squids",
-     "Squeaky Wheel"
+     "BYE INCOMPLETE"
     ],
     [
      "Ya Know What I Mean",
@@ -1977,7 +1977,7 @@
      "Drunken Squids"
     ],
     [
-     "Squeaky Wheel",
+     "BYE INCOMPLETE",
      "One Hole Away"
     ],
     [
@@ -2073,6 +2073,12 @@
    "address": "3024 E. Henrietta Rd, Rochester, NY 14467"
   },
   {
+   "name": "Bye Incomplete",
+   "machines": 2,
+   "phone": "",
+   "address": "This Team Is Not, Completing The Season, Rochester, NY 14610"
+  },
+  {
    "name": "Caverlys",
    "machines": 2,
    "phone": "585-278-1289",
@@ -2121,5 +2127,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-16T07:02:43Z"
+ "updated": "2026-12-16T18:06:23Z"
 }
