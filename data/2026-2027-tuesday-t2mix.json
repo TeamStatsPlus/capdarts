@@ -6,8 +6,8 @@
  "standings": [
   [
    "Better Together",
-   106,
-   44
+   118,
+   47
   ],
   [
    "Pusc Paninis",
@@ -16,68 +16,68 @@
   ],
   [
    "Turtle Time",
-   103,
-   47
-  ],
-  [
-   "Sprinkles On Top",
-   95,
+   110,
    55
   ],
   [
-   "Wags To Richs",
-   89,
+   "Sprinkles On Top",
+   104,
    61
   ],
   [
    "Highmark Hitters",
-   71,
-   49
+   81,
+   54
   ],
   [
    "Big And Little",
-   76,
-   59
+   89,
+   61
+  ],
+  [
+   "Wags To Richs",
+   97,
+   68
   ],
   [
    "Right There",
-   80,
-   70
-  ],
-  [
-   "Ya Know What I Mean",
-   76,
-   74
-  ],
-  [
-   "One Hole Away",
-   75,
-   75
-  ],
-  [
-   "BetR WallaceMaloney",
-   71,
+   86,
    79
   ],
   [
-   "Drunken Squids",
-   69,
-   81
+   "Ya Know What I Mean",
+   85,
+   80
   ],
   [
-   "Pointless",
-   57,
+   "One Hole Away",
+   83,
+   82
+  ],
+  [
+   "BetR WallaceMaloney",
+   77,
+   88
+  ],
+  [
+   "Drunken Squids",
+   72,
    93
   ],
   [
+   "Pointless",
+   64,
+   101
+  ],
+  [
    "Dartaholicz",
-   46,
-   104
+   48,
+   117
   ],
   [
    "And Then There Was 2",
-   32,
-   118
+   37,
+   128
   ],
   [
    "Squeaky Wheel",
@@ -87,10 +87,18 @@
  ],
  "results": [
   [
-   "Turtle Time",
-   "And Then There Was 2",
-   "12/08/2026",
-   11,
+   "Big And Little",
+   "Dartaholicz",
+   "12/15/2026",
+   12,
+   13,
+   2
+  ],
+  [
+   "Better Together",
+   "Drunken Squids",
+   "12/15/2026",
+   12,
    12,
    3
   ],
@@ -103,60 +111,60 @@
    4
   ],
   [
-   "Sprinkles On Top",
-   "Dartaholicz",
-   "12/08/2026",
-   11,
-   11,
-   4
-  ],
-  [
-   "Better Together",
-   "Ya Know What I Mean",
-   "12/08/2026",
-   11,
+   "Highmark Hitters",
+   "And Then There Was 2",
+   "12/15/2026",
+   12,
    10,
    5
   ],
   [
-   "Drunken Squids",
-   "Highmark Hitters",
-   "12/01/2026",
-   10,
+   "Sprinkles On Top",
+   "Right There",
+   "12/15/2026",
+   12,
    9,
    6
   ],
   [
-   "Highmark Hitters",
-   "One Hole Away",
-   "12/08/2026",
-   11,
+   "Ya Know What I Mean",
+   "BetR WallaceMaloney",
+   "12/15/2026",
+   12,
    9,
    6
+  ],
+  [
+   "Wags To Richs",
+   "Turtle Time",
+   "12/15/2026",
+   12,
+   8,
+   7
+  ],
+  [
+   "One Hole Away",
+   "Pointless",
+   "12/15/2026",
+   12,
+   8,
+   7
+  ],
+  [
+   "Turtle Time",
+   "Wags To Richs",
+   "12/15/2026",
+   12,
+   7,
+   8
   ],
   [
    "Pointless",
-   "Ya Know What I Mean",
-   "12/01/2026",
-   10,
-   9,
-   6
-  ],
-  [
-   "Big And Little",
-   "Wags To Richs",
-   "12/08/2026",
-   11,
-   9,
-   6
-  ],
-  [
-   "Right There",
-   "Squeaky Wheel",
-   "12/08/2026",
-   11,
-   8,
-   7
+   "One Hole Away",
+   "12/15/2026",
+   12,
+   7,
+   8
   ],
   [
    "Squeaky Wheel",
@@ -167,93 +175,85 @@
    8
   ],
   [
-   "Wags To Richs",
-   "Big And Little",
-   "12/08/2026",
-   11,
+   "Right There",
+   "Sprinkles On Top",
+   "12/15/2026",
+   12,
    6,
    9
   ],
   [
-   "One Hole Away",
-   "Highmark Hitters",
-   "12/08/2026",
-   11,
-   6,
-   9
-  ],
-  [
+   "BetR WallaceMaloney",
    "Ya Know What I Mean",
-   "Better Together",
-   "12/08/2026",
-   11,
+   "12/15/2026",
+   12,
+   6,
+   9
+  ],
+  [
+   "And Then There Was 2",
+   "Highmark Hitters",
+   "12/15/2026",
+   12,
    5,
    10
   ],
   [
-   "Dartaholicz",
-   "Sprinkles On Top",
-   "12/08/2026",
-   11,
-   4,
-   11
-  ],
-  [
-   "BetR WallaceMaloney",
-   "Pusc Paninis",
-   "12/08/2026",
-   11,
-   4,
-   11
-  ],
-  [
-   "And Then There Was 2",
-   "Turtle Time",
-   "12/08/2026",
-   11,
+   "Drunken Squids",
+   "Better Together",
+   "12/15/2026",
+   12,
    3,
    12
+  ],
+  [
+   "Dartaholicz",
+   "Big And Little",
+   "12/15/2026",
+   12,
+   2,
+   13
   ]
  ],
  "improved": {
   "c": [
    [
-    "Grace Maracle",
-    "Big And Little",
-    1.6,
-    1.66
-   ],
-   [
-    "Chris Diaz",
-    "Better Together",
-    3.53,
-    3.58
+    "Tom Ralston",
+    "Sprinkles On Top",
+    2.43,
+    2.5
    ],
    [
     "Jamie Labbate",
     "Ya Know What I Mean",
-    2.45,
-    2.5
+    2.5,
+    2.55
+   ],
+   [
+    "Grace Maracle",
+    "Big And Little",
+    1.66,
+    1.7
    ]
   ],
   "x": [
    [
-    "Tyler CannonBailey",
-    "Squeaky Wheel",
-    13.3,
-    14.4
+    "Jamie Labbate",
+    "Ya Know What I Mean",
+    21.74,
+    22.1
    ],
    [
-    "Mark Dalberth",
-    "And Then There Was 2",
-    16.78,
-    17.19
+    "Kelli Nash",
+    "One Hole Away",
+    15.73,
+    15.93
    ],
    [
-    "Jill Calvert",
-    "Squeaky Wheel",
-    12.92,
-    13.31
+    "Shaunna Maloney",
+    "BetR WallaceMaloney",
+    12.51,
+    12.69
    ]
   ]
  },
@@ -261,15 +261,15 @@
   [
    "Chris Diaz",
    "Better Together",
-   3.58,
-   60,
-   36,
+   3.59,
+   66,
+   42,
    9,
    7,
    1,
-   60,
-   29,
-   32,
+   62,
+   35,
+   35,
    0,
    2
   ],
@@ -291,47 +291,47 @@
   [
    "Chris Maloney",
    "Turtle Time",
-   3.33,
-   60,
-   32,
-   11,
+   3.32,
+   66,
+   35,
+   12,
    4,
    1,
-   56,
-   27,
-   15,
+   62,
+   29,
+   17,
    1,
    3
-  ],
-  [
-   "Dave Wallace",
-   "BetR WallaceMaloney",
-   3.28,
-   60,
-   38,
-   3,
-   7,
-   1,
-   50,
-   23,
-   21,
-   0,
-   4
   ],
   [
    "Tashawn Rucker",
    "Big And Little",
    3.25,
-   48,
-   24,
-   3,
+   54,
+   29,
+   4,
    8,
    1,
-   44,
-   17,
-   23,
+   49,
+   20,
+   28,
    0,
    2
+  ],
+  [
+   "Dave Wallace",
+   "BetR WallaceMaloney",
+   3.23,
+   66,
+   40,
+   4,
+   8,
+   1,
+   55,
+   23,
+   24,
+   0,
+   4
   ],
   [
    "Carlton Smith",
@@ -351,29 +351,29 @@
   [
    "Rich Allen",
    "Wags To Richs",
-   3.01,
-   60,
-   33,
+   3.03,
+   66,
+   36,
    5,
-   6,
+   7,
    1,
-   38,
-   16,
-   10,
+   44,
+   19,
+   13,
    3,
    1
   ],
   [
    "Brian Galletto",
    "One Hole Away",
-   2.95,
-   42,
-   18,
-   3,
+   2.87,
+   48,
+   20,
+   4,
    6,
    0,
-   23,
-   21,
+   25,
+   22,
    13,
    0,
    0
@@ -381,77 +381,77 @@
   [
    "Dan Freese",
    "Right There",
-   2.85,
-   60,
-   23,
+   2.86,
+   66,
+   25,
    9,
-   5,
+   6,
    1,
-   36,
-   19,
-   15,
+   38,
+   20,
+   16,
    0,
-   3
+   6
   ],
   [
    "Justin Burdett",
    "Highmark Hitters",
-   2.65,
-   48,
-   25,
+   2.68,
+   54,
+   30,
    7,
    1,
    0,
-   27,
-   11,
-   10,
+   31,
+   15,
+   12,
    0,
    0
   ],
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   2.5,
-   60,
-   25,
-   7,
+   2.55,
+   66,
+   28,
+   8,
    5,
    0,
-   37,
-   15,
-   10,
+   40,
+   17,
+   12,
+   0,
+   1
+  ],
+  [
+   "Tom Ralston",
+   "Sprinkles On Top",
+   2.5,
+   60,
+   27,
+   6,
+   3,
+   0,
+   35,
+   13,
+   6,
    0,
    1
   ],
   [
    "Melissa Wallace",
    "Turtle Time",
-   2.45,
-   60,
-   23,
-   18,
-   1,
+   2.44,
+   66,
+   25,
+   19,
+   2,
    0,
-   33,
-   11,
+   35,
+   12,
    10,
    0,
    0
-  ],
-  [
-   "Tom Ralston",
-   "Sprinkles On Top",
-   2.43,
-   54,
-   22,
-   6,
-   3,
-   0,
-   29,
-   10,
-   4,
-   0,
-   1
   ],
   [
    "Daniela Houser",
@@ -465,21 +465,6 @@
    4,
    2,
    1,
-   0,
-   0
-  ],
-  [
-   "Jason Miles",
-   "Drunken Squids",
-   2.22,
-   60,
-   22,
-   8,
-   1,
-   0,
-   21,
-   14,
-   4,
    0,
    0
   ],
@@ -510,6 +495,21 @@
    1,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jason Miles",
+   "Drunken Squids",
+   2.19,
+   66,
+   22,
+   8,
+   1,
+   0,
+   21,
+   14,
+   4,
    0,
    0
   ],
@@ -546,30 +546,15 @@
   [
    "Danae Diaz",
    "Better Together",
-   2.01,
-   60,
-   18,
-   21,
+   2.02,
+   66,
+   20,
+   25,
    3,
    0,
-   16,
+   20,
    6,
-   3,
-   0,
-   0
-  ],
-  [
-   "Ashley Gault",
-   "Right There",
-   1.97,
-   60,
-   17,
-   9,
-   0,
-   0,
-   22,
-   9,
-   2,
+   4,
    0,
    0
   ],
@@ -577,13 +562,13 @@
    "Robyn Ralston",
    "Sprinkles On Top",
    1.96,
-   48,
-   16,
-   11,
+   54,
+   17,
+   14,
    1,
    0,
-   8,
    10,
+   11,
    2,
    0,
    0
@@ -604,16 +589,16 @@
    0
   ],
   [
-   "Kelly Kilmer",
-   "Drunken Squids",
+   "Ashley Gault",
+   "Right There",
    1.93,
-   60,
-   19,
-   12,
+   66,
+   17,
+   10,
+   1,
    0,
-   0,
-   20,
-   7,
+   25,
+   9,
    3,
    0,
    0
@@ -622,28 +607,43 @@
    "Brian Zicari",
    "Pointless",
    1.9,
-   60,
-   18,
-   5,
+   66,
+   20,
+   6,
    3,
    0,
-   14,
-   6,
-   4,
+   16,
+   7,
+   5,
    1,
+   0
+  ],
+  [
+   "Kelly Kilmer",
+   "Drunken Squids",
+   1.89,
+   66,
+   19,
+   12,
+   1,
+   0,
+   20,
+   7,
+   3,
+   0,
    0
   ],
   [
    "Mark Dalberth",
    "And Then There Was 2",
-   1.87,
-   54,
-   11,
+   1.88,
+   60,
+   12,
    2,
    1,
    0,
-   7,
-   5,
+   8,
+   6,
    2,
    0,
    0
@@ -652,24 +652,39 @@
    "Kelli Nash",
    "One Hole Away",
    1.87,
-   60,
-   12,
-   16,
+   66,
+   14,
+   18,
    0,
    0,
-   21,
+   27,
    10,
    0,
    0,
    1
   ],
   [
+   "Sue Dalton",
+   "Ya Know What I Mean",
+   1.74,
+   66,
+   16,
+   17,
+   1,
+   0,
+   27,
+   3,
+   4,
+   0,
+   0
+  ],
+  [
    "Carol Bartell",
    "Wags To Richs",
-   1.75,
-   60,
+   1.73,
+   66,
    12,
-   18,
+   20,
    0,
    0,
    13,
@@ -679,60 +694,45 @@
    1
   ],
   [
-   "Sue Dalton",
-   "Ya Know What I Mean",
-   1.71,
-   60,
-   14,
-   16,
-   1,
+   "Grace Maracle",
+   "Big And Little",
+   1.7,
+   54,
+   9,
+   17,
    0,
-   24,
-   3,
+   0,
+   12,
+   4,
    4,
    0,
-   0
+   1
   ],
   [
    "Katrina ReedMullen",
    "Pointless",
    1.68,
-   60,
-   12,
+   66,
+   14,
    8,
    1,
    0,
-   22,
+   24,
    8,
    2,
    0,
    0
   ],
   [
-   "Grace Maracle",
-   "Big And Little",
-   1.66,
-   48,
-   6,
-   14,
-   0,
-   0,
-   10,
-   3,
-   4,
-   0,
-   0
-  ],
-  [
    "Jametta Boston",
    "Dartaholicz",
-   1.53,
-   60,
+   1.52,
+   66,
    12,
    6,
    0,
    0,
-   11,
+   12,
    2,
    3,
    0,
@@ -754,46 +754,46 @@
    0
   ],
   [
+   "James Shell",
+   "Dartaholicz",
+   1.45,
+   66,
+   14,
+   2,
+   0,
+   0,
+   9,
+   5,
+   4,
+   0,
+   1
+  ],
+  [
    "Alyssa Ham",
    "Highmark Hitters",
-   1.47,
-   48,
-   12,
-   15,
+   1.44,
+   54,
+   13,
+   19,
    0,
    0,
-   7,
-   7,
+   8,
+   8,
    0,
    0,
    0
   ],
   [
-   "James Shell",
-   "Dartaholicz",
-   1.46,
-   60,
-   14,
-   2,
-   0,
-   0,
-   7,
-   5,
-   3,
-   0,
-   1
-  ],
-  [
    "Julie DiGrazia",
    "And Then There Was 2",
-   1.38,
-   60,
-   6,
+   1.37,
+   66,
+   7,
    5,
    0,
    0,
+   9,
    7,
-   6,
    1,
    1,
    0
@@ -817,9 +817,9 @@
    "Shaunna Maloney",
    "BetR WallaceMaloney",
    1.29,
-   54,
-   4,
-   18,
+   60,
+   5,
+   19,
    0,
    0,
    5,
@@ -846,6 +846,18 @@
  ],
  "x01": [
   [
+   "Chris Diaz",
+   "Better Together",
+   28.62,
+   77,
+   50,
+   89,
+   0,
+   0,
+   2,
+   165
+  ],
+  [
    "John Andolsek",
    "Pusc Paninis",
    28.61,
@@ -858,40 +870,16 @@
    137
   ],
   [
-   "Chris Diaz",
-   "Better Together",
-   28.52,
-   70,
-   46,
-   82,
-   0,
-   0,
-   2,
-   148
-  ],
-  [
-   "Chris Maloney",
-   "Turtle Time",
-   28.5,
-   70,
-   29,
-   45,
-   0,
-   2,
-   13,
-   183
-  ],
-  [
    "Tashawn Rucker",
    "Big And Little",
-   28.42,
-   56,
-   27,
-   50,
+   28.17,
+   63,
+   32,
+   54,
    0,
    0,
    1,
-   143
+   165
   ],
   [
    "Carlton Smith",
@@ -906,88 +894,100 @@
    53
   ],
   [
+   "Chris Maloney",
+   "Turtle Time",
+   28.08,
+   77,
+   30,
+   47,
+   0,
+   2,
+   13,
+   200
+  ],
+  [
    "Rich Allen",
    "Wags To Richs",
-   26.75,
-   70,
-   37,
-   52,
+   26.87,
+   77,
+   42,
+   56,
    0,
    1,
    2,
-   169
+   188
   ],
   [
    "Dave Wallace",
    "BetR WallaceMaloney",
-   24.88,
-   70,
-   24,
-   25,
+   24.94,
+   77,
+   27,
+   27,
    0,
    1,
    3,
-   166
-  ],
-  [
-   "Dan Freese",
-   "Right There",
-   24.78,
-   70,
-   28,
-   38,
-   0,
-   0,
-   2,
-   128
+   182
   ],
   [
    "Justin Burdett",
    "Highmark Hitters",
-   24.75,
-   56,
-   26,
-   27,
+   24.91,
+   63,
+   30,
+   31,
    0,
    0,
    0,
-   132
+   151
+  ],
+  [
+   "Dan Freese",
+   "Right There",
+   24.85,
+   77,
+   32,
+   41,
+   0,
+   0,
+   4,
+   142
   ],
   [
    "Tom Ralston",
    "Sprinkles On Top",
-   23.94,
-   63,
-   29,
+   23.86,
+   70,
+   31,
    15,
    0,
    0,
    4,
-   124
+   139
   ],
   [
    "Brian Galletto",
    "One Hole Away",
-   23.51,
-   49,
-   18,
-   16,
+   23.3,
+   56,
+   19,
+   17,
    0,
    0,
    5,
-   84
+   99
   ],
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   21.74,
-   70,
-   33,
-   24,
+   22.1,
+   77,
+   37,
+   26,
    0,
    0,
    0,
-   117
+   130
   ],
   [
    "Michael Ryder",
@@ -1004,14 +1004,14 @@
   [
    "Melissa Wallace",
    "Turtle Time",
-   20.39,
-   70,
-   19,
-   13,
+   20.46,
+   77,
+   20,
+   14,
    0,
    0,
    1,
-   87
+   96
   ],
   [
    "Daniela Houser",
@@ -1040,26 +1040,26 @@
   [
    "Danae Diaz",
    "Better Together",
-   18.27,
-   70,
+   18.21,
+   77,
    6,
-   6,
+   7,
    0,
    0,
    0,
-   60
+   66
   ],
   [
    "Kelly Kilmer",
    "Drunken Squids",
-   18.18,
-   70,
-   12,
+   18.13,
+   77,
+   13,
    4,
    0,
    0,
    0,
-   76
+   81
   ],
   [
    "Taylor Koffenberger",
@@ -1076,98 +1076,98 @@
   [
    "Robyn Ralston",
    "Sprinkles On Top",
-   17.94,
-   56,
-   9,
+   17.92,
+   63,
+   10,
    5,
    0,
    0,
    0,
-   45
+   49
   ],
   [
    "Jason Miles",
    "Drunken Squids",
-   17.66,
-   70,
-   14,
-   5,
+   17.78,
+   77,
+   16,
+   6,
    0,
    0,
    3,
-   58
+   66
   ],
   [
    "Mark Dalberth",
    "And Then There Was 2",
-   17.19,
-   63,
-   12,
-   2,
+   17.23,
+   70,
+   15,
+   3,
    0,
    0,
    0,
-   61
+   70
   ],
   [
    "Ashley Gault",
    "Right There",
-   16.74,
-   70,
+   16.72,
+   77,
    12,
    4,
    1,
+   0,
+   0,
+   53
+  ],
+  [
+   "Brian Zicari",
+   "Pointless",
+   16.04,
+   77,
+   14,
+   2,
+   0,
+   0,
+   1,
+   61
+  ],
+  [
+   "Kelli Nash",
+   "One Hole Away",
+   15.93,
+   77,
+   10,
+   5,
+   0,
    0,
    0,
    48
   ],
   [
-   "Brian Zicari",
-   "Pointless",
-   15.89,
-   70,
-   11,
-   2,
-   0,
-   0,
-   1,
-   52
-  ],
-  [
-   "Kelli Nash",
-   "One Hole Away",
-   15.73,
-   70,
-   7,
-   4,
-   0,
-   0,
-   0,
-   43
-  ],
-  [
    "Sue Dalton",
    "Ya Know What I Mean",
-   15.58,
-   70,
+   15.65,
+   77,
    4,
    5,
    0,
    0,
    0,
-   45
+   50
   ],
   [
    "Katrina ReedMullen",
    "Pointless",
-   15.41,
-   70,
+   15.44,
+   77,
    16,
-   2,
+   3,
    0,
    0,
    2,
-   40
+   45
   ],
   [
    "Kara Santelli",
@@ -1184,26 +1184,38 @@
   [
    "James Shell",
    "Dartaholicz",
-   14.55,
-   70,
-   8,
+   14.64,
+   77,
+   9,
    1,
    0,
    0,
    0,
-   48
+   52
+  ],
+  [
+   "Grace Maracle",
+   "Big And Little",
+   14.5,
+   63,
+   4,
+   2,
+   0,
+   0,
+   0,
+   21
   ],
   [
    "Carol Bartell",
    "Wags To Richs",
-   14.5,
-   70,
+   14.48,
+   77,
    7,
    0,
    0,
    0,
    0,
-   41
+   45
   ],
   [
    "Tyler CannonBailey",
@@ -1218,40 +1230,28 @@
    4
   ],
   [
-   "Grace Maracle",
-   "Big And Little",
-   14.39,
-   56,
-   4,
-   2,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
    "Alyssa Ham",
    "Highmark Hitters",
-   13.59,
-   56,
+   13.55,
+   63,
    6,
    0,
    0,
    0,
    0,
-   15
+   16
   ],
   [
    "Jametta Boston",
    "Dartaholicz",
-   13.43,
-   70,
-   12,
+   13.51,
+   77,
+   13,
    3,
    0,
    0,
    2,
-   33
+   36
   ],
   [
    "Jill Calvert",
@@ -1278,28 +1278,28 @@
    8
   ],
   [
-   "Julie DiGrazia",
-   "And Then There Was 2",
-   12.6,
+   "Shaunna Maloney",
+   "BetR WallaceMaloney",
+   12.69,
    70,
    1,
    1,
    0,
    0,
    0,
-   15
+   19
   ],
   [
-   "Shaunna Maloney",
-   "BetR WallaceMaloney",
-   12.51,
-   63,
+   "Julie DiGrazia",
+   "And Then There Was 2",
+   12.69,
+   77,
    1,
    1,
    0,
    0,
    0,
-   18
+   15
   ],
   [
    "Sylvan Hemingway",
@@ -2121,5 +2121,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-15T14:09:27Z"
+ "updated": "2026-12-16T07:02:43Z"
 }

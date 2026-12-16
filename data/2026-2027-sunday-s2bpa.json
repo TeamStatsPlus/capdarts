@@ -672,18 +672,6 @@
    104
   ],
   [
-   "Dave Wallace",
-   "Ghost Bear",
-   24.72,
-   77,
-   18,
-   20,
-   0,
-   1,
-   5,
-   118
-  ],
-  [
    "Cory Humphries",
    "Water Off",
    24.72,
@@ -694,6 +682,18 @@
    0,
    5,
    112
+  ],
+  [
+   "Dave Wallace",
+   "Ghost Bear",
+   24.72,
+   77,
+   18,
+   20,
+   0,
+   1,
+   5,
+   118
   ],
   [
    "Erika Mardo",
@@ -1512,5 +1512,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-15T14:08:54Z"
+ "updated": "2026-12-16T07:02:03Z"
 }

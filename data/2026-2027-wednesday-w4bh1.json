@@ -15,14 +15,14 @@
    50
   ],
   [
-   "Double Deuces",
-   67,
+   "3some Plus 1",
+   69,
    50
   ],
   [
-   "3some Plus 1",
-   60,
-   46
+   "Double Deuces",
+   67,
+   50
   ],
   [
    "The Limp Wristers",
@@ -61,8 +61,8 @@
   ],
   [
    "Struggle Bus",
-   36,
-   81
+   40,
+   90
   ]
  ],
  "results": [
@@ -87,6 +87,14 @@
    "Shart Shooters",
    "12/09/2026",
    10,
+   9,
+   4
+  ],
+  [
+   "3some Plus 1",
+   "Struggle Bus",
+   "12/15/2026",
+   8,
    9,
    4
   ],
@@ -123,14 +131,6 @@
    8
   ],
   [
-   "3some Plus 1",
-   "Emerald Society",
-   "12/09/2026",
-   10,
-   5,
-   8
-  ],
-  [
    "Squeekertips",
    "Double Deuces",
    "12/09/2026",
@@ -147,20 +147,20 @@
    9
   ],
   [
+   "Struggle Bus",
+   "3some Plus 1",
+   "12/15/2026",
+   8,
+   4,
+   9
+  ],
+  [
    "Tips Dont Lie",
    "ProjectileDysfncion",
    "12/09/2026",
    10,
    3,
    10
-  ],
-  [
-   "Struggle Bus",
-   "Cant Close",
-   "12/09/2026",
-   10,
-   2,
-   11
   ]
  ],
  "improved": {
@@ -172,16 +172,16 @@
     2.21
    ],
    [
+    "Brian Miller",
+    "3some Plus 1",
+    1.78,
+    1.84
+   ],
+   [
     "Jeff Every",
     "3some Plus 1",
     2.46,
     2.52
-   ],
-   [
-    "Brian Miller",
-    "3some Plus 1",
-    1.77,
-    1.83
    ]
   ],
   "x": [
@@ -194,8 +194,8 @@
    [
     "Brian Miller",
     "3some Plus 1",
-    18.74,
-    19.24
+    18.47,
+    18.93
    ],
    [
     "Kaitlyn Schaeffer",
@@ -329,13 +329,13 @@
   [
    "Brian Miller",
    "3some Plus 1",
-   1.83,
-   24,
+   1.84,
+   27,
    8,
-   8,
+   9,
    0,
    0,
-   8,
+   10,
    6,
    0,
    1,
@@ -447,21 +447,6 @@
    0
   ],
   [
-   "Graham Wheeler",
-   "Shart Shooters",
-   1.65,
-   27,
-   14,
-   3,
-   0,
-   0,
-   1,
-   3,
-   3,
-   0,
-   0
-  ],
-  [
    "Mark Pelcher",
    "Emerald Society",
    1.65,
@@ -473,6 +458,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Graham Wheeler",
+   "Shart Shooters",
+   1.65,
+   27,
+   14,
+   3,
+   0,
+   0,
+   1,
+   3,
+   3,
    0,
    0
   ],
@@ -502,6 +502,21 @@
    0,
    8,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Loucks",
+   "3some Plus 1",
+   1.59,
+   27,
+   7,
+   10,
+   1,
+   0,
+   6,
+   1,
    0,
    0,
    0
@@ -537,17 +552,17 @@
    0
   ],
   [
-   "Mike Loucks",
-   "3some Plus 1",
-   1.56,
+   "Chris Murgatroyd",
+   "Double Deuces",
+   1.55,
    24,
-   5,
-   10,
-   1,
-   0,
    6,
-   1,
+   6,
    0,
+   0,
+   3,
+   2,
+   1,
    0,
    0
   ],
@@ -563,21 +578,6 @@
    2,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Chris Murgatroyd",
-   "Double Deuces",
-   1.55,
-   24,
-   6,
-   6,
-   0,
-   0,
-   3,
-   2,
-   1,
    0,
    0
   ],
@@ -612,21 +612,6 @@
    0
   ],
   [
-   "Jess Struggle Bus",
-   "Struggle Bus",
-   1.5,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Fowles",
    "Tips Dont Lie",
    1.5,
@@ -636,6 +621,21 @@
    0,
    0,
    7,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   "Jess Struggle Bus",
+   "Struggle Bus",
+   1.5,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
    0,
    1,
    0,
@@ -762,6 +762,21 @@
    0
   ],
   [
+   "Paul Double Deuces",
+   "Double Deuces",
+   1.38,
+   6,
+   1,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Tyler Campbell",
    "Throwgasms",
    1.38,
@@ -777,16 +792,16 @@
    0
   ],
   [
-   "Paul Double Deuces",
-   "Double Deuces",
-   1.38,
-   6,
-   1,
+   "Nancy Miller",
+   "3some Plus 1",
+   1.36,
+   27,
+   9,
+   8,
+   0,
+   0,
+   4,
    3,
-   0,
-   0,
-   0,
-   0,
    1,
    0,
    0
@@ -807,21 +822,6 @@
    0
   ],
   [
-   "Christa Herbst",
-   "Cant Close",
-   1.35,
-   12,
-   5,
-   4,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Rob Byrd",
    "Closer To Zero",
    1.35,
@@ -837,15 +837,30 @@
    0
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   1.34,
-   15,
-   6,
+   "Christa Herbst",
+   "Cant Close",
+   1.35,
+   12,
+   5,
+   4,
+   0,
+   0,
    3,
    0,
    0,
-   2,
+   0,
+   0
+  ],
+  [
+   "Bri Smith",
+   "3some Plus 1",
+   1.34,
+   18,
+   6,
+   5,
+   0,
+   0,
+   3,
    1,
    0,
    0,
@@ -897,18 +912,18 @@
    0
   ],
   [
-   "Nancy Miller",
-   "3some Plus 1",
+   "Tyler Voellinger",
+   "Struggle Bus",
    1.29,
    24,
-   7,
-   7,
+   4,
+   4,
    0,
    0,
-   2,
+   0,
    2,
    1,
-   0,
+   1,
    0
   ],
   [
@@ -942,21 +957,6 @@
    0
   ],
   [
-   "Tyler Voellinger",
-   "Struggle Bus",
-   1.24,
-   21,
-   3,
-   3,
-   0,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.23,
@@ -975,8 +975,8 @@
    "Jason Post",
    "Struggle Bus",
    1.22,
-   24,
-   1,
+   27,
+   2,
    1,
    0,
    0,
@@ -1095,9 +1095,9 @@
    "Jacob Post",
    "Struggle Bus",
    1.07,
-   15,
+   18,
    2,
-   2,
+   3,
    0,
    0,
    1,
@@ -1182,21 +1182,6 @@
    0
   ],
   [
-   "Jill Calvert",
-   "Squeekertips",
-   1.01,
-   21,
-   3,
-   2,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam Phillips",
    "Struggle Bus",
    1.01,
@@ -1207,6 +1192,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jill Calvert",
+   "Squeekertips",
+   1.01,
+   21,
+   3,
+   2,
+   0,
+   0,
+   2,
+   0,
    0,
    0,
    0
@@ -1257,6 +1257,21 @@
    0
   ],
   [
+   "Aaron Struggle Bus",
+   "Struggle Bus",
+   0.96,
+   9,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Hayley Perine",
    "Throwgasms",
    0.91,
@@ -1276,21 +1291,6 @@
    "Squeekertips",
    0.9,
    3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Aaron Struggle Bus",
-   "Struggle Bus",
-   0.89,
-   6,
    0,
    0,
    0,
@@ -1382,18 +1382,6 @@
    4
   ],
   [
-   "Brian Miller",
-   "3some Plus 1",
-   19.24,
-   34,
-   11,
-   5,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Eric Porte",
    "Throwgasms",
    18.99,
@@ -1404,6 +1392,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Brian Miller",
+   "3some Plus 1",
+   18.93,
+   38,
+   12,
+   5,
+   0,
+   0,
+   0,
+   18
   ],
   [
    "Corey Hartung",
@@ -1478,6 +1478,18 @@
    0
   ],
   [
+   "Mike Loucks",
+   "3some Plus 1",
+   17.18,
+   37,
+   10,
+   1,
+   0,
+   0,
+   0,
+   14
+  ],
+  [
    "Ryan Boardman",
    "Double Deuces",
    17.12,
@@ -1500,18 +1512,6 @@
    0,
    0,
    10
-  ],
-  [
-   "Mike Loucks",
-   "3some Plus 1",
-   16.89,
-   33,
-   9,
-   1,
-   0,
-   0,
-   0,
-   11
   ],
   [
    "Marcus ProjectileDysfncion",
@@ -1706,6 +1706,18 @@
    1
   ],
   [
+   "Jason Post",
+   "Struggle Bus",
+   14.61,
+   36,
+   7,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  [
    "Geoff Milunich",
    "Tips Dont Lie",
    14.57,
@@ -1716,18 +1728,6 @@
    0,
    0,
    5
-  ],
-  [
-   "Jason Post",
-   "Struggle Bus",
-   14.52,
-   32,
-   7,
-   0,
-   0,
-   0,
-   0,
-   3
   ],
   [
    "Danielle Henry",
@@ -1776,6 +1776,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Bri Smith",
+   "3some Plus 1",
+   14.26,
+   26,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   [
    "Kaitlyn Schaeffer",
@@ -1886,6 +1898,18 @@
    1
   ],
   [
+   "Aaron Struggle Bus",
+   "Struggle Bus",
+   14.0,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
    "Cindy Simpson",
    "Squeekertips",
    14.0,
@@ -1908,18 +1932,6 @@
    0,
    0,
    6
-  ],
-  [
-   "Tyler Voellinger",
-   "Struggle Bus",
-   13.98,
-   28,
-   5,
-   0,
-   0,
-   0,
-   0,
-   3
   ],
   [
    "Jess Struggle Bus",
@@ -1946,16 +1958,16 @@
    4
   ],
   [
-   "Aaron Struggle Bus",
+   "Tyler Voellinger",
    "Struggle Bus",
-   13.86,
-   8,
+   13.85,
+   32,
+   7,
    0,
    0,
    0,
    0,
-   0,
-   1
+   3
   ],
   [
    "Brian Cassidy",
@@ -1994,23 +2006,11 @@
    1
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   13.74,
-   22,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Nancy Miller",
    "3some Plus 1",
-   13.74,
-   33,
-   4,
+   13.7,
+   37,
+   6,
    0,
    0,
    0,
@@ -2054,18 +2054,6 @@
    0
   ],
   [
-   "Jacob Post",
-   "Struggle Bus",
-   13.36,
-   20,
-   4,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Mike Houlihan",
    "Emerald Society",
    13.28,
@@ -2076,6 +2064,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Jacob Post",
+   "Struggle Bus",
+   13.27,
+   24,
+   4,
+   0,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Jess Post",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-15T14:10:08Z"
+ "updated": "2026-12-16T07:03:30Z"
 }

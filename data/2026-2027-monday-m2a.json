@@ -65,7 +65,7 @@
    "Dirty Draws",
    "IGY6",
    "12/14/2026",
-   1,
+   12,
    15,
    2
   ],
@@ -145,13 +145,19 @@
    "IGY6",
    "Dirty Draws",
    "12/14/2026",
-   1,
+   12,
    2,
    15
   ]
  ],
  "improved": {
   "c": [
+   [
+    "Steve Dailor",
+    "Dirty Draws",
+    3.86,
+    3.92
+   ],
    [
     "Anthony Nesci",
     "Respectdabull",
@@ -163,12 +169,6 @@
     "Dirty Kids MFWs",
     3.04,
     3.07
-   ],
-   [
-    "Cory Humphries",
-    "Water Off",
-    3.01,
-    3.03
    ]
   ],
   "x": [
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-15T14:08:58Z"
+ "updated": "2026-12-16T07:02:09Z"
 }

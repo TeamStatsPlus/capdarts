@@ -205,12 +205,6 @@
  "improved": {
   "c": [
    [
-    "Adam Martinez",
-    "Talk Darty To Me",
-    1.83,
-    1.86
-   ],
-   [
     "Tyler Bishop",
     "Double 1s",
     1.48,
@@ -221,6 +215,12 @@
     "One Hole Off",
     2.15,
     2.18
+   ],
+   [
+    "Adam Martinez",
+    "Talk Darty To Me",
+    1.83,
+    1.86
    ]
   ],
   "x": [
@@ -651,21 +651,6 @@
    0
   ],
   [
-   "Dustin Nelson",
-   "TWINS",
-   1.7,
-   48,
-   10,
-   13,
-   1,
-   0,
-   5,
-   3,
-   3,
-   1,
-   0
-  ],
-  [
    "Charles Adger",
    "Team Titos",
    1.7,
@@ -678,6 +663,21 @@
    6,
    2,
    0,
+   0
+  ],
+  [
+   "Dustin Nelson",
+   "TWINS",
+   1.7,
+   48,
+   10,
+   13,
+   1,
+   0,
+   5,
+   3,
+   3,
+   1,
    0
   ],
   [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-15T14:08:49Z"
+ "updated": "2026-12-16T07:01:57Z"
 }
