@@ -305,21 +305,6 @@
    1
   ],
   [
-   "Mike Murphy",
-   "Wrong Hole",
-   2.38,
-   3,
-   1,
-   0,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Prince",
    "The Four Horseman",
    2.38,
@@ -333,6 +318,21 @@
    5,
    0,
    2
+  ],
+  [
+   "Mike Murphy",
+   "Wrong Hole",
+   2.38,
+   3,
+   1,
+   0,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Johnny Spinks",
@@ -590,21 +590,6 @@
    0
   ],
   [
-   "Connor Starr",
-   "Connor And The Jets",
-   1.91,
-   33,
-   10,
-   5,
-   2,
-   0,
-   6,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Marc Hinds",
    "Roasted Shenanigans",
    1.91,
@@ -616,6 +601,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Connor Starr",
+   "Connor And The Jets",
+   1.91,
+   33,
+   10,
+   5,
+   2,
+   0,
+   6,
+   6,
+   2,
    0,
    0
   ],
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-17T19:48:10Z"
+ "updated": "2026-12-17T23:41:29Z"
 }

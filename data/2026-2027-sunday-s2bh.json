@@ -501,21 +501,6 @@
    0
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   1.86,
-   54,
-   14,
-   11,
-   4,
-   0,
-   10,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Brian Kea",
    "TWINS",
    1.86,
@@ -527,6 +512,21 @@
    10,
    8,
    0,
+   0,
+   0
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   1.86,
+   54,
+   14,
+   11,
+   4,
+   0,
+   10,
+   4,
+   1,
    0,
    0
   ],
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-17T19:47:31Z"
+ "updated": "2026-12-17T23:40:57Z"
 }

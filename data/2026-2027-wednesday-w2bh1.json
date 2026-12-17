@@ -372,21 +372,6 @@
    1
   ],
   [
-   "John Tubiolo",
-   "Bull Shitters",
-   1.74,
-   6,
-   2,
-   2,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Syrica Story",
    "Two Girls One Bull",
    1.74,
@@ -398,6 +383,21 @@
    7,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "John Tubiolo",
+   "Bull Shitters",
+   1.74,
+   6,
+   2,
+   2,
+   0,
+   0,
+   3,
+   0,
+   0,
    0,
    0
   ],
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-17T07:24:35Z"
+ "updated": "2026-12-17T23:41:58Z"
 }

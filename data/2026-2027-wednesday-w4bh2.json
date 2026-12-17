@@ -529,36 +529,6 @@
    0
   ],
   [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.84,
-   27,
-   7,
-   6,
-   2,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Robert Macomber",
-   "Ask Bobby",
-   1.84,
-   24,
-   4,
-   5,
-   0,
-   1,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam TeWinkle",
    "Bullshots",
    1.84,
@@ -589,6 +559,51 @@
    0
   ],
   [
+   "Steve Gonzalez",
+   "ReDarted",
+   1.84,
+   27,
+   7,
+   6,
+   2,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Robert Macomber",
+   "Ask Bobby",
+   1.84,
+   24,
+   4,
+   5,
+   0,
+   1,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Frank DiCesare",
    "Bullshots",
    1.83,
@@ -614,21 +629,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
-   9,
-   8,
-   0,
-   0,
-   5,
-   2,
    0,
    0,
    0
@@ -754,21 +754,6 @@
    0
   ],
   [
-   "Mike Hale",
-   "Id Hit That",
-   1.73,
-   27,
-   7,
-   2,
-   1,
-   0,
-   2,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Northrup",
    "Wrong Hole",
    1.73,
@@ -780,6 +765,21 @@
    5,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Mike Hale",
+   "Id Hit That",
+   1.73,
+   27,
+   7,
+   2,
+   1,
+   0,
+   2,
+   3,
+   1,
    0,
    0
   ],
@@ -934,21 +934,6 @@
    0
   ],
   [
-   "Brian Simpson",
-   "Rizm With The Tizm",
-   1.52,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Russ Baumbarger",
    "Id Hit That",
    1.52,
@@ -962,6 +947,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Brian Simpson",
+   "Rizm With The Tizm",
+   1.52,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Bianca Affronti",
@@ -1539,18 +1539,6 @@
    15
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   17.24,
-   40,
-   8,
-   1,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Joe Arrajj",
    "Ask Bobby",
    17.24,
@@ -1561,6 +1549,18 @@
    0,
    0,
    14
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   17.24,
+   40,
+   8,
+   1,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Justin Gould",
@@ -1611,18 +1611,6 @@
    10
   ],
   [
-   "Adam Northrup",
-   "Wrong Hole",
-   16.46,
-   40,
-   9,
-   0,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
    "Jon Nolte",
    "Average Joes",
    16.46,
@@ -1633,6 +1621,18 @@
    0,
    0,
    10
+  ],
+  [
+   "Adam Northrup",
+   "Wrong Hole",
+   16.46,
+   40,
+   9,
+   0,
+   0,
+   0,
+   0,
+   12
   ],
   [
    "Brian Lawler",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-17T15:13:10Z"
+ "updated": "2026-12-17T23:42:26Z"
 }

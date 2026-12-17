@@ -120,16 +120,16 @@
     1.97
    ],
    [
-    "Edward Gschrey",
-    "Team Name",
-    1.28,
-    1.32
-   ],
-   [
     "Tony Jackson",
     "Gettin Looped",
     1.44,
     1.48
+   ],
+   [
+    "Edward Gschrey",
+    "Team Name",
+    1.28,
+    1.32
    ]
   ],
   "x": [
@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mitch Jag",
+   "Thats Bullshoot",
+   1.45,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Lewis",
    "Gettin Looped",
    1.45,
@@ -555,21 +570,6 @@
    0,
    6,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mitch Jag",
-   "Thats Bullshoot",
-   1.45,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
    0,
    0,
    0
@@ -1186,18 +1186,6 @@
    5
   ],
   [
-   "Chris Hartmann",
-   "Thunderbuddies",
-   14.69,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Garrity",
    "Thats Bullshoot",
    14.69,
@@ -1208,6 +1196,18 @@
    0,
    0,
    12
+  ],
+  [
+   "Chris Hartmann",
+   "Thunderbuddies",
+   14.69,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Ben Vassallo",
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-17T19:48:29Z"
+ "updated": "2026-12-17T23:41:48Z"
 }
