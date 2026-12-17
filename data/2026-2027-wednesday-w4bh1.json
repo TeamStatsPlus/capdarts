@@ -26,8 +26,8 @@
   ],
   [
    "3some Plus 1",
-   73,
-   59
+   72,
+   58
   ],
   [
    "Emerald Society",
@@ -56,8 +56,8 @@
   ],
   [
    "Throwgasms",
-   31,
-   62
+   30,
+   61
   ],
   [
    "Struggle Bus",
@@ -166,42 +166,42 @@
  "improved": {
   "c": [
    [
-    "Eric Porte",
-    "Throwgasms",
-    2.11,
-    2.21
+    "Shawn Double Deuces",
+    "Double Deuces",
+    1.05,
+    1.18
    ],
    [
-    "Jeff Every",
-    "3some Plus 1",
-    2.46,
-    2.52
+    "Dave Falconieri",
+    "Squeekertips",
+    1.42,
+    1.51
    ],
    [
-    "Brian Miller",
-    "3some Plus 1",
-    1.77,
-    1.82
+    "Jason Post",
+    "Struggle Bus",
+    1.22,
+    1.28
    ]
   ],
   "x": [
    [
-    "Eric Porte",
-    "Throwgasms",
-    17.45,
-    18.99
+    "Graham Wheeler",
+    "Shart Shooters",
+    16.23,
+    16.81
    ],
    [
-    "Brian Miller",
-    "3some Plus 1",
-    18.32,
-    18.75
+    "Danielle Henry",
+    "The Limp Wristers",
+    14.49,
+    14.85
    ],
    [
-    "Kaitlyn Schaeffer",
-    "Throwgasms",
-    13.9,
-    14.22
+    "Chuck Hathaway",
+    "Closer To Zero",
+    13.86,
+    14.19
    ]
   ]
  },
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.28,
-   21,
-   6,
-   3,
-   0,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -970,6 +955,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Jason Post",
@@ -1399,8 +1399,8 @@
   [
    "Eric Porte",
    "Throwgasms",
-   18.99,
-   13,
+   19.01,
+   12,
    5,
    0,
    0,
@@ -1411,14 +1411,14 @@
   [
    "Brian Miller",
    "3some Plus 1",
-   18.75,
-   42,
-   12,
+   18.74,
+   40,
+   11,
    6,
    0,
    0,
    0,
-   18
+   17
   ],
   [
    "Corey Hartung",
@@ -1531,8 +1531,8 @@
   [
    "Mike Loucks",
    "3some Plus 1",
-   17.06,
-   41,
+   17.09,
+   40,
    11,
    2,
    0,
@@ -1829,18 +1829,6 @@
    6
   ],
   [
-   "Kaitlyn Schaeffer",
-   "Throwgasms",
-   14.22,
-   18,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Chuck Hathaway",
    "Closer To Zero",
    14.19,
@@ -1913,18 +1901,6 @@
    2
   ],
   [
-   "Stephanie Carlson",
-   "The Limp Wristers",
-   14.01,
-   24,
-   2,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Tanner Curtis",
    "Closer To Zero",
    14.01,
@@ -1935,6 +1911,18 @@
    0,
    0,
    1
+  ],
+  [
+   "Stephanie Carlson",
+   "The Limp Wristers",
+   14.01,
+   24,
+   2,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Aaron Struggle Bus",
@@ -1973,11 +1961,11 @@
    11
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   13.9,
-   30,
-   2,
+   "Jess Struggle Bus",
+   "Struggle Bus",
+   13.89,
+   4,
+   1,
    0,
    0,
    0,
@@ -1985,11 +1973,11 @@
    1
   ],
   [
-   "Jess Struggle Bus",
-   "Struggle Bus",
-   13.89,
-   4,
-   1,
+   "Bri Smith",
+   "3some Plus 1",
+   13.88,
+   28,
+   2,
    0,
    0,
    0,
@@ -2009,6 +1997,18 @@
    1
   ],
   [
+   "Nancy Miller",
+   "3some Plus 1",
+   13.82,
+   40,
+   7,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
    "John Inzinna",
    "Cant Close",
    13.75,
@@ -2021,16 +2021,16 @@
    1
   ],
   [
-   "Nancy Miller",
-   "3some Plus 1",
-   13.72,
-   41,
-   7,
+   "Kaitlyn Schaeffer",
+   "Throwgasms",
+   13.65,
+   16,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0
   ],
   [
    "Tyler Voellinger",
@@ -2107,8 +2107,8 @@
   [
    "Katy Carges",
    "Throwgasms",
-   13.21,
-   30,
+   13.19,
+   28,
    4,
    0,
    0,
@@ -2239,8 +2239,8 @@
   [
    "Erin Lamar",
    "Throwgasms",
-   12.06,
-   25,
+   12.16,
+   24,
    2,
    0,
    0,
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-17T15:13:04Z"
+ "updated": "2026-12-17T19:49:03Z"
 }

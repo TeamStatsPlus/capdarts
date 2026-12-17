@@ -404,21 +404,6 @@
    2
   ],
   [
-   "Tom Williamson",
-   "Dirty Kids MFWs",
-   3.07,
-   16,
-   4,
-   4,
-   1,
-   1,
-   12,
-   6,
-   5,
-   0,
-   0
-  ],
-  [
    "Alex Hoestermann",
    "Dirty Kids MFWs",
    3.07,
@@ -432,6 +417,21 @@
    21,
    0,
    2
+  ],
+  [
+   "Tom Williamson",
+   "Dirty Kids MFWs",
+   3.07,
+   16,
+   4,
+   4,
+   1,
+   1,
+   12,
+   6,
+   5,
+   0,
+   0
   ],
   [
    "Cory Humphries",
@@ -524,21 +524,6 @@
    0
   ],
   [
-   "Archie Donaldson",
-   "IGY6",
-   2.58,
-   72,
-   12,
-   11,
-   5,
-   0,
-   33,
-   14,
-   9,
-   1,
-   1
-  ],
-  [
    "Amy DeBruyne",
    "Dirty Kids MFWs",
    2.58,
@@ -552,6 +537,21 @@
    9,
    0,
    2
+  ],
+  [
+   "Archie Donaldson",
+   "IGY6",
+   2.58,
+   72,
+   12,
+   11,
+   5,
+   0,
+   33,
+   14,
+   9,
+   1,
+   1
   ],
   [
    "Anthony Nesci",
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-17T07:23:40Z"
+ "updated": "2026-12-17T19:47:48Z"
 }
