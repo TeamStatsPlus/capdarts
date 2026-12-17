@@ -6,18 +6,18 @@
  "standings": [
   [
    "Bullshots",
-   82,
-   48
+   90,
+   53
   ],
   [
    "Toasted Darts",
-   79,
-   51
+   87,
+   56
   ],
   [
    "Dart Vaders",
-   77,
-   53
+   82,
+   61
   ],
   [
    "Liquor Box",
@@ -35,50 +35,50 @@
    61
   ],
   [
+   "Wrong Hole",
+   75,
+   68
+  ],
+  [
+   "Team Stinky",
+   68,
+   62
+  ],
+  [
    "Average Joes",
    61,
    56
   ],
   [
-   "Team Stinky",
-   60,
-   57
-  ],
-  [
-   "Wrong Hole",
-   65,
-   65
-  ],
-  [
    "Ask Bobby",
-   44,
-   73
-  ],
-  [
-   "RRP Crew",
-   38,
-   92
+   49,
+   81
   ],
   [
    "Id Hit That",
-   34,
-   83
+   39,
+   91
+  ],
+  [
+   "RRP Crew",
+   41,
+   102
   ]
  ],
  "results": [
-  [
-   "Toasted Darts",
-   "RRP Crew",
-   "12/09/2026",
-   10,
-   11,
-   2
-  ],
   [
    "Average Joes",
    "RRP Crew",
    "12/02/2026",
    9,
+   10,
+   3
+  ],
+  [
+   "Wrong Hole",
+   "RRP Crew",
+   "12/16/2026",
+   11,
    10,
    3
   ],
@@ -92,9 +92,25 @@
   ],
   [
    "Bullshots",
+   "Dart Vaders",
+   "12/16/2026",
+   11,
+   8,
+   5
+  ],
+  [
+   "Team Stinky",
+   "Id Hit That",
+   "12/16/2026",
+   11,
+   8,
+   5
+  ],
+  [
+   "Toasted Darts",
    "Ask Bobby",
-   "12/09/2026",
-   10,
+   "12/16/2026",
+   11,
    8,
    5
   ],
@@ -107,14 +123,6 @@
    6
   ],
   [
-   "Wrong Hole",
-   "ReDarted",
-   "12/09/2026",
-   10,
-   7,
-   6
-  ],
-  [
    "ReDarted",
    "Wrong Hole",
    "12/09/2026",
@@ -124,43 +132,35 @@
   ],
   [
    "Dart Vaders",
-   "Liquor Box",
-   "12/09/2026",
-   10,
-   6,
-   7
-  ],
-  [
-   "Ask Bobby",
    "Bullshots",
-   "12/09/2026",
-   10,
+   "12/16/2026",
+   11,
    5,
    8
   ],
   [
    "Id Hit That",
-   "Rizm With The Tizm",
-   "12/09/2026",
-   10,
-   4,
-   9
+   "Team Stinky",
+   "12/16/2026",
+   11,
+   5,
+   8
   ],
   [
-   "Team Stinky",
-   "ReDarted",
-   "12/02/2026",
-   9,
-   4,
-   9
+   "Ask Bobby",
+   "Toasted Darts",
+   "12/16/2026",
+   11,
+   5,
+   8
   ],
   [
    "RRP Crew",
-   "Toasted Darts",
-   "12/09/2026",
-   10,
-   2,
-   11
+   "Wrong Hole",
+   "12/16/2026",
+   11,
+   3,
+   10
   ]
  ],
  "improved": {
@@ -202,87 +202,87 @@
    "Bob Fox",
    "Toasted Darts",
    2.55,
-   6,
-   3,
+   9,
+   4,
    2,
    0,
    0,
+   4,
    2,
-   2,
-   0,
+   1,
    0,
    0
   ],
   [
    "Johnny DeSalvo",
    "Dart Vaders",
-   2.53,
-   27,
+   2.5,
+   30,
    6,
    8,
    2,
    0,
-   8,
+   10,
    5,
    1,
-   0,
-   0
-  ],
-  [
-   "Dave Feist",
-   "Toasted Darts",
-   2.39,
-   30,
-   9,
-   7,
-   0,
-   0,
-   13,
-   6,
-   4,
    0,
    0
   ],
   [
    "Zaccary Maguire",
    "Team Stinky",
-   2.36,
-   27,
-   7,
-   7,
+   2.37,
+   30,
+   8,
+   8,
    1,
    0,
-   5,
-   3,
+   6,
+   4,
    2,
    0,
    1
   ],
   [
-   "Michael TeWinkle",
-   "Bullshots",
-   2.34,
-   30,
-   5,
-   10,
+   "Dave Feist",
+   "Toasted Darts",
+   2.36,
+   33,
+   9,
+   9,
    0,
    0,
-   10,
+   13,
    7,
    4,
    0,
    0
   ],
   [
-   "Mike Infantino",
-   "Wrong Hole",
-   2.24,
-   30,
-   8,
+   "Michael TeWinkle",
+   "Bullshots",
+   2.3,
+   33,
    7,
+   10,
    0,
    0,
    11,
+   7,
+   5,
+   0,
+   0
+  ],
+  [
+   "Mike Infantino",
+   "Wrong Hole",
+   2.26,
+   33,
+   10,
+   7,
+   0,
+   0,
+   13,
    5,
    5,
    0,
@@ -334,6 +334,21 @@
    0
   ],
   [
+   "Eric Porter",
+   "Liquor Box",
+   2.11,
+   30,
+   10,
+   8,
+   2,
+   0,
+   6,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
    "Kurt Krahenbuhl",
    "Rizm With The Tizm",
    2.11,
@@ -351,30 +366,15 @@
   [
    "Tony Villani",
    "Wrong Hole",
-   2.11,
-   30,
-   10,
-   5,
-   0,
-   0,
-   7,
-   4,
-   4,
-   0,
-   0
-  ],
-  [
-   "Eric Porter",
-   "Liquor Box",
-   2.11,
-   30,
-   10,
-   8,
-   2,
-   0,
+   2.06,
+   33,
+   11,
    6,
-   4,
    0,
+   0,
+   8,
+   4,
+   4,
    0,
    0
   ],
@@ -394,27 +394,12 @@
    0
   ],
   [
-   "Steve Wemett",
-   "Dart Vaders",
-   2.04,
-   30,
-   9,
-   11,
-   0,
-   0,
-   9,
-   7,
-   0,
-   0,
-   0
-  ],
-  [
    "Toby Affronti",
    "RRP Crew",
-   2.01,
-   24,
+   2.04,
+   27,
    8,
-   3,
+   4,
    2,
    0,
    4,
@@ -469,6 +454,21 @@
    1
   ],
   [
+   "Steve Wemett",
+   "Dart Vaders",
+   1.95,
+   33,
+   10,
+   11,
+   0,
+   0,
+   9,
+   7,
+   0,
+   0,
+   0
+  ],
+  [
    "Brian Keefe",
    "Average Joes",
    1.92,
@@ -502,31 +502,16 @@
    "Frank Bancroft",
    "Dart Vaders",
    1.9,
-   30,
-   9,
+   33,
+   10,
    8,
    0,
    0,
-   5,
+   6,
    3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Adam TeWinkle",
-   "Bullshots",
-   1.87,
-   30,
-   11,
-   13,
-   1,
-   0,
-   7,
    2,
    0,
-   0,
-   2
+   0
   ],
   [
    "Al Ask Bobby",
@@ -544,6 +529,36 @@
    0
   ],
   [
+   "Robert Macomber",
+   "Ask Bobby",
+   1.84,
+   24,
+   4,
+   5,
+   0,
+   1,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Adam TeWinkle",
+   "Bullshots",
+   1.84,
+   33,
+   12,
+   15,
+   1,
+   0,
+   7,
+   2,
+   0,
+   0,
+   2
+  ],
+  [
    "Jim Iorio",
    "Average Joes",
    1.84,
@@ -559,21 +574,6 @@
    0
   ],
   [
-   "Frank DiCesare",
-   "Bullshots",
-   1.84,
-   30,
-   12,
-   9,
-   0,
-   0,
-   6,
-   1,
-   3,
-   0,
-   0
-  ],
-  [
    "Steve Gonzalez",
    "ReDarted",
    1.84,
@@ -583,36 +583,6 @@
    2,
    0,
    6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Robert Macomber",
-   "Ask Bobby",
-   1.84,
-   21,
-   4,
-   4,
-   0,
-   1,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
-   9,
-   8,
-   0,
-   0,
-   5,
    2,
    0,
    0,
@@ -634,6 +604,36 @@
    0
   ],
   [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Frank DiCesare",
+   "Bullshots",
+   1.83,
+   33,
+   12,
+   10,
+   0,
+   0,
+   7,
+   1,
+   3,
+   0,
+   0
+  ],
+  [
    "Rob Ayotte",
    "Liquor Box",
    1.82,
@@ -651,47 +651,17 @@
   [
    "Jessie Purdy",
    "Team Stinky",
-   1.8,
-   27,
+   1.82,
+   30,
    7,
    6,
    0,
    0,
-   6,
-   6,
-   0,
-   0,
-   0
-  ],
-  [
-   "Thomas Macomber",
-   "Ask Bobby",
-   1.79,
-   27,
    7,
-   5,
+   7,
    0,
-   0,
-   3,
-   2,
-   2,
    0,
    0
-  ],
-  [
-   "Joe Porcaro",
-   "Dart Vaders",
-   1.78,
-   27,
-   11,
-   8,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   1
   ],
   [
    "Jon Nolte",
@@ -724,13 +694,73 @@
    0
   ],
   [
-   "Mike Hale",
-   "Id Hit That",
-   1.74,
-   24,
+   "Thomas Macomber",
+   "Ask Bobby",
+   1.76,
+   30,
    7,
+   6,
+   0,
+   0,
+   3,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
+   "Joe Porcaro",
+   "Dart Vaders",
+   1.76,
+   30,
+   11,
+   10,
+   0,
+   0,
+   3,
    1,
    0,
+   0,
+   1
+  ],
+  [
+   "Aaron Meeks",
+   "Bullshots",
+   1.76,
+   33,
+   12,
+   8,
+   1,
+   0,
+   7,
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Joe Arrajj",
+   "Ask Bobby",
+   1.75,
+   24,
+   6,
+   6,
+   0,
+   0,
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Hale",
+   "Id Hit That",
+   1.73,
+   27,
+   7,
+   2,
+   1,
    0,
    2,
    3,
@@ -739,17 +769,17 @@
    0
   ],
   [
-   "Aaron Meeks",
-   "Bullshots",
+   "Adam Northrup",
+   "Wrong Hole",
    1.73,
    30,
-   11,
-   7,
+   9,
+   5,
    0,
    0,
-   6,
-   4,
+   5,
    1,
+   0,
    0,
    0
   ],
@@ -769,79 +799,49 @@
    0
   ],
   [
-   "Rick Nelson",
-   "Toasted Darts",
-   1.72,
-   27,
-   9,
-   6,
-   0,
-   0,
-   7,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Brian Lawler",
    "Ask Bobby",
-   1.69,
-   27,
-   3,
+   1.72,
+   30,
+   5,
    7,
    0,
    0,
-   6,
+   7,
    2,
    1,
    0,
    0
   ],
   [
-   "Adam Northrup",
-   "Wrong Hole",
-   1.68,
-   27,
-   8,
-   4,
+   "Rick Nelson",
+   "Toasted Darts",
+   1.7,
+   30,
+   10,
+   7,
    0,
    0,
-   5,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Joe Arrajj",
-   "Ask Bobby",
-   1.66,
-   21,
-   5,
-   5,
-   0,
-   0,
-   2,
+   7,
    1,
-   0,
+   2,
    0,
    0
   ],
   [
-   "Nick Maguire",
-   "Team Stinky",
-   1.66,
-   27,
+   "Chester Mathis",
+   "Toasted Darts",
+   1.67,
+   33,
    6,
+   14,
+   0,
+   0,
    9,
-   1,
+   3,
    0,
-   5,
-   2,
-   1,
    0,
-   0
+   1
   ],
   [
    "Justin Gould",
@@ -859,19 +859,34 @@
    0
   ],
   [
-   "Chester Mathis",
-   "Toasted Darts",
+   "Nick Maguire",
+   "Team Stinky",
    1.63,
    30,
-   5,
-   14,
-   0,
-   0,
+   8,
    9,
+   1,
+   0,
+   5,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Jeff Bush",
+   "Team Stinky",
+   1.62,
+   30,
+   8,
+   8,
+   1,
+   0,
+   4,
+   0,
    2,
    0,
-   0,
-   1
+   0
   ],
   [
    "Dan Hall",
@@ -889,30 +904,30 @@
    0
   ],
   [
-   "Jeff Bush",
-   "Team Stinky",
-   1.58,
-   27,
+   "Miguel Carmona",
+   "RRP Crew",
+   1.56,
+   30,
    8,
-   6,
+   3,
+   0,
+   0,
+   4,
    1,
    0,
-   1,
-   0,
-   2,
    0,
    0
   ],
   [
-   "Miguel Carmona",
-   "RRP Crew",
-   1.57,
-   27,
-   7,
+   "Joe Wrong Hole",
+   "Wrong Hole",
+   1.55,
+   6,
+   0,
    3,
    0,
    0,
-   2,
+   1,
    1,
    0,
    0,
@@ -936,15 +951,15 @@
   [
    "Russ Baumbarger",
    "Id Hit That",
-   1.48,
-   27,
-   4,
+   1.52,
+   30,
+   7,
    0,
    0,
    0,
    5,
    2,
-   1,
+   2,
    0,
    1
   ],
@@ -979,27 +994,12 @@
    0
   ],
   [
-   "Dean Affronti",
-   "RRP Crew",
-   1.41,
-   18,
-   3,
-   4,
-   0,
-   0,
-   4,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mary Affronti",
    "RRP Crew",
    1.4,
-   27,
+   30,
    2,
-   10,
+   11,
    0,
    0,
    1,
@@ -1009,12 +1009,27 @@
    0
   ],
   [
+   "Dean Affronti",
+   "RRP Crew",
+   1.4,
+   21,
+   4,
+   4,
+   0,
+   0,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Todd Albright",
    "Id Hit That",
-   1.37,
-   27,
+   1.38,
+   30,
    2,
-   4,
+   5,
    0,
    0,
    4,
@@ -1054,21 +1069,6 @@
    0
   ],
   [
-   "Joe Wrong Hole",
-   "Wrong Hole",
-   1.32,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Rik Fiordeliso",
    "Wrong Hole",
    1.24,
@@ -1086,10 +1086,10 @@
   [
    "Jill Davids",
    "Id Hit That",
-   1.15,
-   24,
+   1.16,
+   27,
    0,
-   7,
+   8,
    0,
    0,
    0,
@@ -1143,18 +1143,6 @@
    6
   ],
   [
-   "Toby Affronti",
-   "RRP Crew",
-   22.88,
-   32,
-   7,
-   4,
-   0,
-   0,
-   0,
-   26
-  ],
-  [
    "Eric Porter",
    "Liquor Box",
    22.68,
@@ -1167,16 +1155,40 @@
    41
   ],
   [
+   "Toby Affronti",
+   "RRP Crew",
+   22.57,
+   36,
+   7,
+   4,
+   0,
+   0,
+   0,
+   29
+  ],
+  [
    "Dave Feist",
    "Toasted Darts",
-   22.17,
-   40,
-   12,
+   22.43,
+   44,
+   14,
    7,
    0,
    0,
    1,
-   33
+   40
+  ],
+  [
+   "Bob Fox",
+   "Toasted Darts",
+   22.06,
+   12,
+   8,
+   1,
+   0,
+   0,
+   0,
+   8
   ],
   [
    "Enzo Maiola",
@@ -1193,50 +1205,50 @@
   [
    "Zaccary Maguire",
    "Team Stinky",
-   21.87,
-   36,
-   17,
-   6,
+   21.9,
+   40,
+   18,
+   7,
    0,
    0,
    0,
-   27
+   31
   ],
   [
    "Johnny DeSalvo",
    "Dart Vaders",
-   21.69,
-   36,
-   13,
+   21.76,
+   40,
+   14,
    6,
    0,
    0,
    0,
-   29
+   31
+  ],
+  [
+   "Mike Infantino",
+   "Wrong Hole",
+   21.48,
+   44,
+   13,
+   3,
+   0,
+   0,
+   2,
+   41
   ],
   [
    "Frank Bancroft",
    "Dart Vaders",
-   21.52,
-   40,
+   21.42,
+   44,
    12,
    4,
    0,
    0,
    0,
-   32
-  ],
-  [
-   "Mike Infantino",
-   "Wrong Hole",
-   21.42,
-   40,
-   11,
-   3,
-   0,
-   0,
-   2,
-   36
+   34
   ],
   [
    "BJ Ashford",
@@ -1249,18 +1261,6 @@
    0,
    1,
    30
-  ],
-  [
-   "Bob Fox",
-   "Toasted Darts",
-   21.28,
-   8,
-   7,
-   1,
-   0,
-   0,
-   0,
-   4
   ],
   [
    "Matthew Nesbitt",
@@ -1337,14 +1337,14 @@
   [
    "Michael TeWinkle",
    "Bullshots",
-   19.24,
-   40,
-   10,
+   19.25,
+   44,
+   12,
    1,
    0,
    0,
    0,
-   23
+   24
   ],
   [
    "Brian Simpson",
@@ -1383,16 +1383,16 @@
    2
   ],
   [
-   "Adam TeWinkle",
-   "Bullshots",
-   18.66,
-   40,
-   10,
+   "Joe Wrong Hole",
+   "Wrong Hole",
+   18.67,
+   8,
+   3,
    0,
    0,
    0,
-   1,
-   15
+   0,
+   5
   ],
   [
    "Rob Ayotte",
@@ -1409,45 +1409,45 @@
   [
    "Tony Villani",
    "Wrong Hole",
-   18.49,
-   40,
-   14,
+   18.54,
+   44,
+   15,
    0,
    0,
    0,
    2,
-   20
+   24
   ],
   [
    "Steve Wemett",
    "Dart Vaders",
-   18.09,
-   40,
-   7,
-   1,
+   18.32,
+   44,
+   9,
+   2,
    0,
    0,
    0,
-   16
-  ],
-  [
-   "Joe Wrong Hole",
-   "Wrong Hole",
-   18.04,
-   4,
-   1,
-   0,
-   0,
-   0,
-   0,
-   3
+   18
   ],
   [
    "Aaron Meeks",
    "Bullshots",
-   18.01,
-   40,
-   12,
+   18.28,
+   44,
+   13,
+   2,
+   0,
+   0,
+   1,
+   15
+  ],
+  [
+   "Adam TeWinkle",
+   "Bullshots",
+   18.25,
+   44,
+   10,
    0,
    0,
    0,
@@ -1457,14 +1457,14 @@
   [
    "Frank DiCesare",
    "Bullshots",
-   17.99,
-   40,
+   18.06,
+   44,
    11,
    1,
    0,
    0,
    0,
-   14
+   15
   ],
   [
    "Jason Gould",
@@ -1479,6 +1479,30 @@
    15
   ],
   [
+   "Jeff Bush",
+   "Team Stinky",
+   17.81,
+   40,
+   5,
+   1,
+   0,
+   0,
+   0,
+   15
+  ],
+  [
+   "Thomas Macomber",
+   "Ask Bobby",
+   17.77,
+   40,
+   12,
+   2,
+   0,
+   0,
+   1,
+   13
+  ],
+  [
    "Dan Hall",
    "RRP Crew",
    17.74,
@@ -1489,18 +1513,6 @@
    0,
    0,
    5
-  ],
-  [
-   "Jeff Bush",
-   "Team Stinky",
-   17.71,
-   36,
-   5,
-   1,
-   0,
-   0,
-   0,
-   12
   ],
   [
    "Mike Monster",
@@ -1527,18 +1539,6 @@
    15
   ],
   [
-   "Thomas Macomber",
-   "Ask Bobby",
-   17.37,
-   36,
-   10,
-   2,
-   0,
-   0,
-   0,
-   11
-  ],
-  [
    "Matthew Griffith",
    "Rizm With The Tizm",
    17.24,
@@ -1553,14 +1553,14 @@
   [
    "Joe Arrajj",
    "Ask Bobby",
-   17.2,
-   28,
+   17.24,
+   32,
    4,
    0,
    0,
    0,
    0,
-   13
+   14
   ],
   [
    "Justin Gould",
@@ -1575,6 +1575,30 @@
    4
   ],
   [
+   "Nick Maguire",
+   "Team Stinky",
+   17.04,
+   40,
+   6,
+   1,
+   0,
+   0,
+   0,
+   20
+  ],
+  [
+   "Rick Nelson",
+   "Toasted Darts",
+   16.99,
+   40,
+   9,
+   0,
+   0,
+   0,
+   0,
+   12
+  ],
+  [
    "Juan Rosado",
    "Liquor Box",
    16.99,
@@ -1585,18 +1609,6 @@
    0,
    0,
    10
-  ],
-  [
-   "Rick Nelson",
-   "Toasted Darts",
-   16.74,
-   36,
-   8,
-   0,
-   0,
-   0,
-   0,
-   11
   ],
   [
    "Jon Nolte",
@@ -1614,44 +1626,20 @@
    "Adam Northrup",
    "Wrong Hole",
    16.46,
-   36,
-   8,
+   40,
+   9,
    0,
    0,
    0,
    0,
-   11
-  ],
-  [
-   "Nick Maguire",
-   "Team Stinky",
-   16.45,
-   36,
-   5,
-   1,
-   0,
-   0,
-   0,
-   15
+   12
   ],
   [
    "Brian Lawler",
    "Ask Bobby",
-   16.26,
-   36,
+   16.32,
+   40,
    4,
-   0,
-   0,
-   0,
-   0,
-   7
-  ],
-  [
-   "Dean Affronti",
-   "RRP Crew",
-   16.24,
-   24,
-   0,
    0,
    0,
    0,
@@ -1671,10 +1659,46 @@
    12
   ],
   [
+   "Dean Affronti",
+   "RRP Crew",
+   16.13,
+   28,
+   1,
+   0,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
+   "Robert Macomber",
+   "Ask Bobby",
+   16.08,
+   32,
+   4,
+   0,
+   0,
+   0,
+   0,
+   9
+  ],
+  [
+   "Russ Baumbarger",
+   "Id Hit That",
+   15.65,
+   40,
+   8,
+   0,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
    "Joe Porcaro",
    "Dart Vaders",
-   15.87,
-   36,
+   15.64,
+   40,
    6,
    0,
    0,
@@ -1683,16 +1707,16 @@
    13
   ],
   [
-   "Robert Macomber",
-   "Ask Bobby",
-   15.78,
-   28,
-   4,
+   "Mike Hale",
+   "Id Hit That",
+   15.58,
+   36,
+   8,
+   1,
    0,
    0,
    0,
-   0,
-   9
+   13
   ],
   [
    "Mike Ask Bobby",
@@ -1719,30 +1743,6 @@
    2
   ],
   [
-   "Mike Hale",
-   "Id Hit That",
-   15.55,
-   32,
-   8,
-   1,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
-   "Russ Baumbarger",
-   "Id Hit That",
-   15.52,
-   36,
-   7,
-   0,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
    "Stace Id Hit That",
    "Id Hit That",
    15.43,
@@ -1757,14 +1757,14 @@
   [
    "Miguel Carmona",
    "RRP Crew",
-   15.27,
-   36,
+   15.36,
+   40,
    1,
    0,
    0,
    0,
    0,
-   10
+   12
   ],
   [
    "Rik Fiordeliso",
@@ -1781,21 +1781,9 @@
   [
    "Chester Mathis",
    "Toasted Darts",
-   14.92,
-   40,
-   6,
-   0,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
-   "Todd Albright",
-   "Id Hit That",
-   14.82,
-   36,
-   5,
+   14.97,
+   44,
+   7,
    0,
    0,
    0,
@@ -1805,32 +1793,44 @@
   [
    "Jessie Purdy",
    "Team Stinky",
-   14.71,
-   36,
-   4,
+   14.76,
+   40,
+   7,
    0,
    0,
    0,
    0,
-   9
+   10
   ],
   [
    "Jill Davids",
    "Id Hit That",
-   14.56,
-   32,
+   14.68,
+   36,
    0,
    1,
    0,
    0,
    0,
-   7
+   8
+  ],
+  [
+   "Todd Albright",
+   "Id Hit That",
+   14.59,
+   40,
+   6,
+   0,
+   0,
+   0,
+   0,
+   8
   ],
   [
    "Mary Affronti",
    "RRP Crew",
-   14.43,
-   36,
+   13.98,
+   40,
    5,
    0,
    0,
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-17T00:20:15Z"
+ "updated": "2026-12-17T07:25:04Z"
 }

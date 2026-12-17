@@ -6,8 +6,8 @@
  "standings": [
   [
    "ProjectileDysfncion",
-   78,
-   39
+   87,
+   43
   ],
   [
    "Cant Close",
@@ -15,44 +15,44 @@
    50
   ],
   [
-   "3some Plus 1",
-   69,
-   50
-  ],
-  [
-   "Double Deuces",
-   67,
-   50
-  ],
-  [
    "The Limp Wristers",
-   72,
-   58
-  ],
-  [
-   "Emerald Society",
-   68,
+   81,
    62
   ],
   [
-   "Tips Dont Lie",
-   63,
-   67
-  ],
-  [
-   "Squeekertips",
-   54,
-   63
-  ],
-  [
-   "Closer To Zero",
-   47,
+   "Double Deuces",
+   73,
    57
   ],
   [
+   "3some Plus 1",
+   73,
+   59
+  ],
+  [
+   "Emerald Society",
+   75,
+   68
+  ],
+  [
+   "Tips Dont Lie",
+   70,
+   73
+  ],
+  [
+   "Squeekertips",
+   60,
+   70
+  ],
+  [
+   "Closer To Zero",
+   53,
+   64
+  ],
+  [
    "Shart Shooters",
-   48,
-   69
+   52,
+   78
   ],
   [
    "Throwgasms",
@@ -61,8 +61,8 @@
   ],
   [
    "Struggle Bus",
-   40,
-   90
+   47,
+   96
   ]
  ],
  "results": [
@@ -76,91 +76,91 @@
   ],
   [
    "ProjectileDysfncion",
-   "Tips Dont Lie",
-   "12/09/2026",
-   10,
-   10,
-   3
+   "Shart Shooters",
+   "12/16/2026",
+   11,
+   9,
+   4
   ],
   [
    "The Limp Wristers",
-   "Shart Shooters",
-   "12/09/2026",
-   10,
-   9,
-   4
-  ],
-  [
    "3some Plus 1",
-   "Struggle Bus",
-   "12/15/2026",
-   8,
+   "12/16/2026",
+   11,
    9,
    4
-  ],
-  [
-   "Double Deuces",
-   "Squeekertips",
-   "12/09/2026",
-   10,
-   8,
-   5
   ],
   [
    "Emerald Society",
-   "3some Plus 1",
-   "12/09/2026",
-   10,
-   8,
-   5
-  ],
-  [
    "Closer To Zero",
-   "Throwgasms",
-   "12/09/2026",
-   10,
-   8,
-   5
-  ],
-  [
-   "Throwgasms",
-   "Closer To Zero",
-   "12/09/2026",
-   10,
-   5,
-   8
-  ],
-  [
-   "Squeekertips",
-   "Double Deuces",
-   "12/09/2026",
-   10,
-   5,
-   8
-  ],
-  [
-   "Shart Shooters",
-   "The Limp Wristers",
-   "12/09/2026",
-   10,
-   4,
-   9
-  ],
-  [
-   "Struggle Bus",
-   "3some Plus 1",
-   "12/15/2026",
-   8,
-   4,
-   9
+   "12/16/2026",
+   11,
+   7,
+   6
   ],
   [
    "Tips Dont Lie",
-   "ProjectileDysfncion",
+   "Double Deuces",
+   "12/16/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Struggle Bus",
+   "Squeekertips",
+   "12/16/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Double Deuces",
+   "Tips Dont Lie",
+   "12/16/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "Closer To Zero",
+   "Emerald Society",
+   "12/16/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "Squeekertips",
+   "Struggle Bus",
+   "12/16/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "Throwgasms",
+   "Closer To Zero",
    "12/09/2026",
    10,
-   3,
-   10
+   5,
+   8
+  ],
+  [
+   "3some Plus 1",
+   "The Limp Wristers",
+   "12/16/2026",
+   11,
+   4,
+   9
+  ],
+  [
+   "Shart Shooters",
+   "ProjectileDysfncion",
+   "12/16/2026",
+   11,
+   4,
+   9
   ]
  ],
  "improved": {
@@ -172,16 +172,16 @@
     2.21
    ],
    [
-    "Brian Miller",
-    "3some Plus 1",
-    1.78,
-    1.84
-   ],
-   [
     "Jeff Every",
     "3some Plus 1",
     2.46,
     2.52
+   ],
+   [
+    "Brian Miller",
+    "3some Plus 1",
+    1.77,
+    1.82
    ]
   ],
   "x": [
@@ -194,8 +194,8 @@
    [
     "Brian Miller",
     "3some Plus 1",
-    18.47,
-    18.93
+    18.32,
+    18.75
    ],
    [
     "Kaitlyn Schaeffer",
@@ -239,14 +239,14 @@
   [
    "Rachel Popowych",
    "ProjectileDysfncion",
-   2.32,
-   24,
-   16,
-   2,
-   0,
-   0,
-   18,
+   2.31,
+   27,
+   17,
    4,
+   0,
+   0,
+   19,
+   5,
    0,
    0,
    0
@@ -284,13 +284,13 @@
   [
    "Corey Hartung",
    "The Limp Wristers",
-   2.01,
-   30,
-   16,
+   1.99,
+   33,
+   18,
    4,
    1,
    0,
-   12,
+   14,
    2,
    0,
    1,
@@ -299,14 +299,14 @@
   [
    "Justine Moore",
    "ProjectileDysfncion",
-   1.91,
-   27,
-   5,
+   1.92,
+   30,
+   7,
    16,
    0,
    0,
-   6,
-   5,
+   7,
+   7,
    4,
    0,
    0
@@ -327,27 +327,12 @@
    0
   ],
   [
-   "Brian Miller",
-   "3some Plus 1",
-   1.84,
-   27,
-   8,
-   9,
-   0,
-   0,
-   10,
-   6,
-   0,
-   1,
-   0
-  ],
-  [
    "Chris Coulter",
    "Double Deuces",
-   1.82,
-   27,
+   1.84,
+   30,
    14,
-   6,
+   8,
    2,
    0,
    8,
@@ -357,13 +342,28 @@
    0
   ],
   [
+   "Brian Miller",
+   "3some Plus 1",
+   1.82,
+   30,
+   8,
+   9,
+   0,
+   0,
+   10,
+   6,
+   1,
+   1,
+   0
+  ],
+  [
    "Brent Flynn",
    "Tips Dont Lie",
-   1.81,
-   30,
-   11,
+   1.8,
+   33,
+   12,
    8,
-   0,
+   1,
    0,
    7,
    1,
@@ -387,6 +387,21 @@
    0
   ],
   [
+   "Stephen Popowych",
+   "ProjectileDysfncion",
+   1.77,
+   24,
+   9,
+   6,
+   1,
+   0,
+   2,
+   6,
+   0,
+   1,
+   0
+  ],
+  [
    "James Simpson",
    "Cant Close",
    1.75,
@@ -402,30 +417,15 @@
    0
   ],
   [
-   "Stephen Popowych",
-   "ProjectileDysfncion",
-   1.71,
-   21,
-   7,
-   5,
-   1,
-   0,
-   1,
-   5,
-   0,
-   1,
-   0
-  ],
-  [
    "Steve Caufield",
    "ProjectileDysfncion",
-   1.69,
-   24,
+   1.72,
+   27,
    8,
-   9,
+   11,
    1,
    0,
-   3,
+   4,
    4,
    1,
    0,
@@ -434,13 +434,13 @@
   [
    "Ryan Boardman",
    "Double Deuces",
-   1.68,
-   24,
-   6,
+   1.7,
+   27,
+   8,
    8,
    0,
    0,
-   2,
+   3,
    2,
    0,
    0,
@@ -464,13 +464,13 @@
   [
    "Graham Wheeler",
    "Shart Shooters",
-   1.65,
-   27,
-   14,
+   1.64,
+   30,
+   15,
    3,
    0,
    0,
-   1,
+   2,
    3,
    3,
    0,
@@ -492,77 +492,47 @@
    0
   ],
   [
-   "Mike Loucks",
-   "3some Plus 1",
-   1.59,
-   27,
-   7,
-   10,
+   "Jay Popp",
+   "Tips Dont Lie",
+   1.64,
+   3,
    1,
    0,
-   6,
-   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
   ],
   [
-   "John Brennan",
-   "Emerald Society",
-   1.59,
+   "Mike Loucks",
+   "3some Plus 1",
+   1.63,
    30,
-   7,
-   10,
-   0,
-   0,
-   5,
+   8,
+   11,
    1,
-   1,
+   0,
+   6,
+   2,
+   0,
    0,
    0
   ],
   [
    "Dan Berger",
    "Emerald Society",
-   1.59,
-   27,
-   6,
-   6,
+   1.61,
+   30,
+   7,
+   7,
    0,
    0,
-   8,
+   9,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.56,
-   12,
-   3,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Chris Murgatroyd",
-   "Double Deuces",
-   1.55,
-   24,
-   6,
-   6,
-   0,
-   0,
-   3,
-   2,
-   1,
    0,
    0
   ],
@@ -584,16 +554,31 @@
   [
    "Danielle Henry",
    "The Limp Wristers",
-   1.53,
-   27,
-   6,
-   12,
+   1.54,
+   30,
+   7,
+   13,
    0,
    0,
    3,
-   1,
+   2,
    0,
    2,
+   0
+  ],
+  [
+   "John Brennan",
+   "Emerald Society",
+   1.54,
+   33,
+   8,
+   11,
+   0,
+   0,
+   5,
+   1,
+   1,
+   0,
    0
   ],
   [
@@ -612,17 +597,32 @@
    0
   ],
   [
-   "Adam Fowles",
-   "Tips Dont Lie",
-   1.5,
-   30,
-   5,
-   10,
+   "Chris Murgatroyd",
+   "Double Deuces",
+   1.51,
+   27,
+   6,
+   8,
    0,
    0,
-   7,
-   0,
+   3,
+   2,
    1,
+   0,
+   0
+  ],
+  [
+   "Dave Falconieri",
+   "Squeekertips",
+   1.51,
+   9,
+   2,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -642,6 +642,36 @@
    0
   ],
   [
+   "Adam Fowles",
+   "Tips Dont Lie",
+   1.5,
+   33,
+   5,
+   11,
+   0,
+   0,
+   7,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brian Cassidy",
+   "Emerald Society",
+   1.46,
+   15,
+   4,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Marcus ProjectileDysfncion",
    "ProjectileDysfncion",
    1.46,
@@ -651,21 +681,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Philip Salvaggio",
-   "Tips Dont Lie",
-   1.45,
-   27,
-   4,
-   6,
-   0,
-   0,
-   7,
    0,
    0,
    0,
@@ -687,27 +702,42 @@
    0
   ],
   [
-   "Dave Falconieri",
-   "Squeekertips",
-   1.42,
-   6,
-   2,
-   2,
+   "Philip Salvaggio",
+   "Tips Dont Lie",
+   1.44,
+   30,
+   4,
+   7,
    0,
    0,
-   0,
+   7,
    0,
    0,
    0,
    0
   ],
   [
+   "Collin Owczarzak",
+   "The Limp Wristers",
+   1.43,
+   18,
+   2,
+   8,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "Chuck Hathaway",
    "Closer To Zero",
-   1.41,
-   21,
+   1.42,
+   24,
    5,
-   7,
+   9,
    0,
    0,
    4,
@@ -717,31 +747,16 @@
    1
   ],
   [
-   "Collin Owczarzak",
-   "The Limp Wristers",
-   1.41,
-   15,
-   2,
-   5,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "John Waud",
    "Shart Shooters",
-   1.39,
-   27,
+   1.41,
+   30,
    4,
-   6,
+   7,
    0,
    0,
-   3,
-   0,
+   4,
+   1,
    0,
    0,
    0
@@ -749,29 +764,14 @@
   [
    "Tyler CannonBailey",
    "Squeekertips",
-   1.39,
-   27,
+   1.41,
+   30,
    8,
    7,
-   0,
+   1,
    0,
    2,
    1,
-   1,
-   0,
-   0
-  ],
-  [
-   "Paul Double Deuces",
-   "Double Deuces",
-   1.38,
-   6,
-   1,
-   3,
-   0,
-   0,
-   0,
-   0,
    1,
    0,
    0
@@ -792,47 +792,32 @@
    0
   ],
   [
+   "Paul Double Deuces",
+   "Double Deuces",
+   1.38,
+   6,
+   1,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
    "Mike Houlihan",
    "Emerald Society",
    1.36,
-   24,
-   10,
-   5,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
-   "Nancy Miller",
-   "3some Plus 1",
-   1.36,
    27,
-   9,
-   8,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Rob Byrd",
-   "Closer To Zero",
-   1.35,
-   24,
-   5,
-   8,
+   10,
+   6,
    0,
    0,
    7,
    0,
-   0,
+   1,
    0,
    0
   ],
@@ -852,16 +837,31 @@
    0
   ],
   [
-   "Bri Smith",
+   "Nancy Miller",
    "3some Plus 1",
    1.34,
-   18,
-   6,
-   5,
+   30,
+   10,
+   8,
    0,
    0,
+   4,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Byrd",
+   "Closer To Zero",
+   1.34,
+   27,
+   6,
+   8,
+   0,
+   0,
+   8,
+   0,
    0,
    0,
    0
@@ -897,6 +897,36 @@
    0
   ],
   [
+   "Bri Smith",
+   "3some Plus 1",
+   1.32,
+   21,
+   6,
+   6,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tyler Voellinger",
+   "Struggle Bus",
+   1.31,
+   27,
+   4,
+   5,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1,
+   0
+  ],
+  [
    "Howie Klick",
    "Emerald Society",
    1.3,
@@ -912,21 +942,6 @@
    0
   ],
   [
-   "Tyler Voellinger",
-   "Struggle Bus",
-   1.29,
-   24,
-   4,
-   4,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1,
-   0
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -938,6 +953,36 @@
    1,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
+  ],
+  [
+   "Jason Post",
+   "Struggle Bus",
+   1.28,
+   30,
+   4,
+   2,
+   0,
+   0,
+   3,
+   1,
+   1,
    0,
    0
   ],
@@ -957,36 +1002,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.23,
-   18,
-   6,
-   2,
-   0,
-   0,
-   0,
-   0,
-   1,
-   1,
-   1
-  ],
-  [
-   "Jason Post",
-   "Struggle Bus",
-   1.22,
-   27,
-   2,
-   1,
-   0,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Josh Struggle Bus",
    "Struggle Bus",
    1.21,
@@ -1002,11 +1017,26 @@
    0
   ],
   [
+   "Stephanie Carlson",
+   "The Limp Wristers",
+   1.2,
+   18,
+   4,
+   3,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Jess Post",
    "Closer To Zero",
    1.19,
-   21,
-   5,
+   24,
+   7,
    6,
    0,
    0,
@@ -1017,16 +1047,16 @@
    0
   ],
   [
-   "Stephanie Carlson",
-   "The Limp Wristers",
+   "Shawn Double Deuces",
+   "Double Deuces",
    1.18,
-   15,
-   3,
-   3,
-   1,
+   9,
+   2,
+   4,
    0,
-   1,
-   1,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -1092,21 +1122,6 @@
    0
   ],
   [
-   "Jacob Post",
-   "Struggle Bus",
-   1.07,
-   18,
-   2,
-   3,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Katy Carges",
    "Throwgasms",
    1.07,
@@ -1152,46 +1167,31 @@
    0
   ],
   [
-   "Shawn Double Deuces",
-   "Double Deuces",
-   1.05,
-   6,
-   0,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Sylvan Hemingway",
    "Squeekertips",
-   1.03,
-   18,
-   1,
-   1,
+   1.06,
+   21,
+   2,
+   2,
    0,
    0,
    2,
    0,
-   0,
-   0,
+   1,
+   1,
    0
   ],
   [
-   "Adam Phillips",
+   "Jacob Post",
    "Struggle Bus",
-   1.01,
-   18,
+   1.03,
+   21,
    3,
-   1,
+   3,
    0,
    0,
    1,
-   1,
+   0,
    0,
    0,
    0
@@ -1212,31 +1212,31 @@
    0
   ],
   [
-   "Carly Kostiw",
-   "Squeekertips",
-   0.99,
-   24,
+   "Lydia Wheeler",
+   "Shart Shooters",
+   1.0,
+   30,
    2,
    5,
    0,
    0,
+   2,
    1,
-   0,
    0,
    0,
    0
   ],
   [
-   "Lydia Wheeler",
-   "Shart Shooters",
+   "Carly Kostiw",
+   "Squeekertips",
    0.99,
    27,
-   2,
+   4,
    5,
    0,
    0,
    1,
-   1,
+   0,
    0,
    0,
    0
@@ -1251,6 +1251,21 @@
    0,
    0,
    0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Adam Phillips",
+   "Struggle Bus",
+   0.97,
+   21,
+   3,
+   2,
+   0,
+   0,
+   1,
    1,
    0,
    0,
@@ -1304,8 +1319,8 @@
   [
    "Tracy Waud",
    "Shart Shooters",
-   0.89,
-   27,
+   0.88,
+   30,
    2,
    8,
    0,
@@ -1396,10 +1411,10 @@
   [
    "Brian Miller",
    "3some Plus 1",
-   18.93,
-   38,
+   18.75,
+   42,
    12,
-   5,
+   6,
    0,
    0,
    0,
@@ -1408,26 +1423,26 @@
   [
    "Corey Hartung",
    "The Limp Wristers",
-   18.39,
-   40,
-   15,
+   18.54,
+   44,
+   16,
    0,
    0,
    0,
    0,
-   25
+   26
   ],
   [
    "Rachel Popowych",
    "ProjectileDysfncion",
-   18.34,
-   32,
-   13,
+   18.54,
+   36,
+   15,
    2,
    0,
    0,
    0,
-   19
+   23
   ],
   [
    "Taylor Koffenberger",
@@ -1442,28 +1457,40 @@
    1
   ],
   [
+   "Jay Popp",
+   "Tips Dont Lie",
+   17.93,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  [
    "Chris Coulter",
    "Double Deuces",
-   17.71,
-   36,
+   17.75,
+   40,
    8,
    0,
    0,
    0,
    0,
-   18
+   20
   ],
   [
    "Stephen Popowych",
    "ProjectileDysfncion",
-   17.43,
-   28,
-   8,
+   17.5,
+   32,
+   9,
    0,
    0,
    0,
    0,
-   15
+   19
   ],
   [
    "Sammy Boy Closer To Zero",
@@ -1478,28 +1505,16 @@
    0
   ],
   [
-   "Mike Loucks",
-   "3some Plus 1",
-   17.18,
-   37,
-   10,
+   "Ryan Boardman",
+   "Double Deuces",
+   17.32,
+   36,
+   11,
    1,
    0,
    0,
    0,
    14
-  ],
-  [
-   "Ryan Boardman",
-   "Double Deuces",
-   17.12,
-   32,
-   9,
-   1,
-   0,
-   0,
-   0,
-   12
   ],
   [
    "James Simpson",
@@ -1514,6 +1529,18 @@
    10
   ],
   [
+   "Mike Loucks",
+   "3some Plus 1",
+   17.06,
+   41,
+   11,
+   2,
+   0,
+   0,
+   0,
+   14
+  ],
+  [
    "Marcus ProjectileDysfncion",
    "ProjectileDysfncion",
    16.85,
@@ -1526,64 +1553,64 @@
    2
   ],
   [
-   "Justine Moore",
-   "ProjectileDysfncion",
-   16.3,
-   36,
-   12,
-   1,
+   "Graham Wheeler",
+   "Shart Shooters",
+   16.81,
+   40,
+   9,
+   2,
    0,
    0,
    0,
-   13
+   15
   ],
   [
    "Brent Flynn",
    "Tips Dont Lie",
-   16.3,
+   16.56,
+   44,
+   13,
+   0,
+   0,
+   0,
+   0,
+   21
+  ],
+  [
+   "Justine Moore",
+   "ProjectileDysfncion",
+   16.45,
    40,
-   10,
+   13,
+   1,
    0,
    0,
    0,
-   0,
-   20
+   16
   ],
   [
    "Chris Murgatroyd",
    "Double Deuces",
-   16.3,
-   32,
+   16.19,
+   36,
    9,
    0,
    0,
    0,
    0,
-   9
-  ],
-  [
-   "Graham Wheeler",
-   "Shart Shooters",
-   16.23,
-   36,
-   8,
-   1,
-   0,
-   0,
-   0,
-   11
+   10
   ],
   [
    "Dan Berger",
    "Emerald Society",
-   16.05,
-   36,
+   16.01,
+   40,
    5,
    0,
    0,
    0,
    0,
-   10
+   11
   ],
   [
    "Hayley Perine",
@@ -1598,52 +1625,28 @@
    0
   ],
   [
-   "Dave Falconieri",
-   "Squeekertips",
-   15.77,
-   8,
+   "Shawn Double Deuces",
+   "Double Deuces",
+   15.92,
+   12,
+   3,
    0,
    0,
    0,
-   0,
-   0,
-   2
+   1,
+   3
   ],
   [
    "Steve Caufield",
    "ProjectileDysfncion",
-   15.73,
-   32,
+   15.79,
+   36,
    4,
    3,
    0,
    0,
    0,
-   3
-  ],
-  [
-   "Shawn Double Deuces",
-   "Double Deuces",
-   15.67,
-   8,
-   3,
-   0,
-   0,
-   0,
-   1,
-   1
-  ],
-  [
-   "Collin Owczarzak",
-   "The Limp Wristers",
-   15.58,
-   20,
-   4,
-   1,
-   0,
-   0,
-   0,
-   6
+   4
   ],
   [
    "Josh Ward",
@@ -1658,6 +1661,30 @@
    0
   ],
   [
+   "Dave Falconieri",
+   "Squeekertips",
+   15.35,
+   12,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  [
+   "Collin Owczarzak",
+   "The Limp Wristers",
+   14.99,
+   24,
+   6,
+   1,
+   0,
+   0,
+   0,
+   6
+  ],
+  [
    "Stephen Monahan",
    "The Limp Wristers",
    14.93,
@@ -1670,22 +1697,22 @@
    6
   ],
   [
-   "Tyler CannonBailey",
-   "Squeekertips",
-   14.89,
-   36,
-   14,
+   "Danielle Henry",
+   "The Limp Wristers",
+   14.85,
+   40,
+   9,
+   2,
    0,
    0,
    0,
-   0,
-   8
+   7
   ],
   [
    "Rob Byrd",
    "Closer To Zero",
-   14.87,
-   32,
+   14.72,
+   36,
    7,
    0,
    0,
@@ -1706,16 +1733,16 @@
    1
   ],
   [
-   "Jason Post",
-   "Struggle Bus",
-   14.61,
-   36,
-   7,
+   "Tyler CannonBailey",
+   "Squeekertips",
+   14.64,
+   40,
+   15,
    0,
    0,
    0,
    0,
-   5
+   8
   ],
   [
    "Geoff Milunich",
@@ -1730,16 +1757,16 @@
    5
   ],
   [
-   "Danielle Henry",
-   "The Limp Wristers",
-   14.49,
-   36,
-   8,
-   1,
+   "Jason Post",
+   "Struggle Bus",
+   14.51,
+   40,
+   9,
    0,
    0,
    0,
-   5
+   0,
+   6
   ],
   [
    "Paul Double Deuces",
@@ -1766,6 +1793,18 @@
    9
   ],
   [
+   "Adam Fowles",
+   "Tips Dont Lie",
+   14.31,
+   44,
+   8,
+   1,
+   0,
+   0,
+   0,
+   7
+  ],
+  [
    "Golden Showr Squeekertips",
    "Squeekertips",
    14.29,
@@ -1778,16 +1817,16 @@
    2
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   14.26,
-   26,
-   2,
+   "Philip Salvaggio",
+   "Tips Dont Lie",
+   14.29,
+   40,
+   5,
+   1,
    0,
    0,
    0,
-   0,
-   1
+   6
   ],
   [
    "Kaitlyn Schaeffer",
@@ -1800,6 +1839,30 @@
    0,
    0,
    0
+  ],
+  [
+   "John Brennan",
+   "Emerald Society",
+   14.19,
+   44,
+   13,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  [
+   "Chuck Hathaway",
+   "Closer To Zero",
+   14.19,
+   32,
+   5,
+   0,
+   0,
+   0,
+   0,
+   7
   ],
   [
    "Tyler Campbell",
@@ -1838,30 +1901,6 @@
    2
   ],
   [
-   "Stephanie Carlson",
-   "The Limp Wristers",
-   14.06,
-   20,
-   1,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
-   "Adam Fowles",
-   "Tips Dont Lie",
-   14.05,
-   40,
-   6,
-   1,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Matt Goldman",
    "Double Deuces",
    14.04,
@@ -1874,18 +1913,6 @@
    2
   ],
   [
-   "Philip Salvaggio",
-   "Tips Dont Lie",
-   14.03,
-   36,
-   5,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Tanner Curtis",
    "Closer To Zero",
    14.01,
@@ -1896,6 +1923,18 @@
    0,
    0,
    1
+  ],
+  [
+   "Stephanie Carlson",
+   "The Limp Wristers",
+   14.01,
+   24,
+   2,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Aaron Struggle Bus",
@@ -1922,16 +1961,28 @@
    1
   ],
   [
-   "John Brennan",
-   "Emerald Society",
-   13.99,
+   "Bri Smith",
+   "3some Plus 1",
+   13.9,
+   30,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   "John Waud",
+   "Shart Shooters",
+   13.9,
    40,
-   11,
+   9,
    0,
    0,
    0,
    0,
-   6
+   11
   ],
   [
    "Jess Struggle Bus",
@@ -1946,52 +1997,16 @@
    1
   ],
   [
-   "Chuck Hathaway",
-   "Closer To Zero",
-   13.86,
-   28,
-   4,
-   0,
-   0,
-   0,
-   0,
-   4
-  ],
-  [
-   "Tyler Voellinger",
-   "Struggle Bus",
-   13.85,
-   32,
-   7,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Brian Cassidy",
    "Emerald Society",
-   13.84,
-   16,
-   4,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
-   "Carly Kostiw",
-   "Squeekertips",
-   13.79,
-   32,
+   13.87,
+   20,
    6,
    0,
    0,
    0,
    0,
-   6
+   1
   ],
   [
    "John Inzinna",
@@ -2008,9 +2023,9 @@
   [
    "Nancy Miller",
    "3some Plus 1",
-   13.7,
-   37,
-   6,
+   13.72,
+   41,
+   7,
    0,
    0,
    0,
@@ -2018,16 +2033,28 @@
    1
   ],
   [
-   "John Waud",
-   "Shart Shooters",
-   13.61,
+   "Tyler Voellinger",
+   "Struggle Bus",
+   13.6,
    36,
    8,
    0,
    0,
    0,
    0,
-   8
+   5
+  ],
+  [
+   "Carly Kostiw",
+   "Squeekertips",
+   13.56,
+   36,
+   6,
+   0,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "Christa Herbst",
@@ -2056,8 +2083,8 @@
   [
    "Mike Houlihan",
    "Emerald Society",
-   13.28,
-   32,
+   13.47,
+   36,
    10,
    0,
    0,
@@ -2066,28 +2093,16 @@
    5
   ],
   [
-   "Jacob Post",
-   "Struggle Bus",
-   13.27,
-   24,
+   "Jess Post",
+   "Closer To Zero",
+   13.42,
+   32,
    4,
    0,
    0,
    0,
    0,
-   4
-  ],
-  [
-   "Jess Post",
-   "Closer To Zero",
-   13.23,
-   28,
-   2,
-   0,
-   0,
-   0,
-   0,
-   5
+   7
   ],
   [
    "Katy Carges",
@@ -2114,6 +2129,18 @@
    3
   ],
   [
+   "Ellen Post",
+   "Closer To Zero",
+   13.13,
+   28,
+   6,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
    "Jill Calvert",
    "Squeekertips",
    13.07,
@@ -2126,34 +2153,46 @@
    4
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   12.97,
-   24,
-   6,
+   "Jacob Post",
+   "Struggle Bus",
+   12.85,
+   28,
+   5,
    0,
    0,
    0,
    0,
-   0
+   4
+  ],
+  [
+   "Lydia Wheeler",
+   "Shart Shooters",
+   12.64,
+   40,
+   10,
+   0,
+   0,
+   0,
+   0,
+   4
   ],
   [
    "Sylvan Hemingway",
    "Squeekertips",
-   12.64,
-   24,
-   4,
+   12.61,
+   28,
+   5,
    0,
    0,
    0,
    0,
-   2
+   5
   ],
   [
    "Tracy Waud",
    "Shart Shooters",
-   12.61,
-   36,
+   12.52,
+   40,
    1,
    0,
    0,
@@ -2174,28 +2213,16 @@
    3
   ],
   [
-   "Lydia Wheeler",
-   "Shart Shooters",
-   12.33,
-   36,
-   9,
-   0,
-   0,
-   0,
-   0,
-   3
-  ],
-  [
    "Adam Phillips",
    "Struggle Bus",
-   12.3,
-   24,
+   12.26,
+   28,
    5,
    0,
    0,
    0,
    0,
-   1
+   3
   ],
   [
    "Marin Valentino",
@@ -3084,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-17T00:20:09Z"
+ "updated": "2026-12-17T07:24:58Z"
 }

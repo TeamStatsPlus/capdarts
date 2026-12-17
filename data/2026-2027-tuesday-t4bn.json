@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Jennifer Wright",
-   "Aiming Fluid",
-   1.43,
-   36,
-   6,
-   6,
-   1,
-   0,
-   3,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Kathy Bailey",
    "Chicks And Dicks",
    1.43,
@@ -1057,6 +1042,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jennifer Wright",
+   "Aiming Fluid",
+   1.43,
+   36,
+   6,
+   6,
+   1,
+   0,
+   3,
+   3,
    0,
    0,
    0
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-16T18:06:33Z"
+ "updated": "2026-12-17T07:24:29Z"
 }

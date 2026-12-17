@@ -260,6 +260,21 @@
    0
   ],
   [
+   "Jordan Kiessling",
+   "Thats Bullshoot",
+   1.89,
+   30,
+   9,
+   9,
+   0,
+   0,
+   5,
+   5,
+   1,
+   0,
+   0
+  ],
+  [
    "Rick Ernst",
    "Gettin Looped",
    1.89,
@@ -285,21 +300,6 @@
    0,
    8,
    2,
-   1,
-   0,
-   0
-  ],
-  [
-   "Jordan Kiessling",
-   "Thats Bullshoot",
-   1.89,
-   30,
-   9,
-   9,
-   0,
-   0,
-   5,
-   5,
    1,
    0,
    0
@@ -695,21 +695,6 @@
    0
   ],
   [
-   "Lou Sanchez",
-   "Team Name",
-   1.29,
-   36,
-   4,
-   11,
-   0,
-   0,
-   8,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Chris Hartmann",
    "Thunderbuddies",
    1.29,
@@ -721,6 +706,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Lou Sanchez",
+   "Team Name",
+   1.29,
+   36,
+   4,
+   11,
+   0,
+   0,
+   8,
+   2,
+   2,
    0,
    0
   ],
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-17T00:19:36Z"
+ "updated": "2026-12-17T07:24:24Z"
 }

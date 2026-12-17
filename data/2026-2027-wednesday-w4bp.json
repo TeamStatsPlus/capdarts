@@ -6,8 +6,8 @@
  "standings": [
   [
    "Fingerblasters",
-   80,
-   40
+   91,
+   44
   ],
   [
    "We Made The Cut",
@@ -16,8 +16,8 @@
   ],
   [
    "Satchel Of Richards",
-   67,
-   53
+   71,
+   64
   ],
   [
    "Water Off",
@@ -47,10 +47,10 @@
   [
    "Fingerblasters",
    "Satchel Of Richards",
-   "12/09/2026",
-   10,
-   9,
-   6
+   "12/16/2026",
+   5,
+   11,
+   4
   ],
   [
    "Ryans Renegades",
@@ -59,22 +59,22 @@
    10,
    9,
    6
+  ],
+  [
+   "Water Off",
+   "Ryans Renegades",
+   "12/09/2026",
+   10,
+   6,
+   9
   ],
   [
    "Satchel Of Richards",
    "Fingerblasters",
-   "12/09/2026",
-   10,
-   6,
-   9
-  ],
-  [
-   "Water Off",
-   "Ryans Renegades",
-   "12/09/2026",
-   10,
-   6,
-   9
+   "12/16/2026",
+   5,
+   4,
+   11
   ],
   [
    "Bigg Darts",
@@ -88,16 +88,16 @@
  "improved": {
   "c": [
    [
-    "Jeff Childs",
-    "Fingerblasters",
-    3.31,
-    3.4
-   ],
-   [
     "Fred James",
     "We Made The Cut",
     2.76,
     2.85
+   ],
+   [
+    "Jeff Childs",
+    "Fingerblasters",
+    3.36,
+    3.44
    ],
    [
     "Pat Fagan",
@@ -110,20 +110,20 @@
    [
     "Jeff Childs",
     "Fingerblasters",
-    29.91,
-    30.66
-   ],
-   [
-    "Justin Southwick",
-    "Satchel Of Richards",
-    21.83,
-    22.48
+    29.9,
+    30.57
    ],
    [
     "Luis Rodriguez",
     "We Made The Cut",
     21.25,
     21.82
+   ],
+   [
+    "Justin Southwick",
+    "Satchel Of Richards",
+    22.03,
+    22.59
    ]
   ]
  },
@@ -146,15 +146,15 @@
   [
    "Jeff Childs",
    "Fingerblasters",
-   3.4,
-   24,
-   13,
-   8,
+   3.44,
+   27,
+   15,
+   9,
    6,
    2,
-   26,
-   6,
-   7,
+   28,
+   8,
+   9,
    0,
    0
   ],
@@ -176,10 +176,10 @@
   [
    "James Samuelson",
    "Satchel Of Richards",
-   3.09,
-   21,
+   3.03,
+   24,
    11,
-   4,
+   5,
    5,
    0,
    14,
@@ -189,32 +189,32 @@
    2
   ],
   [
-   "Joe Kinney III",
-   "Fingerblasters",
-   3.01,
-   24,
-   13,
-   3,
-   1,
-   2,
-   17,
-   6,
-   8,
+   "Justin Southwick",
+   "Satchel Of Richards",
+   3.02,
+   27,
+   11,
+   5,
+   5,
+   0,
+   18,
+   15,
+   7,
    0,
    0
   ],
   [
-   "Justin Southwick",
-   "Satchel Of Richards",
+   "Joe Kinney III",
+   "Fingerblasters",
    2.98,
-   24,
-   10,
-   5,
-   5,
-   0,
-   17,
-   11,
-   7,
+   27,
+   14,
+   3,
+   1,
+   2,
+   18,
+   8,
+   9,
    0,
    0
   ],
@@ -279,21 +279,6 @@
    2
   ],
   [
-   "Joseph Shiner",
-   "Satchel Of Richards",
-   2.82,
-   24,
-   15,
-   3,
-   4,
-   0,
-   16,
-   9,
-   5,
-   0,
-   1
-  ],
-  [
    "Jason Davis",
    "Bigg Darts",
    2.76,
@@ -307,6 +292,21 @@
    3,
    0,
    0
+  ],
+  [
+   "Joseph Shiner",
+   "Satchel Of Richards",
+   2.74,
+   27,
+   16,
+   3,
+   4,
+   0,
+   16,
+   10,
+   6,
+   0,
+   1
   ],
   [
    "Bob Conant",
@@ -414,6 +414,21 @@
    0
   ],
   [
+   "Joe Dibernardo",
+   "Fingerblasters",
+   2.37,
+   24,
+   11,
+   5,
+   1,
+   0,
+   13,
+   7,
+   3,
+   0,
+   0
+  ],
+  [
    "TJ Lucey",
    "Ryans Renegades",
    2.35,
@@ -424,21 +439,6 @@
    0,
    12,
    3,
-   3,
-   0,
-   0
-  ],
-  [
-   "Joe Dibernardo",
-   "Fingerblasters",
-   2.34,
-   21,
-   9,
-   4,
-   1,
-   0,
-   13,
-   5,
    3,
    0,
    0
@@ -461,8 +461,8 @@
   [
    "Dave Hofstetter",
    "Satchel Of Richards",
-   2.31,
-   24,
+   2.28,
+   27,
    6,
    7,
    0,
@@ -521,15 +521,15 @@
   [
    "Pat Childs",
    "Fingerblasters",
-   1.99,
-   24,
-   5,
+   2.02,
+   27,
    6,
+   7,
    0,
    0,
-   8,
+   9,
    3,
-   3,
+   4,
    0,
    0
   ],
@@ -583,14 +583,14 @@
   [
    "Jeff Childs",
    "Fingerblasters",
-   30.66,
-   32,
-   18,
-   17,
+   30.57,
+   36,
+   19,
+   19,
    0,
    0,
    0,
-   51
+   59
   ],
   [
    "Carlton Smith",
@@ -631,26 +631,26 @@
   [
    "Joe Kinney III",
    "Fingerblasters",
-   23.11,
-   32,
-   14,
+   22.97,
+   36,
+   16,
    10,
    0,
    0,
    0,
-   33
+   36
   ],
   [
    "James Samuelson",
    "Satchel Of Richards",
-   22.94,
-   28,
-   6,
-   4,
+   22.86,
+   32,
+   8,
+   5,
    0,
    0,
    1,
-   35
+   40
   ],
   [
    "Fred James",
@@ -659,6 +659,18 @@
    36,
    11,
    5,
+   0,
+   0,
+   0,
+   44
+  ],
+  [
+   "Justin Southwick",
+   "Satchel Of Richards",
+   22.59,
+   36,
+   7,
+   3,
    0,
    0,
    0,
@@ -677,18 +689,6 @@
    31
   ],
   [
-   "Justin Southwick",
-   "Satchel Of Richards",
-   22.48,
-   32,
-   7,
-   3,
-   0,
-   0,
-   0,
-   38
-  ],
-  [
    "Cory Humphries",
    "Water Off",
    22.18,
@@ -699,18 +699,6 @@
    0,
    2,
    46
-  ],
-  [
-   "Joseph Shiner",
-   "Satchel Of Richards",
-   21.92,
-   32,
-   3,
-   6,
-   0,
-   0,
-   0,
-   30
   ],
   [
    "Luis Rodriguez",
@@ -747,6 +735,18 @@
    0,
    1,
    10
+  ],
+  [
+   "Joseph Shiner",
+   "Satchel Of Richards",
+   21.56,
+   36,
+   3,
+   7,
+   0,
+   0,
+   0,
+   32
   ],
   [
    "Ashton Maracle",
@@ -833,6 +833,18 @@
    34
   ],
   [
+   "Joe Dibernardo",
+   "Fingerblasters",
+   19.79,
+   32,
+   3,
+   5,
+   0,
+   0,
+   0,
+   24
+  ],
+  [
    "Pat Fagan",
    "Bigg Darts",
    19.71,
@@ -843,30 +855,6 @@
    0,
    0,
    17
-  ],
-  [
-   "Joe Dibernardo",
-   "Fingerblasters",
-   19.65,
-   28,
-   2,
-   5,
-   0,
-   0,
-   0,
-   20
-  ],
-  [
-   "Dave Hofstetter",
-   "Satchel Of Richards",
-   19.61,
-   32,
-   7,
-   3,
-   0,
-   0,
-   0,
-   22
   ],
   [
    "James Walsh",
@@ -905,6 +893,18 @@
    31
   ],
   [
+   "Dave Hofstetter",
+   "Satchel Of Richards",
+   18.68,
+   36,
+   7,
+   3,
+   0,
+   0,
+   0,
+   23
+  ],
+  [
    "Alan Porteous",
    "Ryans Renegades",
    18.01,
@@ -919,14 +919,14 @@
   [
    "Pat Childs",
    "Fingerblasters",
-   17.87,
-   32,
-   4,
+   17.73,
+   36,
+   5,
    3,
    0,
    0,
    0,
-   16
+   18
   ],
   [
    "Tom Walter",
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-17T00:20:24Z"
+ "updated": "2026-12-17T07:25:14Z"
 }
