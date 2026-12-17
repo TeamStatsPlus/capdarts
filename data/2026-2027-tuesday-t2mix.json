@@ -1278,18 +1278,6 @@
    8
   ],
   [
-   "Julie DiGrazia",
-   "And Then There Was 2",
-   12.69,
-   77,
-   1,
-   1,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Shaunna Maloney",
    "BetR WallaceMaloney",
    12.69,
@@ -1300,6 +1288,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Julie DiGrazia",
+   "And Then There Was 2",
+   12.69,
+   77,
+   1,
+   1,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Sylvan Hemingway",
@@ -2127,5 +2127,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-16T18:06:23Z"
+ "updated": "2026-12-17T00:19:25Z"
 }

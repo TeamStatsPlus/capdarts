@@ -334,6 +334,21 @@
    0
   ],
   [
+   "Kurt Krahenbuhl",
+   "Rizm With The Tizm",
+   2.11,
+   21,
+   8,
+   6,
+   0,
+   0,
+   8,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Tony Villani",
    "Wrong Hole",
    2.11,
@@ -359,21 +374,6 @@
    0,
    6,
    4,
-   0,
-   0,
-   0
-  ],
-  [
-   "Kurt Krahenbuhl",
-   "Rizm With The Tizm",
-   2.11,
-   21,
-   8,
-   6,
-   0,
-   0,
-   8,
-   2,
    0,
    0,
    0
@@ -409,21 +409,6 @@
    0
   ],
   [
-   "Zach Gooding",
-   "Toasted Darts",
-   2.01,
-   27,
-   9,
-   6,
-   0,
-   0,
-   9,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Toby Affronti",
    "RRP Crew",
    2.01,
@@ -434,6 +419,21 @@
    0,
    4,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Zach Gooding",
+   "Toasted Darts",
+   2.01,
+   27,
+   9,
+   6,
+   0,
+   0,
+   9,
+   3,
    1,
    0,
    0
@@ -514,21 +514,6 @@
    0
   ],
   [
-   "Al Ask Bobby",
-   "Ask Bobby",
-   1.87,
-   3,
-   1,
-   0,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam TeWinkle",
    "Bullshots",
    1.87,
@@ -542,6 +527,21 @@
    0,
    0,
    2
+  ],
+  [
+   "Al Ask Bobby",
+   "Ask Bobby",
+   1.87,
+   3,
+   1,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jim Iorio",
@@ -604,21 +604,6 @@
    0
   ],
   [
-   "Jay Jaz",
-   "Ask Bobby",
-   1.83,
-   6,
-   2,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Matthew Griffith",
    "Rizm With The Tizm",
    1.83,
@@ -629,6 +614,21 @@
    0,
    5,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jay Jaz",
+   "Ask Bobby",
+   1.83,
+   6,
+   2,
+   0,
+   1,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-16T07:03:37Z"
+ "updated": "2026-12-17T00:20:15Z"
 }

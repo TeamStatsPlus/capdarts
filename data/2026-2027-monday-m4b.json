@@ -192,22 +192,22 @@
  "improved": {
   "c": [
    [
-    "Alex Todisco",
-    "Slow Mother Chuckers",
-    1.68,
-    1.76
-   ],
-   [
     "Jason Sherman",
     "The Shockers",
     1.81,
     1.89
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    1.58,
-    1.63
+    "Alex Todisco",
+    "Slow Mother Chuckers",
+    1.68,
+    1.76
+   ],
+   [
+    "Danny Zysman",
+    "The Shockers",
+    1.82,
+    1.87
    ]
   ],
   "x": [
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -668,15 +653,15 @@
    0
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   1.89,
-   30,
-   10,
-   12,
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
    0,
    0,
-   9,
+   4,
    3,
    1,
    0,
@@ -694,6 +679,21 @@
    8,
    4,
    0,
+   0,
+   0
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   1.89,
+   30,
+   10,
+   12,
+   0,
+   0,
+   9,
+   3,
+   1,
    0,
    0
   ],
@@ -1133,21 +1133,6 @@
    0
   ],
   [
-   "Ed Rowland",
-   "ChJokers",
-   1.47,
-   9,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Halluciminatin",
    "Halluciminatin",
    1.47,
@@ -1159,6 +1144,21 @@
    3,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Ed Rowland",
+   "ChJokers",
+   1.47,
+   9,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-16T18:06:08Z"
+ "updated": "2026-12-17T00:19:11Z"
 }

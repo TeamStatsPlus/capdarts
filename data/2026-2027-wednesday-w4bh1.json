@@ -702,21 +702,6 @@
    0
   ],
   [
-   "Collin Owczarzak",
-   "The Limp Wristers",
-   1.41,
-   15,
-   2,
-   5,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Chuck Hathaway",
    "Closer To Zero",
    1.41,
@@ -730,6 +715,21 @@
    1,
    0,
    1
+  ],
+  [
+   "Collin Owczarzak",
+   "The Limp Wristers",
+   1.41,
+   15,
+   2,
+   5,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
   ],
   [
    "John Waud",
@@ -1526,6 +1526,18 @@
    2
   ],
   [
+   "Justine Moore",
+   "ProjectileDysfncion",
+   16.3,
+   36,
+   12,
+   1,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
    "Brent Flynn",
    "Tips Dont Lie",
    16.3,
@@ -1548,18 +1560,6 @@
    0,
    0,
    9
-  ],
-  [
-   "Justine Moore",
-   "ProjectileDysfncion",
-   16.3,
-   36,
-   12,
-   1,
-   0,
-   0,
-   0,
-   13
   ],
   [
    "Graham Wheeler",
@@ -3084,5 +3084,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-16T18:06:57Z"
+ "updated": "2026-12-17T00:20:09Z"
 }
