@@ -462,21 +462,6 @@
    0
   ],
   [
-   "Graham Wheeler",
-   "Shart Shooters",
-   1.64,
-   30,
-   15,
-   3,
-   0,
-   0,
-   2,
-   3,
-   3,
-   0,
-   0
-  ],
-  [
    "Tanner Curtis",
    "Closer To Zero",
    1.64,
@@ -503,6 +488,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Graham Wheeler",
+   "Shart Shooters",
+   1.64,
+   30,
+   15,
+   3,
+   0,
+   0,
+   2,
+   3,
+   3,
    0,
    0
   ],
@@ -552,21 +552,6 @@
    0
   ],
   [
-   "Danielle Henry",
-   "The Limp Wristers",
-   1.54,
-   30,
-   7,
-   13,
-   0,
-   0,
-   3,
-   2,
-   0,
-   2,
-   0
-  ],
-  [
    "John Brennan",
    "Emerald Society",
    1.54,
@@ -579,6 +564,21 @@
    1,
    1,
    0,
+   0
+  ],
+  [
+   "Danielle Henry",
+   "The Limp Wristers",
+   1.54,
+   30,
+   7,
+   13,
+   0,
+   0,
+   3,
+   2,
+   0,
+   2,
    0
   ],
   [
@@ -627,21 +627,6 @@
    0
   ],
   [
-   "Jess Struggle Bus",
-   "Struggle Bus",
-   1.5,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Fowles",
    "Tips Dont Lie",
    1.5,
@@ -651,6 +636,21 @@
    0,
    0,
    7,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   "Jess Struggle Bus",
+   "Struggle Bus",
+   1.5,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
    0,
    1,
    0,
@@ -777,21 +777,6 @@
    0
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
-   1.38,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Double Deuces",
    "Double Deuces",
    1.38,
@@ -803,6 +788,21 @@
    0,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyler Campbell",
+   "Throwgasms",
+   1.38,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Josh Ward",
-   "Squeekertips",
-   1.28,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.28,
@@ -970,6 +955,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Josh Ward",
+   "Squeekertips",
+   1.28,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jason Post",
@@ -1137,21 +1137,6 @@
    0
   ],
   [
-   "Ashley McLaughlin",
-   "Throwgasms",
-   1.06,
-   18,
-   1,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Brandon Shampoe",
    "Struggle Bus",
    1.06,
@@ -1179,6 +1164,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Ashley McLaughlin",
+   "Throwgasms",
+   1.06,
+   18,
+   1,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -1841,11 +1841,11 @@
    0
   ],
   [
-   "John Brennan",
-   "Emerald Society",
+   "Chuck Hathaway",
+   "Closer To Zero",
    14.19,
-   44,
-   13,
+   32,
+   5,
    0,
    0,
    0,
@@ -1853,11 +1853,11 @@
    7
   ],
   [
-   "Chuck Hathaway",
-   "Closer To Zero",
+   "John Brennan",
+   "Emerald Society",
    14.19,
-   32,
-   5,
+   44,
+   13,
    0,
    0,
    0,
@@ -1913,18 +1913,6 @@
    2
   ],
   [
-   "Tanner Curtis",
-   "Closer To Zero",
-   14.01,
-   8,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
    "Stephanie Carlson",
    "The Limp Wristers",
    14.01,
@@ -1935,6 +1923,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Tanner Curtis",
+   "Closer To Zero",
+   14.01,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   [
    "Aaron Struggle Bus",
@@ -1961,18 +1961,6 @@
    1
   ],
   [
-   "Bri Smith",
-   "3some Plus 1",
-   13.9,
-   30,
-   2,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
    "John Waud",
    "Shart Shooters",
    13.9,
@@ -1983,6 +1971,18 @@
    0,
    0,
    11
+  ],
+  [
+   "Bri Smith",
+   "3some Plus 1",
+   13.9,
+   30,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   [
    "Jess Struggle Bus",
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-17T07:24:58Z"
+ "updated": "2026-12-17T15:13:04Z"
 }

@@ -166,12 +166,6 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -182,6 +176,12 @@
     "Chicks And Dicks",
     1.59,
     1.66
+   ],
+   [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
    ]
   ],
   "x": [
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-17T07:24:29Z"
+ "updated": "2026-12-17T15:12:35Z"
 }

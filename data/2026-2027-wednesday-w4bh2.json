@@ -529,6 +529,21 @@
    0
   ],
   [
+   "Steve Gonzalez",
+   "ReDarted",
+   1.84,
+   27,
+   7,
+   6,
+   2,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Robert Macomber",
    "Ask Bobby",
    1.84,
@@ -574,17 +589,17 @@
    0
   ],
   [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.84,
-   27,
+   "Frank DiCesare",
+   "Bullshots",
+   1.83,
+   33,
+   12,
+   10,
+   0,
+   0,
    7,
-   6,
-   2,
-   0,
-   6,
-   2,
-   0,
+   1,
+   3,
    0,
    0
   ],
@@ -615,21 +630,6 @@
    5,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Frank DiCesare",
-   "Bullshots",
-   1.83,
-   33,
-   12,
-   10,
-   0,
-   0,
-   7,
-   1,
-   3,
    0,
    0
   ],
@@ -1611,18 +1611,6 @@
    10
   ],
   [
-   "Jon Nolte",
-   "Average Joes",
-   16.46,
-   28,
-   6,
-   1,
-   0,
-   0,
-   0,
-   10
-  ],
-  [
    "Adam Northrup",
    "Wrong Hole",
    16.46,
@@ -1633,6 +1621,18 @@
    0,
    0,
    12
+  ],
+  [
+   "Jon Nolte",
+   "Average Joes",
+   16.46,
+   28,
+   6,
+   1,
+   0,
+   0,
+   0,
+   10
   ],
   [
    "Brian Lawler",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-17T07:25:04Z"
+ "updated": "2026-12-17T15:13:10Z"
 }
