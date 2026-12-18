@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Jason Post",
-    "Struggle Bus",
-    1.22,
-    1.28
+    "Stephen Popowych",
+    "ProjectileDysfncion",
+    1.71,
+    1.77
    ]
   ],
   "x": [
@@ -747,21 +747,6 @@
    1
   ],
   [
-   "Tyler CannonBailey",
-   "Squeekertips",
-   1.41,
-   30,
-   8,
-   7,
-   1,
-   0,
-   2,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "John Waud",
    "Shart Shooters",
    1.41,
@@ -773,6 +758,21 @@
    4,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Tyler CannonBailey",
+   "Squeekertips",
+   1.41,
+   30,
+   8,
+   7,
+   1,
+   0,
+   2,
+   1,
+   1,
    0,
    0
   ],
@@ -837,21 +837,6 @@
    0
   ],
   [
-   "Rob Byrd",
-   "Closer To Zero",
-   1.34,
-   27,
-   6,
-   8,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Nancy Miller",
    "3some Plus 1",
    1.34,
@@ -863,6 +848,21 @@
    4,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Byrd",
+   "Closer To Zero",
+   1.34,
+   27,
+   6,
+   8,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.28,
-   21,
-   6,
-   3,
-   0,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -970,6 +955,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Jason Post",
@@ -1421,18 +1421,6 @@
    17
   ],
   [
-   "Rachel Popowych",
-   "ProjectileDysfncion",
-   18.54,
-   36,
-   15,
-   2,
-   0,
-   0,
-   0,
-   23
-  ],
-  [
    "Corey Hartung",
    "The Limp Wristers",
    18.54,
@@ -1443,6 +1431,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Rachel Popowych",
+   "ProjectileDysfncion",
+   18.54,
+   36,
+   15,
+   2,
+   0,
+   0,
+   0,
+   23
   ],
   [
    "Taylor Koffenberger",
@@ -1853,8 +1853,8 @@
    7
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -1865,8 +1865,8 @@
    1
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1925,11 +1925,11 @@
    2
   ],
   [
-   "Cindy Simpson",
-   "Squeekertips",
+   "Aaron Struggle Bus",
+   "Struggle Bus",
    14.0,
-   4,
-   1,
+   12,
+   0,
    0,
    0,
    0,
@@ -1937,11 +1937,11 @@
    1
   ],
   [
-   "Aaron Struggle Bus",
-   "Struggle Bus",
+   "Cindy Simpson",
+   "Squeekertips",
    14.0,
-   12,
-   0,
+   4,
+   1,
    0,
    0,
    0,
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-18T05:38:14Z"
+ "updated": "2026-12-18T13:01:10Z"
 }

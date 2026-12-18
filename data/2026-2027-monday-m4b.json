@@ -192,22 +192,22 @@
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
-   ],
-   [
     "Alex Todisco",
     "Slow Mother Chuckers",
     1.68,
     1.76
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    1.58,
-    1.63
+    "Jason Sherman",
+    "The Shockers",
+    1.81,
+    1.89
+   ],
+   [
+    "Danny Zysman",
+    "The Shockers",
+    1.82,
+    1.87
    ]
   ],
   "x": [
@@ -383,21 +383,6 @@
    1
   ],
   [
-   "Jon Vallone",
-   "Good Smoke BBQ",
-   2.18,
-   36,
-   10,
-   12,
-   0,
-   0,
-   12,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Chad Pike",
    "Here 4 The Beer",
    2.18,
@@ -411,6 +396,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Jon Vallone",
+   "Good Smoke BBQ",
+   2.18,
+   36,
+   10,
+   12,
+   0,
+   0,
+   12,
+   3,
+   1,
+   0,
+   0
   ],
   [
    "Shondell Kirton",
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -663,6 +648,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
+   0,
+   0,
+   4,
+   3,
    1,
    0,
    0
@@ -743,21 +743,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Bad News Beers",
-   1.82,
-   33,
-   10,
-   12,
-   0,
-   0,
-   10,
-   8,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Maracle",
    "Slow Mother Chuckers",
    1.82,
@@ -768,6 +753,21 @@
    0,
    2,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Bad News Beers",
+   1.82,
+   33,
+   10,
+   12,
+   0,
+   0,
+   10,
+   8,
    0,
    0,
    0
@@ -803,21 +803,6 @@
    1
   ],
   [
-   "Ryan Cuer",
-   "RedEye",
-   1.76,
-   33,
-   7,
-   2,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    1.76,
@@ -829,6 +814,21 @@
    3,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Ryan Cuer",
+   "RedEye",
+   1.76,
+   33,
+   7,
+   2,
+   0,
+   0,
+   9,
+   1,
+   2,
    0,
    0
   ],
@@ -983,21 +983,6 @@
    0
   ],
   [
-   "Whitney Sawyer",
-   "RedEye",
-   1.63,
-   30,
-   1,
-   5,
-   0,
-   0,
-   7,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Steve Strowbridge",
    "Off Target",
    1.63,
@@ -1011,6 +996,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Whitney Sawyer",
+   "RedEye",
+   1.63,
+   30,
+   1,
+   5,
+   0,
+   0,
+   7,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Michelle Nguyen",
@@ -1073,21 +1073,6 @@
    0
   ],
   [
-   "Adam Smith",
-   "Halluciminatin",
-   1.52,
-   36,
-   4,
-   6,
-   0,
-   0,
-   6,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Chuck Coates",
    "Wired",
    1.52,
@@ -1099,6 +1084,21 @@
    6,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Adam Smith",
+   "Halluciminatin",
+   1.52,
+   36,
+   4,
+   6,
+   0,
+   0,
+   6,
+   3,
+   1,
    0,
    0
   ],
@@ -1133,21 +1133,6 @@
    0
   ],
   [
-   "Ed Rowland",
-   "ChJokers",
-   1.47,
-   9,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Halluciminatin",
    "Halluciminatin",
    1.47,
@@ -1159,6 +1144,21 @@
    3,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Ed Rowland",
+   "ChJokers",
+   1.47,
+   9,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1603,18 +1603,6 @@
    30
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
-   19.93,
-   20,
-   7,
-   0,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Matt Cortese",
    "Off Target",
    19.93,
@@ -1625,6 +1613,18 @@
    0,
    0,
    17
+  ],
+  [
+   "Alex Todisco",
+   "Slow Mother Chuckers",
+   19.93,
+   20,
+   7,
+   0,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Rory Doran",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-18T05:37:13Z"
+ "updated": "2026-12-18T13:00:09Z"
 }

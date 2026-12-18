@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   2.08,
-   30,
-   10,
-   12,
-   1,
-   0,
-   5,
-   9,
-   0,
-   0,
-   0
-  ],
-  [
    "Sara Williams",
    "Bulls And Brews",
    2.08,
@@ -346,6 +331,21 @@
    8,
    2,
    4,
+   0,
+   0
+  ],
+  [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   2.08,
+   30,
+   10,
+   12,
+   1,
+   0,
+   5,
+   9,
+   0,
    0,
    0
   ],
@@ -1303,18 +1303,6 @@
    12
   ],
   [
-   "Matthew Griffin",
-   "Dirty O Boys",
-   16.24,
-   48,
-   3,
-   0,
-   0,
-   0,
-   2,
-   10
-  ],
-  [
    "Chebo Goodlife",
    "Goodlife",
    16.24,
@@ -1325,6 +1313,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Matthew Griffin",
+   "Dirty O Boys",
+   16.24,
+   48,
+   3,
+   0,
+   0,
+   0,
+   2,
+   10
   ],
   [
    "Ashley Samuelson",
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-18T05:37:29Z"
+ "updated": "2026-12-18T13:00:29Z"
 }

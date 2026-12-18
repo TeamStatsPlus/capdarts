@@ -205,12 +205,6 @@
  "improved": {
   "c": [
    [
-    "James Lee",
-    "Double 1s",
-    1.68,
-    1.71
-   ],
-   [
     "Adam Martinez",
     "Talk Darty To Me",
     1.83,
@@ -221,6 +215,12 @@
     "Double 1s",
     1.48,
     1.51
+   ],
+   [
+    "Neal Kenyon",
+    "One Hole Off",
+    2.15,
+    2.18
    ]
   ],
   "x": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-18T05:36:41Z"
+ "updated": "2026-12-18T12:59:38Z"
 }

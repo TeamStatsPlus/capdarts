@@ -166,12 +166,6 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -182,6 +176,12 @@
     "Chicks And Dicks",
     1.59,
     1.66
+   ],
+   [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.06,
-   33,
-   11,
-   9,
-   2,
-   0,
-   6,
-   8,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler Giorgione",
    "Trippin On Trips",
    2.06,
@@ -443,6 +428,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.06,
+   33,
+   11,
+   9,
+   2,
+   0,
+   6,
+   8,
+   2,
    0,
    0
   ],
@@ -492,6 +492,21 @@
    0
   ],
   [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "Brad Paradise",
    "Dartbags",
    2.0,
@@ -537,21 +552,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   21,
-   4,
-   6,
-   0,
-   0,
-   8,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "David Rogers",
    "Truckin Bulls",
    1.98,
@@ -567,21 +567,6 @@
    0
   ],
   [
-   "Kevin Welling",
-   "Chicks And Dicks",
-   1.95,
-   6,
-   3,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    1.95,
@@ -592,6 +577,21 @@
    0,
    6,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kevin Welling",
+   "Chicks And Dicks",
+   1.95,
+   6,
+   3,
+   1,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.54,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Sean New Wave",
    "New Wave",
    1.54,
@@ -968,6 +953,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.54,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
    0,
    0
   ],
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-18T05:37:42Z"
+ "updated": "2026-12-18T13:00:41Z"
 }

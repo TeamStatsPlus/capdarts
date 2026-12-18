@@ -1611,18 +1611,6 @@
    10
   ],
   [
-   "Jon Nolte",
-   "Average Joes",
-   16.46,
-   28,
-   6,
-   1,
-   0,
-   0,
-   0,
-   10
-  ],
-  [
    "Adam Northrup",
    "Wrong Hole",
    16.46,
@@ -1633,6 +1621,18 @@
    0,
    0,
    12
+  ],
+  [
+   "Jon Nolte",
+   "Average Joes",
+   16.46,
+   28,
+   6,
+   1,
+   0,
+   0,
+   0,
+   10
   ],
   [
    "Brian Lawler",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-18T05:38:23Z"
+ "updated": "2026-12-18T13:01:17Z"
 }
