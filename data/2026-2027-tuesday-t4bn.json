@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.06,
-   33,
-   11,
-   9,
-   2,
-   0,
-   6,
-   8,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler Giorgione",
    "Trippin On Trips",
    2.06,
@@ -443,6 +428,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.06,
+   33,
+   11,
+   9,
+   2,
+   0,
+   6,
+   8,
+   2,
    0,
    0
   ],
@@ -492,36 +492,6 @@
    0
   ],
   [
-   "Jasen Torres",
-   "Trippin On Trips",
-   2.0,
-   33,
-   16,
-   8,
-   0,
-   0,
-   2,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    2.0,
@@ -552,6 +522,36 @@
    0
   ],
   [
+   "Jasen Torres",
+   "Trippin On Trips",
+   2.0,
+   33,
+   16,
+   8,
+   0,
+   0,
+   2,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "David Rogers",
    "Truckin Bulls",
    1.98,
@@ -567,21 +567,6 @@
    0
   ],
   [
-   "Kevin Welling",
-   "Chicks And Dicks",
-   1.95,
-   6,
-   3,
-   1,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Tartaglia",
    "New Wave",
    1.95,
@@ -592,6 +577,21 @@
    0,
    6,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kevin Welling",
+   "Chicks And Dicks",
+   1.95,
+   6,
+   3,
+   1,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -822,6 +822,21 @@
    0
   ],
   [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.67,
+   36,
+   7,
+   8,
+   0,
+   0,
+   4,
+   3,
+   2,
+   0,
+   0
+  ],
+  [
    "Jim Oneill",
    "Points And Pints",
    1.67,
@@ -847,21 +862,6 @@
    0,
    7,
    5,
-   2,
-   0,
-   0
-  ],
-  [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.67,
-   36,
-   7,
-   8,
-   0,
-   0,
-   4,
-   3,
    2,
    0,
    0
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.54,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Sean New Wave",
    "New Wave",
    1.54,
@@ -968,6 +953,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.54,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
    0,
    0
   ],
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Kathy Bailey",
-   "Chicks And Dicks",
-   1.43,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jennifer Wright",
    "Aiming Fluid",
    1.43,
@@ -1057,6 +1042,21 @@
    0,
    3,
    3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kathy Bailey",
+   "Chicks And Dicks",
+   1.43,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Tricia Busardo",
-   "Aiming Fluid",
-   1.38,
-   36,
-   3,
-   7,
-   0,
-   0,
-   5,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Rob Earl",
    "Peppers And Onions",
    1.38,
@@ -1118,6 +1103,21 @@
    8,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Tricia Busardo",
+   "Aiming Fluid",
+   1.38,
+   36,
+   3,
+   7,
+   0,
+   0,
+   5,
+   2,
+   1,
    0,
    0
   ],
@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Scott Stipulski",
-   "Chicks And Dicks",
-   19.82,
-   36,
-   12,
-   1,
-   0,
-   0,
-   1,
-   17
-  ],
-  [
    "Alex Riley",
    "New Wave",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    18
+  ],
+  [
+   "Scott Stipulski",
+   "Chicks And Dicks",
+   19.82,
+   36,
+   12,
+   1,
+   0,
+   0,
+   1,
+   17
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-18T18:12:30Z"
+ "updated": "2026-12-18T22:11:15Z"
 }

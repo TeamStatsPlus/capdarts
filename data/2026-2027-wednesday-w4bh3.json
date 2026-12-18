@@ -262,21 +262,6 @@
    0
   ],
   [
-   "Kevin Welling",
-   "One For The Ditch",
-   2.28,
-   27,
-   8,
-   7,
-   0,
-   0,
-   12,
-   4,
-   0,
-   0,
-   1
-  ],
-  [
    "Brian Faucher",
    "Duckin Farts",
    2.28,
@@ -290,6 +275,21 @@
    2,
    0,
    0
+  ],
+  [
+   "Kevin Welling",
+   "One For The Ditch",
+   2.28,
+   27,
+   8,
+   7,
+   0,
+   0,
+   12,
+   4,
+   0,
+   0,
+   1
   ],
   [
    "Marc Hinds",
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-18T18:13:19Z"
+ "updated": "2026-12-18T22:11:49Z"
 }
