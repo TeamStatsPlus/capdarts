@@ -245,21 +245,6 @@
    1
   ],
   [
-   "Terrance Odum",
-   "BYE INCOMPLETE",
-   2.07,
-   6,
-   1,
-   1,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris Hughson",
    "Aiming Fluid Needed",
    2.07,
@@ -271,6 +256,21 @@
    12,
    2,
    3,
+   0,
+   0
+  ],
+  [
+   "Terrance Odum",
+   "BYE INCOMPLETE",
+   2.07,
+   6,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
    0,
    0
   ],
@@ -1306,5 +1306,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-17T23:42:04Z"
+ "updated": "2026-12-18T18:12:42Z"
 }

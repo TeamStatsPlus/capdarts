@@ -204,10 +204,10 @@
     1.89
    ],
    [
-    "Danny Zysman",
-    "The Shockers",
-    1.82,
-    1.87
+    "Steve Strowbridge",
+    "Off Target",
+    1.58,
+    1.63
    ]
   ],
   "x": [
@@ -638,6 +638,21 @@
    1
   ],
   [
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
+   0,
+   0,
+   4,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -653,15 +668,15 @@
    0
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
+   "Randy Cook",
+   "Money Shot",
+   1.89,
+   30,
+   10,
+   12,
    0,
    0,
-   4,
+   9,
    3,
    1,
    0,
@@ -679,21 +694,6 @@
    8,
    4,
    0,
-   0,
-   0
-  ],
-  [
-   "Randy Cook",
-   "Money Shot",
-   1.89,
-   30,
-   10,
-   12,
-   0,
-   0,
-   9,
-   3,
-   1,
    0,
    0
   ],
@@ -983,21 +983,6 @@
    0
   ],
   [
-   "Steve Strowbridge",
-   "Off Target",
-   1.63,
-   33,
-   7,
-   6,
-   1,
-   0,
-   5,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Whitney Sawyer",
    "RedEye",
    1.63,
@@ -1011,6 +996,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Steve Strowbridge",
+   "Off Target",
+   1.63,
+   33,
+   7,
+   6,
+   1,
+   0,
+   5,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Michelle Nguyen",
@@ -1133,21 +1133,6 @@
    0
   ],
   [
-   "Jake Halluciminatin",
-   "Halluciminatin",
-   1.47,
-   33,
-   2,
-   0,
-   0,
-   0,
-   3,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Ed Rowland",
    "ChJokers",
    1.47,
@@ -1159,6 +1144,21 @@
    1,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Jake Halluciminatin",
+   "Halluciminatin",
+   1.47,
+   33,
+   2,
+   0,
+   0,
+   0,
+   3,
+   2,
+   2,
    0,
    0
   ],
@@ -1603,18 +1603,6 @@
    30
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   19.93,
-   32,
-   13,
-   3,
-   0,
-   0,
-   0,
-   17
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    19.93,
@@ -1625,6 +1613,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Matt Cortese",
+   "Off Target",
+   19.93,
+   32,
+   13,
+   3,
+   0,
+   0,
+   0,
+   17
   ],
   [
    "Rory Doran",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-18T13:00:09Z"
+ "updated": "2026-12-18T18:12:00Z"
 }
