@@ -26,8 +26,8 @@
   ],
   [
    "Methodical Missers",
-   62,
-   55
+   71,
+   59
   ],
   [
    "Pointless",
@@ -40,14 +40,14 @@
    61
   ],
   [
-   "Bull Shitters",
-   62,
-   68
-  ],
-  [
    "BitterDisappointment",
    60,
    70
+  ],
+  [
+   "Bull Shitters",
+   66,
+   77
   ],
   [
    "Two Girls One Bull",
@@ -67,20 +67,20 @@
  ],
  "results": [
   [
-   "Methodical Missers",
-   "BitterDisappointment",
-   "12/09/2026",
-   10,
-   11,
-   2
-  ],
-  [
    "Two Furry Dudes",
    "Shared Brain Cell",
    "12/09/2026",
    10,
    11,
    2
+  ],
+  [
+   "Methodical Missers",
+   "Bull Shitters",
+   "12/17/2026",
+   11,
+   9,
+   4
   ],
   [
    "BitterDisappointment",
@@ -156,9 +156,9 @@
   ],
   [
    "Bull Shitters",
-   "Darts Deep",
-   "12/09/2026",
-   10,
+   "Methodical Missers",
+   "12/17/2026",
+   11,
    4,
    9
   ]
@@ -186,22 +186,22 @@
   ],
   "x": [
    [
+    "Vinny Cardinale",
+    "Bull Shitters",
+    17.78,
+    18.06
+   ],
+   [
+    "Jim Cox",
+    "Methodical Missers",
+    16.58,
+    16.82
+   ],
+   [
     "Breonna Provorse",
     "Shared Brain Cell",
     16.65,
     16.79
-   ],
-   [
-    "Karen Delbert",
-    "Pointless",
-    16.47,
-    16.6
-   ],
-   [
-    "Grace Maracle",
-    "Shared Brain Cell",
-    14.97,
-    15.09
    ]
   ]
  },
@@ -284,13 +284,13 @@
   [
    "Adam Deutsch",
    "Methodical Missers",
-   1.98,
-   54,
-   17,
-   12,
+   2.0,
+   60,
+   20,
+   14,
    0,
    0,
-   12,
+   15,
    10,
    2,
    0,
@@ -314,11 +314,11 @@
   [
    "Will Pardue",
    "Bull Shitters",
-   1.92,
-   54,
+   1.89,
+   60,
    11,
-   10,
-   0,
+   11,
+   1,
    0,
    12,
    3,
@@ -342,6 +342,21 @@
    0
   ],
   [
+   "Vinny Cardinale",
+   "Bull Shitters",
+   1.77,
+   66,
+   13,
+   13,
+   1,
+   0,
+   6,
+   1,
+   1,
+   0,
+   1
+  ],
+  [
    "Zach Morgan",
    "Two Furry Dudes",
    1.77,
@@ -355,21 +370,6 @@
    2,
    0,
    0
-  ],
-  [
-   "Vinny Cardinale",
-   "Bull Shitters",
-   1.75,
-   60,
-   12,
-   13,
-   0,
-   0,
-   4,
-   1,
-   1,
-   0,
-   1
   ],
   [
    "Syrica Story",
@@ -419,13 +419,13 @@
   [
    "Jim Cox",
    "Methodical Missers",
-   1.61,
-   54,
-   12,
-   17,
-   2,
+   1.63,
+   60,
+   14,
+   20,
+   3,
    0,
-   8,
+   9,
    0,
    0,
    0,
@@ -707,18 +707,6 @@
    4
   ],
   [
-   "Adam Deutsch",
-   "Methodical Missers",
-   19.22,
-   63,
-   22,
-   0,
-   0,
-   0,
-   0,
-   40
-  ],
-  [
    "Oscar Wheeler",
    "Two Furry Dudes",
    19.11,
@@ -729,6 +717,18 @@
    0,
    0,
    47
+  ],
+  [
+   "Adam Deutsch",
+   "Methodical Missers",
+   18.95,
+   70,
+   23,
+   0,
+   0,
+   0,
+   0,
+   43
   ],
   [
    "Jarrett Boutet",
@@ -745,14 +745,14 @@
   [
    "Vinny Cardinale",
    "Bull Shitters",
-   17.78,
-   70,
-   17,
+   18.06,
+   77,
+   19,
    4,
    0,
    0,
    0,
-   35
+   42
   ],
   [
    "Keith Seiffert",
@@ -769,14 +769,26 @@
   [
    "Will Pardue",
    "Bull Shitters",
-   17.45,
-   63,
-   18,
+   17.21,
+   70,
+   19,
    2,
    0,
    0,
    0,
    33
+  ],
+  [
+   "Jim Cox",
+   "Methodical Missers",
+   16.82,
+   70,
+   13,
+   1,
+   0,
+   0,
+   0,
+   34
   ],
   [
    "Breonna Provorse",
@@ -813,18 +825,6 @@
    0,
    0,
    37
-  ],
-  [
-   "Jim Cox",
-   "Methodical Missers",
-   16.58,
-   63,
-   10,
-   1,
-   0,
-   0,
-   0,
-   29
   ],
   [
    "Zach Morgan",
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-17T23:41:58Z"
+ "updated": "2026-12-18T05:37:48Z"
 }

@@ -11,8 +11,8 @@
   ],
   [
    "B And D",
-   70,
-   47
+   76,
+   54
   ],
   [
    "2 Guys 1 Bull",
@@ -21,8 +21,8 @@
   ],
   [
    "Not These Guys Again",
-   64,
-   53
+   71,
+   59
   ],
   [
    "Split Decision",
@@ -60,14 +60,6 @@
    2
   ],
   [
-   "B And D",
-   "2 Guys 1 Bull",
-   "12/10/2026",
-   10,
-   10,
-   3
-  ],
-  [
    "Dave N Buster",
    "Not These Guys Again",
    "12/10/2026",
@@ -77,9 +69,17 @@
   ],
   [
    "Not These Guys Again",
-   "Dave N Buster",
-   "12/10/2026",
-   10,
+   "B And D",
+   "12/17/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "B And D",
+   "Not These Guys Again",
+   "12/17/2026",
+   11,
    6,
    7
   ],
@@ -125,44 +125,25 @@
   ]
  ],
  "improved": {
-  "c": [
-   [
-    "Dave DeCarlo",
-    "Dave N Buster",
-    1.84,
-    1.9
-   ],
-   [
-    "Paul Guadagna",
-    "Tipped Out",
-    1.59,
-    1.64
-   ],
-   [
-    "Peter Patall",
-    "Not These Guys Again",
-    1.82,
-    1.84
-   ]
-  ],
+  "c": [],
   "x": [
    [
-    "Peter Patall",
+    "Dan Mousseau Jr",
+    "B And D",
+    24.01,
+    24.31
+   ],
+   [
+    "Dan Carroll",
     "Not These Guys Again",
-    15.71,
-    16.7
+    19.73,
+    19.91
    ],
    [
-    "Rowdy Woodworth",
-    "The Nobodys",
-    18.65,
-    18.92
-   ],
-   [
-    "Dave DeCarlo",
-    "Dave N Buster",
-    16.72,
-    16.92
+    "Brian Palermo",
+    "B And D",
+    16.18,
+    16.34
    ]
   ]
  },
@@ -185,16 +166,16 @@
   [
    "Dan Mousseau Jr",
    "B And D",
-   2.58,
-   48,
-   21,
-   7,
-   3,
+   2.49,
+   54,
+   22,
+   8,
+   4,
    1,
    23,
    13,
-   5,
-   0,
+   6,
+   1,
    1
   ],
   [
@@ -276,13 +257,13 @@
    "Dan Carroll",
    "Not These Guys Again",
    1.99,
-   42,
-   12,
-   7,
+   48,
+   15,
+   8,
    1,
    0,
-   9,
-   2,
+   12,
+   3,
    0,
    0,
    0
@@ -321,13 +302,13 @@
    "Andrew Casciani",
    "Not These Guys Again",
    1.87,
-   36,
-   6,
+   42,
+   7,
+   14,
+   0,
+   0,
    11,
-   0,
-   0,
-   9,
-   1,
+   2,
    3,
    0,
    0
@@ -425,15 +406,15 @@
   [
    "Brian Palermo",
    "B And D",
-   1.56,
-   48,
-   7,
-   21,
-   0,
+   1.53,
+   54,
+   8,
+   22,
+   1,
    0,
    6,
    2,
-   1,
+   2,
    0,
    0
   ],
@@ -547,14 +528,14 @@
   [
    "Dan Mousseau Jr",
    "B And D",
-   24.01,
-   56,
-   19,
-   9,
+   24.31,
+   63,
+   22,
+   10,
    0,
    0,
    2,
-   65
+   74
   ],
   [
    "Cory Humphries",
@@ -595,14 +576,14 @@
   [
    "Dan Carroll",
    "Not These Guys Again",
-   19.73,
-   49,
-   13,
+   19.91,
+   56,
+   14,
    5,
    0,
    0,
    0,
-   30
+   35
   ],
   [
    "Jack Ruppert",
@@ -703,14 +684,14 @@
   [
    "Andrew Casciani",
    "Not These Guys Again",
-   17.06,
-   42,
-   13,
+   17.07,
+   49,
+   15,
    1,
    0,
    0,
    0,
-   12
+   14
   ],
   [
    "Dave DeCarlo",
@@ -739,14 +720,14 @@
   [
    "Brian Palermo",
    "B And D",
-   16.18,
-   56,
-   10,
+   16.34,
+   63,
+   11,
    2,
    0,
    0,
    0,
-   10
+   12
   ],
   [
    "Paul Guadagna",
@@ -1554,5 +1535,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-17T15:13:31Z"
+ "updated": "2026-12-18T05:38:45Z"
 }

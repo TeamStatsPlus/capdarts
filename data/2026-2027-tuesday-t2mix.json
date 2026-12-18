@@ -11,8 +11,8 @@
   ],
   [
    "Better Together",
-   119,
-   46
+   127,
+   53
   ],
   [
    "Turtle Time",
@@ -25,14 +25,14 @@
    61
   ],
   [
-   "Highmark Hitters",
-   82,
-   53
-  ],
-  [
    "Wags To Richs",
    98,
    67
+  ],
+  [
+   "Highmark Hitters",
+   89,
+   61
   ],
   [
    "Big And Little",
@@ -127,28 +127,20 @@
    2
   ],
   [
-   "Better Together",
-   "Drunken Squids",
-   "12/15/2026",
-   12,
-   12,
-   3
-  ],
-  [
-   "Highmark Hitters",
-   "And Then There Was 2",
-   "12/15/2026",
-   12,
-   10,
-   5
-  ],
-  [
    "Sprinkles On Top",
    "Right There",
    "12/15/2026",
    12,
    9,
    6
+  ],
+  [
+   "Better Together",
+   "Highmark Hitters",
+   "12/17/2026",
+   3,
+   8,
+   7
   ],
   [
    "Wags To Richs",
@@ -163,6 +155,14 @@
    "Wags To Richs",
    "12/15/2026",
    12,
+   7,
+   8
+  ],
+  [
+   "Highmark Hitters",
+   "Better Together",
+   "12/17/2026",
+   3,
    7,
    8
   ],
@@ -261,15 +261,15 @@
   [
    "Chris Diaz",
    "Better Together",
-   3.59,
-   66,
-   42,
+   3.55,
+   72,
+   44,
    9,
    7,
    1,
-   62,
-   35,
-   35,
+   66,
+   36,
+   40,
    0,
    2
   ],
@@ -396,14 +396,14 @@
   [
    "Justin Burdett",
    "Highmark Hitters",
-   2.68,
-   54,
-   30,
+   2.69,
+   60,
+   34,
    7,
    1,
    0,
-   31,
-   15,
+   35,
+   17,
    12,
    0,
    0
@@ -546,17 +546,17 @@
   [
    "Danae Diaz",
    "Better Together",
-   2.02,
-   66,
-   20,
-   25,
+   2.04,
+   72,
+   21,
+   27,
    3,
    0,
-   20,
-   6,
+   21,
+   7,
    4,
    0,
-   0
+   1
   ],
   [
    "Robyn Ralston",
@@ -754,6 +754,21 @@
    0
   ],
   [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   1.45,
+   60,
+   14,
+   21,
+   0,
+   0,
+   8,
+   8,
+   0,
+   0,
+   0
+  ],
+  [
    "James Shell",
    "Dartaholicz",
    1.45,
@@ -767,21 +782,6 @@
    4,
    0,
    1
-  ],
-  [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   1.44,
-   54,
-   13,
-   19,
-   0,
-   0,
-   8,
-   8,
-   0,
-   0,
-   0
   ],
   [
    "Julie DiGrazia",
@@ -848,14 +848,14 @@
   [
    "Chris Diaz",
    "Better Together",
-   28.62,
-   77,
-   50,
-   89,
+   28.83,
+   84,
+   54,
+   99,
    0,
    0,
    2,
-   165
+   182
   ],
   [
    "John Andolsek",
@@ -918,6 +918,18 @@
    188
   ],
   [
+   "Justin Burdett",
+   "Highmark Hitters",
+   25.05,
+   70,
+   31,
+   34,
+   0,
+   0,
+   0,
+   167
+  ],
+  [
    "Dave Wallace",
    "BetR WallaceMaloney",
    24.94,
@@ -928,18 +940,6 @@
    1,
    3,
    182
-  ],
-  [
-   "Justin Burdett",
-   "Highmark Hitters",
-   24.91,
-   63,
-   30,
-   31,
-   0,
-   0,
-   0,
-   151
   ],
   [
    "Dan Freese",
@@ -1040,14 +1040,14 @@
   [
    "Danae Diaz",
    "Better Together",
-   18.21,
-   77,
-   6,
+   18.38,
+   84,
+   7,
    7,
    0,
    0,
    0,
-   66
+   73
   ],
   [
    "Kelly Kilmer",
@@ -1232,14 +1232,14 @@
   [
    "Alyssa Ham",
    "Highmark Hitters",
-   13.55,
-   63,
-   6,
+   13.68,
+   70,
+   7,
    0,
    0,
    0,
    0,
-   16
+   18
   ],
   [
    "Jametta Boston",
@@ -2127,5 +2127,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-17T23:41:38Z"
+ "updated": "2026-12-18T05:37:24Z"
 }
