@@ -706,18 +706,6 @@
    10
   ],
   [
-   "Michael Trass",
-   "Nuch And Rich",
-   15.44,
-   5,
-   2,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Austin Julian",
    "Austin And Joe",
    15.44,
@@ -728,6 +716,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Michael Trass",
+   "Nuch And Rich",
+   15.44,
+   5,
+   2,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "Michael Hynes",
@@ -894,7 +894,7 @@
    "address": "964 Ridge Rd., Webster, NY 14580"
   }
  ],
- "updated": "2026-12-19T08:06:40Z",
+ "updated": "2026-12-19T14:20:43Z",
  "teams": [
   {
    "name": "Alex And Lawlor",
