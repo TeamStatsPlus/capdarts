@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.06,
-   27,
-   11,
-   9,
-   2,
-   0,
-   7,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jose Santiago",
    "Dartbags",
    2.06,
@@ -443,6 +428,21 @@
    6,
    8,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.06,
+   27,
+   11,
+   9,
+   2,
+   0,
+   7,
+   1,
+   0,
    0,
    0
   ],
@@ -492,36 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   21,
-   4,
-   6,
-   0,
-   0,
-   8,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   2.0,
-   33,
-   12,
-   15,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Jasen Torres",
    "Trippin On Trips",
    2.0,
@@ -552,6 +522,36 @@
    0
   ],
   [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   2.0,
+   33,
+   12,
+   15,
+   0,
+   0,
+   9,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "David Rogers",
    "Truckin Bulls",
    1.98,
@@ -567,21 +567,6 @@
    0
   ],
   [
-   "Scott Tartaglia",
-   "New Wave",
-   1.95,
-   30,
-   6,
-   7,
-   0,
-   0,
-   6,
-   5,
-   0,
-   0,
-   0
-  ],
-  [
    "Kevin Welling",
    "Chicks And Dicks",
    1.95,
@@ -592,6 +577,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Scott Tartaglia",
+   "New Wave",
+   1.95,
+   30,
+   6,
+   7,
+   0,
+   0,
+   6,
+   5,
    0,
    0,
    0
@@ -702,21 +702,6 @@
    0
   ],
   [
-   "Zack Fee",
-   "Trippin On Trips",
-   1.8,
-   15,
-   3,
-   6,
-   0,
-   0,
-   2,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Jamie Rialdi",
    "Show Your Tips",
    1.8,
@@ -729,6 +714,21 @@
    3,
    1,
    1,
+   0
+  ],
+  [
+   "Zack Fee",
+   "Trippin On Trips",
+   1.8,
+   15,
+   3,
+   6,
+   0,
+   0,
+   2,
+   4,
+   0,
+   0,
    0
   ],
   [
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Sean New Wave",
-   "New Wave",
-   1.54,
-   3,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.54,
@@ -968,6 +953,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Sean New Wave",
+   "New Wave",
+   1.54,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-18T22:11:15Z"
+ "updated": "2026-12-19T01:25:53Z"
 }

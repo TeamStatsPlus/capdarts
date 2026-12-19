@@ -205,6 +205,12 @@
  "improved": {
   "c": [
    [
+    "Adam Martinez",
+    "Talk Darty To Me",
+    1.83,
+    1.86
+   ],
+   [
     "Tyler Bishop",
     "Double 1s",
     1.48,
@@ -215,12 +221,6 @@
     "One Hole Off",
     2.15,
     2.18
-   ],
-   [
-    "Adam Martinez",
-    "Talk Darty To Me",
-    1.83,
-    1.86
    ]
   ],
   "x": [
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.19,
-   54,
-   15,
-   12,
-   0,
-   0,
-   9,
-   9,
-   8,
-   0,
-   2
-  ],
-  [
    "Kenny Williams",
    "Glass N Stache",
    2.19,
@@ -347,6 +332,21 @@
    29,
    11,
    2,
+   0,
+   2
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.19,
+   54,
+   15,
+   12,
+   0,
+   0,
+   9,
+   9,
+   8,
    0,
    2
   ],
@@ -531,21 +531,6 @@
    0
   ],
   [
-   "Ethan Glashauser",
-   "Glass N Stache",
-   1.85,
-   48,
-   14,
-   14,
-   0,
-   0,
-   15,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Heschke",
    "Fing The Neighbors",
    1.85,
@@ -557,6 +542,21 @@
    9,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Ethan Glashauser",
+   "Glass N Stache",
+   1.85,
+   48,
+   14,
+   14,
+   0,
+   0,
+   15,
+   3,
+   2,
    0,
    0
   ],
@@ -917,18 +917,6 @@
    6
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   19.22,
-   63,
-   13,
-   6,
-   0,
-   0,
-   0,
-   42
-  ],
-  [
    "TJ Vay",
    "Tintins",
    19.22,
@@ -939,6 +927,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   19.22,
+   63,
+   13,
+   6,
+   0,
+   0,
+   0,
+   42
   ],
   [
    "David Caesar",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-18T22:10:23Z"
+ "updated": "2026-12-19T01:24:51Z"
 }

@@ -1303,18 +1303,6 @@
    12
   ],
   [
-   "Matthew Griffin",
-   "Dirty O Boys",
-   16.24,
-   48,
-   3,
-   0,
-   0,
-   0,
-   2,
-   10
-  ],
-  [
    "Chebo Goodlife",
    "Goodlife",
    16.24,
@@ -1325,6 +1313,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Matthew Griffin",
+   "Dirty O Boys",
+   16.24,
+   48,
+   3,
+   0,
+   0,
+   0,
+   2,
+   10
   ],
   [
    "Ashley Samuelson",
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-18T18:12:19Z"
+ "updated": "2026-12-19T01:25:41Z"
 }

@@ -307,21 +307,6 @@
    1
   ],
   [
-   "Johnny Nichols",
-   "Wasted Talent",
-   2.22,
-   24,
-   6,
-   9,
-   0,
-   0,
-   7,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Tim Terborg",
    "Flight Phucked",
    2.22,
@@ -333,6 +318,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Johnny Nichols",
+   "Wasted Talent",
+   2.22,
+   24,
+   6,
+   9,
+   0,
+   0,
+   7,
+   1,
+   2,
    0,
    0
   ],
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-18T22:11:49Z"
+ "updated": "2026-12-19T01:26:33Z"
 }
