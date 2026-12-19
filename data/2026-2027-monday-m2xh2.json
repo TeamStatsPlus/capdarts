@@ -421,18 +421,6 @@
    98
   ],
   [
-   "Mike Infantino",
-   "Galactic Platypus",
-   25.47,
-   77,
-   19,
-   14,
-   0,
-   0,
-   2,
-   87
-  ],
-  [
    "Desmond Parris",
    "Kookeez Krumble",
    25.47,
@@ -443,6 +431,18 @@
    0,
    0,
    90
+  ],
+  [
+   "Mike Infantino",
+   "Galactic Platypus",
+   25.47,
+   77,
+   19,
+   14,
+   0,
+   0,
+   2,
+   87
   ],
   [
    "Jim Gangarossa",
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-19T14:19:27Z"
+ "updated": "2026-12-19T22:17:55Z"
 }
