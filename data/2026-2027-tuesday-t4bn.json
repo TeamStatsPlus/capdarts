@@ -166,12 +166,6 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -182,6 +176,12 @@
     "Chicks And Dicks",
     1.59,
     1.66
+   ],
+   [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.06,
-   27,
-   11,
-   9,
-   2,
-   0,
-   7,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jose Santiago",
    "Dartbags",
    2.06,
@@ -443,6 +428,21 @@
    6,
    8,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.06,
+   27,
+   11,
+   9,
+   2,
+   0,
+   7,
+   1,
+   0,
    0,
    0
   ],
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   21,
-   4,
-   6,
-   0,
-   0,
-   8,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Brad Paradise",
    "Dartbags",
    2.0,
@@ -547,6 +532,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
    1,
    0,
    0
@@ -822,21 +822,6 @@
    0
   ],
   [
-   "TJ Leverett",
-   "New Wave",
-   1.67,
-   30,
-   9,
-   6,
-   0,
-   0,
-   7,
-   5,
-   2,
-   0,
-   0
-  ],
-  [
    "Brian Leach",
    "Truckin Bulls",
    1.67,
@@ -863,6 +848,21 @@
    5,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "TJ Leverett",
+   "New Wave",
+   1.67,
+   30,
+   9,
+   6,
+   0,
+   0,
+   7,
+   5,
+   2,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Sean New Wave",
-   "New Wave",
-   1.54,
-   3,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.54,
@@ -968,6 +953,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Sean New Wave",
+   "New Wave",
+   1.54,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-19T14:19:58Z"
+ "updated": "2026-12-19T19:11:16Z"
 }

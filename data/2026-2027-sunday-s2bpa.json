@@ -412,21 +412,6 @@
    2
   ],
   [
-   "Tom Ralston",
-   "Rich And Tom",
-   2.53,
-   66,
-   17,
-   15,
-   3,
-   0,
-   29,
-   18,
-   6,
-   0,
-   2
-  ],
-  [
    "Archie Donaldson",
    "Box Chevy",
    2.53,
@@ -438,6 +423,21 @@
    26,
    12,
    11,
+   0,
+   2
+  ],
+  [
+   "Tom Ralston",
+   "Rich And Tom",
+   2.53,
+   66,
+   17,
+   15,
+   3,
+   0,
+   29,
+   18,
+   6,
    0,
    2
   ],
@@ -672,18 +672,6 @@
    104
   ],
   [
-   "Dave Wallace",
-   "Ghost Bear",
-   24.72,
-   77,
-   18,
-   20,
-   0,
-   1,
-   5,
-   118
-  ],
-  [
    "Cory Humphries",
    "Water Off",
    24.72,
@@ -694,6 +682,18 @@
    0,
    5,
    112
+  ],
+  [
+   "Dave Wallace",
+   "Ghost Bear",
+   24.72,
+   77,
+   18,
+   20,
+   0,
+   1,
+   5,
+   118
   ],
   [
    "Erika Mardo",
@@ -1512,5 +1512,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-19T08:04:45Z"
+ "updated": "2026-12-19T19:10:26Z"
 }

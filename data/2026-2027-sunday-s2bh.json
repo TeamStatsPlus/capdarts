@@ -205,12 +205,6 @@
  "improved": {
   "c": [
    [
-    "Neal Kenyon",
-    "One Hole Off",
-    2.15,
-    2.18
-   ],
-   [
     "Adam Martinez",
     "Talk Darty To Me",
     1.83,
@@ -221,6 +215,12 @@
     "Double 1s",
     1.68,
     1.71
+   ],
+   [
+    "Tyler Bishop",
+    "Double 1s",
+    1.48,
+    1.51
    ]
   ],
   "x": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-19T14:19:05Z"
+ "updated": "2026-12-19T19:10:21Z"
 }

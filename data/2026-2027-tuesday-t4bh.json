@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mitch Jag",
+   "Thats Bullshoot",
+   1.45,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Lewis",
    "Gettin Looped",
    1.45,
@@ -555,21 +570,6 @@
    0,
    6,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mitch Jag",
-   "Thats Bullshoot",
-   1.45,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
    0,
    0,
    0
@@ -1186,18 +1186,6 @@
    5
   ],
   [
-   "Chris Hartmann",
-   "Thunderbuddies",
-   14.69,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Garrity",
    "Thats Bullshoot",
    14.69,
@@ -1208,6 +1196,18 @@
    0,
    0,
    12
+  ],
+  [
+   "Chris Hartmann",
+   "Thunderbuddies",
+   14.69,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Ben Vassallo",
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-19T14:19:53Z"
+ "updated": "2026-12-19T19:11:12Z"
 }

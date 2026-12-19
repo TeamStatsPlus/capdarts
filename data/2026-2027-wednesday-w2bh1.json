@@ -178,10 +178,10 @@
     1.96
    ],
    [
-    "Vinny Cardinale",
-    "Bull Shitters",
-    1.75,
-    1.77
+    "Syrica Story",
+    "Two Girls One Bull",
+    1.72,
+    1.74
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "John Tubiolo",
-   "Bull Shitters",
-   1.74,
-   6,
-   2,
-   2,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Syrica Story",
    "Two Girls One Bull",
    1.74,
@@ -398,6 +383,21 @@
    7,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "John Tubiolo",
+   "Bull Shitters",
+   1.74,
+   6,
+   2,
+   2,
+   0,
+   0,
+   3,
+   0,
+   0,
    0,
    0
   ],
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-19T14:20:03Z"
+ "updated": "2026-12-19T19:11:22Z"
 }
