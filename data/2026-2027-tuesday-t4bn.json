@@ -166,6 +166,12 @@
  "improved": {
   "c": [
    [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
+   ],
+   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -176,12 +182,6 @@
     "Chicks And Dicks",
     1.59,
     1.66
-   ],
-   [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
    ]
   ],
   "x": [
@@ -492,6 +492,21 @@
    0
   ],
   [
+   "Brad Paradise",
+   "Dartbags",
+   2.0,
+   33,
+   12,
+   15,
+   0,
+   0,
+   9,
+   1,
+   2,
+   0,
+   0
+  ],
+  [
    "Jasen Torres",
    "Trippin On Trips",
    2.0,
@@ -533,21 +548,6 @@
    8,
    3,
    1,
-   0,
-   0
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   2.0,
-   33,
-   12,
-   15,
-   0,
-   0,
-   9,
-   1,
-   2,
    0,
    0
   ],
@@ -702,21 +702,6 @@
    0
   ],
   [
-   "Jamie Rialdi",
-   "Show Your Tips",
-   1.8,
-   30,
-   5,
-   8,
-   0,
-   0,
-   8,
-   3,
-   1,
-   1,
-   0
-  ],
-  [
    "Zack Fee",
    "Trippin On Trips",
    1.8,
@@ -729,6 +714,21 @@
    4,
    0,
    0,
+   0
+  ],
+  [
+   "Jamie Rialdi",
+   "Show Your Tips",
+   1.8,
+   30,
+   5,
+   8,
+   0,
+   0,
+   8,
+   3,
+   1,
+   1,
    0
   ],
   [
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-19T01:25:53Z"
+ "updated": "2026-12-19T08:05:46Z"
 }

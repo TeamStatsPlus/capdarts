@@ -305,21 +305,6 @@
    1
   ],
   [
-   "Mike Murphy",
-   "Wrong Hole",
-   2.38,
-   3,
-   1,
-   0,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Prince",
    "The Four Horseman",
    2.38,
@@ -333,6 +318,21 @@
    5,
    0,
    2
+  ],
+  [
+   "Mike Murphy",
+   "Wrong Hole",
+   2.38,
+   3,
+   1,
+   0,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Johnny Spinks",
@@ -380,21 +380,6 @@
    0
   ],
   [
-   "Chris Nesci",
-   "Right There",
-   2.28,
-   36,
-   11,
-   11,
-   1,
-   0,
-   10,
-   11,
-   9,
-   0,
-   0
-  ],
-  [
    "Sean Grimes",
    "Wrong Hole",
    2.28,
@@ -406,6 +391,21 @@
    11,
    6,
    3,
+   0,
+   0
+  ],
+  [
+   "Chris Nesci",
+   "Right There",
+   2.28,
+   36,
+   11,
+   11,
+   1,
+   0,
+   10,
+   11,
+   9,
    0,
    0
   ],
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-19T01:25:28Z"
+ "updated": "2026-12-19T08:05:19Z"
 }
