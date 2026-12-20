@@ -529,6 +529,21 @@
    0
   ],
   [
+   "Steve Gonzalez",
+   "ReDarted",
+   1.84,
+   27,
+   7,
+   6,
+   2,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Robert Macomber",
    "Ask Bobby",
    1.84,
@@ -570,21 +585,6 @@
    6,
    4,
    3,
-   0,
-   0
-  ],
-  [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.84,
-   27,
-   7,
-   6,
-   2,
-   0,
-   6,
-   2,
-   0,
    0,
    0
   ],
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-19T22:19:07Z"
+ "updated": "2026-12-20T02:01:00Z"
 }

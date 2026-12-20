@@ -126,10 +126,10 @@
     2.64
    ],
    [
-    "Chris Hughson",
-    "Aiming Fluid Needed",
-    2.05,
-    2.07
+    "Kimberly Deuel",
+    "Wheres My Darts",
+    1.43,
+    1.45
    ]
   ],
   "x": [
@@ -245,21 +245,6 @@
    1
   ],
   [
-   "Chris Hughson",
-   "Aiming Fluid Needed",
-   2.07,
-   48,
-   14,
-   9,
-   1,
-   1,
-   12,
-   2,
-   3,
-   0,
-   0
-  ],
-  [
    "Terrance Odum",
    "BYE INCOMPLETE",
    2.07,
@@ -271,6 +256,21 @@
    0,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Chris Hughson",
+   "Aiming Fluid Needed",
+   2.07,
+   48,
+   14,
+   9,
+   1,
+   1,
+   12,
+   2,
+   3,
    0,
    0
   ],
@@ -1306,5 +1306,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-19T22:18:44Z"
+ "updated": "2026-12-20T02:00:39Z"
 }

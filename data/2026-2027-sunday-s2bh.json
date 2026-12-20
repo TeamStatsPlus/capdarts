@@ -531,21 +531,6 @@
    0
   ],
   [
-   "Ethan Glashauser",
-   "Glass N Stache",
-   1.85,
-   48,
-   14,
-   14,
-   0,
-   0,
-   15,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Heschke",
    "Fing The Neighbors",
    1.85,
@@ -557,6 +542,21 @@
    9,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Ethan Glashauser",
+   "Glass N Stache",
+   1.85,
+   48,
+   14,
+   14,
+   0,
+   0,
+   15,
+   3,
+   2,
    0,
    0
   ],
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-19T22:17:31Z"
+ "updated": "2026-12-20T01:59:34Z"
 }

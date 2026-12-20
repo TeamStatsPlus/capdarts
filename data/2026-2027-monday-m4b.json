@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
-   ],
-   [
     "Alex Todisco",
     "Slow Mother Chuckers",
     1.68,
     1.76
+   ],
+   [
+    "Jason Sherman",
+    "The Shockers",
+    1.81,
+    1.89
    ],
    [
     "Danny Zysman",
@@ -923,21 +923,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -950,6 +935,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -983,21 +983,6 @@
    0
   ],
   [
-   "Whitney Sawyer",
-   "RedEye",
-   1.63,
-   30,
-   1,
-   5,
-   0,
-   0,
-   7,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Steve Strowbridge",
    "Off Target",
    1.63,
@@ -1011,6 +996,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Whitney Sawyer",
+   "RedEye",
+   1.63,
+   30,
+   1,
+   5,
+   0,
+   0,
+   7,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Michelle Nguyen",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-19T22:18:01Z"
+ "updated": "2026-12-20T02:00:01Z"
 }
