@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:20:42Z",
+ "updated": "2026-12-20T20:12:22Z",
  "standings": [
   [
    "No Clue",
@@ -578,21 +578,6 @@
    1
   ],
   [
-   "Jamie Love",
-   "Draw Two",
-   2.38,
-   48,
-   9,
-   16,
-   3,
-   0,
-   20,
-   5,
-   8,
-   0,
-   3
-  ],
-  [
    "Scott King",
    "Scotts On The Rocks",
    2.38,
@@ -606,6 +591,21 @@
    4,
    0,
    1
+  ],
+  [
+   "Jamie Love",
+   "Draw Two",
+   2.38,
+   48,
+   9,
+   16,
+   3,
+   0,
+   20,
+   5,
+   8,
+   0,
+   3
   ],
   [
    "Chris Contrera",
@@ -1212,16 +1212,16 @@
   ],
   "x": [
    [
-    "Eric Porte",
-    "Never Trust A Dart",
-    19.53,
-    19.76
-   ],
-   [
     "Matt Wagner",
     "Handjobs4thehomeless",
     24.42,
     24.65
+   ],
+   [
+    "Eric Porte",
+    "Never Trust A Dart",
+    19.53,
+    19.76
    ],
    [
     "Scott Etter",

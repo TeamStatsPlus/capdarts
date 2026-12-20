@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Stephen Popowych",
-    "ProjectileDysfncion",
-    1.71,
-    1.77
+    "Jason Post",
+    "Struggle Bus",
+    1.22,
+    1.28
    ]
   ],
   "x": [
@@ -552,21 +552,6 @@
    0
   ],
   [
-   "Danielle Henry",
-   "The Limp Wristers",
-   1.54,
-   30,
-   7,
-   13,
-   0,
-   0,
-   3,
-   2,
-   0,
-   2,
-   0
-  ],
-  [
    "John Brennan",
    "Emerald Society",
    1.54,
@@ -579,6 +564,21 @@
    1,
    1,
    0,
+   0
+  ],
+  [
+   "Danielle Henry",
+   "The Limp Wristers",
+   1.54,
+   30,
+   7,
+   13,
+   0,
+   0,
+   3,
+   2,
+   0,
+   2,
    0
   ],
   [
@@ -627,21 +627,6 @@
    0
   ],
   [
-   "Jess Struggle Bus",
-   "Struggle Bus",
-   1.5,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Fowles",
    "Tips Dont Lie",
    1.5,
@@ -657,17 +642,17 @@
    0
   ],
   [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.46,
-   15,
-   4,
-   2,
-   0,
+   "Jess Struggle Bus",
+   "Struggle Bus",
+   1.5,
+   3,
    0,
    1,
    0,
    0,
+   0,
+   0,
+   1,
    0,
    0
   ],
@@ -681,6 +666,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Brian Cassidy",
+   "Emerald Society",
+   1.46,
+   15,
+   4,
+   2,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -777,21 +777,6 @@
    0
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
-   1.38,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Double Deuces",
    "Double Deuces",
    1.38,
@@ -803,6 +788,21 @@
    0,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyler Campbell",
+   "Throwgasms",
+   1.38,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -837,21 +837,6 @@
    0
   ],
   [
-   "Nancy Miller",
-   "3some Plus 1",
-   1.34,
-   30,
-   10,
-   8,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Rob Byrd",
    "Closer To Zero",
    1.34,
@@ -863,6 +848,21 @@
    8,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Nancy Miller",
+   "3some Plus 1",
+   1.34,
+   30,
+   10,
+   8,
+   0,
+   0,
+   4,
+   3,
+   1,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Josh Ward",
-   "Squeekertips",
-   1.28,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.28,
@@ -970,6 +955,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Josh Ward",
+   "Squeekertips",
+   1.28,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jason Post",
@@ -1137,6 +1137,21 @@
    0
   ],
   [
+   "Sylvan Hemingway",
+   "Squeekertips",
+   1.06,
+   21,
+   2,
+   2,
+   0,
+   0,
+   2,
+   0,
+   1,
+   1,
+   0
+  ],
+  [
    "Ashley McLaughlin",
    "Throwgasms",
    1.06,
@@ -1164,21 +1179,6 @@
    0,
    0,
    0,
-   0
-  ],
-  [
-   "Sylvan Hemingway",
-   "Squeekertips",
-   1.06,
-   21,
-   2,
-   2,
-   0,
-   0,
-   2,
-   0,
-   1,
-   1,
    0
   ],
   [
@@ -1421,18 +1421,6 @@
    17
   ],
   [
-   "Corey Hartung",
-   "The Limp Wristers",
-   18.54,
-   44,
-   16,
-   0,
-   0,
-   0,
-   0,
-   26
-  ],
-  [
    "Rachel Popowych",
    "ProjectileDysfncion",
    18.54,
@@ -1443,6 +1431,18 @@
    0,
    0,
    23
+  ],
+  [
+   "Corey Hartung",
+   "The Limp Wristers",
+   18.54,
+   44,
+   16,
+   0,
+   0,
+   0,
+   0,
+   26
   ],
   [
    "Taylor Koffenberger",
@@ -1805,18 +1805,6 @@
    7
   ],
   [
-   "Golden Showr Squeekertips",
-   "Squeekertips",
-   14.29,
-   4,
-   1,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Philip Salvaggio",
    "Tips Dont Lie",
    14.29,
@@ -1827,6 +1815,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Golden Showr Squeekertips",
+   "Squeekertips",
+   14.29,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "John Brennan",
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-20T15:20:04Z"
+ "updated": "2026-12-20T20:11:43Z"
 }

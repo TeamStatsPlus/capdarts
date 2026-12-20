@@ -166,12 +166,6 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -182,6 +176,12 @@
     "Chicks And Dicks",
     1.59,
     1.66
+   ],
+   [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
    ]
   ],
   "x": [
@@ -492,36 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   21,
-   4,
-   6,
-   0,
-   0,
-   8,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   2.0,
-   33,
-   12,
-   15,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Jasen Torres",
    "Trippin On Trips",
    2.0,
@@ -548,6 +518,36 @@
    3,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   2.0,
+   33,
+   12,
+   15,
+   0,
+   0,
+   9,
+   1,
+   2,
    0,
    0
   ],
@@ -672,21 +672,6 @@
    1
   ],
   [
-   "Kevin Adams",
-   "Aiming Fluid",
-   1.82,
-   12,
-   7,
-   2,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris Laloggia",
    "Fat Bastards",
    1.82,
@@ -697,6 +682,21 @@
    0,
    6,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kevin Adams",
+   "Aiming Fluid",
+   1.82,
+   12,
+   7,
+   2,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Sean New Wave",
-   "New Wave",
-   1.54,
-   3,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.54,
@@ -968,6 +953,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Sean New Wave",
+   "New Wave",
+   1.54,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Jennifer Wright",
-   "Aiming Fluid",
-   1.43,
-   36,
-   6,
-   6,
-   1,
-   0,
-   3,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Kathy Bailey",
    "Chicks And Dicks",
    1.43,
@@ -1057,6 +1042,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jennifer Wright",
+   "Aiming Fluid",
+   1.43,
+   36,
+   6,
+   6,
+   1,
+   0,
+   3,
+   3,
    0,
    0,
    0
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Rob Earl",
-   "Peppers And Onions",
-   1.38,
-   36,
-   3,
-   4,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Tricia Busardo",
    "Aiming Fluid",
    1.38,
@@ -1118,6 +1103,21 @@
    5,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Earl",
+   "Peppers And Onions",
+   1.38,
+   36,
+   3,
+   4,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   19.82,
-   36,
-   11,
-   2,
-   0,
-   0,
-   1,
-   18
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   19.82,
+   36,
+   11,
+   2,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-20T15:19:35Z"
+ "updated": "2026-12-20T20:11:14Z"
 }

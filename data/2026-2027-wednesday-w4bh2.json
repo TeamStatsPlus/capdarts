@@ -334,21 +334,6 @@
    0
   ],
   [
-   "Kurt Krahenbuhl",
-   "Rizm With The Tizm",
-   2.11,
-   21,
-   8,
-   6,
-   0,
-   0,
-   8,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Eric Porter",
    "Liquor Box",
    2.11,
@@ -359,6 +344,21 @@
    0,
    6,
    4,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kurt Krahenbuhl",
+   "Rizm With The Tizm",
+   2.11,
+   21,
+   8,
+   6,
+   0,
+   0,
+   8,
+   2,
    0,
    0,
    0
@@ -634,21 +634,6 @@
    0
   ],
   [
-   "Jessie Purdy",
-   "Team Stinky",
-   1.82,
-   30,
-   7,
-   6,
-   0,
-   0,
-   7,
-   7,
-   0,
-   0,
-   0
-  ],
-  [
    "Rob Ayotte",
    "Liquor Box",
    1.82,
@@ -664,6 +649,21 @@
    0
   ],
   [
+   "Jessie Purdy",
+   "Team Stinky",
+   1.82,
+   30,
+   7,
+   6,
+   0,
+   0,
+   7,
+   7,
+   0,
+   0,
+   0
+  ],
+  [
    "Jon Nolte",
    "Average Joes",
    1.77,
@@ -674,36 +674,6 @@
    0,
    3,
    1,
-   1,
-   0,
-   0
-  ],
-  [
-   "Joe Porcaro",
-   "Dart Vaders",
-   1.76,
-   30,
-   11,
-   10,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   1
-  ],
-  [
-   "Aaron Meeks",
-   "Bullshots",
-   1.76,
-   33,
-   12,
-   8,
-   1,
-   0,
-   7,
-   5,
    1,
    0,
    0
@@ -739,6 +709,36 @@
    0
   ],
   [
+   "Joe Porcaro",
+   "Dart Vaders",
+   1.76,
+   30,
+   11,
+   10,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   "Aaron Meeks",
+   "Bullshots",
+   1.76,
+   33,
+   12,
+   8,
+   1,
+   0,
+   7,
+   5,
+   1,
+   0,
+   0
+  ],
+  [
    "Joe Arrajj",
    "Ask Bobby",
    1.75,
@@ -749,6 +749,21 @@
    0,
    5,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Adam Northrup",
+   "Wrong Hole",
+   1.73,
+   30,
+   9,
+   5,
+   0,
+   0,
+   5,
+   1,
    0,
    0,
    0
@@ -769,17 +784,17 @@
    0
   ],
   [
-   "Adam Northrup",
-   "Wrong Hole",
-   1.73,
+   "Brian Lawler",
+   "Ask Bobby",
+   1.72,
    30,
-   9,
    5,
+   7,
    0,
    0,
-   5,
+   7,
+   2,
    1,
-   0,
    0,
    0
   ],
@@ -795,21 +810,6 @@
    3,
    1,
    2,
-   0,
-   0
-  ],
-  [
-   "Brian Lawler",
-   "Ask Bobby",
-   1.72,
-   30,
-   5,
-   7,
-   0,
-   0,
-   7,
-   2,
-   1,
    0,
    0
   ],
@@ -934,21 +934,6 @@
    0
   ],
   [
-   "Brian Simpson",
-   "Rizm With The Tizm",
-   1.52,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Russ Baumbarger",
    "Id Hit That",
    1.52,
@@ -962,6 +947,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Brian Simpson",
+   "Rizm With The Tizm",
+   1.52,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Bianca Affronti",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-20T15:20:08Z"
+ "updated": "2026-12-20T20:11:49Z"
 }
