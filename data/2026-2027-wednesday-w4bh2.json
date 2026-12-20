@@ -334,21 +334,6 @@
    0
   ],
   [
-   "Eric Porter",
-   "Liquor Box",
-   2.11,
-   30,
-   10,
-   8,
-   2,
-   0,
-   6,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Kurt Krahenbuhl",
    "Rizm With The Tizm",
    2.11,
@@ -359,6 +344,21 @@
    0,
    8,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Eric Porter",
+   "Liquor Box",
+   2.11,
+   30,
+   10,
+   8,
+   2,
+   0,
+   6,
+   4,
    0,
    0,
    0
@@ -529,36 +529,6 @@
    0
   ],
   [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.84,
-   27,
-   7,
-   6,
-   2,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Robert Macomber",
-   "Ask Bobby",
-   1.84,
-   24,
-   4,
-   5,
-   0,
-   1,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Adam TeWinkle",
    "Bullshots",
    1.84,
@@ -589,16 +559,31 @@
    0
   ],
   [
-   "Jay Jaz",
-   "Ask Bobby",
-   1.83,
+   "Steve Gonzalez",
+   "ReDarted",
+   1.84,
+   27,
+   7,
    6,
    2,
    0,
+   6,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Robert Macomber",
+   "Ask Bobby",
+   1.84,
+   24,
+   4,
+   5,
+   0,
    1,
-   0,
-   0,
-   0,
+   4,
+   1,
    0,
    0,
    0
@@ -634,16 +619,16 @@
    0
   ],
   [
-   "Rob Ayotte",
-   "Liquor Box",
-   1.82,
-   21,
-   4,
-   5,
-   0,
-   0,
-   5,
+   "Jay Jaz",
+   "Ask Bobby",
+   1.83,
+   6,
    2,
+   0,
+   1,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -664,6 +649,21 @@
    0
   ],
   [
+   "Rob Ayotte",
+   "Liquor Box",
+   1.82,
+   21,
+   4,
+   5,
+   0,
+   0,
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Jon Nolte",
    "Average Joes",
    1.77,
@@ -674,6 +674,36 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Joe Porcaro",
+   "Dart Vaders",
+   1.76,
+   30,
+   11,
+   10,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   "Aaron Meeks",
+   "Bullshots",
+   1.76,
+   33,
+   12,
+   8,
+   1,
+   0,
+   7,
+   5,
    1,
    0,
    0
@@ -705,36 +735,6 @@
    3,
    2,
    2,
-   0,
-   0
-  ],
-  [
-   "Joe Porcaro",
-   "Dart Vaders",
-   1.76,
-   30,
-   11,
-   10,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   1
-  ],
-  [
-   "Aaron Meeks",
-   "Bullshots",
-   1.76,
-   33,
-   12,
-   8,
-   1,
-   0,
-   7,
-   5,
-   1,
    0,
    0
   ],
@@ -1539,18 +1539,6 @@
    15
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   17.24,
-   40,
-   8,
-   1,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Joe Arrajj",
    "Ask Bobby",
    17.24,
@@ -1561,6 +1549,18 @@
    0,
    0,
    14
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   17.24,
+   40,
+   8,
+   1,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Justin Gould",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-20T02:01:00Z"
+ "updated": "2026-12-20T15:20:08Z"
 }

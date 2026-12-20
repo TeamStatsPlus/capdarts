@@ -665,18 +665,6 @@
    44
   ],
   [
-   "Justin Burdett",
-   "We Made The Cut",
-   22.59,
-   36,
-   12,
-   9,
-   0,
-   0,
-   0,
-   31
-  ],
-  [
    "Justin Southwick",
    "Satchel Of Richards",
    22.59,
@@ -687,6 +675,18 @@
    0,
    0,
    44
+  ],
+  [
+   "Justin Burdett",
+   "We Made The Cut",
+   22.59,
+   36,
+   12,
+   9,
+   0,
+   0,
+   0,
+   31
   ],
   [
    "Cory Humphries",
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-20T08:24:18Z"
+ "updated": "2026-12-20T15:20:18Z"
 }
