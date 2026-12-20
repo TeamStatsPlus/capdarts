@@ -524,21 +524,6 @@
    0
   ],
   [
-   "Archie Donaldson",
-   "IGY6",
-   2.58,
-   72,
-   12,
-   11,
-   5,
-   0,
-   33,
-   14,
-   9,
-   1,
-   1
-  ],
-  [
    "Amy DeBruyne",
    "Dirty Kids MFWs",
    2.58,
@@ -552,6 +537,21 @@
    9,
    0,
    2
+  ],
+  [
+   "Archie Donaldson",
+   "IGY6",
+   2.58,
+   72,
+   12,
+   11,
+   5,
+   0,
+   33,
+   14,
+   9,
+   1,
+   1
   ],
   [
    "Anthony Nesci",
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-19T08:04:52Z"
+ "updated": "2026-12-20T08:22:40Z"
 }
