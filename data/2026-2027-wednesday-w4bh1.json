@@ -462,21 +462,6 @@
    0
   ],
   [
-   "Graham Wheeler",
-   "Shart Shooters",
-   1.64,
-   30,
-   15,
-   3,
-   0,
-   0,
-   2,
-   3,
-   3,
-   0,
-   0
-  ],
-  [
    "Tanner Curtis",
    "Closer To Zero",
    1.64,
@@ -503,6 +488,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Graham Wheeler",
+   "Shart Shooters",
+   1.64,
+   30,
+   15,
+   3,
+   0,
+   0,
+   2,
+   3,
+   3,
    0,
    0
   ],
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Marcus ProjectileDysfncion",
-   "ProjectileDysfncion",
-   1.46,
-   3,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Brian Cassidy",
    "Emerald Society",
    1.46,
@@ -681,6 +666,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Marcus ProjectileDysfncion",
+   "ProjectileDysfncion",
+   1.46,
+   3,
+   0,
+   2,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -837,21 +837,6 @@
    0
   ],
   [
-   "Rob Byrd",
-   "Closer To Zero",
-   1.34,
-   27,
-   6,
-   8,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Nancy Miller",
    "3some Plus 1",
    1.34,
@@ -863,6 +848,21 @@
    4,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Byrd",
+   "Closer To Zero",
+   1.34,
+   27,
+   6,
+   8,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.28,
-   21,
-   6,
-   3,
-   0,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -970,6 +955,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Jason Post",
@@ -1137,6 +1137,21 @@
    0
   ],
   [
+   "Brandon Shampoe",
+   "Struggle Bus",
+   1.06,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Sylvan Hemingway",
    "Squeekertips",
    1.06,
@@ -1162,21 +1177,6 @@
    0,
    2,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Brandon Shampoe",
-   "Struggle Bus",
-   1.06,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
    0,
    0,
    0
@@ -1421,18 +1421,6 @@
    17
   ],
   [
-   "Rachel Popowych",
-   "ProjectileDysfncion",
-   18.54,
-   36,
-   15,
-   2,
-   0,
-   0,
-   0,
-   23
-  ],
-  [
    "Corey Hartung",
    "The Limp Wristers",
    18.54,
@@ -1443,6 +1431,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Rachel Popowych",
+   "ProjectileDysfncion",
+   18.54,
+   36,
+   15,
+   2,
+   0,
+   0,
+   0,
+   23
   ],
   [
    "Taylor Koffenberger",
@@ -1805,18 +1805,6 @@
    7
   ],
   [
-   "Philip Salvaggio",
-   "Tips Dont Lie",
-   14.29,
-   40,
-   5,
-   1,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Golden Showr Squeekertips",
    "Squeekertips",
    14.29,
@@ -1829,16 +1817,16 @@
    2
   ],
   [
-   "John Brennan",
-   "Emerald Society",
-   14.19,
-   44,
-   13,
+   "Philip Salvaggio",
+   "Tips Dont Lie",
+   14.29,
+   40,
+   5,
+   1,
    0,
    0,
    0,
-   0,
-   7
+   6
   ],
   [
    "Chuck Hathaway",
@@ -1846,6 +1834,18 @@
    14.19,
    32,
    5,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  [
+   "John Brennan",
+   "Emerald Society",
+   14.19,
+   44,
+   13,
    0,
    0,
    0,
@@ -1901,18 +1901,6 @@
    2
   ],
   [
-   "Tanner Curtis",
-   "Closer To Zero",
-   14.01,
-   8,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
    "Stephanie Carlson",
    "The Limp Wristers",
    14.01,
@@ -1923,6 +1911,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Tanner Curtis",
+   "Closer To Zero",
+   14.01,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   [
    "Aaron Struggle Bus",
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-20T20:11:43Z"
+ "updated": "2026-12-20T23:42:37Z"
 }

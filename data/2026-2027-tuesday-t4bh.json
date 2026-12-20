@@ -120,16 +120,16 @@
     1.97
    ],
    [
-    "Tony Jackson",
-    "Gettin Looped",
-    1.44,
-    1.48
-   ],
-   [
     "Edward Gschrey",
     "Team Name",
     1.28,
     1.32
+   ],
+   [
+    "Tony Jackson",
+    "Gettin Looped",
+    1.44,
+    1.48
    ]
   ],
   "x": [
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-20T20:11:08Z"
+ "updated": "2026-12-20T23:42:00Z"
 }

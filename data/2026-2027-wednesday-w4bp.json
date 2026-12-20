@@ -665,18 +665,6 @@
    44
   ],
   [
-   "Justin Southwick",
-   "Satchel Of Richards",
-   22.59,
-   36,
-   7,
-   3,
-   0,
-   0,
-   0,
-   44
-  ],
-  [
    "Justin Burdett",
    "We Made The Cut",
    22.59,
@@ -687,6 +675,18 @@
    0,
    0,
    31
+  ],
+  [
+   "Justin Southwick",
+   "Satchel Of Richards",
+   22.59,
+   36,
+   7,
+   3,
+   0,
+   0,
+   0,
+   44
   ],
   [
    "Cory Humphries",
@@ -725,18 +725,6 @@
    6
   ],
   [
-   "Joseph Shiner",
-   "Satchel Of Richards",
-   21.56,
-   36,
-   3,
-   7,
-   0,
-   0,
-   0,
-   32
-  ],
-  [
    "Jason Davis",
    "Bigg Darts",
    21.56,
@@ -747,6 +735,18 @@
    0,
    1,
    10
+  ],
+  [
+   "Joseph Shiner",
+   "Satchel Of Richards",
+   21.56,
+   36,
+   3,
+   7,
+   0,
+   0,
+   0,
+   32
   ],
   [
    "Ashton Maracle",
@@ -773,18 +773,6 @@
    19
   ],
   [
-   "Desmond Parris",
-   "Water Off",
-   21.12,
-   40,
-   11,
-   6,
-   0,
-   0,
-   0,
-   46
-  ],
-  [
    "Nick Wahal",
    "Ryans Renegades",
    21.12,
@@ -795,6 +783,18 @@
    0,
    0,
    29
+  ],
+  [
+   "Desmond Parris",
+   "Water Off",
+   21.12,
+   40,
+   11,
+   6,
+   0,
+   0,
+   0,
+   46
   ],
   [
    "Jake Maracle",
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-20T20:11:59Z"
+ "updated": "2026-12-20T23:42:54Z"
 }

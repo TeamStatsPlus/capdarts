@@ -134,16 +134,16 @@
   ],
   "x": [
    [
-    "Tom Armstrong",
-    "Yearoff",
-    20.59,
-    21.26
-   ],
-   [
     "Matt Horst",
     "FTO",
     17.33,
     18.0
+   ],
+   [
+    "Tom Armstrong",
+    "Yearoff",
+    20.59,
+    21.26
    ],
    [
     "Peter Guerrieri",
@@ -185,12 +185,12 @@
    0
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -200,12 +200,12 @@
    0
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -350,21 +350,6 @@
    0
   ],
   [
-   "Jason Ehmann",
-   "Anotha One",
-   2.11,
-   27,
-   10,
-   4,
-   3,
-   0,
-   7,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "BullsHitters",
    2.11,
@@ -375,6 +360,21 @@
    0,
    9,
    4,
+   1,
+   0,
+   0
+  ],
+  [
+   "Jason Ehmann",
+   "Anotha One",
+   2.11,
+   27,
+   10,
+   4,
+   3,
+   0,
+   7,
+   3,
    1,
    0,
    0
@@ -1288,18 +1288,6 @@
    2
   ],
   [
-   "Evan Mulvehil",
-   "Anotha One",
-   15.02,
-   32,
-   7,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Robert Crew",
    "OGs",
    15.02,
@@ -1310,6 +1298,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Evan Mulvehil",
+   "Anotha One",
+   15.02,
+   32,
+   7,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Dennis Obrien",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-20T20:11:36Z"
+ "updated": "2026-12-20T23:42:30Z"
 }
