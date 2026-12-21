@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Stephen Popowych",
-    "ProjectileDysfncion",
-    1.71,
-    1.77
+    "Jason Post",
+    "Struggle Bus",
+    1.22,
+    1.28
    ]
   ],
   "x": [
@@ -627,21 +627,6 @@
    0
   ],
   [
-   "Jess Struggle Bus",
-   "Struggle Bus",
-   1.5,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Fowles",
    "Tips Dont Lie",
    1.5,
@@ -657,17 +642,17 @@
    0
   ],
   [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.46,
-   15,
-   4,
-   2,
-   0,
+   "Jess Struggle Bus",
+   "Struggle Bus",
+   1.5,
+   3,
    0,
    1,
    0,
    0,
+   0,
+   0,
+   1,
    0,
    0
   ],
@@ -687,15 +672,15 @@
    0
   ],
   [
-   "Philip Salvaggio",
-   "Tips Dont Lie",
-   1.44,
-   30,
+   "Brian Cassidy",
+   "Emerald Society",
+   1.46,
+   15,
    4,
-   7,
+   2,
    0,
    0,
-   7,
+   1,
    0,
    0,
    0,
@@ -711,6 +696,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Philip Salvaggio",
+   "Tips Dont Lie",
+   1.44,
+   30,
+   4,
+   7,
+   0,
+   0,
+   7,
    0,
    0,
    0,
@@ -777,21 +777,6 @@
    0
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
-   1.38,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Double Deuces",
    "Double Deuces",
    1.38,
@@ -803,6 +788,21 @@
    0,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyler Campbell",
+   "Throwgasms",
+   1.38,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -837,6 +837,21 @@
    0
   ],
   [
+   "Rob Byrd",
+   "Closer To Zero",
+   1.34,
+   27,
+   6,
+   8,
+   0,
+   0,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Nancy Miller",
    "3some Plus 1",
    1.34,
@@ -852,15 +867,15 @@
    0
   ],
   [
-   "Rob Byrd",
+   "Sammy Boy Closer To Zero",
    "Closer To Zero",
-   1.34,
-   27,
-   6,
-   8,
+   1.33,
+   3,
    0,
    0,
-   8,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -879,21 +894,6 @@
    0,
    1,
    1,
-   0
-  ],
-  [
-   "Sammy Boy Closer To Zero",
-   "Closer To Zero",
-   1.33,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0
   ],
   [
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.28,
-   21,
-   6,
-   3,
-   0,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -970,6 +955,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Jason Post",
@@ -1421,18 +1421,6 @@
    17
   ],
   [
-   "Corey Hartung",
-   "The Limp Wristers",
-   18.54,
-   44,
-   16,
-   0,
-   0,
-   0,
-   0,
-   26
-  ],
-  [
    "Rachel Popowych",
    "ProjectileDysfncion",
    18.54,
@@ -1443,6 +1431,18 @@
    0,
    0,
    23
+  ],
+  [
+   "Corey Hartung",
+   "The Limp Wristers",
+   18.54,
+   44,
+   16,
+   0,
+   0,
+   0,
+   0,
+   26
   ],
   [
    "Taylor Koffenberger",
@@ -1805,18 +1805,6 @@
    7
   ],
   [
-   "Golden Showr Squeekertips",
-   "Squeekertips",
-   14.29,
-   4,
-   1,
-   0,
-   0,
-   0,
-   0,
-   2
-  ],
-  [
    "Philip Salvaggio",
    "Tips Dont Lie",
    14.29,
@@ -1827,6 +1815,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Golden Showr Squeekertips",
+   "Squeekertips",
+   14.29,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2
   ],
   [
    "John Brennan",
@@ -1853,8 +1853,8 @@
    7
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1865,8 +1865,8 @@
    1
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-21T15:47:32Z"
+ "updated": "2026-12-21T23:07:36Z"
 }

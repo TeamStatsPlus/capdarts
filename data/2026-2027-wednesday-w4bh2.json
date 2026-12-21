@@ -589,6 +589,21 @@
    2
   ],
   [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Frank DiCesare",
    "Bullshots",
    1.83,
@@ -614,21 +629,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
-   9,
-   8,
-   0,
-   0,
-   5,
-   2,
    0,
    0,
    0
@@ -679,6 +679,21 @@
    0
   ],
   [
+   "Joe Porcaro",
+   "Dart Vaders",
+   1.76,
+   30,
+   11,
+   10,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
    "Aaron Meeks",
    "Bullshots",
    1.76,
@@ -722,21 +737,6 @@
    2,
    0,
    0
-  ],
-  [
-   "Joe Porcaro",
-   "Dart Vaders",
-   1.76,
-   30,
-   11,
-   10,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   1
   ],
   [
    "Joe Arrajj",
@@ -1539,18 +1539,6 @@
    15
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   17.24,
-   40,
-   8,
-   1,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Joe Arrajj",
    "Ask Bobby",
    17.24,
@@ -1561,6 +1549,18 @@
    0,
    0,
    14
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   17.24,
+   40,
+   8,
+   1,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Justin Gould",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-21T15:47:42Z"
+ "updated": "2026-12-21T23:07:42Z"
 }

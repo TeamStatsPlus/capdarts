@@ -120,16 +120,16 @@
     2.39
    ],
    [
-    "Todd Guichard",
-    "ApologiseNow",
-    2.41,
-    2.43
-   ],
-   [
     "Desmond Parris",
     "Kookeez Krumble",
     2.48,
     2.5
+   ],
+   [
+    "Todd Guichard",
+    "ApologiseNow",
+    2.41,
+    2.43
    ]
   ],
   "x": [
@@ -421,18 +421,6 @@
    98
   ],
   [
-   "Desmond Parris",
-   "Kookeez Krumble",
-   25.47,
-   77,
-   29,
-   13,
-   0,
-   0,
-   0,
-   90
-  ],
-  [
    "Mike Infantino",
    "Galactic Platypus",
    25.47,
@@ -443,6 +431,18 @@
    0,
    2,
    87
+  ],
+  [
+   "Desmond Parris",
+   "Kookeez Krumble",
+   25.47,
+   77,
+   29,
+   13,
+   0,
+   0,
+   0,
+   90
   ],
   [
    "Jim Gangarossa",
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-21T05:53:51Z"
+ "updated": "2026-12-21T23:06:28Z"
 }
