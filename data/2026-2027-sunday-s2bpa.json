@@ -36,13 +36,13 @@
   ],
   [
    "Box Chevy",
-   82,
-   83
+   89,
+   91
   ],
   [
    "Brown Viper",
-   67,
-   113
+   75,
+   120
   ],
   [
    "Black And Brown",
@@ -56,14 +56,6 @@
   ]
  ],
  "results": [
-  [
-   "Box Chevy",
-   "Not Ready 4Primetime",
-   "12/13/2026",
-   12,
-   14,
-   1
-  ],
   [
    "Here For The BEER",
    "Black And Brown",
@@ -81,6 +73,14 @@
    5
   ],
   [
+   "Brown Viper",
+   "Box Chevy",
+   "12/20/2026",
+   13,
+   8,
+   7
+  ],
+  [
    "Ghost Bear",
    "Rich And Tom",
    "12/13/2026",
@@ -95,6 +95,14 @@
    12,
    8,
    7
+  ],
+  [
+   "Box Chevy",
+   "Brown Viper",
+   "12/20/2026",
+   13,
+   7,
+   8
   ],
   [
    "Rich And Tom",
@@ -121,14 +129,6 @@
    11
   ],
   [
-   "Brown Viper",
-   "Here For The BEER",
-   "12/13/2026",
-   12,
-   1,
-   14
-  ],
-  [
    "Not Ready 4Primetime",
    "Box Chevy",
    "12/13/2026",
@@ -144,6 +144,12 @@
     "Black And Brown",
     2.61,
     2.62
+   ],
+   [
+    "Judson Brown",
+    "Brown Viper",
+    2.48,
+    2.49
    ]
   ],
   "x": [
@@ -352,16 +358,31 @@
    1
   ],
   [
+   "MICHAEL RYDER",
+   "{Substitutes}",
+   2.78,
+   6,
+   2,
+   0,
+   0,
+   0,
+   5,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Fred James",
    "Brown Viper",
-   2.76,
-   72,
-   20,
-   8,
-   4,
+   2.75,
+   78,
+   22,
+   11,
+   5,
    0,
-   37,
-   23,
+   39,
+   25,
    17,
    0,
    1
@@ -429,9 +450,9 @@
   [
    "Archie Donaldson",
    "Box Chevy",
-   2.53,
-   60,
-   18,
+   2.5,
+   66,
+   19,
    9,
    4,
    1,
@@ -444,14 +465,14 @@
   [
    "Judson Brown",
    "Brown Viper",
-   2.48,
-   66,
-   13,
-   10,
+   2.49,
+   72,
+   16,
+   11,
    3,
    0,
-   25,
-   16,
+   26,
+   17,
    9,
    1,
    1
@@ -746,14 +767,14 @@
   [
    "Fred James",
    "Brown Viper",
-   23.34,
-   84,
-   19,
-   25,
+   23.06,
+   91,
+   20,
+   26,
    0,
    0,
    1,
-   119
+   122
   ],
   [
    "Dashay Earlsey",
@@ -766,6 +787,18 @@
    0,
    3,
    95
+  ],
+  [
+   "MICHAEL RYDER",
+   "{Substitutes}",
+   22.73,
+   7,
+   3,
+   1,
+   0,
+   0,
+   2,
+   6
   ],
   [
    "Tom Ralston",
@@ -782,26 +815,14 @@
   [
    "Judson Brown",
    "Brown Viper",
-   22.26,
-   77,
-   14,
-   14,
+   22.12,
+   84,
+   16,
+   15,
    1,
    0,
    2,
-   72
-  ],
-  [
-   "Archie Donaldson",
-   "Box Chevy",
-   21.82,
-   70,
-   13,
-   14,
-   0,
-   0,
-   4,
-   86
+   80
   ],
   [
    "Efrain Figueroa",
@@ -814,6 +835,18 @@
    0,
    1,
    118
+  ],
+  [
+   "Archie Donaldson",
+   "Box Chevy",
+   21.49,
+   77,
+   14,
+   14,
+   0,
+   0,
+   4,
+   94
   ],
   [
    "Mike Nicholls",
@@ -1512,5 +1545,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-20T23:41:10Z"
+ "updated": "2026-12-21T05:53:34Z"
 }
