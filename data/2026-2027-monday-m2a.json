@@ -404,21 +404,6 @@
    2
   ],
   [
-   "Tom Williamson",
-   "Dirty Kids MFWs",
-   3.07,
-   16,
-   4,
-   4,
-   1,
-   1,
-   12,
-   6,
-   5,
-   0,
-   0
-  ],
-  [
    "Alex Hoestermann",
    "Dirty Kids MFWs",
    3.07,
@@ -432,6 +417,21 @@
    21,
    0,
    2
+  ],
+  [
+   "Tom Williamson",
+   "Dirty Kids MFWs",
+   3.07,
+   16,
+   4,
+   4,
+   1,
+   1,
+   12,
+   6,
+   5,
+   0,
+   0
   ],
   [
    "Cory Humphries",
@@ -1678,5 +1678,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-20T23:41:16Z"
+ "updated": "2026-12-21T15:46:10Z"
 }

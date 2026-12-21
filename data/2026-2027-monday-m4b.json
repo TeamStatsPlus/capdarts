@@ -204,10 +204,10 @@
     1.76
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    1.58,
-    1.63
+    "Danny Zysman",
+    "The Shockers",
+    1.82,
+    1.87
    ]
   ],
   "x": [
@@ -443,21 +443,6 @@
    0
   ],
   [
-   "Steve Wemett",
-   "Good Smoke BBQ",
-   2.13,
-   6,
-   1,
-   2,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Leonardo Silva",
    "The Happy Accidents",
    2.13,
@@ -484,6 +469,21 @@
    14,
    5,
    1,
+   0,
+   0
+  ],
+  [
+   "Steve Wemett",
+   "Good Smoke BBQ",
+   2.13,
+   6,
+   1,
+   2,
+   0,
+   0,
+   2,
+   0,
+   0,
    0,
    0
   ],
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -668,15 +653,15 @@
    0
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   1.89,
-   30,
-   10,
-   12,
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
    0,
    0,
-   9,
+   4,
    3,
    1,
    0,
@@ -694,6 +679,21 @@
    8,
    4,
    0,
+   0,
+   0
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   1.89,
+   30,
+   10,
+   12,
+   0,
+   0,
+   9,
+   3,
+   1,
    0,
    0
   ],
@@ -878,21 +878,6 @@
    0
   ],
   [
-   "Chuck Marchbanks",
-   "Wired",
-   1.68,
-   3,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Mike Wemett",
    "Good Smoke BBQ",
    1.68,
@@ -903,6 +888,21 @@
    0,
    8,
    5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Chuck Marchbanks",
+   "Wired",
+   1.68,
+   3,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
    0,
    0,
    0
@@ -923,21 +923,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -950,6 +935,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -983,21 +983,6 @@
    0
   ],
   [
-   "Whitney Sawyer",
-   "RedEye",
-   1.63,
-   30,
-   1,
-   5,
-   0,
-   0,
-   7,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Steve Strowbridge",
    "Off Target",
    1.63,
@@ -1011,6 +996,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Whitney Sawyer",
+   "RedEye",
+   1.63,
+   30,
+   1,
+   5,
+   0,
+   0,
+   7,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Michelle Nguyen",
@@ -1133,21 +1133,6 @@
    0
   ],
   [
-   "Ed Rowland",
-   "ChJokers",
-   1.47,
-   9,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Halluciminatin",
    "Halluciminatin",
    1.47,
@@ -1159,6 +1144,21 @@
    3,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Ed Rowland",
+   "ChJokers",
+   1.47,
+   9,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-21T05:53:56Z"
+ "updated": "2026-12-21T15:46:26Z"
 }
