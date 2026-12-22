@@ -120,16 +120,16 @@
     1.97
    ],
    [
-    "Edward Gschrey",
-    "Team Name",
-    1.28,
-    1.32
-   ],
-   [
     "Tony Jackson",
     "Gettin Looped",
     1.44,
     1.48
+   ],
+   [
+    "Edward Gschrey",
+    "Team Name",
+    1.28,
+    1.32
    ]
   ],
   "x": [
@@ -260,6 +260,21 @@
    0
   ],
   [
+   "Brad Wight",
+   "Thunderbuddies",
+   1.89,
+   36,
+   15,
+   9,
+   1,
+   0,
+   8,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Jordan Kiessling",
    "Thats Bullshoot",
    1.89,
@@ -285,21 +300,6 @@
    0,
    4,
    6,
-   1,
-   0,
-   0
-  ],
-  [
-   "Brad Wight",
-   "Thunderbuddies",
-   1.89,
-   36,
-   15,
-   9,
-   1,
-   0,
-   8,
-   2,
    1,
    0,
    0
@@ -335,21 +335,6 @@
    0
   ],
   [
-   "Joe Rowland",
-   "Team Name",
-   1.79,
-   36,
-   10,
-   4,
-   0,
-   0,
-   10,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Michael Justis",
    "4 Of Clubs",
    1.79,
@@ -362,6 +347,21 @@
    2,
    1,
    1,
+   0
+  ],
+  [
+   "Joe Rowland",
+   "Team Name",
+   1.79,
+   36,
+   10,
+   4,
+   0,
+   0,
+   10,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Casey Birch",
    "The Critters",
    1.45,
@@ -555,21 +570,6 @@
    0,
    1,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -650,21 +650,6 @@
    0
   ],
   [
-   "Fiona Nelson",
-   "The Critters",
-   1.32,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Sue Fuhry",
    "4 Of Clubs",
    1.32,
@@ -689,6 +674,21 @@
    0,
    0,
    2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Fiona Nelson",
+   "The Critters",
+   1.32,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-22T03:59:18Z"
+ "updated": "2026-12-22T11:46:44Z"
 }

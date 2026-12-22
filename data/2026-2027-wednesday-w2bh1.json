@@ -178,10 +178,10 @@
     1.96
    ],
    [
-    "Vinny Cardinale",
-    "Bull Shitters",
-    1.75,
-    1.77
+    "Adam Deutsch",
+    "Methodical Missers",
+    1.98,
+    2.0
    ]
   ],
   "x": [
@@ -342,21 +342,6 @@
    0
   ],
   [
-   "Zach Morgan",
-   "Two Furry Dudes",
-   1.77,
-   60,
-   19,
-   14,
-   0,
-   0,
-   11,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Vinny Cardinale",
    "Bull Shitters",
    1.77,
@@ -372,17 +357,17 @@
    1
   ],
   [
-   "Syrica Story",
-   "Two Girls One Bull",
-   1.74,
+   "Zach Morgan",
+   "Two Furry Dudes",
+   1.77,
    60,
-   21,
-   5,
-   2,
+   19,
+   14,
    0,
-   7,
-   3,
-   1,
+   0,
+   11,
+   6,
+   2,
    0,
    0
   ],
@@ -398,6 +383,21 @@
    3,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Syrica Story",
+   "Two Girls One Bull",
+   1.74,
+   60,
+   21,
+   5,
+   2,
+   0,
+   7,
+   3,
+   1,
    0,
    0
   ],
@@ -1833,5 +1833,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-22T03:59:29Z"
+ "updated": "2026-12-22T11:46:55Z"
 }

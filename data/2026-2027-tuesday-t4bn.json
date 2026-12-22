@@ -166,6 +166,12 @@
  "improved": {
   "c": [
    [
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
+   ],
+   [
     "Kevin Moses",
     "Is It In",
     1.8,
@@ -176,12 +182,6 @@
     "Chicks And Dicks",
     1.59,
     1.66
-   ],
-   [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.06,
-   27,
-   11,
-   9,
-   2,
-   0,
-   7,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Jose Santiago",
    "Dartbags",
    2.06,
@@ -443,6 +428,21 @@
    6,
    8,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.06,
+   27,
+   11,
+   9,
+   2,
+   0,
+   7,
+   1,
+   0,
    0,
    0
   ],
@@ -702,21 +702,6 @@
    0
   ],
   [
-   "Zack Fee",
-   "Trippin On Trips",
-   1.8,
-   15,
-   3,
-   6,
-   0,
-   0,
-   2,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "Jamie Rialdi",
    "Show Your Tips",
    1.8,
@@ -729,6 +714,21 @@
    3,
    1,
    1,
+   0
+  ],
+  [
+   "Zack Fee",
+   "Trippin On Trips",
+   1.8,
+   15,
+   3,
+   6,
+   0,
+   0,
+   2,
+   4,
+   0,
+   0,
    0
   ],
   [
@@ -822,6 +822,21 @@
    0
   ],
   [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.67,
+   36,
+   7,
+   8,
+   0,
+   0,
+   4,
+   3,
+   2,
+   0,
+   0
+  ],
+  [
    "Jim Oneill",
    "Points And Pints",
    1.67,
@@ -847,21 +862,6 @@
    0,
    7,
    5,
-   2,
-   0,
-   0
-  ],
-  [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.67,
-   36,
-   7,
-   8,
-   0,
-   0,
-   4,
-   3,
    2,
    0,
    0
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Kathy Bailey",
-   "Chicks And Dicks",
-   1.43,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Jennifer Wright",
    "Aiming Fluid",
    1.43,
@@ -1057,6 +1042,21 @@
    0,
    3,
    3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Kathy Bailey",
+   "Chicks And Dicks",
+   1.43,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Tricia Busardo",
-   "Aiming Fluid",
-   1.38,
-   36,
-   3,
-   7,
-   0,
-   0,
-   5,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Rob Earl",
    "Peppers And Onions",
    1.38,
@@ -1118,6 +1103,21 @@
    8,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Tricia Busardo",
+   "Aiming Fluid",
+   1.38,
+   36,
+   3,
+   7,
+   0,
+   0,
+   5,
+   2,
+   1,
    0,
    0
   ],
@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Scott Stipulski",
-   "Chicks And Dicks",
-   19.82,
-   36,
-   12,
-   1,
-   0,
-   0,
-   1,
-   17
-  ],
-  [
    "Alex Riley",
    "New Wave",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    18
+  ],
+  [
+   "Scott Stipulski",
+   "Chicks And Dicks",
+   19.82,
+   36,
+   12,
+   1,
+   0,
+   0,
+   1,
+   17
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-22T03:59:23Z"
+ "updated": "2026-12-22T11:46:49Z"
 }

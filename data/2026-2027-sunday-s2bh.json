@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.19,
-   66,
-   19,
-   17,
-   1,
-   1,
-   18,
-   13,
-   4,
-   0,
-   0
-  ],
-  [
    "Steve Bauman",
    "Docs Crew",
    2.19,
@@ -349,6 +334,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Claude Yeoumas",
+   "Brothas",
+   2.19,
+   66,
+   19,
+   17,
+   1,
+   1,
+   18,
+   13,
+   4,
+   0,
+   0
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-22T03:58:25Z"
+ "updated": "2026-12-22T11:45:51Z"
 }

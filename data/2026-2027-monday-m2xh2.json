@@ -120,16 +120,16 @@
     2.39
    ],
    [
-    "Todd Guichard",
-    "ApologiseNow",
-    2.37,
-    2.39
-   ],
-   [
     "Desmond Parris",
     "Kookeez Krumble",
     2.48,
     2.5
+   ],
+   [
+    "Todd Guichard",
+    "ApologiseNow",
+    2.37,
+    2.39
    ]
   ],
   "x": [
@@ -260,21 +260,6 @@
    1
   ],
   [
-   "Will Zimmer",
-   "Game Of Throws",
-   2.39,
-   60,
-   10,
-   13,
-   3,
-   0,
-   31,
-   11,
-   8,
-   0,
-   0
-  ],
-  [
    "Todd Guichard",
    "ApologiseNow",
    2.39,
@@ -286,6 +271,21 @@
    16,
    11,
    6,
+   0,
+   0
+  ],
+  [
+   "Will Zimmer",
+   "Game Of Throws",
+   2.39,
+   60,
+   10,
+   13,
+   3,
+   0,
+   31,
+   11,
+   8,
    0,
    0
   ],
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-22T03:58:46Z"
+ "updated": "2026-12-22T11:46:14Z"
 }
