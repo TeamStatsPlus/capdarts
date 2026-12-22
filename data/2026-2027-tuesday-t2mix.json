@@ -559,21 +559,6 @@
    1
   ],
   [
-   "Robyn Ralston",
-   "Sprinkles On Top",
-   1.96,
-   54,
-   17,
-   14,
-   1,
-   0,
-   10,
-   11,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler CannonBailey",
    "BYE INCOMPLETE",
    1.96,
@@ -585,6 +570,21 @@
    2,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Robyn Ralston",
+   "Sprinkles On Top",
+   1.96,
+   54,
+   17,
+   14,
+   1,
+   0,
+   10,
+   11,
+   2,
    0,
    0
   ],
@@ -754,21 +754,6 @@
    0
   ],
   [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   1.45,
-   60,
-   14,
-   21,
-   0,
-   0,
-   8,
-   8,
-   0,
-   0,
-   0
-  ],
-  [
    "James Shell",
    "Dartaholicz",
    1.45,
@@ -782,6 +767,21 @@
    4,
    0,
    1
+  ],
+  [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   1.45,
+   60,
+   14,
+   21,
+   0,
+   0,
+   8,
+   8,
+   0,
+   0,
+   0
   ],
   [
    "Julie DiGrazia",
@@ -1278,18 +1278,6 @@
    8
   ],
   [
-   "Shaunna Maloney",
-   "BetR WallaceMaloney",
-   12.69,
-   70,
-   1,
-   1,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
    "Julie DiGrazia",
    "And Then There Was 2",
    12.69,
@@ -1300,6 +1288,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Shaunna Maloney",
+   "BetR WallaceMaloney",
+   12.69,
+   70,
+   1,
+   1,
+   0,
+   0,
+   0,
+   19
   ],
   [
    "Sylvan Hemingway",
@@ -2127,5 +2127,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-21T15:46:41Z"
+ "updated": "2026-12-22T03:59:07Z"
 }

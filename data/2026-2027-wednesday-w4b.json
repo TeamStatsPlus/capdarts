@@ -126,10 +126,10 @@
     1.97
    ],
    [
-    "Mark Pomponio",
-    "Almost There",
-    2.13,
-    2.17
+    "Brent Ayers",
+    "OGs",
+    2.2,
+    2.24
    ]
   ],
   "x": [
@@ -185,12 +185,12 @@
    0
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -200,12 +200,12 @@
    0
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -605,21 +605,6 @@
    0
   ],
   [
-   "Jim Gates",
-   "Gameday",
-   1.67,
-   27,
-   7,
-   8,
-   0,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Tom Clonch",
    "Almost There",
    1.67,
@@ -633,6 +618,21 @@
    0,
    1,
    1
+  ],
+  [
+   "Jim Gates",
+   "Gameday",
+   1.67,
+   27,
+   7,
+   8,
+   0,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
   ],
   [
    "Pete Guerrieri",
@@ -1288,18 +1288,6 @@
    2
   ],
   [
-   "Robert Crew",
-   "OGs",
-   15.02,
-   32,
-   4,
-   0,
-   0,
-   0,
-   0,
-   8
-  ],
-  [
    "Evan Mulvehil",
    "Anotha One",
    15.02,
@@ -1310,6 +1298,18 @@
    0,
    0,
    5
+  ],
+  [
+   "Robert Crew",
+   "OGs",
+   15.02,
+   32,
+   4,
+   0,
+   0,
+   0,
+   0,
+   8
   ],
   [
    "Dennis Obrien",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-21T23:07:29Z"
+ "updated": "2026-12-22T03:59:47Z"
 }

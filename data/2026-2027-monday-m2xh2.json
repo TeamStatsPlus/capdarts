@@ -21,8 +21,8 @@
   ],
   [
    "CHEERS",
-   70,
-   60
+   79,
+   64
   ],
   [
    "APA",
@@ -31,8 +31,8 @@
   ],
   [
    "ApologiseNow",
-   54,
-   63
+   58,
+   72
   ],
   [
    "Snuggs Snipers",
@@ -48,9 +48,9 @@
  "results": [
   [
    "CHEERS",
-   "Snuggs Snipers",
-   "12/14/2026",
-   12,
+   "ApologiseNow",
+   "12/21/2026",
+   9,
    9,
    4
   ],
@@ -96,11 +96,11 @@
   ],
   [
    "ApologiseNow",
-   "APA",
-   "12/14/2026",
-   12,
-   5,
-   8
+   "CHEERS",
+   "12/21/2026",
+   9,
+   4,
+   9
   ],
   [
    "Snuggs Snipers",
@@ -120,16 +120,16 @@
     2.39
    ],
    [
+    "Todd Guichard",
+    "ApologiseNow",
+    2.37,
+    2.39
+   ],
+   [
     "Desmond Parris",
     "Kookeez Krumble",
     2.48,
     2.5
-   ],
-   [
-    "Todd Guichard",
-    "ApologiseNow",
-    2.41,
-    2.43
    ]
   ],
   "x": [
@@ -148,8 +148,8 @@
    [
     "Mian Saladeen",
     "ApologiseNow",
-    20.87,
-    21.11
+    20.95,
+    21.16
    ]
   ]
  },
@@ -157,16 +157,16 @@
   [
    "Shaun Stocking",
    "CHEERS",
-   3.13,
-   60,
-   20,
-   12,
+   3.11,
+   66,
+   24,
+   13,
    8,
    0,
-   45,
-   21,
-   13,
-   2,
+   47,
+   23,
+   15,
+   3,
    1
   ],
   [
@@ -260,21 +260,6 @@
    1
   ],
   [
-   "Todd Guichard",
-   "ApologiseNow",
-   2.43,
-   54,
-   12,
-   11,
-   0,
-   0,
-   15,
-   10,
-   6,
-   0,
-   0
-  ],
-  [
    "Will Zimmer",
    "Game Of Throws",
    2.39,
@@ -286,6 +271,36 @@
    31,
    11,
    8,
+   0,
+   0
+  ],
+  [
+   "Todd Guichard",
+   "ApologiseNow",
+   2.39,
+   60,
+   12,
+   12,
+   0,
+   0,
+   16,
+   11,
+   6,
+   0,
+   0
+  ],
+  [
+   "Todd Keller",
+   "CHEERS",
+   2.23,
+   66,
+   13,
+   24,
+   1,
+   0,
+   20,
+   9,
+   6,
    0,
    0
   ],
@@ -305,32 +320,17 @@
    0
   ],
   [
-   "Todd Keller",
-   "CHEERS",
-   2.21,
-   60,
-   12,
-   20,
-   1,
-   0,
-   17,
-   8,
-   6,
-   0,
-   0
-  ],
-  [
    "Mian Saladeen",
    "ApologiseNow",
-   2.18,
-   54,
-   11,
+   2.17,
+   60,
    12,
-   0,
-   0,
-   22,
-   3,
+   12,
    1,
+   0,
+   23,
+   3,
+   2,
    1,
    1
   ],
@@ -399,14 +399,14 @@
   [
    "Shaun Stocking",
    "CHEERS",
-   28.56,
-   70,
-   29,
-   17,
+   28.52,
+   77,
+   31,
+   19,
    0,
    0,
-   5,
-   104
+   6,
+   111
   ],
   [
    "Dillen Malone",
@@ -421,18 +421,6 @@
    98
   ],
   [
-   "Mike Infantino",
-   "Galactic Platypus",
-   25.47,
-   77,
-   19,
-   14,
-   0,
-   0,
-   2,
-   87
-  ],
-  [
    "Desmond Parris",
    "Kookeez Krumble",
    25.47,
@@ -443,6 +431,18 @@
    0,
    0,
    90
+  ],
+  [
+   "Mike Infantino",
+   "Galactic Platypus",
+   25.47,
+   77,
+   19,
+   14,
+   0,
+   0,
+   2,
+   87
   ],
   [
    "Jim Gangarossa",
@@ -493,40 +493,40 @@
    72
   ],
   [
+   "Todd Guichard",
+   "ApologiseNow",
+   21.43,
+   70,
+   14,
+   10,
+   0,
+   0,
+   0,
+   51
+  ],
+  [
    "Mian Saladeen",
    "ApologiseNow",
-   21.11,
-   63,
-   17,
+   21.16,
+   70,
+   19,
    5,
    0,
    0,
    1,
-   43
-  ],
-  [
-   "Todd Guichard",
-   "ApologiseNow",
-   21.09,
-   63,
-   13,
-   7,
-   0,
-   0,
-   0,
-   47
+   48
   ],
   [
    "Todd Keller",
    "CHEERS",
-   20.72,
-   70,
-   9,
-   4,
+   20.82,
+   77,
+   11,
+   5,
    0,
    0,
    1,
-   44
+   48
   ],
   [
    "Alli Distler",
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-21T23:06:28Z"
+ "updated": "2026-12-22T03:58:46Z"
 }

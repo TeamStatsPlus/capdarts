@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Jason Post",
-    "Struggle Bus",
-    1.22,
-    1.28
+    "Stephen Popowych",
+    "ProjectileDysfncion",
+    1.71,
+    1.77
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Grant Busler",
-   "Cant Close",
-   1.77,
-   27,
-   9,
-   11,
-   3,
-   0,
-   6,
-   1,
-   3,
-   0,
-   0
-  ],
-  [
    "Stephen Popowych",
    "ProjectileDysfncion",
    1.77,
@@ -399,6 +384,21 @@
    6,
    0,
    1,
+   0
+  ],
+  [
+   "Grant Busler",
+   "Cant Close",
+   1.77,
+   27,
+   9,
+   11,
+   3,
+   0,
+   6,
+   1,
+   3,
+   0,
    0
   ],
   [
@@ -627,21 +627,6 @@
    0
   ],
   [
-   "Adam Fowles",
-   "Tips Dont Lie",
-   1.5,
-   33,
-   5,
-   11,
-   0,
-   0,
-   7,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Jess Struggle Bus",
    "Struggle Bus",
    1.5,
@@ -651,6 +636,21 @@
    0,
    0,
    0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   "Adam Fowles",
+   "Tips Dont Lie",
+   1.5,
+   33,
+   5,
+   11,
+   0,
+   0,
+   7,
    0,
    1,
    0,
@@ -687,21 +687,6 @@
    0
   ],
   [
-   "Golden Showr Squeekertips",
-   "Squeekertips",
-   1.44,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Philip Salvaggio",
    "Tips Dont Lie",
    1.44,
@@ -711,6 +696,21 @@
    0,
    0,
    7,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Golden Showr Squeekertips",
+   "Squeekertips",
+   1.44,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -747,21 +747,6 @@
    1
   ],
   [
-   "John Waud",
-   "Shart Shooters",
-   1.41,
-   30,
-   4,
-   7,
-   0,
-   0,
-   4,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Tyler CannonBailey",
    "Squeekertips",
    1.41,
@@ -773,6 +758,21 @@
    2,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "John Waud",
+   "Shart Shooters",
+   1.41,
+   30,
+   4,
+   7,
+   0,
+   0,
+   4,
+   1,
+   0,
    0,
    0
   ],
@@ -867,21 +867,6 @@
    0
   ],
   [
-   "Sammy Boy Closer To Zero",
-   "Closer To Zero",
-   1.33,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Geoff Milunich",
    "Tips Dont Lie",
    1.33,
@@ -894,6 +879,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Sammy Boy Closer To Zero",
+   "Closer To Zero",
+   1.33,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Josh Ward",
-   "Squeekertips",
-   1.28,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.28,
@@ -970,6 +955,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Josh Ward",
+   "Squeekertips",
+   1.28,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jason Post",
@@ -1805,18 +1805,6 @@
    7
   ],
   [
-   "Philip Salvaggio",
-   "Tips Dont Lie",
-   14.29,
-   40,
-   5,
-   1,
-   0,
-   0,
-   0,
-   6
-  ],
-  [
    "Golden Showr Squeekertips",
    "Squeekertips",
    14.29,
@@ -1827,6 +1815,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Philip Salvaggio",
+   "Tips Dont Lie",
+   14.29,
+   40,
+   5,
+   1,
+   0,
+   0,
+   0,
+   6
   ],
   [
    "John Brennan",
@@ -1925,11 +1925,11 @@
    2
   ],
   [
-   "Aaron Struggle Bus",
-   "Struggle Bus",
+   "Cindy Simpson",
+   "Squeekertips",
    14.0,
-   12,
-   0,
+   4,
+   1,
    0,
    0,
    0,
@@ -1937,11 +1937,11 @@
    1
   ],
   [
-   "Cindy Simpson",
-   "Squeekertips",
+   "Aaron Struggle Bus",
+   "Struggle Bus",
    14.0,
-   4,
-   1,
+   12,
+   0,
    0,
    0,
    0,
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-21T23:07:36Z"
+ "updated": "2026-12-22T03:59:54Z"
 }

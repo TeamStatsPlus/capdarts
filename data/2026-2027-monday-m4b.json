@@ -6,8 +6,8 @@
  "standings": [
   [
    "Money Shot",
-   111,
-   32
+   119,
+   37
   ],
   [
    "Slow Mother Chuckers",
@@ -16,8 +16,8 @@
   ],
   [
    "Bad News Beers",
-   100,
-   43
+   105,
+   51
   ],
   [
    "Good Smoke BBQ",
@@ -36,18 +36,18 @@
   ],
   [
    "Wired",
-   76,
-   67
+   84,
+   72
   ],
   [
    "IDF NightCaps",
-   66,
-   64
+   71,
+   72
   ],
   [
    "Tegridy",
-   65,
-   78
+   73,
+   83
   ],
   [
    "The Shockers",
@@ -61,8 +61,8 @@
   ],
   [
    "The Happy Accidents",
-   46,
-   97
+   51,
+   105
   ],
   [
    "RedEye",
@@ -93,18 +93,10 @@
    2
   ],
   [
-   "Money Shot",
    "Tegridy",
-   "12/14/2026",
-   12,
-   10,
-   3
-  ],
-  [
-   "Bad News Beers",
-   "Wired",
-   "12/14/2026",
-   12,
+   "IDF NightCaps",
+   "12/21/2026",
+   1,
    8,
    5
   ],
@@ -117,12 +109,20 @@
    5
   ],
   [
+   "Money Shot",
+   "Bad News Beers",
+   "12/21/2026",
+   9,
+   8,
+   5
+  ],
+  [
+   "Wired",
    "The Happy Accidents",
-   "Off Target",
-   "12/14/2026",
-   12,
-   7,
-   6
+   "12/21/2026",
+   9,
+   8,
+   5
   ],
   [
    "Slow Mother Chuckers",
@@ -141,14 +141,6 @@
    7
   ],
   [
-   "IDF NightCaps",
-   "Slow Mother Chuckers",
-   "12/14/2026",
-   12,
-   6,
-   7
-  ],
-  [
    "The Shockers",
    "Here 4 The Beer",
    "12/14/2026",
@@ -157,20 +149,28 @@
    8
   ],
   [
+   "The Happy Accidents",
    "Wired",
-   "Bad News Beers",
-   "12/14/2026",
-   12,
+   "12/21/2026",
+   9,
    5,
    8
   ],
   [
-   "Tegridy",
+   "Bad News Beers",
    "Money Shot",
-   "12/14/2026",
-   12,
-   3,
-   10
+   "12/21/2026",
+   9,
+   5,
+   8
+  ],
+  [
+   "IDF NightCaps",
+   "Tegridy",
+   "12/21/2026",
+   1,
+   5,
+   8
   ],
   [
    "Halluciminatin",
@@ -214,8 +214,8 @@
    [
     "Michelle Nguyen",
     "Bad News Beers",
-    16.22,
-    16.59
+    16.31,
+    16.64
    ],
    [
     "John Mitrano",
@@ -235,28 +235,28 @@
   [
    "Jeff Hunt",
    "Bad News Beers",
-   2.74,
-   33,
-   18,
+   2.75,
+   36,
+   20,
    10,
    2,
    0,
-   16,
+   18,
    7,
-   5,
+   7,
    0,
    3
   ],
   [
    "Chad Newbauer",
    "Money Shot",
-   2.6,
-   33,
-   12,
+   2.58,
+   36,
+   13,
    12,
    0,
    1,
-   15,
+   16,
    6,
    2,
    0,
@@ -325,14 +325,14 @@
   [
    "Eric Westrich",
    "Money Shot",
-   2.27,
-   27,
-   9,
-   15,
+   2.32,
+   30,
+   11,
+   16,
    0,
    0,
-   12,
-   4,
+   13,
+   5,
    4,
    0,
    0
@@ -340,17 +340,32 @@
   [
    "David Wills",
    "Tegridy",
-   2.24,
-   33,
-   11,
-   8,
+   2.27,
+   36,
+   12,
+   9,
    1,
    0,
-   14,
+   18,
    3,
-   4,
+   5,
    0,
    0
+  ],
+  [
+   "Mark Quill",
+   "Money Shot",
+   2.23,
+   36,
+   19,
+   9,
+   1,
+   0,
+   13,
+   1,
+   3,
+   0,
+   1
   ],
   [
    "Philip Rowland",
@@ -366,21 +381,6 @@
    3,
    0,
    0
-  ],
-  [
-   "Mark Quill",
-   "Money Shot",
-   2.22,
-   33,
-   18,
-   8,
-   1,
-   0,
-   10,
-   1,
-   3,
-   0,
-   1
   ],
   [
    "Chad Pike",
@@ -415,15 +415,30 @@
   [
    "Shondell Kirton",
    "IDF NightCaps",
-   2.14,
-   30,
-   11,
-   6,
-   0,
-   0,
-   5,
+   2.17,
+   33,
+   13,
    7,
+   0,
+   0,
+   6,
+   8,
    1,
+   0,
+   1
+  ],
+  [
+   "Leonardo Silva",
+   "The Happy Accidents",
+   2.17,
+   27,
+   9,
+   3,
+   0,
+   0,
+   12,
+   1,
+   4,
    0,
    1
   ],
@@ -456,21 +471,6 @@
    0,
    0,
    0
-  ],
-  [
-   "Leonardo Silva",
-   "The Happy Accidents",
-   2.13,
-   24,
-   9,
-   2,
-   0,
-   0,
-   11,
-   1,
-   2,
-   0,
-   1
   ],
   [
    "Alan Porteous",
@@ -518,32 +518,32 @@
    0
   ],
   [
-   "Steve Wright",
+   "Darrin Costantini",
    "Wired",
    2.1,
    30,
-   14,
-   5,
-   1,
+   8,
+   9,
    0,
-   7,
-   5,
-   2,
+   0,
+   4,
+   6,
+   1,
    0,
    0
   ],
   [
-   "Darrin Costantini",
+   "Steve Wright",
    "Wired",
    2.09,
-   27,
-   7,
-   7,
-   0,
-   0,
-   4,
-   5,
+   33,
+   15,
+   6,
    1,
+   0,
+   7,
+   6,
+   2,
    0,
    0
   ],
@@ -625,13 +625,13 @@
   [
    "Rory Doran",
    "Bad News Beers",
-   1.96,
-   33,
+   1.94,
+   36,
    12,
-   14,
+   15,
    2,
    0,
-   4,
+   6,
    3,
    2,
    0,
@@ -685,30 +685,15 @@
   [
    "Randy Cook",
    "Money Shot",
-   1.89,
-   30,
-   10,
-   12,
-   0,
-   0,
-   9,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "David Caesar",
-   "IDF NightCaps",
    1.88,
-   30,
-   7,
-   6,
+   33,
+   10,
+   14,
    0,
    0,
+   10,
    4,
-   3,
-   4,
+   1,
    0,
    0
   ],
@@ -728,6 +713,21 @@
    0
   ],
   [
+   "David Caesar",
+   "IDF NightCaps",
+   1.85,
+   33,
+   8,
+   6,
+   0,
+   0,
+   4,
+   3,
+   4,
+   0,
+   0
+  ],
+  [
    "Dave Biedrzycki",
    "Here 4 The Beer",
    1.85,
@@ -738,6 +738,21 @@
    0,
    9,
    4,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bill Fitzgerald",
+   "Wired",
+   1.84,
+   33,
+   10,
+   10,
+   1,
+   0,
+   6,
+   2,
    0,
    0,
    0
@@ -761,28 +776,13 @@
    "Rick Ernst",
    "Bad News Beers",
    1.82,
-   33,
+   36,
    10,
    12,
    0,
    0,
-   10,
+   11,
    8,
-   0,
-   0,
-   0
-  ],
-  [
-   "Bill Fitzgerald",
-   "Wired",
-   1.79,
-   30,
-   7,
-   10,
-   1,
-   0,
-   5,
-   2,
    0,
    0,
    0
@@ -833,6 +833,21 @@
    0
   ],
   [
+   "Matt Wedow",
+   "The Happy Accidents",
+   1.74,
+   6,
+   0,
+   2,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Bill Greenough",
    "Slow Mother Chuckers",
    1.74,
@@ -851,12 +866,12 @@
    "Taylor Koffenberger",
    "Tegridy",
    1.71,
-   33,
-   9,
+   36,
+   11,
    2,
    0,
    0,
-   5,
+   7,
    1,
    1,
    0,
@@ -941,7 +956,7 @@
    "Brian Wills",
    "Tegridy",
    1.66,
-   33,
+   36,
    4,
    10,
    0,
@@ -953,17 +968,17 @@
    0
   ],
   [
-   "Matt Wedow",
-   "The Happy Accidents",
+   "Michelle Nguyen",
+   "Bad News Beers",
    1.65,
+   36,
+   9,
+   14,
+   0,
+   0,
+   8,
    3,
-   0,
-   2,
-   0,
-   0,
    1,
-   0,
-   0,
    0,
    0
   ],
@@ -1013,21 +1028,6 @@
    0
   ],
   [
-   "Michelle Nguyen",
-   "Bad News Beers",
-   1.62,
-   33,
-   9,
-   13,
-   0,
-   0,
-   6,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Judson Brown",
    "Wired",
    1.61,
@@ -1060,10 +1060,10 @@
   [
    "Tyrell Carver",
    "IDF NightCaps",
-   1.55,
-   30,
+   1.56,
+   33,
    4,
-   3,
+   4,
    0,
    0,
    3,
@@ -1075,14 +1075,14 @@
   [
    "Chuck Coates",
    "Wired",
-   1.52,
-   33,
+   1.53,
+   36,
    4,
-   10,
+   12,
    0,
    0,
-   6,
-   1,
+   7,
+   2,
    0,
    0,
    0
@@ -1105,14 +1105,14 @@
   [
    "Keven Hagen",
    "Tegridy",
-   1.51,
-   30,
+   1.48,
+   33,
    3,
-   7,
+   9,
    0,
    0,
    4,
-   3,
+   4,
    0,
    0,
    0
@@ -1120,14 +1120,14 @@
   [
    "Orion Wilkerson",
    "IDF NightCaps",
-   1.5,
-   30,
+   1.47,
+   33,
    3,
-   10,
+   11,
    0,
    0,
    3,
-   1,
+   2,
    0,
    0,
    0
@@ -1163,6 +1163,21 @@
    0
   ],
   [
+   "Amanda Paige",
+   "The Happy Accidents",
+   1.4,
+   36,
+   3,
+   10,
+   0,
+   0,
+   7,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "John Seward",
    "RedEye",
    1.38,
@@ -1189,21 +1204,6 @@
    0,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Amanda Paige",
-   "The Happy Accidents",
-   1.35,
-   33,
-   2,
-   10,
-   0,
-   0,
-   7,
-   1,
-   1,
    0,
    0
   ],
@@ -1240,8 +1240,8 @@
   [
    "Debbie Luce",
    "The Happy Accidents",
-   1.2,
-   30,
+   1.19,
+   33,
    1,
    4,
    0,
@@ -1389,14 +1389,14 @@
   [
    "Chad Newbauer",
    "Money Shot",
-   22.44,
-   44,
-   17,
-   4,
+   22.38,
+   48,
+   18,
+   5,
    0,
    0,
    0,
-   36
+   39
   ],
   [
    "Judson Brown",
@@ -1413,10 +1413,10 @@
   [
    "Jeff Hunt",
    "Bad News Beers",
-   22.14,
-   44,
-   21,
-   4,
+   22.08,
+   48,
+   23,
+   5,
    0,
    0,
    0,
@@ -1519,6 +1519,18 @@
    28
   ],
   [
+   "Eric Westrich",
+   "Money Shot",
+   20.48,
+   40,
+   12,
+   1,
+   0,
+   0,
+   0,
+   24
+  ],
+  [
    "Alan Porteous",
    "Slow Mother Chuckers",
    20.37,
@@ -1529,18 +1541,6 @@
    0,
    0,
    27
-  ],
-  [
-   "David Wills",
-   "Tegridy",
-   20.32,
-   44,
-   10,
-   3,
-   1,
-   0,
-   1,
-   22
   ],
   [
    "Shawn Hodgeman",
@@ -1555,28 +1555,28 @@
    26
   ],
   [
-   "Shondell Kirton",
-   "IDF NightCaps",
-   20.21,
-   40,
-   18,
+   "Steve Wright",
+   "Wired",
+   20.24,
+   44,
+   17,
+   2,
    0,
    0,
    0,
-   0,
-   23
+   26
   ],
   [
-   "Eric Westrich",
-   "Money Shot",
-   20.19,
-   36,
-   11,
+   "David Wills",
+   "Tegridy",
+   20.08,
+   48,
+   12,
+   3,
+   1,
    0,
-   0,
-   0,
-   0,
-   21
+   1,
+   22
   ],
   [
    "Neal Kenyon",
@@ -1603,6 +1603,18 @@
    30
   ],
   [
+   "Shondell Kirton",
+   "IDF NightCaps",
+   19.98,
+   44,
+   19,
+   0,
+   0,
+   0,
+   0,
+   27
+  ],
+  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    19.93,
@@ -1627,52 +1639,40 @@
    17
   ],
   [
-   "Rory Doran",
-   "Bad News Beers",
-   19.86,
-   44,
-   11,
-   4,
-   0,
-   0,
-   0,
-   22
-  ],
-  [
-   "Steve Wright",
-   "Wired",
-   19.79,
-   40,
-   15,
-   2,
-   0,
-   0,
-   0,
-   21
-  ],
-  [
    "Mark Quill",
    "Money Shot",
-   19.57,
-   44,
-   11,
+   19.75,
+   48,
+   13,
    3,
    0,
    0,
    0,
-   22
+   24
   ],
   [
-   "Leonardo Silva",
-   "The Happy Accidents",
-   19.38,
-   32,
-   13,
+   "Rory Doran",
+   "Bad News Beers",
+   19.67,
+   48,
+   11,
    4,
    0,
    0,
    0,
-   18
+   23
+  ],
+  [
+   "Leonardo Silva",
+   "The Happy Accidents",
+   19.58,
+   36,
+   16,
+   4,
+   0,
+   0,
+   0,
+   21
   ],
   [
    "Joe Rowland",
@@ -1689,38 +1689,26 @@
   [
    "David Caesar",
    "IDF NightCaps",
-   19.33,
-   40,
-   12,
+   18.77,
+   44,
+   13,
    1,
    0,
    0,
    0,
-   19
+   20
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   18.8,
+   "Darrin Costantini",
+   "Wired",
+   18.68,
    40,
-   11,
-   1,
+   14,
+   2,
    0,
    0,
    1,
-   15
-  ],
-  [
-   "Matt Wedow",
-   "The Happy Accidents",
-   18.65,
-   4,
-   1,
-   0,
-   0,
-   0,
-   0,
-   3
+   11
   ],
   [
    "Joe Soriano",
@@ -1733,18 +1721,6 @@
    0,
    0,
    2
-  ],
-  [
-   "Darrin Costantini",
-   "Wired",
-   18.62,
-   36,
-   13,
-   2,
-   0,
-   0,
-   1,
-   9
   ],
   [
    "Mischa Herendeen",
@@ -1769,6 +1745,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   18.47,
+   44,
+   11,
+   1,
+   0,
+   0,
+   1,
+   16
   ],
   [
    "Scott Musial",
@@ -1809,26 +1797,14 @@
   [
    "Rick Ernst",
    "Bad News Beers",
-   18.1,
-   44,
-   12,
+   17.99,
+   48,
+   13,
    0,
    0,
    0,
    1,
-   17
-  ],
-  [
-   "Bill Fitzgerald",
-   "Wired",
-   18.03,
-   40,
-   7,
-   0,
-   0,
-   0,
-   0,
-   12
+   19
   ],
   [
    "Danny Zysman",
@@ -1843,28 +1819,40 @@
    13
   ],
   [
+   "Bill Fitzgerald",
+   "Wired",
+   17.74,
+   44,
+   7,
+   0,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
    "Taylor Koffenberger",
    "Tegridy",
-   17.72,
-   44,
-   10,
+   17.55,
+   48,
+   11,
    1,
    0,
    0,
    0,
-   12
+   15
   ],
   [
    "Tyrell Carver",
    "IDF NightCaps",
-   17.56,
-   40,
+   17.49,
+   44,
    4,
    2,
    0,
    0,
    0,
-   12
+   13
   ],
   [
    "Ryan Cuer",
@@ -1953,14 +1941,26 @@
   [
    "Michelle Nguyen",
    "Bad News Beers",
-   16.59,
-   44,
+   16.64,
+   48,
    7,
    0,
    0,
    0,
    0,
-   16
+   17
+  ],
+  [
+   "Matt Wedow",
+   "The Happy Accidents",
+   16.6,
+   8,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "Mike Wemett",
@@ -1975,18 +1975,6 @@
    12
   ],
   [
-   "Brian Wills",
-   "Tegridy",
-   16.44,
-   44,
-   8,
-   1,
-   0,
-   0,
-   0,
-   18
-  ],
-  [
    "Dave Vedro",
    "Wired",
    16.37,
@@ -1999,16 +1987,16 @@
    0
   ],
   [
-   "Keven Hagen",
+   "Brian Wills",
    "Tegridy",
-   16.35,
-   40,
-   9,
+   16.36,
+   48,
+   10,
+   1,
    0,
    0,
    0,
-   0,
-   10
+   20
   ],
   [
    "Dickie Rowland",
@@ -2017,6 +2005,18 @@
    48,
    7,
    3,
+   0,
+   0,
+   0,
+   10
+  ],
+  [
+   "Keven Hagen",
+   "Tegridy",
+   16.25,
+   44,
+   9,
+   0,
    0,
    0,
    0,
@@ -2049,26 +2049,14 @@
   [
    "Orion Wilkerson",
    "IDF NightCaps",
-   16.01,
-   40,
+   15.97,
+   44,
    7,
    1,
    0,
    0,
    0,
-   5
-  ],
-  [
-   "Chuck Coates",
-   "Wired",
-   15.91,
-   44,
-   4,
-   0,
-   0,
-   0,
-   0,
-   10
+   6
   ],
   [
    "Jill Calvert",
@@ -2105,6 +2093,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Chuck Coates",
+   "Wired",
+   15.71,
+   48,
+   4,
+   0,
+   0,
+   0,
+   0,
+   11
   ],
   [
    "Chuck Marchbanks",
@@ -2179,6 +2179,18 @@
    9
   ],
   [
+   "Amanda Paige",
+   "The Happy Accidents",
+   14.54,
+   48,
+   3,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  [
    "Jake Halluciminatin",
    "Halluciminatin",
    14.31,
@@ -2189,18 +2201,6 @@
    0,
    1,
    6
-  ],
-  [
-   "Amanda Paige",
-   "The Happy Accidents",
-   14.22,
-   44,
-   3,
-   0,
-   0,
-   0,
-   0,
-   5
   ],
   [
    "Ryder Crouch",
@@ -2229,9 +2229,9 @@
   [
    "Debbie Luce",
    "The Happy Accidents",
-   13.17,
-   40,
-   1,
+   13.43,
+   44,
+   2,
    0,
    0,
    0,
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-21T23:06:34Z"
+ "updated": "2026-12-22T03:58:52Z"
 }
