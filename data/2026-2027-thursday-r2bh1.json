@@ -610,18 +610,6 @@
    37
   ],
   [
-   "Matt Cortese",
-   "2 Guys 1 Bull",
-   18.79,
-   42,
-   11,
-   3,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
    "Brian Pintagro",
    "Dave N Buster",
    18.79,
@@ -632,6 +620,18 @@
    0,
    0,
    39
+  ],
+  [
+   "Matt Cortese",
+   "2 Guys 1 Bull",
+   18.79,
+   42,
+   11,
+   3,
+   0,
+   0,
+   0,
+   19
   ],
   [
    "Connor Fletcher",
@@ -1535,5 +1535,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-23T07:24:01Z"
+ "updated": "2026-12-23T15:53:42Z"
 }

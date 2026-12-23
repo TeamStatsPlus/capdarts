@@ -395,21 +395,6 @@
    0
   ],
   [
-   "Goel Adinoel",
-   "Goodlife",
-   1.98,
-   33,
-   5,
-   8,
-   0,
-   0,
-   11,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Queron Jenkins",
    "Bulls And Brews",
    1.98,
@@ -420,6 +405,21 @@
    0,
    3,
    2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Goel Adinoel",
+   "Goodlife",
+   1.98,
+   33,
+   5,
+   8,
+   0,
+   0,
+   11,
+   3,
    1,
    0,
    0
@@ -650,21 +650,6 @@
    0
   ],
   [
-   "Chebo Goodlife",
-   "Goodlife",
-   1.68,
-   24,
-   5,
-   7,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Robin Guerrieri",
    "3 Guys And A Girl",
    1.68,
@@ -678,6 +663,21 @@
    1,
    0,
    1
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   1.68,
+   24,
+   5,
+   7,
+   1,
+   0,
+   3,
+   1,
+   1,
+   0,
+   0
   ],
   [
    "Andrew Bochetto",
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-23T07:23:00Z"
+ "updated": "2026-12-23T15:52:34Z"
 }
