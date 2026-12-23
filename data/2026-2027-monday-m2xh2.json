@@ -260,21 +260,6 @@
    1
   ],
   [
-   "Will Zimmer",
-   "Game Of Throws",
-   2.39,
-   60,
-   10,
-   13,
-   3,
-   0,
-   31,
-   11,
-   8,
-   0,
-   0
-  ],
-  [
    "Todd Guichard",
    "ApologiseNow",
    2.39,
@@ -286,6 +271,21 @@
    16,
    11,
    6,
+   0,
+   0
+  ],
+  [
+   "Will Zimmer",
+   "Game Of Throws",
+   2.39,
+   60,
+   10,
+   13,
+   3,
+   0,
+   31,
+   11,
+   8,
    0,
    0
   ],
@@ -421,18 +421,6 @@
    98
   ],
   [
-   "Mike Infantino",
-   "Galactic Platypus",
-   25.47,
-   77,
-   19,
-   14,
-   0,
-   0,
-   2,
-   87
-  ],
-  [
    "Desmond Parris",
    "Kookeez Krumble",
    25.47,
@@ -443,6 +431,18 @@
    0,
    0,
    90
+  ],
+  [
+   "Mike Infantino",
+   "Galactic Platypus",
+   25.47,
+   77,
+   19,
+   14,
+   0,
+   0,
+   2,
+   87
   ],
   [
    "Jim Gangarossa",
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-22T19:27:53Z"
+ "updated": "2026-12-23T07:22:36Z"
 }

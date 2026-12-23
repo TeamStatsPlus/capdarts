@@ -205,22 +205,22 @@
  "improved": {
   "c": [
    [
-    "Dustin Nelson",
-    "TWINS",
-    1.7,
-    1.74
-   ],
-   [
     "Sean Crowell",
     "The Dartbags",
     2.08,
     2.12
    ],
    [
-    "Ken Azzarello",
-    "Ones Are Closed",
-    1.28,
-    1.31
+    "Dustin Nelson",
+    "TWINS",
+    1.7,
+    1.74
+   ],
+   [
+    "Dave Coin",
+    "We Dem Boyz",
+    2.41,
+    2.44
    ]
   ],
   "x": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-23T00:33:50Z"
+ "updated": "2026-12-23T07:22:14Z"
 }

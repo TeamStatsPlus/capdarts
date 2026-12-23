@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Travis Perry",
-    "Brighton Bruins",
-    2.4,
-    2.45
-   ],
-   [
     "Dave Wallace",
     "Carpet Cleaners",
     3.18,
     3.23
+   ],
+   [
+    "Travis Perry",
+    "Brighton Bruins",
+    2.4,
+    2.45
    ],
    [
     "William Lupiani",
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-23T00:35:12Z"
+ "updated": "2026-12-23T07:23:26Z"
 }

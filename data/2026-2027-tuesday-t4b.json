@@ -6,8 +6,8 @@
  "standings": [
   [
    "3 Guys And A Girl",
-   92,
-   51
+   97,
+   59
   ],
   [
    "Sloppy Darts",
@@ -31,8 +31,8 @@
   ],
   [
    "Goodlife",
-   62,
-   81
+   70,
+   86
   ],
   [
    "Bad News Beers",
@@ -47,20 +47,12 @@
  ],
  "results": [
   [
-   "3 Guys And A Girl",
-   "Bad Boys",
-   "12/15/2026",
-   12,
-   11,
-   2
-  ],
-  [
    "Goodlife",
-   "Bulls And Brews",
-   "12/15/2026",
-   12,
-   9,
-   4
+   "3 Guys And A Girl",
+   "12/22/2026",
+   1,
+   8,
+   5
   ],
   [
    "Caps N Plaids",
@@ -77,6 +69,14 @@
    12,
    8,
    5
+  ],
+  [
+   "3 Guys And A Girl",
+   "Goodlife",
+   "12/22/2026",
+   1,
+   5,
+   8
   ],
   [
    "Sloppy Darts",
@@ -126,10 +126,10 @@
     2.02
    ],
    [
-    "Pete Guerrieri",
-    "3 Guys And A Girl",
-    1.73,
-    1.79
+    "Jeff Hunt",
+    "Bad News Beers",
+    2.43,
+    2.49
    ]
   ],
   "x": [
@@ -140,16 +140,16 @@
     17.29
    ],
    [
-    "Hernandez Michael",
-    "Goodlife",
-    15.8,
-    16.29
-   ],
-   [
     "Jake McGrath",
     "Bad Boys",
     13.1,
     13.57
+   ],
+   [
+    "Hernandez Michael",
+    "Goodlife",
+    16.01,
+    16.44
    ]
   ]
  },
@@ -158,12 +158,12 @@
    "James Mitchell",
    "3 Guys And A Girl",
    2.62,
-   33,
-   19,
+   36,
+   21,
    11,
    2,
    0,
-   20,
+   22,
    10,
    7,
    1,
@@ -245,6 +245,21 @@
    0
   ],
   [
+   "Erick Ramos",
+   "Goodlife",
+   2.22,
+   33,
+   17,
+   5,
+   0,
+   0,
+   12,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Fredo Martinez",
    "Sloppy Darts",
    2.21,
@@ -256,21 +271,6 @@
    9,
    2,
    5,
-   0,
-   0
-  ],
-  [
-   "Erick Ramos",
-   "Goodlife",
-   2.18,
-   30,
-   16,
-   3,
-   0,
-   0,
-   10,
-   5,
-   1,
    0,
    0
   ],
@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Sara Williams",
-   "Bulls And Brews",
-   2.08,
-   24,
-   8,
-   4,
-   0,
-   0,
-   8,
-   2,
-   4,
-   0,
-   0
-  ],
-  [
    "Adam Grandmont",
    "Sloppy Darts",
    2.08,
@@ -346,6 +331,21 @@
    5,
    9,
    0,
+   0,
+   0
+  ],
+  [
+   "Sara Williams",
+   "Bulls And Brews",
+   2.08,
+   24,
+   8,
+   4,
+   0,
+   0,
+   8,
+   2,
+   4,
    0,
    0
   ],
@@ -368,14 +368,14 @@
    "Robert Gare",
    "3 Guys And A Girl",
    2.06,
-   33,
+   36,
    10,
    13,
    0,
    0,
-   16,
+   17,
    2,
-   2,
+   3,
    0,
    0
   ],
@@ -395,6 +395,21 @@
    0
   ],
   [
+   "Goel Adinoel",
+   "Goodlife",
+   1.98,
+   33,
+   5,
+   8,
+   0,
+   0,
+   11,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "Queron Jenkins",
    "Bulls And Brews",
    1.98,
@@ -406,36 +421,6 @@
    3,
    2,
    1,
-   0,
-   0
-  ],
-  [
-   "Goel Adinoel",
-   "Goodlife",
-   1.92,
-   30,
-   4,
-   8,
-   0,
-   0,
-   10,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Jonathan Ling",
-   "Caps N Plaids",
-   1.91,
-   6,
-   0,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
    0,
    0
   ],
@@ -452,6 +437,21 @@
    1,
    1,
    1,
+   0
+  ],
+  [
+   "Jonathan Ling",
+   "Caps N Plaids",
+   1.91,
+   6,
+   0,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -562,14 +562,14 @@
   [
    "Pete Guerrieri",
    "3 Guys And A Girl",
-   1.79,
-   33,
+   1.8,
+   36,
    10,
-   8,
+   9,
    2,
    0,
    4,
-   2,
+   3,
    1,
    0,
    0
@@ -650,34 +650,34 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "3 Guys And A Girl",
-   1.67,
-   33,
-   7,
-   14,
-   0,
-   0,
-   8,
-   1,
-   1,
-   0,
-   1
-  ],
-  [
    "Chebo Goodlife",
    "Goodlife",
-   1.66,
-   21,
-   4,
-   6,
+   1.68,
+   24,
+   5,
+   7,
    1,
    0,
-   2,
+   3,
    1,
    1,
    0,
    0
+  ],
+  [
+   "Robin Guerrieri",
+   "3 Guys And A Girl",
+   1.68,
+   36,
+   7,
+   15,
+   0,
+   0,
+   8,
+   2,
+   1,
+   0,
+   1
   ],
   [
    "Andrew Bochetto",
@@ -847,10 +847,10 @@
   [
    "Hernandez Michael",
    "Goodlife",
-   1.32,
-   30,
-   3,
-   8,
+   1.34,
+   33,
+   4,
+   9,
    1,
    0,
    1,
@@ -933,14 +933,14 @@
   [
    "James Mitchell",
    "3 Guys And A Girl",
-   23.48,
-   44,
-   22,
+   23.25,
+   48,
+   24,
    8,
    0,
    0,
    4,
-   30
+   33
   ],
   [
    "Jeff Hunt",
@@ -1053,14 +1053,14 @@
   [
    "Erick Ramos",
    "Goodlife",
-   19.7,
-   40,
-   13,
-   2,
+   19.77,
+   44,
+   15,
+   3,
    0,
    0,
    0,
-   22
+   25
   ],
   [
    "Bill Fitzgerald",
@@ -1161,14 +1161,14 @@
   [
    "Robert Gare",
    "3 Guys And A Girl",
-   17.94,
-   44,
-   11,
+   18.01,
+   48,
+   12,
    1,
    0,
    0,
    0,
-   17
+   18
   ],
   [
    "Jonathan Ling",
@@ -1221,14 +1221,14 @@
   [
    "Goel Adinoel",
    "Goodlife",
-   17.36,
-   40,
-   10,
+   17.32,
+   44,
+   11,
    0,
    0,
    0,
    0,
-   12
+   14
   ],
   [
    "Patrick Reilly",
@@ -1255,27 +1255,27 @@
    8
   ],
   [
+   "Pete Guerrieri",
+   "3 Guys And A Girl",
+   17.05,
+   48,
+   6,
+   2,
+   0,
+   0,
+   3,
+   17
+  ],
+  [
    "Robin Guerrieri",
    "3 Guys And A Girl",
-   16.92,
-   44,
+   16.67,
+   48,
    6,
    3,
    0,
    0,
    0,
-   13
-  ],
-  [
-   "Pete Guerrieri",
-   "3 Guys And A Girl",
-   16.77,
-   44,
-   6,
-   2,
-   0,
-   0,
-   2,
    16
   ],
   [
@@ -1293,26 +1293,14 @@
   [
    "Hernandez Michael",
    "Goodlife",
-   16.29,
-   40,
+   16.44,
+   44,
    9,
    0,
    0,
    0,
    1,
    12
-  ],
-  [
-   "Chebo Goodlife",
-   "Goodlife",
-   16.24,
-   28,
-   3,
-   0,
-   0,
-   0,
-   0,
-   5
   ],
   [
    "Matthew Griffin",
@@ -1337,6 +1325,18 @@
    0,
    0,
    11
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   16.08,
+   32,
+   4,
+   0,
+   0,
+   0,
+   0,
+   7
   ],
   [
    "Jake Ference",
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-23T00:34:42Z"
+ "updated": "2026-12-23T07:23:00Z"
 }

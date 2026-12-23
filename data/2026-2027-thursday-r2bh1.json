@@ -6,8 +6,8 @@
  "standings": [
   [
    "The Nobodys",
-   81,
-   36
+   87,
+   43
   ],
   [
    "B And D",
@@ -36,8 +36,8 @@
   ],
   [
    "Dave N Buster",
-   59,
-   58
+   66,
+   64
   ],
   [
    "Tipped Out",
@@ -52,28 +52,28 @@
  ],
  "results": [
   [
-   "The Nobodys",
-   "Tipped Out",
-   "12/10/2026",
-   10,
-   11,
-   2
-  ],
-  [
-   "Dave N Buster",
-   "Not These Guys Again",
-   "12/10/2026",
-   10,
-   7,
-   6
-  ],
-  [
    "Not These Guys Again",
    "B And D",
    "12/17/2026",
    11,
    7,
    6
+  ],
+  [
+   "Dave N Buster",
+   "The Nobodys",
+   "12/22/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "The Nobodys",
+   "Dave N Buster",
+   "12/22/2026",
+   11,
+   6,
+   7
   ],
   [
    "B And D",
@@ -196,15 +196,15 @@
   [
    "Rowdy Woodworth",
    "The Nobodys",
-   2.28,
-   54,
-   20,
-   13,
+   2.24,
+   60,
+   23,
+   14,
    0,
    1,
-   20,
+   21,
    2,
-   4,
+   6,
    0,
    0
   ],
@@ -272,30 +272,15 @@
    "Colin Mousseau",
    "The Nobodys",
    1.94,
-   54,
-   13,
-   20,
+   60,
+   14,
+   23,
    0,
    0,
-   12,
+   14,
    4,
    1,
    2,
-   0
-  ],
-  [
-   "Dave DeCarlo",
-   "Dave N Buster",
-   1.9,
-   48,
-   6,
-   15,
-   1,
-   0,
-   10,
-   6,
-   4,
-   0,
    0
   ],
   [
@@ -314,6 +299,21 @@
    0
   ],
   [
+   "Dave DeCarlo",
+   "Dave N Buster",
+   1.86,
+   54,
+   7,
+   16,
+   1,
+   0,
+   12,
+   6,
+   4,
+   0,
+   0
+  ],
+  [
    "Peter Patall",
    "Not These Guys Again",
    1.84,
@@ -325,21 +325,6 @@
    2,
    0,
    2,
-   0,
-   0
-  ],
-  [
-   "Brian Pintagro",
-   "Dave N Buster",
-   1.82,
-   48,
-   15,
-   6,
-   4,
-   0,
-   6,
-   2,
-   1,
    0,
    0
   ],
@@ -370,6 +355,21 @@
    2,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Brian Pintagro",
+   "Dave N Buster",
+   1.79,
+   54,
+   16,
+   7,
+   4,
+   0,
+   8,
+   2,
+   1,
    0,
    0
   ],
@@ -600,14 +600,14 @@
   [
    "Rowdy Woodworth",
    "The Nobodys",
-   18.92,
-   63,
-   14,
+   19.0,
+   70,
+   15,
    4,
    0,
    0,
    0,
-   33
+   37
   ],
   [
    "Matt Cortese",
@@ -624,14 +624,14 @@
   [
    "Brian Pintagro",
    "Dave N Buster",
-   18.73,
-   56,
-   17,
+   18.79,
+   63,
+   18,
    2,
    0,
    0,
    0,
-   36
+   39
   ],
   [
    "Connor Fletcher",
@@ -648,14 +648,14 @@
   [
    "Colin Mousseau",
    "The Nobodys",
-   18.21,
-   63,
-   25,
-   1,
+   18.22,
+   70,
+   26,
+   2,
    0,
    0,
    0,
-   30
+   36
   ],
   [
    "Jon Green",
@@ -696,14 +696,14 @@
   [
    "Dave DeCarlo",
    "Dave N Buster",
-   16.92,
-   56,
-   8,
+   16.94,
+   63,
+   11,
    3,
    0,
    0,
    0,
-   16
+   17
   ],
   [
    "Peter Patall",
@@ -1535,5 +1535,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2026-12-23T00:35:52Z"
+ "updated": "2026-12-23T07:24:01Z"
 }

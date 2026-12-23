@@ -6,8 +6,8 @@
  "standings": [
   [
    "Pusc Paninis",
-   109,
-   41
+   119,
+   46
   ],
   [
    "Better Together",
@@ -25,34 +25,34 @@
    61
   ],
   [
+   "Big And Little",
+   98,
+   67
+  ],
+  [
    "Wags To Richs",
    98,
    67
   ],
   [
-   "Highmark Hitters",
-   89,
-   61
-  ],
-  [
-   "Big And Little",
-   89,
-   61
-  ],
-  [
    "Right There",
-   93,
-   72
+   103,
+   77
   ],
   [
-   "Ya Know What I Mean",
-   100,
-   80
+   "Highmark Hitters",
+   99,
+   81
   ],
   [
    "One Hole Away",
    98,
    82
+  ],
+  [
+   "Ya Know What I Mean",
+   106,
+   89
   ],
   [
    "BetR WallaceMaloney",
@@ -87,10 +87,10 @@
  ],
  "results": [
   [
-   "Pusc Paninis",
+   "One Hole Away",
    "BYE INCOMPLETE",
-   "12/15/2026",
-   12,
+   "12/16/2026",
+   15,
    15,
    0
   ],
@@ -103,28 +103,28 @@
    0
   ],
   [
-   "Ya Know What I Mean",
-   "BYE INCOMPLETE",
-   "12/16/2026",
-   13,
-   15,
-   0
+   "Right There",
+   "Highmark Hitters",
+   "12/22/2026",
+   7,
+   10,
+   5
   ],
   [
-   "One Hole Away",
-   "BYE INCOMPLETE",
-   "12/16/2026",
-   15,
-   15,
-   0
+   "Pusc Paninis",
+   "Highmark Hitters",
+   "12/22/2026",
+   8,
+   10,
+   5
   ],
   [
    "Big And Little",
-   "Dartaholicz",
-   "12/15/2026",
-   12,
-   13,
-   2
+   "Ya Know What I Mean",
+   "12/22/2026",
+   7,
+   9,
+   6
   ],
   [
    "Sprinkles On Top",
@@ -159,14 +159,6 @@
    8
   ],
   [
-   "Highmark Hitters",
-   "Better Together",
-   "12/17/2026",
-   3,
-   7,
-   8
-  ],
-  [
    "Pointless",
    "One Hole Away",
    "12/15/2026",
@@ -175,20 +167,28 @@
    8
   ],
   [
-   "Right There",
-   "Sprinkles On Top",
-   "12/15/2026",
-   12,
-   6,
-   9
-  ],
-  [
    "BetR WallaceMaloney",
    "Ya Know What I Mean",
    "12/15/2026",
    12,
    6,
    9
+  ],
+  [
+   "Ya Know What I Mean",
+   "Big And Little",
+   "12/22/2026",
+   7,
+   6,
+   9
+  ],
+  [
+   "Highmark Hitters",
+   "Pusc Paninis",
+   "12/22/2026",
+   8,
+   5,
+   10
   ],
   [
    "And Then There Was 2",
@@ -226,22 +226,22 @@
    [
     "Jamie Labbate",
     "Ya Know What I Mean",
-    2.5,
-    2.55
+    2.52,
+    2.57
    ],
    [
     "Grace Maracle",
     "Big And Little",
-    1.66,
-    1.7
+    1.7,
+    1.73
    ]
   ],
   "x": [
    [
     "Jamie Labbate",
     "Ya Know What I Mean",
-    21.74,
-    22.1
+    21.88,
+    22.2
    ],
    [
     "Kelli Nash",
@@ -276,15 +276,15 @@
   [
    "John Andolsek",
    "Pusc Paninis",
-   3.5,
-   54,
-   31,
-   10,
+   3.46,
+   60,
+   35,
+   11,
    5,
    0,
-   39,
+   45,
    13,
-   30,
+   32,
    1,
    8
   ],
@@ -304,21 +304,6 @@
    3
   ],
   [
-   "Tashawn Rucker",
-   "Big And Little",
-   3.25,
-   54,
-   29,
-   4,
-   8,
-   1,
-   49,
-   20,
-   28,
-   0,
-   2
-  ],
-  [
    "Dave Wallace",
    "BetR WallaceMaloney",
    3.23,
@@ -332,6 +317,21 @@
    24,
    0,
    4
+  ],
+  [
+   "Tashawn Rucker",
+   "Big And Little",
+   3.2,
+   60,
+   33,
+   4,
+   10,
+   1,
+   53,
+   23,
+   28,
+   0,
+   2
   ],
   [
    "Carlton Smith",
@@ -364,6 +364,21 @@
    1
   ],
   [
+   "Dan Freese",
+   "Right There",
+   2.88,
+   72,
+   28,
+   10,
+   6,
+   1,
+   40,
+   22,
+   20,
+   1,
+   6
+  ],
+  [
    "Brian Galletto",
    "One Hole Away",
    2.87,
@@ -379,47 +394,32 @@
    0
   ],
   [
-   "Dan Freese",
-   "Right There",
-   2.86,
-   66,
-   25,
-   9,
-   6,
-   1,
-   38,
-   20,
-   16,
-   0,
-   6
-  ],
-  [
    "Justin Burdett",
    "Highmark Hitters",
-   2.69,
-   60,
-   34,
+   2.68,
+   72,
+   39,
    7,
-   1,
+   3,
    0,
-   35,
-   17,
-   12,
+   41,
+   19,
+   13,
    0,
    0
   ],
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   2.55,
-   66,
-   28,
+   2.57,
+   72,
+   31,
    8,
-   5,
+   6,
    0,
-   40,
-   17,
-   12,
+   44,
+   20,
+   13,
    0,
    1
   ],
@@ -469,21 +469,6 @@
    0
   ],
   [
-   "Melissa Miles",
-   "Pusc Paninis",
-   2.2,
-   54,
-   20,
-   15,
-   2,
-   0,
-   22,
-   12,
-   3,
-   0,
-   0
-  ],
-  [
    "Michael Ryder",
    "And Then There Was 2",
    2.2,
@@ -510,6 +495,21 @@
    21,
    14,
    4,
+   0,
+   0
+  ],
+  [
+   "Melissa Miles",
+   "Pusc Paninis",
+   2.19,
+   60,
+   22,
+   17,
+   2,
+   0,
+   23,
+   13,
+   3,
    0,
    0
   ],
@@ -559,21 +559,6 @@
    1
   ],
   [
-   "Tyler CannonBailey",
-   "BYE INCOMPLETE",
-   1.96,
-   12,
-   2,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Robyn Ralston",
    "Sprinkles On Top",
    1.96,
@@ -589,17 +574,32 @@
    0
   ],
   [
-   "Ashley Gault",
-   "Right There",
-   1.93,
-   66,
-   17,
-   10,
+   "Tyler CannonBailey",
+   "BYE INCOMPLETE",
+   1.96,
+   12,
+   2,
+   2,
+   0,
+   0,
+   2,
    1,
    0,
-   25,
-   9,
-   3,
+   0,
+   0
+  ],
+  [
+   "Ashley Gault",
+   "Right There",
+   1.95,
+   72,
+   19,
+   11,
+   1,
+   0,
+   26,
+   10,
+   4,
    0,
    0
   ],
@@ -696,13 +696,13 @@
   [
    "Grace Maracle",
    "Big And Little",
-   1.7,
-   54,
-   9,
-   17,
+   1.73,
+   60,
+   10,
+   19,
    0,
    0,
-   12,
+   15,
    4,
    4,
    0,
@@ -754,6 +754,21 @@
    0
   ],
   [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   1.45,
+   72,
+   14,
+   24,
+   0,
+   0,
+   10,
+   8,
+   1,
+   0,
+   0
+  ],
+  [
    "James Shell",
    "Dartaholicz",
    1.45,
@@ -767,21 +782,6 @@
    4,
    0,
    1
-  ],
-  [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   1.45,
-   60,
-   14,
-   21,
-   0,
-   0,
-   8,
-   8,
-   0,
-   0,
-   0
   ],
   [
    "Julie DiGrazia",
@@ -809,6 +809,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Alana Stromquist",
+   "Ya Know What I Mean",
+   1.3,
+   6,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -860,26 +875,14 @@
   [
    "John Andolsek",
    "Pusc Paninis",
-   28.61,
-   63,
-   35,
-   62,
+   28.31,
+   70,
+   38,
+   64,
    0,
    0,
    3,
-   137
-  ],
-  [
-   "Tashawn Rucker",
-   "Big And Little",
-   28.17,
-   63,
-   32,
-   54,
-   0,
-   0,
-   1,
-   165
+   157
   ],
   [
    "Carlton Smith",
@@ -892,6 +895,18 @@
    0,
    5,
    53
+  ],
+  [
+   "Tashawn Rucker",
+   "Big And Little",
+   28.09,
+   70,
+   36,
+   59,
+   0,
+   0,
+   1,
+   181
   ],
   [
    "Chris Maloney",
@@ -920,14 +935,14 @@
   [
    "Justin Burdett",
    "Highmark Hitters",
-   25.05,
-   70,
-   31,
-   34,
+   25.25,
+   84,
+   36,
+   41,
    0,
    0,
    0,
-   167
+   202
   ],
   [
    "Dave Wallace",
@@ -944,14 +959,14 @@
   [
    "Dan Freese",
    "Right There",
-   24.85,
-   77,
-   32,
-   41,
+   24.8,
+   84,
+   35,
+   45,
    0,
    0,
    4,
-   142
+   158
   ],
   [
    "Tom Ralston",
@@ -980,14 +995,14 @@
   [
    "Jamie Labbate",
    "Ya Know What I Mean",
-   22.1,
-   77,
-   37,
-   26,
+   22.2,
+   84,
+   40,
+   30,
    0,
    0,
    0,
-   130
+   141
   ],
   [
    "Michael Ryder",
@@ -1028,14 +1043,14 @@
   [
    "Melissa Miles",
    "Pusc Paninis",
-   19.2,
-   63,
-   8,
+   19.29,
+   70,
    9,
+   11,
    0,
    0,
    1,
-   62
+   69
   ],
   [
    "Danae Diaz",
@@ -1112,14 +1127,14 @@
   [
    "Ashley Gault",
    "Right There",
-   16.72,
-   77,
-   12,
+   16.69,
+   84,
+   14,
    4,
    1,
    0,
    0,
-   53
+   55
   ],
   [
    "Brian Zicari",
@@ -1196,14 +1211,14 @@
   [
    "Grace Maracle",
    "Big And Little",
-   14.5,
-   63,
+   14.53,
+   70,
    4,
    2,
    0,
    0,
    0,
-   21
+   25
   ],
   [
    "Carol Bartell",
@@ -1230,18 +1245,6 @@
    4
   ],
   [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   13.68,
-   70,
-   7,
-   0,
-   0,
-   0,
-   0,
-   18
-  ],
-  [
    "Jametta Boston",
    "Dartaholicz",
    13.51,
@@ -1252,6 +1255,18 @@
    0,
    2,
    36
+  ],
+  [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   13.47,
+   84,
+   7,
+   0,
+   0,
+   0,
+   0,
+   19
   ],
   [
    "Jill Calvert",
@@ -1300,6 +1315,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Alana Stromquist",
+   "Ya Know What I Mean",
+   12.47,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
   ],
   [
    "Sylvan Hemingway",
@@ -2127,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-23T00:34:37Z"
+ "updated": "2026-12-23T07:22:56Z"
 }
