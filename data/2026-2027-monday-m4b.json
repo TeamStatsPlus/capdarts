@@ -192,22 +192,22 @@
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
-   ],
-   [
     "Alex Todisco",
     "Slow Mother Chuckers",
     1.68,
     1.76
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    1.58,
-    1.63
+    "Jason Sherman",
+    "The Shockers",
+    1.81,
+    1.89
+   ],
+   [
+    "Danny Zysman",
+    "The Shockers",
+    1.82,
+    1.87
    ]
   ],
   "x": [
@@ -1735,18 +1735,6 @@
    3
   ],
   [
-   "Dave Biedrzycki",
-   "Here 4 The Beer",
-   18.47,
-   44,
-   11,
-   1,
-   1,
-   0,
-   1,
-   17
-  ],
-  [
    "Randy Cook",
    "Money Shot",
    18.47,
@@ -1757,6 +1745,18 @@
    0,
    1,
    16
+  ],
+  [
+   "Dave Biedrzycki",
+   "Here 4 The Beer",
+   18.47,
+   44,
+   11,
+   1,
+   1,
+   0,
+   1,
+   17
   ],
   [
    "Scott Musial",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-23T15:52:15Z"
+ "updated": "2026-12-23T21:24:19Z"
 }

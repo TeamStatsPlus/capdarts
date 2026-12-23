@@ -589,21 +589,6 @@
    2
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
-   9,
-   8,
-   0,
-   0,
-   5,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Frank DiCesare",
    "Bullshots",
    1.83,
@@ -629,6 +614,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
    0,
    0,
    0
@@ -1587,6 +1587,18 @@
    20
   ],
   [
+   "Rick Nelson",
+   "Toasted Darts",
+   16.99,
+   40,
+   9,
+   0,
+   0,
+   0,
+   0,
+   12
+  ],
+  [
    "Juan Rosado",
    "Liquor Box",
    16.99,
@@ -1599,9 +1611,9 @@
    10
   ],
   [
-   "Rick Nelson",
-   "Toasted Darts",
-   16.99,
+   "Adam Northrup",
+   "Wrong Hole",
+   16.46,
    40,
    9,
    0,
@@ -1621,18 +1633,6 @@
    0,
    0,
    10
-  ],
-  [
-   "Adam Northrup",
-   "Wrong Hole",
-   16.46,
-   40,
-   9,
-   0,
-   0,
-   0,
-   0,
-   12
   ],
   [
    "Brian Lawler",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-23T15:53:22Z"
+ "updated": "2026-12-23T21:25:16Z"
 }
