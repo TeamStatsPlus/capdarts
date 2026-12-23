@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Stephen Popowych",
-   "ProjectileDysfncion",
-   1.77,
-   24,
-   9,
-   6,
-   1,
-   0,
-   2,
-   6,
-   0,
-   1,
-   0
-  ],
-  [
    "Grant Busler",
    "Cant Close",
    1.77,
@@ -399,6 +384,21 @@
    1,
    3,
    0,
+   0
+  ],
+  [
+   "Stephen Popowych",
+   "ProjectileDysfncion",
+   1.77,
+   24,
+   9,
+   6,
+   1,
+   0,
+   2,
+   6,
+   0,
+   1,
    0
   ],
   [
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Marcus ProjectileDysfncion",
-   "ProjectileDysfncion",
-   1.46,
-   3,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Brian Cassidy",
    "Emerald Society",
    1.46,
@@ -681,6 +666,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Marcus ProjectileDysfncion",
+   "ProjectileDysfncion",
+   1.46,
+   3,
+   0,
+   2,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -777,21 +777,6 @@
    0
   ],
   [
-   "Paul Double Deuces",
-   "Double Deuces",
-   1.38,
-   6,
-   1,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Tyler Campbell",
    "Throwgasms",
    1.38,
@@ -803,6 +788,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Paul Double Deuces",
+   "Double Deuces",
+   1.38,
+   6,
+   1,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Josh Ward",
-   "Squeekertips",
-   1.28,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.28,
@@ -970,6 +955,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Josh Ward",
+   "Squeekertips",
+   1.28,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jason Post",
@@ -1421,18 +1421,6 @@
    17
   ],
   [
-   "Rachel Popowych",
-   "ProjectileDysfncion",
-   18.54,
-   36,
-   15,
-   2,
-   0,
-   0,
-   0,
-   23
-  ],
-  [
    "Corey Hartung",
    "The Limp Wristers",
    18.54,
@@ -1443,6 +1431,18 @@
    0,
    0,
    26
+  ],
+  [
+   "Rachel Popowych",
+   "ProjectileDysfncion",
+   18.54,
+   36,
+   15,
+   2,
+   0,
+   0,
+   0,
+   23
   ],
   [
    "Taylor Koffenberger",
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-22T19:28:58Z"
+ "updated": "2026-12-23T00:35:24Z"
 }

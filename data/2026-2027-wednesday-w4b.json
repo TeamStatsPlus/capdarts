@@ -605,21 +605,6 @@
    0
   ],
   [
-   "Tom Clonch",
-   "Almost There",
-   1.67,
-   27,
-   8,
-   3,
-   0,
-   0,
-   4,
-   1,
-   0,
-   1,
-   1
-  ],
-  [
    "Jim Gates",
    "Gameday",
    1.67,
@@ -633,6 +618,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Tom Clonch",
+   "Almost There",
+   1.67,
+   27,
+   8,
+   3,
+   0,
+   0,
+   4,
+   1,
+   0,
+   1,
+   1
   ],
   [
    "Pete Guerrieri",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-22T19:28:51Z"
+ "updated": "2026-12-23T00:35:17Z"
 }

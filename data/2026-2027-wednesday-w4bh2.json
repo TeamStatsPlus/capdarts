@@ -529,36 +529,6 @@
    0
   ],
   [
-   "Jim Iorio",
-   "Average Joes",
-   1.84,
-   27,
-   6,
-   9,
-   1,
-   0,
-   6,
-   4,
-   3,
-   0,
-   0
-  ],
-  [
-   "Steve Gonzalez",
-   "ReDarted",
-   1.84,
-   27,
-   7,
-   6,
-   2,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Robert Macomber",
    "Ask Bobby",
    1.84,
@@ -589,17 +559,32 @@
    2
   ],
   [
-   "Frank DiCesare",
-   "Bullshots",
-   1.83,
-   33,
-   12,
-   10,
-   0,
-   0,
-   7,
+   "Jim Iorio",
+   "Average Joes",
+   1.84,
+   27,
+   6,
+   9,
    1,
+   0,
+   6,
+   4,
    3,
+   0,
+   0
+  ],
+  [
+   "Steve Gonzalez",
+   "ReDarted",
+   1.84,
+   27,
+   7,
+   6,
+   2,
+   0,
+   6,
+   2,
+   0,
    0,
    0
   ],
@@ -630,6 +615,21 @@
    5,
    2,
    0,
+   0,
+   0
+  ],
+  [
+   "Frank DiCesare",
+   "Bullshots",
+   1.83,
+   33,
+   12,
+   10,
+   0,
+   0,
+   7,
+   1,
+   3,
    0,
    0
   ],
@@ -679,21 +679,6 @@
    0
   ],
   [
-   "Aaron Meeks",
-   "Bullshots",
-   1.76,
-   33,
-   12,
-   8,
-   1,
-   0,
-   7,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Courtney Armstrong",
    "Rizm With The Tizm",
    1.76,
@@ -737,6 +722,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Aaron Meeks",
+   "Bullshots",
+   1.76,
+   33,
+   12,
+   8,
+   1,
+   0,
+   7,
+   5,
+   1,
+   0,
+   0
   ],
   [
    "Joe Arrajj",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-22T19:29:04Z"
+ "updated": "2026-12-23T00:35:30Z"
 }

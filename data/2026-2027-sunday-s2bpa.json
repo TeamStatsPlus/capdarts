@@ -693,18 +693,6 @@
    104
   ],
   [
-   "Dave Wallace",
-   "Ghost Bear",
-   24.72,
-   77,
-   18,
-   20,
-   0,
-   1,
-   5,
-   118
-  ],
-  [
    "Cory Humphries",
    "Water Off",
    24.72,
@@ -715,6 +703,18 @@
    0,
    5,
    112
+  ],
+  [
+   "Dave Wallace",
+   "Ghost Bear",
+   24.72,
+   77,
+   18,
+   20,
+   0,
+   1,
+   5,
+   118
   ],
   [
    "Erika Mardo",
@@ -1539,11 +1539,17 @@
    "address": "2515 Mt Read Blvd, Rochester, NY 14615"
   },
   {
+   "name": "Parlays Inn",
+   "machines": 3,
+   "phone": "",
+   "address": "250 Monroe Ave, Rochester, NY 14610"
+  },
+  {
    "name": "Pourin Joy",
    "machines": 2,
    "phone": "585-204-0473",
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-22T19:27:36Z"
+ "updated": "2026-12-23T00:33:56Z"
 }

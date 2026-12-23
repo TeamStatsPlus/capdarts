@@ -205,16 +205,16 @@
  "improved": {
   "c": [
    [
-    "Sean Crowell",
-    "The Dartbags",
-    2.08,
-    2.12
-   ],
-   [
     "Dustin Nelson",
     "TWINS",
     1.7,
     1.74
+   ],
+   [
+    "Sean Crowell",
+    "The Dartbags",
+    2.08,
+    2.12
    ],
    [
     "Ken Azzarello",
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.19,
-   54,
-   15,
-   12,
-   0,
-   0,
-   9,
-   9,
-   8,
-   0,
-   2
-  ],
-  [
    "Claude Yeoumas",
    "Brothas",
    2.19,
@@ -349,6 +334,21 @@
    4,
    0,
    0
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.19,
+   54,
+   15,
+   12,
+   0,
+   0,
+   9,
+   9,
+   8,
+   0,
+   2
   ],
   [
    "Kenny Williams",
@@ -929,18 +929,6 @@
    45
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   19.22,
-   63,
-   13,
-   6,
-   0,
-   0,
-   0,
-   42
-  ],
-  [
    "TJ Vay",
    "Tintins",
    19.22,
@@ -951,6 +939,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   19.22,
+   63,
+   13,
+   6,
+   0,
+   0,
+   0,
+   42
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-22T19:27:30Z"
+ "updated": "2026-12-23T00:33:50Z"
 }

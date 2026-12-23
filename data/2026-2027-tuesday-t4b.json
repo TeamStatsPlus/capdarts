@@ -425,21 +425,6 @@
    0
   ],
   [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   1.91,
-   36,
-   11,
-   15,
-   0,
-   0,
-   16,
-   1,
-   1,
-   1,
-   0
-  ],
-  [
    "Jonathan Ling",
    "Caps N Plaids",
    1.91,
@@ -452,6 +437,21 @@
    1,
    0,
    0,
+   0
+  ],
+  [
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   1.91,
+   36,
+   11,
+   15,
+   0,
+   0,
+   16,
+   1,
+   1,
+   1,
    0
   ],
   [
@@ -605,21 +605,6 @@
    0
   ],
   [
-   "Chris Philbin",
-   "Dirty O Boys",
-   1.71,
-   36,
-   8,
-   9,
-   0,
-   0,
-   6,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Darrin Costantini",
    "Bad Boys",
    1.71,
@@ -631,6 +616,21 @@
    1,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Chris Philbin",
+   "Dirty O Boys",
+   1.71,
+   36,
+   8,
+   9,
+   0,
+   0,
+   6,
+   5,
+   1,
    0,
    0
   ],
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-22T19:28:18Z"
+ "updated": "2026-12-23T00:34:42Z"
 }
