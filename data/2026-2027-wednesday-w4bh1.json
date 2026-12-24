@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Stephen Popowych",
-    "ProjectileDysfncion",
-    1.71,
-    1.77
+    "Jason Post",
+    "Struggle Bus",
+    1.22,
+    1.28
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "Stephen Popowych",
-   "ProjectileDysfncion",
-   1.77,
-   24,
-   9,
-   6,
-   1,
-   0,
-   2,
-   6,
-   0,
-   1,
-   0
-  ],
-  [
    "Grant Busler",
    "Cant Close",
    1.77,
@@ -399,6 +384,21 @@
    1,
    3,
    0,
+   0
+  ],
+  [
+   "Stephen Popowych",
+   "ProjectileDysfncion",
+   1.77,
+   24,
+   9,
+   6,
+   1,
+   0,
+   2,
+   6,
+   0,
+   1,
    0
   ],
   [
@@ -552,21 +552,6 @@
    0
   ],
   [
-   "John Brennan",
-   "Emerald Society",
-   1.54,
-   33,
-   8,
-   11,
-   0,
-   0,
-   5,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Danielle Henry",
    "The Limp Wristers",
    1.54,
@@ -579,6 +564,21 @@
    2,
    0,
    2,
+   0
+  ],
+  [
+   "John Brennan",
+   "Emerald Society",
+   1.54,
+   33,
+   8,
+   11,
+   0,
+   0,
+   5,
+   1,
+   1,
+   0,
    0
   ],
   [
@@ -657,6 +657,21 @@
    0
   ],
   [
+   "Brian Cassidy",
+   "Emerald Society",
+   1.46,
+   15,
+   4,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Marcus ProjectileDysfncion",
    "ProjectileDysfncion",
    1.46,
@@ -672,12 +687,12 @@
    0
   ],
   [
-   "Brian Cassidy",
-   "Emerald Society",
-   1.46,
-   15,
-   4,
-   2,
+   "Golden Showr Squeekertips",
+   "Squeekertips",
+   1.44,
+   3,
+   1,
+   1,
    0,
    0,
    1,
@@ -696,21 +711,6 @@
    0,
    0,
    7,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Golden Showr Squeekertips",
-   "Squeekertips",
-   1.44,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -777,21 +777,6 @@
    0
   ],
   [
-   "Paul Double Deuces",
-   "Double Deuces",
-   1.38,
-   6,
-   1,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ],
-  [
    "Tyler Campbell",
    "Throwgasms",
    1.38,
@@ -803,6 +788,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Paul Double Deuces",
+   "Double Deuces",
+   1.38,
+   6,
+   1,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0
   ],
@@ -867,21 +867,6 @@
    0
   ],
   [
-   "Geoff Milunich",
-   "Tips Dont Lie",
-   1.33,
-   24,
-   9,
-   4,
-   1,
-   0,
-   3,
-   0,
-   1,
-   1,
-   0
-  ],
-  [
    "Sammy Boy Closer To Zero",
    "Closer To Zero",
    1.33,
@@ -894,6 +879,21 @@
    0,
    0,
    0,
+   0
+  ],
+  [
+   "Geoff Milunich",
+   "Tips Dont Lie",
+   1.33,
+   24,
+   9,
+   4,
+   1,
+   0,
+   3,
+   0,
+   1,
+   1,
    0
   ],
   [
@@ -1137,21 +1137,6 @@
    0
   ],
   [
-   "Sylvan Hemingway",
-   "Squeekertips",
-   1.06,
-   21,
-   2,
-   2,
-   0,
-   0,
-   2,
-   0,
-   1,
-   1,
-   0
-  ],
-  [
    "Ashley McLaughlin",
    "Throwgasms",
    1.06,
@@ -1179,6 +1164,21 @@
    0,
    0,
    0,
+   0
+  ],
+  [
+   "Sylvan Hemingway",
+   "Squeekertips",
+   1.06,
+   21,
+   2,
+   2,
+   0,
+   0,
+   2,
+   0,
+   1,
+   1,
    0
   ],
   [
@@ -1853,8 +1853,8 @@
    7
   ],
   [
-   "Mark Pelcher",
-   "Emerald Society",
+   "Tyler Campbell",
+   "Throwgasms",
    14.15,
    4,
    0,
@@ -1865,8 +1865,8 @@
    1
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
+   "Mark Pelcher",
+   "Emerald Society",
    14.15,
    4,
    0,
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-24T17:50:52Z"
+ "updated": "2026-12-24T23:05:40Z"
 }

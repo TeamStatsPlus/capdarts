@@ -140,16 +140,16 @@
     13.2
    ],
    [
-    "Debbie Lillie",
-    "Lady And The Tramps",
-    14.14,
-    14.39
-   ],
-   [
     "Scott Etter",
     "Thunderbuddies",
     24.02,
     24.27
+   ],
+   [
+    "Debbie Lillie",
+    "Lady And The Tramps",
+    14.14,
+    14.39
    ]
   ]
  },
@@ -260,6 +260,21 @@
    0
   ],
   [
+   "Rick Ernst",
+   "Gettin Looped",
+   1.89,
+   36,
+   13,
+   4,
+   2,
+   0,
+   4,
+   6,
+   1,
+   0,
+   0
+  ],
+  [
    "Brad Wight",
    "Thunderbuddies",
    1.89,
@@ -285,21 +300,6 @@
    0,
    5,
    5,
-   1,
-   0,
-   0
-  ],
-  [
-   "Rick Ernst",
-   "Gettin Looped",
-   1.89,
-   36,
-   13,
-   4,
-   2,
-   0,
-   4,
-   6,
    1,
    0,
    0
@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Casey Birch",
    "The Critters",
    1.45,
@@ -555,21 +570,6 @@
    0,
    1,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -650,6 +650,21 @@
    0
   ],
   [
+   "Sue Fuhry",
+   "4 Of Clubs",
+   1.32,
+   36,
+   5,
+   13,
+   0,
+   0,
+   3,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Edward Gschrey",
    "Team Name",
    1.32,
@@ -676,21 +691,6 @@
    0,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Sue Fuhry",
-   "4 Of Clubs",
-   1.32,
-   36,
-   5,
-   13,
-   0,
-   0,
-   3,
-   2,
-   1,
    0,
    0
   ],
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-24T17:50:23Z"
+ "updated": "2026-12-24T23:05:08Z"
 }

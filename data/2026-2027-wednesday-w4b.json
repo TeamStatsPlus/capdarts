@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Mike Ribis",
-    "Gameday",
-    1.92,
-    1.97
-   ],
-   [
     "Dennis Obrien",
     "Almost There",
     1.43,
     1.48
+   ],
+   [
+    "Mike Ribis",
+    "Gameday",
+    1.92,
+    1.97
    ],
    [
     "Brent Ayers",
@@ -134,16 +134,16 @@
   ],
   "x": [
    [
-    "Matt Horst",
-    "FTO",
-    17.33,
-    18.0
-   ],
-   [
     "Tom Armstrong",
     "Yearoff",
     20.59,
     21.26
+   ],
+   [
+    "Matt Horst",
+    "FTO",
+    17.33,
+    18.0
    ],
    [
     "Peter Guerrieri",
@@ -380,21 +380,6 @@
    0
   ],
   [
-   "Tom Barnard",
-   "Tip Deep",
-   2.07,
-   27,
-   2,
-   15,
-   1,
-   0,
-   9,
-   0,
-   2,
-   0,
-   0
-  ],
-  [
    "Lou Dawg",
    "Anotha One",
    2.07,
@@ -406,6 +391,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Tom Barnard",
+   "Tip Deep",
+   2.07,
+   27,
+   2,
+   15,
+   1,
+   0,
+   9,
+   0,
+   2,
    0,
    0
   ],
@@ -590,21 +590,6 @@
    0
   ],
   [
-   "Tom Clonch",
-   "Almost There",
-   1.69,
-   30,
-   8,
-   4,
-   0,
-   0,
-   5,
-   1,
-   0,
-   1,
-   1
-  ],
-  [
    "Robin Guerrieri",
    "Gameday",
    1.69,
@@ -618,6 +603,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Tom Clonch",
+   "Almost There",
+   1.69,
+   30,
+   8,
+   4,
+   0,
+   0,
+   5,
+   1,
+   0,
+   1,
+   1
   ],
   [
    "Jim Gates",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-24T17:50:46Z"
+ "updated": "2026-12-24T23:05:33Z"
 }

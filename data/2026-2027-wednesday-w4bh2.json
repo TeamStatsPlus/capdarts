@@ -529,21 +529,6 @@
    0
   ],
   [
-   "Brian Keefe",
-   "Average Joes",
-   1.84,
-   24,
-   9,
-   7,
-   0,
-   0,
-   6,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Steve Gonzalez",
    "ReDarted",
    1.84,
@@ -589,17 +574,17 @@
    2
   ],
   [
-   "Matthew Griffith",
-   "Rizm With The Tizm",
-   1.83,
-   30,
+   "Brian Keefe",
+   "Average Joes",
+   1.84,
+   24,
    9,
-   8,
+   7,
    0,
    0,
-   5,
+   6,
    2,
-   0,
+   1,
    0,
    0
   ],
@@ -629,6 +614,21 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matthew Griffith",
+   "Rizm With The Tizm",
+   1.83,
+   30,
+   9,
+   8,
+   0,
+   0,
+   5,
+   2,
    0,
    0,
    0
@@ -1479,18 +1479,6 @@
    15
   ],
   [
-   "Jason Gould",
-   "Average Joes",
-   17.77,
-   36,
-   9,
-   1,
-   0,
-   0,
-   0,
-   16
-  ],
-  [
    "Thomas Macomber",
    "Ask Bobby",
    17.77,
@@ -1501,6 +1489,18 @@
    0,
    1,
    13
+  ],
+  [
+   "Jason Gould",
+   "Average Joes",
+   17.77,
+   36,
+   9,
+   1,
+   0,
+   0,
+   0,
+   16
   ],
   [
    "Dan Hall",
@@ -1539,18 +1539,6 @@
    15
   ],
   [
-   "Joe Arrajj",
-   "Ask Bobby",
-   17.24,
-   32,
-   4,
-   0,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
    "Matthew Griffith",
    "Rizm With The Tizm",
    17.24,
@@ -1561,6 +1549,18 @@
    0,
    0,
    16
+  ],
+  [
+   "Joe Arrajj",
+   "Ask Bobby",
+   17.24,
+   32,
+   4,
+   0,
+   0,
+   0,
+   0,
+   14
   ],
   [
    "Justin Gould",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-24T17:50:57Z"
+ "updated": "2026-12-24T23:05:45Z"
 }
