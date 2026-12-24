@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Claude Yeoumas",
-   "Brothas",
-   2.19,
-   66,
-   19,
-   17,
-   1,
-   1,
-   18,
-   13,
-   4,
-   0,
-   0
-  ],
-  [
    "Steve Bauman",
    "Docs Crew",
    2.19,
@@ -349,6 +334,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Claude Yeoumas",
+   "Brothas",
+   2.19,
+   66,
+   19,
+   17,
+   1,
+   1,
+   18,
+   13,
+   4,
+   0,
+   0
   ],
   [
    "Kenny Williams",
@@ -929,18 +929,6 @@
    45
   ],
   [
-   "TJ Vay",
-   "Tintins",
-   19.22,
-   35,
-   6,
-   4,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Adam Martinez",
    "Talk Darty To Me",
    19.22,
@@ -951,6 +939,18 @@
    0,
    0,
    42
+  ],
+  [
+   "TJ Vay",
+   "Tintins",
+   19.22,
+   35,
+   6,
+   4,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-23T21:23:54Z"
+ "updated": "2026-12-24T02:44:46Z"
 }

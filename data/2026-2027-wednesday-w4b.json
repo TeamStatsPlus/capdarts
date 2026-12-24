@@ -11,8 +11,8 @@
   ],
   [
    "Tip Deep",
-   74,
-   43
+   83,
+   47
   ],
   [
    "Gameday",
@@ -26,8 +26,8 @@
   ],
   [
    "Almost There",
-   54,
-   76
+   58,
+   85
   ],
   [
    "BullsHitters",
@@ -47,16 +47,24 @@
  ],
  "results": [
   [
-   "Gameday",
-   "Anotha One",
+   "FTO",
+   "BullsHitters",
    "12/16/2026",
    11,
    9,
    4
   ],
   [
-   "FTO",
-   "BullsHitters",
+   "Tip Deep",
+   "Almost There",
+   "12/23/2026",
+   5,
+   9,
+   4
+  ],
+  [
+   "Gameday",
+   "Anotha One",
    "12/16/2026",
    11,
    9,
@@ -69,14 +77,6 @@
    11,
    9,
    4
-  ],
-  [
-   "Tip Deep",
-   "OGs",
-   "12/16/2026",
-   11,
-   8,
-   5
   ],
   [
    "OGs",
@@ -88,9 +88,9 @@
   ],
   [
    "Almost There",
-   "Yearoff",
-   "12/16/2026",
-   11,
+   "Tip Deep",
+   "12/23/2026",
+   5,
    4,
    9
   ],
@@ -116,8 +116,8 @@
    [
     "Dennis Obrien",
     "Almost There",
-    1.4,
-    1.46
+    1.43,
+    1.48
    ],
    [
     "Mike Ribis",
@@ -215,6 +215,21 @@
    0
   ],
   [
+   "Jason Stitt",
+   "Tip Deep",
+   2.4,
+   30,
+   16,
+   9,
+   2,
+   0,
+   13,
+   0,
+   6,
+   0,
+   0
+  ],
+  [
    "Tom Armstrong",
    "Yearoff",
    2.39,
@@ -226,21 +241,6 @@
    7,
    5,
    3,
-   0,
-   0
-  ],
-  [
-   "Jason Stitt",
-   "Tip Deep",
-   2.39,
-   27,
-   15,
-   8,
-   2,
-   0,
-   12,
-   0,
-   5,
    0,
    0
   ],
@@ -305,6 +305,21 @@
    0
   ],
   [
+   "Mark Pomponio",
+   "Almost There",
+   2.19,
+   33,
+   9,
+   9,
+   0,
+   0,
+   10,
+   6,
+   2,
+   1,
+   0
+  ],
+  [
    "Josh Putney",
    "Yearoff",
    2.17,
@@ -320,34 +335,19 @@
    0
   ],
   [
-   "Mark Pomponio",
-   "Almost There",
-   2.17,
-   30,
-   9,
-   8,
-   0,
-   0,
-   9,
-   6,
-   2,
-   1,
-   0
-  ],
-  [
    "Paul Lane",
    "Tip Deep",
-   2.13,
-   27,
-   14,
+   2.12,
+   30,
+   16,
    5,
    1,
    0,
-   7,
+   8,
    3,
    1,
    0,
-   0
+   1
   ],
   [
    "Dean Nicosia",
@@ -380,6 +380,21 @@
    0
   ],
   [
+   "Tom Barnard",
+   "Tip Deep",
+   2.07,
+   27,
+   2,
+   15,
+   1,
+   0,
+   9,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
    "Lou Dawg",
    "Anotha One",
    2.07,
@@ -391,21 +406,6 @@
    0,
    0,
    0,
-   0,
-   0
-  ],
-  [
-   "Tom Barnard",
-   "Tip Deep",
-   2.05,
-   24,
-   2,
-   12,
-   1,
-   0,
-   9,
-   0,
-   1,
    0,
    0
   ],
@@ -590,6 +590,21 @@
    0
   ],
   [
+   "Tom Clonch",
+   "Almost There",
+   1.69,
+   30,
+   8,
+   4,
+   0,
+   0,
+   5,
+   1,
+   0,
+   1,
+   1
+  ],
+  [
    "Robin Guerrieri",
    "Gameday",
    1.69,
@@ -603,21 +618,6 @@
    0,
    0,
    0
-  ],
-  [
-   "Tom Clonch",
-   "Almost There",
-   1.67,
-   27,
-   8,
-   3,
-   0,
-   0,
-   4,
-   1,
-   0,
-   1,
-   1
   ],
   [
    "Jim Gates",
@@ -667,14 +667,14 @@
   [
    "David Gagliano",
    "Tip Deep",
-   1.59,
-   24,
-   3,
+   1.6,
+   27,
+   4,
    12,
    0,
    0,
+   5,
    4,
-   3,
    1,
    0,
    0
@@ -695,6 +695,21 @@
    0
   ],
   [
+   "Dennis Obrien",
+   "Almost There",
+   1.48,
+   33,
+   6,
+   8,
+   0,
+   0,
+   3,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
    "Kyle Foelsch",
    "Yearoff",
    1.47,
@@ -706,21 +721,6 @@
    4,
    1,
    1,
-   0,
-   0
-  ],
-  [
-   "Dennis Obrien",
-   "Almost There",
-   1.46,
-   30,
-   4,
-   8,
-   0,
-   0,
-   3,
-   5,
-   2,
    0,
    0
   ],
@@ -770,6 +770,21 @@
    0
   ],
   [
+   "Dennis Manning",
+   "Almost There",
+   1.34,
+   27,
+   2,
+   3,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Evan Mulvehil",
    "Anotha One",
    1.33,
@@ -781,21 +796,6 @@
    7,
    1,
    1,
-   0,
-   0
-  ],
-  [
-   "Dennis Manning",
-   "Almost There",
-   1.32,
-   24,
-   2,
-   3,
-   0,
-   0,
-   5,
-   0,
-   0,
    0,
    0
   ],
@@ -894,14 +894,14 @@
   [
    "Jason Stitt",
    "Tip Deep",
-   22.36,
-   36,
-   11,
-   2,
+   22.57,
+   40,
+   13,
+   3,
    0,
    0,
    0,
-   30
+   34
   ],
   [
    "Brian Henner",
@@ -940,18 +940,6 @@
    26
   ],
   [
-   "Paul Lane",
-   "Tip Deep",
-   20.76,
-   36,
-   10,
-   2,
-   0,
-   0,
-   0,
-   22
-  ],
-  [
    "Jason Ehmann",
    "Anotha One",
    20.72,
@@ -964,16 +952,16 @@
    26
   ],
   [
-   "Mark Pomponio",
-   "Almost There",
-   20.15,
+   "Paul Lane",
+   "Tip Deep",
+   20.7,
    40,
-   17,
+   11,
+   4,
    0,
    0,
    0,
-   0,
-   28
+   22
   ],
   [
    "Mike Ribis",
@@ -986,6 +974,18 @@
    0,
    1,
    33
+  ],
+  [
+   "Mark Pomponio",
+   "Almost There",
+   19.92,
+   44,
+   17,
+   0,
+   0,
+   0,
+   0,
+   30
   ],
   [
    "Tom Clark",
@@ -1038,14 +1038,14 @@
   [
    "Tom Clonch",
    "Almost There",
-   18.46,
-   36,
-   9,
+   18.45,
+   40,
+   10,
    1,
    0,
    0,
    0,
-   17
+   19
   ],
   [
    "Mike Kelly",
@@ -1098,14 +1098,14 @@
   [
    "Tom Barnard",
    "Tip Deep",
-   17.77,
-   32,
+   17.61,
+   36,
    10,
    1,
    0,
    0,
    0,
-   8
+   10
   ],
   [
    "Donovan Caraballo",
@@ -1216,6 +1216,18 @@
    16
   ],
   [
+   "David Gagliano",
+   "Tip Deep",
+   16.25,
+   36,
+   7,
+   0,
+   0,
+   0,
+   0,
+   8
+  ],
+  [
    "Jake Calabrese",
    "OGs",
    16.08,
@@ -1226,18 +1238,6 @@
    0,
    0,
    6
-  ],
-  [
-   "David Gagliano",
-   "Tip Deep",
-   16.06,
-   32,
-   5,
-   0,
-   0,
-   0,
-   0,
-   8
   ],
   [
    "Brian Kea",
@@ -1264,6 +1264,18 @@
    8
   ],
   [
+   "Dennis Manning",
+   "Almost There",
+   15.36,
+   36,
+   2,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
    "Matt Shapiro",
    "FTO",
    15.32,
@@ -1276,16 +1288,16 @@
    3
   ],
   [
-   "Dennis Manning",
+   "Dennis Obrien",
    "Almost There",
-   15.26,
-   32,
-   1,
+   15.08,
+   44,
+   3,
    0,
    0,
    0,
    0,
-   2
+   5
   ],
   [
    "Evan Mulvehil",
@@ -1310,18 +1322,6 @@
    0,
    0,
    8
-  ],
-  [
-   "Dennis Obrien",
-   "Almost There",
-   14.9,
-   40,
-   3,
-   0,
-   0,
-   0,
-   0,
-   5
   ],
   [
    "Mike Toma",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-23T21:25:04Z"
+ "updated": "2026-12-24T02:45:49Z"
 }

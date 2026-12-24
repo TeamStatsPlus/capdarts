@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Marcus ProjectileDysfncion",
-   "ProjectileDysfncion",
-   1.46,
-   3,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Brian Cassidy",
    "Emerald Society",
    1.46,
@@ -681,6 +666,21 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Marcus ProjectileDysfncion",
+   "ProjectileDysfncion",
+   1.46,
+   3,
+   0,
+   2,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -837,21 +837,6 @@
    0
   ],
   [
-   "Rob Byrd",
-   "Closer To Zero",
-   1.34,
-   27,
-   6,
-   8,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Nancy Miller",
    "3some Plus 1",
    1.34,
@@ -863,6 +848,21 @@
    4,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Byrd",
+   "Closer To Zero",
+   1.34,
+   27,
+   6,
+   8,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-23T21:25:10Z"
+ "updated": "2026-12-24T02:45:55Z"
 }

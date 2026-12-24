@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T21:25:42Z",
+ "updated": "2026-12-24T02:46:24Z",
  "standings": [
   [
    "No Clue",
-   93,
-   57
-  ],
-  [
-   "Scotts On The Rocks",
-   85,
-   65
+   102,
+   63
   ],
   [
    "Draw Two",
-   68,
-   52
+   76,
+   59
+  ],
+  [
+   "Scotts On The Rocks",
+   91,
+   74
   ],
   [
    "DoubleIn StumbleOut",
@@ -43,8 +43,8 @@
   ],
   [
    "Throwing Shade",
-   75,
-   75
+   82,
+   83
   ],
   [
    "Wags To Richs",
@@ -74,28 +74,12 @@
  ],
  "results": [
   [
-   "Draw Two",
-   "Never Trust A Dart",
-   "12/10/2026",
-   10,
-   13,
-   2
-  ],
-  [
    "Throw Bros",
    "TakingNamesTakingAim",
    "12/16/2026",
    11,
    11,
    4
-  ],
-  [
-   "Scotts On The Rocks",
-   "Tag Team Tami",
-   "12/17/2026",
-   11,
-   10,
-   5
   ],
   [
    "Never Trust A Dart",
@@ -115,24 +99,24 @@
   ],
   [
    "No Clue",
-   "Dart Bags T",
-   "12/17/2026",
-   11,
+   "Scotts On The Rocks",
+   "12/23/2026",
+   10,
    9,
    6
-  ],
-  [
-   "Throwing Shade",
-   "Wags To Richs",
-   "12/10/2026",
-   10,
-   8,
-   7
   ],
   [
    "Wags To Richs",
    "Retreat",
    "12/17/2026",
+   11,
+   8,
+   7
+  ],
+  [
+   "Draw Two",
+   "Throwing Shade",
+   "12/23/2026",
    11,
    8,
    7
@@ -146,10 +130,26 @@
    8
   ],
   [
+   "Throwing Shade",
+   "Draw Two",
+   "12/23/2026",
+   11,
+   7,
+   8
+  ],
+  [
    "Dart Bags T",
    "No Clue",
    "12/17/2026",
    11,
+   6,
+   9
+  ],
+  [
+   "Scotts On The Rocks",
+   "No Clue",
+   "12/23/2026",
+   10,
    6,
    9
   ],
@@ -310,17 +310,17 @@
   [
    "Andy Georgetti",
    "No Clue",
-   2.85,
-   60,
-   28,
-   16,
-   3,
+   2.87,
+   66,
+   31,
+   17,
+   4,
    0,
-   30,
-   21,
+   34,
+   22,
    14,
    0,
-   2
+   3
   ],
   [
    "Sean Liddle",
@@ -340,29 +340,29 @@
   [
    "Scott Etter",
    "Scotts On The Rocks",
-   2.73,
-   60,
-   24,
-   10,
+   2.74,
+   66,
+   25,
+   11,
    3,
    0,
-   38,
+   40,
    17,
-   10,
+   13,
    2,
    4
   ],
   [
    "Kevin DeHollander",
    "Draw Two",
-   2.72,
-   48,
-   27,
+   2.7,
+   54,
+   29,
+   3,
    1,
    1,
-   1,
-   27,
-   10,
+   32,
+   11,
    13,
    0,
    0
@@ -371,14 +371,14 @@
    "Mike Georgetti",
    "No Clue",
    2.68,
-   60,
-   25,
-   15,
+   66,
+   27,
+   17,
+   2,
    1,
-   0,
-   29,
+   31,
    13,
-   8,
+   11,
    2,
    0
   ],
@@ -398,21 +398,6 @@
    2
   ],
   [
-   "Daniel Purpura",
-   "Retreat",
-   2.66,
-   60,
-   21,
-   6,
-   1,
-   0,
-   37,
-   17,
-   7,
-   0,
-   1
-  ],
-  [
    "Anthony Kelly",
    "Throw Bros",
    2.66,
@@ -426,6 +411,21 @@
    4,
    1,
    2
+  ],
+  [
+   "Daniel Purpura",
+   "Retreat",
+   2.66,
+   60,
+   21,
+   6,
+   1,
+   0,
+   37,
+   17,
+   7,
+   0,
+   1
   ],
   [
    "Erica Wall",
@@ -475,15 +475,15 @@
   [
    "Shawn Bentley",
    "Throwing Shade",
-   2.58,
-   60,
-   24,
-   12,
+   2.55,
+   66,
+   25,
+   13,
    4,
    1,
-   36,
+   39,
    14,
-   15,
+   16,
    0,
    0
   ],
@@ -581,31 +581,31 @@
    "Jamie Love",
    "Draw Two",
    2.38,
-   48,
-   9,
+   54,
+   13,
    16,
-   3,
+   4,
    0,
-   20,
-   5,
-   8,
+   21,
+   6,
+   9,
    0,
    3
   ],
   [
    "Scott King",
    "Scotts On The Rocks",
-   2.38,
-   60,
-   22,
+   2.37,
+   66,
+   24,
    12,
-   5,
+   6,
    0,
-   29,
-   12,
+   32,
+   13,
    4,
    0,
-   1
+   2
   ],
   [
    "Chris Contrera",
@@ -621,21 +621,6 @@
    3,
    0,
    0
-  ],
-  [
-   "Jason Arena",
-   "Throwing Shade",
-   2.28,
-   60,
-   20,
-   12,
-   2,
-   0,
-   19,
-   11,
-   10,
-   0,
-   1
   ],
   [
    "Mike Ronzo",
@@ -666,6 +651,21 @@
    11,
    0,
    0
+  ],
+  [
+   "Jason Arena",
+   "Throwing Shade",
+   2.22,
+   66,
+   21,
+   13,
+   2,
+   0,
+   20,
+   11,
+   10,
+   0,
+   1
   ],
   [
    "Brandon Wheeler",
@@ -831,14 +831,14 @@
   [
    "Andy Georgetti",
    "No Clue",
-   23.88,
-   70,
-   17,
-   23,
+   24.19,
+   77,
+   20,
+   27,
    0,
    0,
    1,
-   122
+   134
   ],
   [
    "Daniel Purpura",
@@ -891,14 +891,14 @@
   [
    "Scott Etter",
    "Scotts On The Rocks",
-   22.57,
-   70,
-   28,
+   22.69,
+   77,
+   31,
    21,
    1,
    0,
-   2,
-   92
+   3,
+   102
   ],
   [
    "Mark Sennett",
@@ -937,6 +937,18 @@
    137
   ],
   [
+   "Mike Georgetti",
+   "No Clue",
+   22.32,
+   77,
+   24,
+   24,
+   0,
+   0,
+   1,
+   108
+  ],
+  [
    "Todd Wagner",
    "Handjobs4thehomeless",
    22.32,
@@ -949,40 +961,16 @@
    114
   ],
   [
-   "Mike Georgetti",
-   "No Clue",
-   22.3,
-   70,
-   23,
-   22,
-   0,
-   0,
-   1,
-   100
-  ],
-  [
    "Shawn Bentley",
    "Throwing Shade",
-   21.89,
-   70,
-   13,
-   6,
+   22.06,
+   77,
+   17,
+   7,
    1,
    0,
    5,
-   96
-  ],
-  [
-   "Kevin DeHollander",
-   "Draw Two",
-   21.65,
-   56,
-   11,
-   10,
-   0,
-   0,
-   1,
-   71
+   108
   ],
   [
    "Tim Hayes",
@@ -1011,26 +999,26 @@
   [
    "Jamie Love",
    "Draw Two",
-   21.37,
-   56,
-   16,
-   7,
+   21.36,
+   63,
+   17,
+   9,
    0,
    0,
    1,
-   68
+   74
   ],
   [
-   "Jason Arena",
-   "Throwing Shade",
-   21.09,
-   70,
-   18,
-   3,
+   "Kevin DeHollander",
+   "Draw Two",
+   21.14,
+   63,
+   12,
+   11,
    0,
    0,
-   5,
-   105
+   1,
+   78
   ],
   [
    "Archie Donaldson",
@@ -1045,16 +1033,16 @@
    106
   ],
   [
-   "Scott King",
-   "Scotts On The Rocks",
-   21.06,
-   70,
-   11,
-   13,
-   0,
-   0,
+   "Jason Arena",
+   "Throwing Shade",
+   21.03,
+   77,
+   19,
    3,
-   92
+   0,
+   0,
+   5,
+   117
   ],
   [
    "John Salamone",
@@ -1079,6 +1067,18 @@
    0,
    0,
    9
+  ],
+  [
+   "Scott King",
+   "Scotts On The Rocks",
+   20.77,
+   77,
+   11,
+   13,
+   0,
+   0,
+   3,
+   98
   ],
   [
    "Chris Contrera",
@@ -1198,25 +1198,19 @@
     2.29
    ],
    [
-    "Rich Allen",
-    "Wags To Richs",
-    3.1,
-    3.14
-   ],
-   [
-    "Todd Wagner",
+    "Matt Wagner",
     "Handjobs4thehomeless",
-    2.56,
-    2.6
-   ]
-  ],
-  "x": [
+    2.88,
+    2.92
+   ],
    [
     "Eric Porte",
     "Never Trust A Dart",
-    19.53,
-    19.76
-   ],
+    2.37,
+    2.41
+   ]
+  ],
+  "x": [
    [
     "Matt Wagner",
     "Handjobs4thehomeless",
@@ -1224,10 +1218,16 @@
     24.65
    ],
    [
-    "Scott Etter",
-    "Scotts On The Rocks",
-    22.39,
-    22.57
+    "Eric Porte",
+    "Never Trust A Dart",
+    19.53,
+    19.76
+   ],
+   [
+    "Shawn Bentley",
+    "Throwing Shade",
+    21.89,
+    22.06
    ]
   ]
  },

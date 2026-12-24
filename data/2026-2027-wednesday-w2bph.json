@@ -11,13 +11,13 @@
   ],
   [
    "Dem BOYZ",
-   89,
-   61
+   96,
+   69
   ],
   [
    "Carpet Cleaners",
-   84,
-   66
+   92,
+   73
   ],
   [
    "Brighton Bruins",
@@ -47,14 +47,6 @@
  ],
  "results": [
   [
-   "Carpet Cleaners",
-   "We Dem Boyz",
-   "12/16/2026",
-   11,
-   12,
-   3
-  ],
-  [
    "Brighton Bruins",
    "Where The Bacon",
    "12/16/2026",
@@ -71,6 +63,14 @@
    6
   ],
   [
+   "Carpet Cleaners",
+   "Dem BOYZ",
+   "12/23/2026",
+   3,
+   8,
+   7
+  ],
+  [
    "Squishy Business",
    "We Dem Boyz",
    "12/09/2026",
@@ -80,11 +80,11 @@
   ],
   [
    "Dem BOYZ",
-   "Cheers For Bad Darts",
-   "12/16/2026",
-   11,
-   6,
-   9
+   "Carpet Cleaners",
+   "12/23/2026",
+   3,
+   7,
+   8
   ],
   [
    "Tony And Julian",
@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Dave Wallace",
-    "Carpet Cleaners",
-    3.18,
-    3.23
-   ],
-   [
     "Travis Perry",
     "Brighton Bruins",
     2.4,
     2.45
+   ],
+   [
+    "Dave Wallace",
+    "Carpet Cleaners",
+    3.18,
+    3.23
    ],
    [
     "William Lupiani",
@@ -232,15 +232,15 @@
   [
    "James Mitchell",
    "Dem BOYZ",
-   2.74,
-   60,
-   22,
-   12,
+   2.76,
+   66,
+   24,
+   14,
    7,
    0,
-   27,
+   31,
    22,
-   11,
+   15,
    0,
    3
   ],
@@ -263,29 +263,29 @@
    "Tom Ralston",
    "Carpet Cleaners",
    2.55,
-   54,
-   20,
-   9,
-   3,
-   1,
-   28,
+   60,
+   22,
    10,
-   8,
+   4,
+   1,
+   30,
+   13,
+   9,
    1,
    3
   ],
   [
    "Archie Donaldson",
    "Dem BOYZ",
-   2.54,
-   60,
-   26,
+   2.52,
+   66,
+   28,
    7,
    0,
    0,
-   30,
-   14,
-   11,
+   32,
+   16,
+   12,
    0,
    0
   ],
@@ -353,14 +353,14 @@
    "Steven Haag",
    "Carpet Cleaners",
    2.33,
-   60,
-   21,
-   14,
+   66,
+   23,
+   15,
    1,
    0,
    27,
-   10,
-   6,
+   11,
+   7,
    0,
    1
   ],
@@ -543,26 +543,26 @@
   [
    "James Mitchell",
    "Dem BOYZ",
-   23.04,
-   70,
-   23,
-   12,
+   23.11,
+   77,
+   26,
+   15,
    0,
    0,
    4,
-   144
+   153
   ],
   [
    "Tom Ralston",
    "Carpet Cleaners",
-   22.29,
-   63,
-   20,
+   22.24,
+   70,
+   21,
    19,
    0,
    0,
    0,
-   97
+   105
   ],
   [
    "Dave Coin",
@@ -579,26 +579,26 @@
   [
    "Archie Donaldson",
    "Dem BOYZ",
-   21.12,
-   70,
+   21.14,
+   77,
    17,
-   5,
+   6,
    0,
    0,
    2,
-   98
+   106
   ],
   [
    "Steven Haag",
    "Carpet Cleaners",
-   20.74,
-   70,
+   20.86,
+   77,
+   17,
    14,
-   13,
    0,
    0,
    2,
-   81
+   87
   ],
   [
    "Travis Perry",
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-23T07:23:26Z"
+ "updated": "2026-12-24T02:45:46Z"
 }
