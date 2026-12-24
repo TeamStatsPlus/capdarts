@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
-   ],
-   [
     "Alex Todisco",
     "Slow Mother Chuckers",
     1.68,
     1.76
+   ],
+   [
+    "Jason Sherman",
+    "The Shockers",
+    1.81,
+    1.89
    ],
    [
     "Steve Strowbridge",
@@ -413,21 +413,6 @@
    0
   ],
   [
-   "Shondell Kirton",
-   "IDF NightCaps",
-   2.17,
-   33,
-   13,
-   7,
-   0,
-   0,
-   6,
-   8,
-   1,
-   0,
-   1
-  ],
-  [
    "Leonardo Silva",
    "The Happy Accidents",
    2.17,
@@ -439,6 +424,21 @@
    12,
    1,
    4,
+   0,
+   1
+  ],
+  [
+   "Shondell Kirton",
+   "IDF NightCaps",
+   2.17,
+   33,
+   13,
+   7,
+   0,
+   0,
+   6,
+   8,
+   1,
    0,
    1
   ],
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -663,6 +648,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
+   0,
+   0,
+   4,
+   3,
    1,
    0,
    0
@@ -713,21 +713,6 @@
    0
   ],
   [
-   "Dave Biedrzycki",
-   "Here 4 The Beer",
-   1.85,
-   33,
-   13,
-   3,
-   0,
-   0,
-   9,
-   4,
-   0,
-   0,
-   0
-  ],
-  [
    "David Caesar",
    "IDF NightCaps",
    1.85,
@@ -739,6 +724,21 @@
    4,
    3,
    4,
+   0,
+   0
+  ],
+  [
+   "Dave Biedrzycki",
+   "Here 4 The Beer",
+   1.85,
+   33,
+   13,
+   3,
+   0,
+   0,
+   9,
+   4,
+   0,
    0,
    0
   ],
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -965,6 +950,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -998,21 +998,6 @@
    0
   ],
   [
-   "Whitney Sawyer",
-   "RedEye",
-   1.63,
-   30,
-   1,
-   5,
-   0,
-   0,
-   7,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Steve Strowbridge",
    "Off Target",
    1.63,
@@ -1026,6 +1011,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Whitney Sawyer",
+   "RedEye",
+   1.63,
+   30,
+   1,
+   5,
+   0,
+   0,
+   7,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Judson Brown",
@@ -1118,21 +1118,6 @@
    0
   ],
   [
-   "Ed Rowland",
-   "ChJokers",
-   1.47,
-   9,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Orion Wilkerson",
    "IDF NightCaps",
    1.47,
@@ -1159,6 +1144,21 @@
    3,
    2,
    2,
+   0,
+   0
+  ],
+  [
+   "Ed Rowland",
+   "ChJokers",
+   1.47,
+   9,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1615,18 +1615,6 @@
    27
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   19.93,
-   32,
-   13,
-   3,
-   0,
-   0,
-   0,
-   17
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    19.93,
@@ -1637,6 +1625,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Matt Cortese",
+   "Off Target",
+   19.93,
+   32,
+   13,
+   3,
+   0,
+   0,
+   0,
+   17
   ],
   [
    "Mark Quill",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-24T02:45:10Z"
+ "updated": "2026-12-24T10:40:19Z"
 }
