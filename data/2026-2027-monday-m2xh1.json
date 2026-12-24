@@ -146,16 +146,16 @@
     1.58
    ],
    [
+    "Nick Gatti",
+    "Your In Treble",
+    1.79,
+    1.82
+   ],
+   [
     "Ted Temple",
     "No Bulls",
     1.42,
     1.45
-   ],
-   [
-    "Chris Wagner",
-    "636ers",
-    1.99,
-    2.02
    ]
   ],
   "x": [
@@ -687,18 +687,6 @@
    36
   ],
   [
-   "Kendra Loya",
-   "Who Darted",
-   17.3,
-   84,
-   28,
-   4,
-   0,
-   0,
-   0,
-   38
-  ],
-  [
    "Jordyn Sullivan",
    "Girls Wanna Have Fun",
    17.3,
@@ -709,6 +697,18 @@
    0,
    0,
    36
+  ],
+  [
+   "Kendra Loya",
+   "Who Darted",
+   17.3,
+   84,
+   28,
+   4,
+   0,
+   0,
+   0,
+   38
   ],
   [
    "Alyssa Rank",
@@ -1677,5 +1677,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-24T10:40:06Z"
+ "updated": "2026-12-24T17:49:53Z"
 }

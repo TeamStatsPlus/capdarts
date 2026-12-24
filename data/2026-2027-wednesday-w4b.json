@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Dennis Obrien",
-    "Almost There",
-    1.43,
-    1.48
-   ],
-   [
     "Mike Ribis",
     "Gameday",
     1.92,
     1.97
+   ],
+   [
+    "Dennis Obrien",
+    "Almost There",
+    1.43,
+    1.48
    ],
    [
     "Brent Ayers",
@@ -185,12 +185,12 @@
    0
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -200,12 +200,12 @@
    0
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -1300,18 +1300,6 @@
    5
   ],
   [
-   "Evan Mulvehil",
-   "Anotha One",
-   15.02,
-   32,
-   7,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Robert Crew",
    "OGs",
    15.02,
@@ -1322,6 +1310,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Evan Mulvehil",
+   "Anotha One",
+   15.02,
+   32,
+   7,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Mike Toma",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-24T02:45:49Z"
+ "updated": "2026-12-24T17:50:46Z"
 }
