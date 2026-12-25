@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Brandon Bacon",
-    "Bacon Titz",
-    2.21,
-    2.28
-   ],
-   [
     "Patrick Lutz",
     "Thats An Out",
     2.25,
     2.32
+   ],
+   [
+    "Brandon Bacon",
+    "Bacon Titz",
+    2.21,
+    2.28
    ],
    [
     "Michael Walton",
@@ -1306,5 +1306,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-24T23:06:10Z"
+ "updated": "2026-12-25T03:14:55Z"
 }

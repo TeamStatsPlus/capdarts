@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Sara Williams",
-   "Bulls And Brews",
-   2.08,
-   24,
-   8,
-   4,
-   0,
-   0,
-   8,
-   2,
-   4,
-   0,
-   0
-  ],
-  [
    "Adam Grandmont",
    "Sloppy Darts",
    2.08,
@@ -346,6 +331,21 @@
    5,
    9,
    0,
+   0,
+   0
+  ],
+  [
+   "Sara Williams",
+   "Bulls And Brews",
+   2.08,
+   24,
+   8,
+   4,
+   0,
+   0,
+   8,
+   2,
+   4,
    0,
    0
   ],
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-24T23:05:02Z"
+ "updated": "2026-12-25T03:13:41Z"
 }

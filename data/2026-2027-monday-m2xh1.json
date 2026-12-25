@@ -211,21 +211,6 @@
    0
   ],
   [
-   "Zach Gooding",
-   "Ballsagna",
-   2.02,
-   66,
-   30,
-   16,
-   3,
-   0,
-   22,
-   2,
-   5,
-   0,
-   0
-  ],
-  [
    "Chris Wagner",
    "636ers",
    2.02,
@@ -237,6 +222,21 @@
    16,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Zach Gooding",
+   "Ballsagna",
+   2.02,
+   66,
+   30,
+   16,
+   3,
+   0,
+   22,
+   2,
+   5,
    0,
    0
   ],
@@ -687,18 +687,6 @@
    36
   ],
   [
-   "Jordyn Sullivan",
-   "Girls Wanna Have Fun",
-   17.3,
-   70,
-   15,
-   0,
-   0,
-   0,
-   0,
-   36
-  ],
-  [
    "Kendra Loya",
    "Who Darted",
    17.3,
@@ -709,6 +697,18 @@
    0,
    0,
    38
+  ],
+  [
+   "Jordyn Sullivan",
+   "Girls Wanna Have Fun",
+   17.3,
+   70,
+   15,
+   0,
+   0,
+   0,
+   0,
+   36
   ],
   [
    "Alyssa Rank",
@@ -1677,5 +1677,5 @@
    "address": "3115 East Henrietta Rd, Rochester, NY 14610"
   }
  ],
- "updated": "2026-12-24T17:49:53Z"
+ "updated": "2026-12-25T03:13:10Z"
 }

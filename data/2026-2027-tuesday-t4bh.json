@@ -120,16 +120,16 @@
     1.97
    ],
    [
-    "Tony Jackson",
-    "Gettin Looped",
-    1.44,
-    1.48
-   ],
-   [
     "Edward Gschrey",
     "Team Name",
     1.28,
     1.32
+   ],
+   [
+    "Tony Jackson",
+    "Gettin Looped",
+    1.44,
+    1.48
    ]
   ],
   "x": [
@@ -335,21 +335,6 @@
    0
   ],
   [
-   "Michael Justis",
-   "4 Of Clubs",
-   1.79,
-   36,
-   9,
-   10,
-   0,
-   0,
-   9,
-   2,
-   1,
-   1,
-   0
-  ],
-  [
    "Joe Rowland",
    "Team Name",
    1.79,
@@ -362,6 +347,21 @@
    1,
    0,
    0,
+   0
+  ],
+  [
+   "Michael Justis",
+   "4 Of Clubs",
+   1.79,
+   36,
+   9,
+   10,
+   0,
+   0,
+   9,
+   2,
+   1,
+   1,
    0
   ],
   [
@@ -530,21 +530,6 @@
    0
   ],
   [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Casey Birch",
    "The Critters",
    1.45,
@@ -570,6 +555,21 @@
    0,
    1,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -650,6 +650,21 @@
    0
   ],
   [
+   "Fiona Nelson",
+   "The Critters",
+   1.32,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Sue Fuhry",
    "4 Of Clubs",
    1.32,
@@ -674,21 +689,6 @@
    0,
    0,
    2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Fiona Nelson",
-   "The Critters",
-   1.32,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-24T23:05:08Z"
+ "updated": "2026-12-25T03:13:47Z"
 }

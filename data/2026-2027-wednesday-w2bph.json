@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Travis Perry",
-    "Brighton Bruins",
-    2.4,
-    2.45
-   ],
-   [
     "Dave Wallace",
     "Carpet Cleaners",
     3.18,
     3.23
+   ],
+   [
+    "Travis Perry",
+    "Brighton Bruins",
+    2.4,
+    2.45
    ],
    [
     "William Lupiani",
@@ -275,21 +275,6 @@
    3
   ],
   [
-   "Archie Donaldson",
-   "Dem BOYZ",
-   2.52,
-   66,
-   28,
-   7,
-   0,
-   0,
-   32,
-   16,
-   12,
-   0,
-   0
-  ],
-  [
    "Dave Coin",
    "We Dem Boyz",
    2.52,
@@ -303,6 +288,21 @@
    8,
    0,
    1
+  ],
+  [
+   "Archie Donaldson",
+   "Dem BOYZ",
+   2.52,
+   66,
+   28,
+   7,
+   0,
+   0,
+   32,
+   16,
+   12,
+   0,
+   0
   ],
   [
    "William Lupiani",
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-24T23:05:29Z"
+ "updated": "2026-12-25T03:14:10Z"
 }
