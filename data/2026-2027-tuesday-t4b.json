@@ -395,21 +395,6 @@
    0
   ],
   [
-   "Goel Adinoel",
-   "Goodlife",
-   1.98,
-   33,
-   5,
-   8,
-   0,
-   0,
-   11,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Queron Jenkins",
    "Bulls And Brews",
    1.98,
@@ -420,6 +405,21 @@
    0,
    3,
    2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Goel Adinoel",
+   "Goodlife",
+   1.98,
+   33,
+   5,
+   8,
+   0,
+   0,
+   11,
+   3,
    1,
    0,
    0
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T17:51:36Z"
+ "updated": "2026-12-25T23:03:57Z"
 }

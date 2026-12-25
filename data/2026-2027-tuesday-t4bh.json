@@ -140,16 +140,16 @@
     13.2
    ],
    [
-    "Scott Etter",
-    "Thunderbuddies",
-    24.02,
-    24.27
-   ],
-   [
     "Debbie Lillie",
     "Lady And The Tramps",
     14.14,
     14.39
+   ],
+   [
+    "Scott Etter",
+    "Thunderbuddies",
+    24.02,
+    24.27
    ]
   ]
  },
@@ -260,21 +260,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Gettin Looped",
-   1.89,
-   36,
-   13,
-   4,
-   2,
-   0,
-   4,
-   6,
-   1,
-   0,
-   0
-  ],
-  [
    "Brad Wight",
    "Thunderbuddies",
    1.89,
@@ -300,6 +285,21 @@
    0,
    5,
    5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Gettin Looped",
+   1.89,
+   36,
+   13,
+   4,
+   2,
+   0,
+   4,
+   6,
    1,
    0,
    0
@@ -650,21 +650,6 @@
    0
   ],
   [
-   "Sue Fuhry",
-   "4 Of Clubs",
-   1.32,
-   36,
-   5,
-   13,
-   0,
-   0,
-   3,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Edward Gschrey",
    "Team Name",
    1.32,
@@ -691,6 +676,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Sue Fuhry",
+   "4 Of Clubs",
+   1.32,
+   36,
+   5,
+   13,
+   0,
+   0,
+   3,
+   2,
+   1,
    0,
    0
   ],
@@ -1186,18 +1186,6 @@
    5
   ],
   [
-   "Mike Garrity",
-   "Thats Bullshoot",
-   14.69,
-   40,
-   6,
-   0,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
    "Chris Hartmann",
    "Thunderbuddies",
    14.69,
@@ -1208,6 +1196,18 @@
    0,
    0,
    0
+  ],
+  [
+   "Mike Garrity",
+   "Thats Bullshoot",
+   14.69,
+   40,
+   6,
+   0,
+   0,
+   0,
+   0,
+   12
   ],
   [
    "Ben Vassallo",
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-25T17:51:42Z"
+ "updated": "2026-12-25T23:04:02Z"
 }

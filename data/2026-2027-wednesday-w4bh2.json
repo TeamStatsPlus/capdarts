@@ -784,21 +784,6 @@
    0
   ],
   [
-   "Brian Lawler",
-   "Ask Bobby",
-   1.72,
-   30,
-   5,
-   7,
-   0,
-   0,
-   7,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Jason Gould",
    "Average Joes",
    1.72,
@@ -810,6 +795,21 @@
    3,
    1,
    2,
+   0,
+   0
+  ],
+  [
+   "Brian Lawler",
+   "Ask Bobby",
+   1.72,
+   30,
+   5,
+   7,
+   0,
+   0,
+   7,
+   2,
+   1,
    0,
    0
   ],
@@ -1539,18 +1539,6 @@
    15
   ],
   [
-   "Joe Arrajj",
-   "Ask Bobby",
-   17.24,
-   32,
-   4,
-   0,
-   0,
-   0,
-   0,
-   14
-  ],
-  [
    "Matthew Griffith",
    "Rizm With The Tizm",
    17.24,
@@ -1561,6 +1549,18 @@
    0,
    0,
    16
+  ],
+  [
+   "Joe Arrajj",
+   "Ask Bobby",
+   17.24,
+   32,
+   4,
+   0,
+   0,
+   0,
+   0,
+   14
   ],
   [
    "Justin Gould",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T17:52:17Z"
+ "updated": "2026-12-25T23:04:36Z"
 }
