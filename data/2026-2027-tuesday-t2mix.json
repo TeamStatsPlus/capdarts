@@ -679,21 +679,6 @@
    0
   ],
   [
-   "Grace Maracle",
-   "Big And Little",
-   1.73,
-   60,
-   10,
-   19,
-   0,
-   0,
-   15,
-   4,
-   4,
-   0,
-   1
-  ],
-  [
    "Carol Bartell",
    "Wags To Richs",
    1.73,
@@ -705,6 +690,21 @@
    13,
    8,
    0,
+   0,
+   1
+  ],
+  [
+   "Grace Maracle",
+   "Big And Little",
+   1.73,
+   60,
+   10,
+   19,
+   0,
+   0,
+   15,
+   4,
+   4,
    0,
    1
   ],
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-25T10:48:36Z"
+ "updated": "2026-12-25T17:51:32Z"
 }

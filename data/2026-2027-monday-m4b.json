@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
-   ],
-   [
     "Alex Todisco",
     "Slow Mother Chuckers",
     1.68,
     1.76
+   ],
+   [
+    "Jason Sherman",
+    "The Shockers",
+    1.81,
+    1.89
    ],
    [
     "Steve Strowbridge",
@@ -218,16 +218,16 @@
     16.64
    ],
    [
-    "John Seward",
-    "RedEye",
-    14.42,
-    14.68
-   ],
-   [
     "John Mitrano",
     "Here 4 The Beer",
     15.95,
     16.21
+   ],
+   [
+    "John Seward",
+    "RedEye",
+    14.42,
+    14.68
    ]
   ]
  },
@@ -383,21 +383,6 @@
    0
   ],
   [
-   "Jon Vallone",
-   "Good Smoke BBQ",
-   2.18,
-   36,
-   10,
-   12,
-   0,
-   0,
-   12,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Chad Pike",
    "Here 4 The Beer",
    2.18,
@@ -411,6 +396,21 @@
    2,
    0,
    1
+  ],
+  [
+   "Jon Vallone",
+   "Good Smoke BBQ",
+   2.18,
+   36,
+   10,
+   12,
+   0,
+   0,
+   12,
+   3,
+   1,
+   0,
+   0
   ],
   [
    "Shondell Kirton",
@@ -458,21 +458,6 @@
    0
   ],
   [
-   "Alan Porteous",
-   "Slow Mother Chuckers",
-   2.13,
-   36,
-   12,
-   16,
-   0,
-   0,
-   14,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Steve Wemett",
    "Good Smoke BBQ",
    2.13,
@@ -484,6 +469,21 @@
    2,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Alan Porteous",
+   "Slow Mother Chuckers",
+   2.13,
+   36,
+   12,
+   16,
+   0,
+   0,
+   14,
+   5,
+   1,
    0,
    0
   ],
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
-   0,
-   0,
-   4,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
    "Dean Nicosia",
    "Money Shot",
    1.91,
@@ -663,6 +648,21 @@
    0,
    3,
    1,
+   1,
+   0,
+   0
+  ],
+  [
+   "Matt Cortese",
+   "Off Target",
+   1.91,
+   24,
+   6,
+   1,
+   0,
+   0,
+   4,
+   3,
    1,
    0,
    0
@@ -758,21 +758,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Bad News Beers",
-   1.82,
-   36,
-   10,
-   12,
-   0,
-   0,
-   11,
-   8,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Maracle",
    "Slow Mother Chuckers",
    1.82,
@@ -783,6 +768,21 @@
    0,
    2,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Bad News Beers",
+   1.82,
+   36,
+   10,
+   12,
+   0,
+   0,
+   11,
+   8,
    0,
    0,
    0
@@ -803,21 +803,6 @@
    1
   ],
   [
-   "Ryan Cuer",
-   "RedEye",
-   1.76,
-   33,
-   7,
-   2,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    1.76,
@@ -833,17 +818,17 @@
    0
   ],
   [
-   "Bill Greenough",
-   "Slow Mother Chuckers",
-   1.74,
-   36,
-   9,
-   14,
-   1,
+   "Ryan Cuer",
+   "RedEye",
+   1.76,
+   33,
+   7,
+   2,
+   0,
    0,
    9,
    1,
-   0,
+   2,
    0,
    0
   ],
@@ -858,6 +843,21 @@
    0,
    2,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bill Greenough",
+   "Slow Mother Chuckers",
+   1.74,
+   36,
+   9,
+   14,
+   1,
+   0,
+   9,
+   1,
    0,
    0,
    0
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Brian Wills",
-   "Tegridy",
-   1.66,
-   36,
-   4,
-   10,
-   0,
-   0,
-   9,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "Dave Vedro",
    "Wired",
    1.66,
@@ -965,6 +950,21 @@
    1,
    0,
    1,
+   0
+  ],
+  [
+   "Brian Wills",
+   "Tegridy",
+   1.66,
+   36,
+   4,
+   10,
+   0,
+   0,
+   9,
+   2,
+   0,
+   0,
    0
   ],
   [
@@ -1118,6 +1118,21 @@
    0
   ],
   [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.47,
+   33,
+   3,
+   11,
+   0,
+   0,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Jake Halluciminatin",
    "Halluciminatin",
    1.47,
@@ -1143,21 +1158,6 @@
    0,
    1,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.47,
-   33,
-   3,
-   11,
-   0,
-   0,
-   3,
-   2,
    0,
    0,
    0
@@ -1735,18 +1735,6 @@
    3
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   18.47,
-   44,
-   11,
-   1,
-   0,
-   0,
-   1,
-   16
-  ],
-  [
    "Dave Biedrzycki",
    "Here 4 The Beer",
    18.47,
@@ -1757,6 +1745,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   18.47,
+   44,
+   11,
+   1,
+   0,
+   0,
+   1,
+   16
   ],
   [
    "Scott Musial",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-25T10:48:22Z"
+ "updated": "2026-12-25T17:51:19Z"
 }

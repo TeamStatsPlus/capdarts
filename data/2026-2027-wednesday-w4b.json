@@ -114,22 +114,22 @@
  "improved": {
   "c": [
    [
-    "Mike Ribis",
-    "Gameday",
-    1.92,
-    1.97
-   ],
-   [
     "Dennis Obrien",
     "Almost There",
     1.43,
     1.48
    ],
    [
-    "Dennis Manning",
-    "Almost There",
-    1.3,
-    1.34
+    "Mike Ribis",
+    "Gameday",
+    1.92,
+    1.97
+   ],
+   [
+    "Brent Ayers",
+    "OGs",
+    2.2,
+    2.24
    ]
   ],
   "x": [
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-25T03:14:15Z"
+ "updated": "2026-12-25T17:52:06Z"
 }

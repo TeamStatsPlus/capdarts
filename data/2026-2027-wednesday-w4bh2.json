@@ -784,21 +784,6 @@
    0
   ],
   [
-   "Jason Gould",
-   "Average Joes",
-   1.72,
-   27,
-   8,
-   5,
-   0,
-   0,
-   3,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Brian Lawler",
    "Ask Bobby",
    1.72,
@@ -810,6 +795,21 @@
    7,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Jason Gould",
+   "Average Joes",
+   1.72,
+   27,
+   8,
+   5,
+   0,
+   0,
+   3,
+   1,
+   2,
    0,
    0
   ],
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T10:49:27Z"
+ "updated": "2026-12-25T17:52:17Z"
 }
