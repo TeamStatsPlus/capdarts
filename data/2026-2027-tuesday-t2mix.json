@@ -230,10 +230,10 @@
     2.57
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -484,21 +484,6 @@
    0
   ],
   [
-   "Melissa Miles",
-   "Pusc Paninis",
-   2.19,
-   60,
-   22,
-   17,
-   2,
-   0,
-   23,
-   13,
-   3,
-   0,
-   0
-  ],
-  [
    "Jason Miles",
    "Drunken Squids",
    2.19,
@@ -510,6 +495,21 @@
    21,
    14,
    4,
+   0,
+   0
+  ],
+  [
+   "Melissa Miles",
+   "Pusc Paninis",
+   2.19,
+   60,
+   22,
+   17,
+   2,
+   0,
+   23,
+   13,
+   3,
    0,
    0
   ],
@@ -754,21 +754,6 @@
    0
   ],
   [
-   "James Shell",
-   "Dartaholicz",
-   1.45,
-   66,
-   14,
-   2,
-   0,
-   0,
-   9,
-   5,
-   4,
-   0,
-   1
-  ],
-  [
    "Alyssa Ham",
    "Highmark Hitters",
    1.45,
@@ -782,6 +767,21 @@
    1,
    0,
    0
+  ],
+  [
+   "James Shell",
+   "Dartaholicz",
+   1.45,
+   66,
+   14,
+   2,
+   0,
+   0,
+   9,
+   5,
+   4,
+   0,
+   1
   ],
   [
    "Julie DiGrazia",
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-25T03:13:35Z"
+ "updated": "2026-12-25T10:48:36Z"
 }

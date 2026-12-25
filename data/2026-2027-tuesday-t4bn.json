@@ -166,16 +166,16 @@
  "improved": {
   "c": [
    [
-    "Christopher Welling",
-    "Chicks And Dicks",
-    1.59,
-    1.66
-   ],
-   [
     "Greg Cotchiti",
     "Peppers And Onions",
     1.14,
     1.21
+   ],
+   [
+    "Christopher Welling",
+    "Chicks And Dicks",
+    1.59,
+    1.66
    ],
    [
     "Zach Zeek Smith",
@@ -387,21 +387,6 @@
    0
   ],
   [
-   "Mike Tantalo",
-   "AM Lumber",
-   2.09,
-   12,
-   4,
-   4,
-   0,
-   0,
-   2,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Alex Riley",
    "New Wave",
    2.09,
@@ -417,17 +402,17 @@
    0
   ],
   [
-   "Tyler Giorgione",
-   "Trippin On Trips",
-   2.06,
-   27,
-   11,
-   9,
+   "Mike Tantalo",
+   "AM Lumber",
+   2.09,
+   12,
+   4,
+   4,
+   0,
+   0,
    2,
-   0,
-   7,
+   2,
    1,
-   0,
    0,
    0
   ],
@@ -443,6 +428,21 @@
    6,
    8,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler Giorgione",
+   "Trippin On Trips",
+   2.06,
+   27,
+   11,
+   9,
+   2,
+   0,
+   7,
+   1,
+   0,
    0,
    0
   ],
@@ -657,6 +657,21 @@
    0
   ],
   [
+   "Chris Laloggia",
+   "Fat Bastards",
+   1.82,
+   33,
+   8,
+   13,
+   1,
+   0,
+   6,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Kevin Adams",
    "Aiming Fluid",
    1.82,
@@ -685,21 +700,6 @@
    1,
    0,
    1
-  ],
-  [
-   "Chris Laloggia",
-   "Fat Bastards",
-   1.82,
-   33,
-   8,
-   13,
-   1,
-   0,
-   6,
-   2,
-   0,
-   0,
-   0
   ],
   [
    "Zack Fee",
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Sean New Wave",
-   "New Wave",
-   1.54,
-   3,
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Luke Leach",
    "Truckin Bulls",
    1.54,
@@ -968,6 +953,21 @@
    1,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Sean New Wave",
+   "New Wave",
+   1.54,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   19.82,
-   36,
-   11,
-   2,
-   0,
-   0,
-   1,
-   18
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   19.82,
+   36,
+   11,
+   2,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-25T03:13:52Z"
+ "updated": "2026-12-25T10:48:52Z"
 }

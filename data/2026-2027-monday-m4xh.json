@@ -305,21 +305,6 @@
    1
   ],
   [
-   "Mike Murphy",
-   "Wrong Hole",
-   2.38,
-   3,
-   1,
-   0,
-   0,
-   0,
-   3,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Scott Prince",
    "The Four Horseman",
    2.38,
@@ -333,6 +318,21 @@
    5,
    0,
    2
+  ],
+  [
+   "Mike Murphy",
+   "Wrong Hole",
+   2.38,
+   3,
+   1,
+   0,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Johnny Spinks",
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T03:13:27Z"
+ "updated": "2026-12-25T10:48:28Z"
 }
