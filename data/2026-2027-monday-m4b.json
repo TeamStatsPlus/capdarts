@@ -204,10 +204,10 @@
     1.76
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    1.58,
-    1.63
+    "Danny Zysman",
+    "The Shockers",
+    1.82,
+    1.87
    ]
   ],
   "x": [
@@ -383,21 +383,6 @@
    0
   ],
   [
-   "Chad Pike",
-   "Here 4 The Beer",
-   2.18,
-   30,
-   11,
-   7,
-   0,
-   0,
-   8,
-   6,
-   2,
-   0,
-   1
-  ],
-  [
    "Jon Vallone",
    "Good Smoke BBQ",
    2.18,
@@ -411,6 +396,21 @@
    1,
    0,
    0
+  ],
+  [
+   "Chad Pike",
+   "Here 4 The Beer",
+   2.18,
+   30,
+   11,
+   7,
+   0,
+   0,
+   8,
+   6,
+   2,
+   0,
+   1
   ],
   [
    "Shondell Kirton",
@@ -758,21 +758,6 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Rick Ernst",
    "Bad News Beers",
    1.82,
@@ -783,6 +768,21 @@
    0,
    11,
    8,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -803,21 +803,6 @@
    1
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
-   1.76,
-   15,
-   5,
-   7,
-   1,
-   0,
-   3,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Ryan Cuer",
    "RedEye",
    1.76,
@@ -833,17 +818,17 @@
    0
   ],
   [
-   "Matt Wedow",
-   "The Happy Accidents",
-   1.74,
-   6,
+   "Alex Todisco",
+   "Slow Mother Chuckers",
+   1.76,
+   15,
+   5,
+   7,
+   1,
    0,
+   3,
    2,
-   0,
-   0,
-   2,
-   0,
-   0,
+   1,
    0,
    0
   ],
@@ -858,6 +843,21 @@
    0,
    9,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matt Wedow",
+   "The Happy Accidents",
+   1.74,
+   6,
+   0,
+   2,
+   0,
+   0,
+   2,
+   0,
    0,
    0,
    0
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -965,6 +950,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -1735,18 +1735,6 @@
    3
   ],
   [
-   "Dave Biedrzycki",
-   "Here 4 The Beer",
-   18.47,
-   44,
-   11,
-   1,
-   1,
-   0,
-   1,
-   17
-  ],
-  [
    "Randy Cook",
    "Money Shot",
    18.47,
@@ -1757,6 +1745,18 @@
    0,
    1,
    16
+  ],
+  [
+   "Dave Biedrzycki",
+   "Here 4 The Beer",
+   18.47,
+   44,
+   11,
+   1,
+   1,
+   0,
+   1,
+   17
   ],
   [
    "Scott Musial",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-26T10:18:05Z"
+ "updated": "2026-12-26T16:54:16Z"
 }

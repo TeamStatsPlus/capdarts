@@ -166,22 +166,22 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Christopher Welling",
     "Chicks And Dicks",
     1.59,
     1.66
    ],
    [
-    "Kevin Moses",
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
+   ],
+   [
+    "Zach Zeek Smith",
     "Is It In",
-    1.78,
-    1.84
+    2.27,
+    2.33
    ]
   ],
   "x": [
@@ -492,36 +492,6 @@
    0
   ],
   [
-   "Dave Grouse",
-   "New Wave",
-   2.0,
-   21,
-   4,
-   6,
-   0,
-   0,
-   8,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Brad Paradise",
-   "Dartbags",
-   2.0,
-   33,
-   12,
-   15,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Jasen Torres",
    "Trippin On Trips",
    2.0,
@@ -548,6 +518,36 @@
    3,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Dave Grouse",
+   "New Wave",
+   2.0,
+   21,
+   4,
+   6,
+   0,
+   0,
+   8,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   2.0,
+   33,
+   12,
+   15,
+   0,
+   0,
+   9,
+   1,
+   2,
    0,
    0
   ],
@@ -657,6 +657,21 @@
    0
   ],
   [
+   "Kevin Adams",
+   "Aiming Fluid",
+   1.82,
+   12,
+   7,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Jake Preston",
    "Show Your Tips",
    1.82,
@@ -682,21 +697,6 @@
    0,
    6,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Kevin Adams",
-   "Aiming Fluid",
-   1.82,
-   12,
-   7,
-   2,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -822,6 +822,21 @@
    0
   ],
   [
+   "Jim Oneill",
+   "Points And Pints",
+   1.67,
+   33,
+   3,
+   7,
+   0,
+   0,
+   5,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "TJ Leverett",
    "New Wave",
    1.67,
@@ -848,21 +863,6 @@
    4,
    3,
    2,
-   0,
-   0
-  ],
-  [
-   "Jim Oneill",
-   "Points And Pints",
-   1.67,
-   33,
-   3,
-   7,
-   0,
-   0,
-   5,
-   3,
-   1,
    0,
    0
   ],
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Rob Earl",
-   "Peppers And Onions",
-   1.38,
-   36,
-   3,
-   4,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Tricia Busardo",
    "Aiming Fluid",
    1.38,
@@ -1118,6 +1103,21 @@
    5,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Earl",
+   "Peppers And Onions",
+   1.38,
+   36,
+   3,
+   4,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-26T10:18:38Z"
+ "updated": "2026-12-26T16:54:45Z"
 }
