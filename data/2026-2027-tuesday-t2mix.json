@@ -230,10 +230,10 @@
     2.57
    ],
    [
-    "Grace Maracle",
-    "Big And Little",
-    1.7,
-    1.73
+    "Sue Dalton",
+    "Ya Know What I Mean",
+    1.71,
+    1.74
    ]
   ],
   "x": [
@@ -559,21 +559,6 @@
    1
   ],
   [
-   "Tyler CannonBailey",
-   "BYE INCOMPLETE",
-   1.96,
-   12,
-   2,
-   2,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Robyn Ralston",
    "Sprinkles On Top",
    1.96,
@@ -585,6 +570,21 @@
    10,
    11,
    2,
+   0,
+   0
+  ],
+  [
+   "Tyler CannonBailey",
+   "BYE INCOMPLETE",
+   1.96,
+   12,
+   2,
+   2,
+   0,
+   0,
+   2,
+   1,
+   0,
    0,
    0
   ],
@@ -679,21 +679,6 @@
    0
   ],
   [
-   "Grace Maracle",
-   "Big And Little",
-   1.73,
-   60,
-   10,
-   19,
-   0,
-   0,
-   15,
-   4,
-   4,
-   0,
-   1
-  ],
-  [
    "Carol Bartell",
    "Wags To Richs",
    1.73,
@@ -705,6 +690,21 @@
    13,
    8,
    0,
+   0,
+   1
+  ],
+  [
+   "Grace Maracle",
+   "Big And Little",
+   1.73,
+   60,
+   10,
+   19,
+   0,
+   0,
+   15,
+   4,
+   4,
    0,
    1
   ],
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-26T03:08:14Z"
+ "updated": "2026-12-26T20:59:08Z"
 }
