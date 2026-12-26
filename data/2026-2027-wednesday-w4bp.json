@@ -725,18 +725,6 @@
    6
   ],
   [
-   "Jason Davis",
-   "Bigg Darts",
-   21.56,
-   12,
-   2,
-   1,
-   0,
-   0,
-   1,
-   10
-  ],
-  [
    "Joseph Shiner",
    "Satchel Of Richards",
    21.56,
@@ -747,6 +735,18 @@
    0,
    0,
    32
+  ],
+  [
+   "Jason Davis",
+   "Bigg Darts",
+   21.56,
+   12,
+   2,
+   1,
+   0,
+   0,
+   1,
+   10
   ],
   [
    "Ashton Maracle",
@@ -1423,5 +1423,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-25T17:52:26Z"
+ "updated": "2026-12-26T03:09:10Z"
 }

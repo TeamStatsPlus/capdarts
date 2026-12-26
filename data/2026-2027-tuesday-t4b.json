@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   2.08,
-   30,
-   10,
-   12,
-   1,
-   0,
-   5,
-   9,
-   0,
-   0,
-   0
-  ],
-  [
    "Sara Williams",
    "Bulls And Brews",
    2.08,
@@ -346,6 +331,21 @@
    8,
    2,
    4,
+   0,
+   0
+  ],
+  [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   2.08,
+   30,
+   10,
+   12,
+   1,
+   0,
+   5,
+   9,
+   0,
    0,
    0
   ],
@@ -395,6 +395,21 @@
    0
   ],
   [
+   "Goel Adinoel",
+   "Goodlife",
+   1.98,
+   33,
+   5,
+   8,
+   0,
+   0,
+   11,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
    "Queron Jenkins",
    "Bulls And Brews",
    1.98,
@@ -410,17 +425,17 @@
    0
   ],
   [
-   "Goel Adinoel",
-   "Goodlife",
-   1.98,
-   33,
-   5,
-   8,
+   "Jonathan Ling",
+   "Caps N Plaids",
+   1.91,
+   6,
+   0,
+   2,
    0,
    0,
-   11,
-   3,
    1,
+   1,
+   0,
    0,
    0
   ],
@@ -437,21 +452,6 @@
    1,
    1,
    1,
-   0
-  ],
-  [
-   "Jonathan Ling",
-   "Caps N Plaids",
-   1.91,
-   6,
-   0,
-   2,
-   0,
-   0,
-   1,
-   1,
-   0,
-   0,
    0
   ],
   [
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T23:03:57Z"
+ "updated": "2026-12-26T03:08:19Z"
 }

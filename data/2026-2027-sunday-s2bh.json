@@ -217,10 +217,10 @@
     1.74
    ],
    [
-    "Ken Azzarello",
-    "Ones Are Closed",
-    1.28,
-    1.31
+    "Kristin Southwick",
+    "Tintins",
+    1.42,
+    1.45
    ]
   ],
   "x": [
@@ -929,18 +929,6 @@
    45
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   19.22,
-   63,
-   13,
-   6,
-   0,
-   0,
-   0,
-   42
-  ],
-  [
    "TJ Vay",
    "Tintins",
    19.22,
@@ -951,6 +939,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   19.22,
+   63,
+   13,
+   6,
+   0,
+   0,
+   0,
+   42
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-25T23:03:16Z"
+ "updated": "2026-12-26T03:07:37Z"
 }
