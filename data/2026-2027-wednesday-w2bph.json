@@ -275,21 +275,6 @@
    3
   ],
   [
-   "Dave Coin",
-   "We Dem Boyz",
-   2.52,
-   66,
-   21,
-   11,
-   2,
-   0,
-   27,
-   17,
-   8,
-   0,
-   1
-  ],
-  [
    "Archie Donaldson",
    "Dem BOYZ",
    2.52,
@@ -303,6 +288,21 @@
    12,
    0,
    0
+  ],
+  [
+   "Dave Coin",
+   "We Dem Boyz",
+   2.52,
+   66,
+   21,
+   11,
+   2,
+   0,
+   27,
+   17,
+   8,
+   0,
+   1
   ],
   [
    "William Lupiani",
@@ -1288,5 +1288,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-26T03:08:45Z"
+ "updated": "2026-12-26T10:18:56Z"
 }

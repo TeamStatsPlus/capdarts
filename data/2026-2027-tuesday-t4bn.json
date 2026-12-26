@@ -178,10 +178,10 @@
     1.66
    ],
    [
-    "Zach Zeek Smith",
+    "Kevin Moses",
     "Is It In",
-    2.27,
-    2.33
+    1.78,
+    1.84
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.06,
-   33,
-   11,
-   9,
-   2,
-   0,
-   6,
-   8,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler Giorgione",
    "Trippin On Trips",
    2.06,
@@ -443,6 +428,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.06,
+   33,
+   11,
+   9,
+   2,
+   0,
+   6,
+   8,
+   2,
    0,
    0
   ],
@@ -492,36 +492,6 @@
    0
   ],
   [
-   "Jasen Torres",
-   "Trippin On Trips",
-   2.0,
-   33,
-   16,
-   8,
-   0,
-   0,
-   2,
-   5,
-   3,
-   0,
-   0
-  ],
-  [
-   "John Bailey",
-   "Chicks And Dicks",
-   2.0,
-   15,
-   5,
-   2,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Dave Grouse",
    "New Wave",
    2.0,
@@ -548,6 +518,36 @@
    9,
    1,
    2,
+   0,
+   0
+  ],
+  [
+   "Jasen Torres",
+   "Trippin On Trips",
+   2.0,
+   33,
+   16,
+   8,
+   0,
+   0,
+   2,
+   5,
+   3,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "Chicks And Dicks",
+   2.0,
+   15,
+   5,
+   2,
+   1,
+   0,
+   3,
+   1,
+   1,
    0,
    0
   ],
@@ -657,6 +657,21 @@
    0
   ],
   [
+   "Jake Preston",
+   "Show Your Tips",
+   1.82,
+   30,
+   6,
+   8,
+   0,
+   1,
+   7,
+   5,
+   1,
+   0,
+   1
+  ],
+  [
    "Chris Laloggia",
    "Fat Bastards",
    1.82,
@@ -685,21 +700,6 @@
    0,
    0,
    0
-  ],
-  [
-   "Jake Preston",
-   "Show Your Tips",
-   1.82,
-   30,
-   6,
-   8,
-   0,
-   1,
-   7,
-   5,
-   1,
-   0,
-   1
   ],
   [
    "Zack Fee",
@@ -747,21 +747,6 @@
    1
   ],
   [
-   "Jamie Rialdi",
-   "Show Your Tips",
-   1.74,
-   33,
-   5,
-   9,
-   0,
-   0,
-   8,
-   3,
-   1,
-   1,
-   0
-  ],
-  [
    "Rudy Latta",
    "Show Your Tips",
    1.74,
@@ -774,6 +759,21 @@
    1,
    0,
    0,
+   0
+  ],
+  [
+   "Jamie Rialdi",
+   "Show Your Tips",
+   1.74,
+   33,
+   5,
+   9,
+   0,
+   0,
+   8,
+   3,
+   1,
+   1,
    0
   ],
   [
@@ -822,6 +822,21 @@
    0
   ],
   [
+   "TJ Leverett",
+   "New Wave",
+   1.67,
+   30,
+   9,
+   6,
+   0,
+   0,
+   7,
+   5,
+   2,
+   0,
+   0
+  ],
+  [
    "Brian Leach",
    "Truckin Bulls",
    1.67,
@@ -848,21 +863,6 @@
    5,
    3,
    1,
-   0,
-   0
-  ],
-  [
-   "TJ Leverett",
-   "New Wave",
-   1.67,
-   30,
-   9,
-   6,
-   0,
-   0,
-   7,
-   5,
-   2,
    0,
    0
   ],
@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Luke Leach",
-   "Truckin Bulls",
-   1.54,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Sean New Wave",
    "New Wave",
    1.54,
@@ -968,6 +953,21 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Luke Leach",
+   "Truckin Bulls",
+   1.54,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
    0,
    0
   ],
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-26T03:08:30Z"
+ "updated": "2026-12-26T10:18:38Z"
 }
