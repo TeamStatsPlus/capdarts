@@ -205,22 +205,22 @@
  "improved": {
   "c": [
    [
-    "Sean Crowell",
-    "The Dartbags",
-    2.08,
-    2.12
-   ],
-   [
     "Dustin Nelson",
     "TWINS",
     1.7,
     1.74
    ],
    [
-    "Dave Coin",
-    "We Dem Boyz",
-    2.41,
-    2.44
+    "Sean Crowell",
+    "The Dartbags",
+    2.08,
+    2.12
+   ],
+   [
+    "Kristin Southwick",
+    "Tintins",
+    1.42,
+    1.45
    ]
   ],
   "x": [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-27T00:56:05Z"
+ "updated": "2026-12-27T07:23:36Z"
 }

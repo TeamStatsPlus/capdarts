@@ -589,6 +589,21 @@
    0
   ],
   [
+   "Jay Jaz",
+   "Ask Bobby",
+   1.83,
+   6,
+   2,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Matthew Griffith",
    "Rizm With The Tizm",
    1.83,
@@ -619,16 +634,16 @@
    0
   ],
   [
-   "Jay Jaz",
-   "Ask Bobby",
-   1.83,
+   "Jessie Purdy",
+   "Team Stinky",
+   1.82,
+   30,
+   7,
    6,
-   2,
-   0,
-   1,
    0,
    0,
-   0,
+   7,
+   7,
    0,
    0,
    0
@@ -649,21 +664,6 @@
    0
   ],
   [
-   "Jessie Purdy",
-   "Team Stinky",
-   1.82,
-   30,
-   7,
-   6,
-   0,
-   0,
-   7,
-   7,
-   0,
-   0,
-   0
-  ],
-  [
    "Jon Nolte",
    "Average Joes",
    1.79,
@@ -674,21 +674,6 @@
    0,
    4,
    3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Aaron Meeks",
-   "Bullshots",
-   1.76,
-   33,
-   12,
-   8,
-   1,
-   0,
-   7,
-   5,
    1,
    0,
    0
@@ -737,6 +722,21 @@
    0,
    0,
    1
+  ],
+  [
+   "Aaron Meeks",
+   "Bullshots",
+   1.76,
+   33,
+   12,
+   8,
+   1,
+   0,
+   7,
+   5,
+   1,
+   0,
+   0
   ],
   [
    "Joe Arrajj",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-27T00:57:42Z"
+ "updated": "2026-12-27T07:25:16Z"
 }
