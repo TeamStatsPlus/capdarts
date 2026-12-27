@@ -21,8 +21,8 @@
   ],
   [
    "Sprinkles On Top",
-   104,
-   61
+   114,
+   66
   ],
   [
    "Big And Little",
@@ -30,12 +30,12 @@
    67
   ],
   [
-   "Wags To Richs",
-   98,
-   67
+   "Right There",
+   103,
+   77
   ],
   [
-   "Right There",
+   "Wags To Richs",
    103,
    77
   ],
@@ -119,6 +119,14 @@
    5
   ],
   [
+   "Sprinkles On Top",
+   "Wags To Richs",
+   "12/26/2026",
+   3,
+   10,
+   5
+  ],
+  [
    "Big And Little",
    "Ya Know What I Mean",
    "12/22/2026",
@@ -127,26 +135,10 @@
    6
   ],
   [
-   "Sprinkles On Top",
-   "Right There",
-   "12/15/2026",
-   12,
-   9,
-   6
-  ],
-  [
    "Better Together",
    "Highmark Hitters",
    "12/17/2026",
    3,
-   8,
-   7
-  ],
-  [
-   "Wags To Richs",
-   "Turtle Time",
-   "12/15/2026",
-   12,
    8,
    7
   ],
@@ -199,6 +191,14 @@
    10
   ],
   [
+   "Wags To Richs",
+   "Sprinkles On Top",
+   "12/26/2026",
+   3,
+   5,
+   10
+  ],
+  [
    "Dartaholicz",
    "Big And Little",
    "12/15/2026",
@@ -220,8 +220,8 @@
    [
     "Tom Ralston",
     "Sprinkles On Top",
-    2.43,
-    2.5
+    2.49,
+    2.54
    ],
    [
     "Jamie Labbate",
@@ -351,17 +351,17 @@
   [
    "Rich Allen",
    "Wags To Richs",
-   3.03,
-   66,
-   36,
+   3.02,
+   72,
+   38,
    5,
-   7,
+   8,
    1,
-   44,
-   19,
-   13,
+   47,
+   20,
+   14,
    3,
-   1
+   2
   ],
   [
    "Dan Freese",
@@ -426,15 +426,15 @@
   [
    "Tom Ralston",
    "Sprinkles On Top",
-   2.5,
-   60,
-   27,
-   6,
+   2.54,
+   66,
+   31,
+   7,
    3,
    0,
-   35,
-   13,
-   6,
+   38,
+   16,
+   7,
    0,
    1
   ],
@@ -484,21 +484,6 @@
    0
   ],
   [
-   "Jason Miles",
-   "Drunken Squids",
-   2.19,
-   66,
-   22,
-   8,
-   1,
-   0,
-   21,
-   14,
-   4,
-   0,
-   0
-  ],
-  [
    "Melissa Miles",
    "Pusc Paninis",
    2.19,
@@ -510,6 +495,21 @@
    23,
    13,
    3,
+   0,
+   0
+  ],
+  [
+   "Jason Miles",
+   "Drunken Squids",
+   2.19,
+   66,
+   22,
+   8,
+   1,
+   0,
+   21,
+   14,
+   4,
    0,
    0
   ],
@@ -561,15 +561,15 @@
   [
    "Robyn Ralston",
    "Sprinkles On Top",
-   1.96,
-   54,
-   17,
-   14,
+   2.0,
+   60,
+   18,
+   16,
    1,
    0,
-   10,
    11,
-   2,
+   14,
+   3,
    0,
    0
   ],
@@ -682,14 +682,14 @@
    "Carol Bartell",
    "Wags To Richs",
    1.73,
-   66,
-   12,
-   20,
-   0,
-   0,
+   72,
    13,
-   8,
+   21,
    0,
+   0,
+   16,
+   8,
+   1,
    0,
    1
   ],
@@ -754,21 +754,6 @@
    0
   ],
   [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   1.45,
-   72,
-   14,
-   24,
-   0,
-   0,
-   10,
-   8,
-   1,
-   0,
-   0
-  ],
-  [
    "James Shell",
    "Dartaholicz",
    1.45,
@@ -782,6 +767,21 @@
    4,
    0,
    1
+  ],
+  [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   1.45,
+   72,
+   14,
+   24,
+   0,
+   0,
+   10,
+   8,
+   1,
+   0,
+   0
   ],
   [
    "Julie DiGrazia",
@@ -923,14 +923,14 @@
   [
    "Rich Allen",
    "Wags To Richs",
-   26.87,
-   77,
-   42,
-   56,
+   27.11,
+   84,
+   44,
+   67,
    0,
    1,
    2,
-   188
+   202
   ],
   [
    "Justin Burdett",
@@ -971,14 +971,14 @@
   [
    "Tom Ralston",
    "Sprinkles On Top",
-   23.86,
-   70,
-   31,
-   15,
+   23.94,
+   77,
+   34,
+   17,
    0,
    0,
-   4,
-   139
+   5,
+   156
   ],
   [
    "Brian Galletto",
@@ -1089,18 +1089,6 @@
    4
   ],
   [
-   "Robyn Ralston",
-   "Sprinkles On Top",
-   17.92,
-   63,
-   10,
-   5,
-   0,
-   0,
-   0,
-   49
-  ],
-  [
    "Jason Miles",
    "Drunken Squids",
    17.78,
@@ -1111,6 +1099,18 @@
    0,
    3,
    66
+  ],
+  [
+   "Robyn Ralston",
+   "Sprinkles On Top",
+   17.78,
+   70,
+   12,
+   5,
+   0,
+   0,
+   0,
+   55
   ],
   [
    "Mark Dalberth",
@@ -1221,18 +1221,6 @@
    25
   ],
   [
-   "Carol Bartell",
-   "Wags To Richs",
-   14.48,
-   77,
-   7,
-   0,
-   0,
-   0,
-   0,
-   45
-  ],
-  [
    "Tyler CannonBailey",
    "BYE INCOMPLETE",
    14.4,
@@ -1243,6 +1231,18 @@
    0,
    0,
    4
+  ],
+  [
+   "Carol Bartell",
+   "Wags To Richs",
+   14.3,
+   84,
+   7,
+   0,
+   0,
+   0,
+   0,
+   46
   ],
   [
    "Jametta Boston",
@@ -1293,18 +1293,6 @@
    8
   ],
   [
-   "Julie DiGrazia",
-   "And Then There Was 2",
-   12.69,
-   77,
-   1,
-   1,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Shaunna Maloney",
    "BetR WallaceMaloney",
    12.69,
@@ -1315,6 +1303,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Julie DiGrazia",
+   "And Then There Was 2",
+   12.69,
+   77,
+   1,
+   1,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Alana Stromquist",
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-26T20:59:08Z"
+ "updated": "2026-12-27T00:56:49Z"
 }
