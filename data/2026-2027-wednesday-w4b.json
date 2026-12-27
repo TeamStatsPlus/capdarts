@@ -114,16 +114,16 @@
  "improved": {
   "c": [
    [
-    "Mike Ribis",
-    "Gameday",
-    1.92,
-    1.97
-   ],
-   [
     "Dennis Obrien",
     "Almost There",
     1.43,
     1.48
+   ],
+   [
+    "Mike Ribis",
+    "Gameday",
+    1.92,
+    1.97
    ],
    [
     "Dennis Manning",
@@ -350,21 +350,6 @@
    1
   ],
   [
-   "Dean Nicosia",
-   "BullsHitters",
-   2.11,
-   33,
-   9,
-   5,
-   0,
-   0,
-   9,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Jason Ehmann",
    "Anotha One",
    2.11,
@@ -375,6 +360,21 @@
    0,
    7,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dean Nicosia",
+   "BullsHitters",
+   2.11,
+   33,
+   9,
+   5,
+   0,
+   0,
+   9,
+   4,
    1,
    0,
    0
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-27T15:28:52Z"
+ "updated": "2026-12-27T20:47:25Z"
 }
