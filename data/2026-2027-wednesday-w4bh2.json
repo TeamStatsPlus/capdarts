@@ -679,36 +679,6 @@
    0
   ],
   [
-   "Courtney Armstrong",
-   "Rizm With The Tizm",
-   1.76,
-   30,
-   10,
-   8,
-   0,
-   0,
-   5,
-   3,
-   1,
-   0,
-   0
-  ],
-  [
-   "Thomas Macomber",
-   "Ask Bobby",
-   1.76,
-   30,
-   7,
-   6,
-   0,
-   0,
-   3,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Joe Porcaro",
    "Dart Vaders",
    1.76,
@@ -739,6 +709,36 @@
    0
   ],
   [
+   "Courtney Armstrong",
+   "Rizm With The Tizm",
+   1.76,
+   30,
+   10,
+   8,
+   0,
+   0,
+   5,
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Thomas Macomber",
+   "Ask Bobby",
+   1.76,
+   30,
+   7,
+   6,
+   0,
+   0,
+   3,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
    "Joe Arrajj",
    "Ask Bobby",
    1.75,
@@ -749,21 +749,6 @@
    0,
    5,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Adam Northrup",
-   "Wrong Hole",
-   1.73,
-   30,
-   9,
-   5,
-   0,
-   0,
-   5,
-   1,
    0,
    0,
    0
@@ -780,6 +765,21 @@
    2,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Adam Northrup",
+   "Wrong Hole",
+   1.73,
+   30,
+   9,
+   5,
+   0,
+   0,
+   5,
+   1,
+   0,
    0,
    0
   ],
@@ -934,21 +934,6 @@
    0
   ],
   [
-   "Russ Baumbarger",
-   "Id Hit That",
-   1.52,
-   30,
-   7,
-   0,
-   0,
-   0,
-   5,
-   2,
-   2,
-   0,
-   1
-  ],
-  [
    "Brian Simpson",
    "Rizm With The Tizm",
    1.52,
@@ -962,6 +947,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Russ Baumbarger",
+   "Id Hit That",
+   1.52,
+   30,
+   7,
+   0,
+   0,
+   0,
+   5,
+   2,
+   2,
+   0,
+   1
   ],
   [
    "Bianca Affronti",
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-27T20:47:38Z"
+ "updated": "2026-12-28T01:22:07Z"
 }

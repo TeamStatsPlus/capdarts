@@ -230,10 +230,10 @@
     2.57
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -1089,18 +1089,6 @@
    4
   ],
   [
-   "Jason Miles",
-   "Drunken Squids",
-   17.78,
-   77,
-   16,
-   6,
-   0,
-   0,
-   3,
-   66
-  ],
-  [
    "Robyn Ralston",
    "Sprinkles On Top",
    17.78,
@@ -1111,6 +1099,18 @@
    0,
    0,
    55
+  ],
+  [
+   "Jason Miles",
+   "Drunken Squids",
+   17.78,
+   77,
+   16,
+   6,
+   0,
+   0,
+   3,
+   66
   ],
   [
    "Mark Dalberth",
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-27T20:46:50Z"
+ "updated": "2026-12-28T01:21:21Z"
 }

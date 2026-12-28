@@ -140,16 +140,16 @@
     13.2
    ],
    [
-    "Scott Etter",
-    "Thunderbuddies",
-    24.02,
-    24.27
-   ],
-   [
     "Debbie Lillie",
     "Lady And The Tramps",
     14.14,
     14.39
+   ],
+   [
+    "Scott Etter",
+    "Thunderbuddies",
+    24.02,
+    24.27
    ]
   ]
  },
@@ -260,21 +260,6 @@
    0
   ],
   [
-   "Jordan Kiessling",
-   "Thats Bullshoot",
-   1.89,
-   30,
-   9,
-   9,
-   0,
-   0,
-   5,
-   5,
-   1,
-   0,
-   0
-  ],
-  [
    "Rick Ernst",
    "Gettin Looped",
    1.89,
@@ -300,6 +285,21 @@
    0,
    8,
    2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Jordan Kiessling",
+   "Thats Bullshoot",
+   1.89,
+   30,
+   9,
+   9,
+   0,
+   0,
+   5,
+   5,
    1,
    0,
    0
@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mike Lewis",
+   "Gettin Looped",
+   1.45,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Casey Birch",
    "The Critters",
    1.45,
@@ -555,21 +570,6 @@
    0,
    1,
    1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mike Lewis",
-   "Gettin Looped",
-   1.45,
-   3,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -650,21 +650,6 @@
    0
   ],
   [
-   "Fiona Nelson",
-   "The Critters",
-   1.32,
-   3,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Sue Fuhry",
    "4 Of Clubs",
    1.32,
@@ -689,6 +674,21 @@
    0,
    0,
    2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Fiona Nelson",
+   "The Critters",
+   1.32,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2026-12-27T20:46:58Z"
+ "updated": "2026-12-28T01:21:31Z"
 }
