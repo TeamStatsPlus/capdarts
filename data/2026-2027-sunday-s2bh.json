@@ -211,16 +211,16 @@
     1.76
    ],
    [
-    "Kristin Southwick",
-    "Tintins",
-    1.42,
-    1.45
-   ],
-   [
     "Claude Yeoumas",
     "Brothas",
     2.11,
     2.14
+   ],
+   [
+    "Sean Crowell",
+    "The Dartbags",
+    2.1,
+    2.13
    ]
   ],
   "x": [
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Neal Kenyon",
-   "One Hole Off",
-   2.19,
-   66,
-   22,
-   25,
-   0,
-   0,
-   16,
-   8,
-   3,
-   0,
-   1
-  ],
-  [
    "Steve Bauman",
    "Docs Crew",
    2.19,
@@ -349,6 +334,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Neal Kenyon",
+   "One Hole Off",
+   2.19,
+   66,
+   22,
+   25,
+   0,
+   0,
+   16,
+   8,
+   3,
+   0,
+   1
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-28T09:57:12Z"
+ "updated": "2026-12-28T20:54:13Z"
 }

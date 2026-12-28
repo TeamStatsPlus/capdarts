@@ -695,7 +695,7 @@
    0
   ],
   [
-   "Samuel Gordinier",
+   "Sam Gordinier",
    "Connor And The Jets",
    1.62,
    36,
@@ -1285,7 +1285,7 @@
    22
   ],
   [
-   "Samuel Gordinier",
+   "Sam Gordinier",
    "Connor And The Jets",
    13.8,
    48,
@@ -1349,7 +1349,7 @@
   {
    "name": "Connor And The Jets",
    "site": "Firehouse Saloon",
-   "captain": "Samuel Gordinier",
+   "captain": "Sam Gordinier",
    "phone": "585-766-8031"
   },
   {
@@ -1948,5 +1948,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-28T09:57:52Z"
+ "updated": "2026-12-28T20:54:51Z"
 }
