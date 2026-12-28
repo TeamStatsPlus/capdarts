@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Alex Todisco",
-    "Slow Mother Chuckers",
-    1.68,
-    1.76
-   ],
-   [
     "Jason Sherman",
     "The Shockers",
     1.81,
     1.89
+   ],
+   [
+    "Alex Todisco",
+    "Slow Mother Chuckers",
+    1.68,
+    1.76
    ],
    [
     "Steve Strowbridge",
@@ -353,21 +353,6 @@
    0
   ],
   [
-   "Philip Rowland",
-   "ChJokers",
-   2.23,
-   36,
-   18,
-   9,
-   0,
-   0,
-   9,
-   9,
-   3,
-   0,
-   0
-  ],
-  [
    "Mark Quill",
    "Money Shot",
    2.23,
@@ -381,6 +366,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Philip Rowland",
+   "ChJokers",
+   2.23,
+   36,
+   18,
+   9,
+   0,
+   0,
+   9,
+   9,
+   3,
+   0,
+   0
   ],
   [
    "Chad Pike",
@@ -638,21 +638,6 @@
    1
   ],
   [
-   "Dean Nicosia",
-   "Money Shot",
-   1.91,
-   9,
-   3,
-   5,
-   0,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Matt Cortese",
    "Off Target",
    1.91,
@@ -663,6 +648,21 @@
    0,
    4,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dean Nicosia",
+   "Money Shot",
+   1.91,
+   9,
+   3,
+   5,
+   0,
+   0,
+   3,
+   1,
    1,
    0,
    0
@@ -713,21 +713,6 @@
    0
   ],
   [
-   "David Caesar",
-   "IDF NightCaps",
-   1.85,
-   33,
-   8,
-   6,
-   0,
-   0,
-   4,
-   3,
-   4,
-   0,
-   0
-  ],
-  [
    "Dave Biedrzycki",
    "Here 4 The Beer",
    1.85,
@@ -739,6 +724,21 @@
    9,
    4,
    0,
+   0,
+   0
+  ],
+  [
+   "David Caesar",
+   "IDF NightCaps",
+   1.85,
+   33,
+   8,
+   6,
+   0,
+   0,
+   4,
+   3,
+   4,
    0,
    0
   ],
@@ -998,21 +998,6 @@
    0
   ],
   [
-   "Steve Strowbridge",
-   "Off Target",
-   1.63,
-   33,
-   7,
-   6,
-   1,
-   0,
-   5,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Whitney Sawyer",
    "RedEye",
    1.63,
@@ -1026,6 +1011,21 @@
    2,
    1,
    1
+  ],
+  [
+   "Steve Strowbridge",
+   "Off Target",
+   1.63,
+   33,
+   7,
+   6,
+   1,
+   0,
+   5,
+   1,
+   0,
+   0,
+   0
   ],
   [
    "Judson Brown",
@@ -1118,6 +1118,21 @@
    0
   ],
   [
+   "Ed Rowland",
+   "ChJokers",
+   1.47,
+   9,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "Orion Wilkerson",
    "IDF NightCaps",
    1.47,
@@ -1144,21 +1159,6 @@
    3,
    2,
    2,
-   0,
-   0
-  ],
-  [
-   "Ed Rowland",
-   "ChJokers",
-   1.47,
-   9,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
    0,
    0
   ],
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-28T01:21:09Z"
+ "updated": "2026-12-28T09:57:45Z"
 }
