@@ -529,6 +529,21 @@
    0
   ],
   [
+   "Adam TeWinkle",
+   "Bullshots",
+   1.84,
+   33,
+   12,
+   15,
+   1,
+   0,
+   7,
+   2,
+   0,
+   0,
+   2
+  ],
+  [
    "Brian Keefe",
    "Average Joes",
    1.84,
@@ -572,21 +587,6 @@
    0,
    0,
    0
-  ],
-  [
-   "Adam TeWinkle",
-   "Bullshots",
-   1.84,
-   33,
-   12,
-   15,
-   1,
-   0,
-   7,
-   2,
-   0,
-   0,
-   2
   ],
   [
    "Matthew Griffith",
@@ -634,21 +634,6 @@
    0
   ],
   [
-   "Jim Iorio",
-   "Average Joes",
-   1.82,
-   30,
-   6,
-   9,
-   1,
-   0,
-   6,
-   4,
-   4,
-   0,
-   0
-  ],
-  [
    "Jessie Purdy",
    "Team Stinky",
    1.82,
@@ -660,6 +645,21 @@
    7,
    7,
    0,
+   0,
+   0
+  ],
+  [
+   "Jim Iorio",
+   "Average Joes",
+   1.82,
+   30,
+   6,
+   9,
+   1,
+   0,
+   6,
+   4,
+   4,
    0,
    0
   ],
@@ -2737,5 +2737,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-29T12:48:16Z"
+ "updated": "2026-12-29T20:53:02Z"
 }

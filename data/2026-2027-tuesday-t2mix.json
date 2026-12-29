@@ -230,10 +230,10 @@
     2.54
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -679,21 +679,6 @@
    0
   ],
   [
-   "Carol Bartell",
-   "Wags To Richs",
-   1.73,
-   72,
-   13,
-   21,
-   0,
-   0,
-   16,
-   8,
-   1,
-   0,
-   1
-  ],
-  [
    "Grace Maracle",
    "Big And Little",
    1.73,
@@ -705,6 +690,21 @@
    15,
    4,
    4,
+   0,
+   1
+  ],
+  [
+   "Carol Bartell",
+   "Wags To Richs",
+   1.73,
+   72,
+   13,
+   21,
+   0,
+   0,
+   16,
+   8,
+   1,
    0,
    1
   ],
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-29T12:47:26Z"
+ "updated": "2026-12-29T20:52:10Z"
 }
