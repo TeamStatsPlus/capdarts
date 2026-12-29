@@ -211,16 +211,16 @@
     1.76
    ],
    [
-    "Sean Crowell",
-    "The Dartbags",
-    2.1,
-    2.13
+    "Kristin Southwick",
+    "Tintins",
+    1.42,
+    1.45
    ],
    [
-    "Ken Azzarello",
-    "Ones Are Closed",
-    1.28,
-    1.31
+    "Claude Yeoumas",
+    "Brothas",
+    2.11,
+    2.14
    ]
   ],
   "x": [
@@ -501,21 +501,6 @@
    0
   ],
   [
-   "Brian Kea",
-   "TWINS",
-   1.86,
-   60,
-   17,
-   12,
-   0,
-   0,
-   11,
-   11,
-   1,
-   0,
-   0
-  ],
-  [
    "Adam Martinez",
    "Talk Darty To Me",
    1.86,
@@ -526,6 +511,21 @@
    0,
    10,
    4,
+   1,
+   0,
+   0
+  ],
+  [
+   "Brian Kea",
+   "TWINS",
+   1.86,
+   60,
+   17,
+   12,
+   0,
+   0,
+   11,
+   11,
    1,
    0,
    0
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-29T03:46:26Z"
+ "updated": "2026-12-29T12:46:42Z"
 }
