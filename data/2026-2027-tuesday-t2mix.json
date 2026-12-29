@@ -218,22 +218,22 @@
  "improved": {
   "c": [
    [
-    "Jamie Labbate",
-    "Ya Know What I Mean",
-    2.52,
-    2.57
-   ],
-   [
     "Tom Ralston",
     "Sprinkles On Top",
     2.49,
     2.54
    ],
    [
-    "Sue Dalton",
+    "Jamie Labbate",
     "Ya Know What I Mean",
-    1.71,
-    1.74
+    2.52,
+    2.57
+   ],
+   [
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -679,21 +679,6 @@
    0
   ],
   [
-   "Carol Bartell",
-   "Wags To Richs",
-   1.73,
-   72,
-   13,
-   21,
-   0,
-   0,
-   16,
-   8,
-   1,
-   0,
-   1
-  ],
-  [
    "Grace Maracle",
    "Big And Little",
    1.73,
@@ -705,6 +690,21 @@
    15,
    4,
    4,
+   0,
+   1
+  ],
+  [
+   "Carol Bartell",
+   "Wags To Richs",
+   1.73,
+   72,
+   13,
+   21,
+   0,
+   0,
+   16,
+   8,
+   1,
    0,
    1
   ],
@@ -2154,5 +2154,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-28T20:55:00Z"
+ "updated": "2026-12-29T03:47:10Z"
 }

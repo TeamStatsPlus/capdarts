@@ -942,21 +942,6 @@
    0
   ],
   [
-   "Ellen Post",
-   "Closer To Zero",
-   1.28,
-   21,
-   6,
-   3,
-   0,
-   0,
-   0,
-   0,
-   2,
-   1,
-   1
-  ],
-  [
    "Josh Ward",
    "Squeekertips",
    1.28,
@@ -970,6 +955,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Ellen Post",
+   "Closer To Zero",
+   1.28,
+   21,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
   ],
   [
    "Jason Post",
@@ -3111,5 +3111,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-28T20:55:49Z"
+ "updated": "2026-12-29T03:47:56Z"
 }

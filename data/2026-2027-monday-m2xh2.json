@@ -16,8 +16,8 @@
   ],
   [
    "Kookeez Krumble",
-   80,
-   63
+   89,
+   67
   ],
   [
    "CHEERS",
@@ -26,18 +26,18 @@
   ],
   [
    "APA",
-   62,
-   68
+   66,
+   77
   ],
   [
    "ApologiseNow",
-   58,
-   72
+   64,
+   79
   ],
   [
    "Snuggs Snipers",
-   55,
-   88
+   62,
+   94
   ],
   [
    "Game Of Throws",
@@ -55,58 +55,58 @@
    4
   ],
   [
+   "Kookeez Krumble",
    "APA",
-   "ApologiseNow",
-   "12/14/2026",
-   12,
-   8,
-   5
-  ],
-  [
-   "Galactic Platypus",
-   "Oh Look Butterflies",
-   "12/14/2026",
-   12,
-   7,
-   6
-  ],
-  [
-   "Game Of Throws",
-   "Kookeez Krumble",
-   "12/14/2026",
-   12,
-   7,
-   6
-  ],
-  [
-   "Kookeez Krumble",
-   "Game Of Throws",
-   "12/14/2026",
-   12,
-   6,
-   7
-  ],
-  [
-   "Oh Look Butterflies",
-   "Galactic Platypus",
-   "12/14/2026",
-   12,
-   6,
-   7
-  ],
-  [
-   "ApologiseNow",
-   "CHEERS",
-   "12/21/2026",
+   "12/28/2026",
    9,
-   4,
-   9
+   9,
+   4
+  ],
+  [
+   "Galactic Platypus",
+   "Oh Look Butterflies",
+   "12/14/2026",
+   12,
+   7,
+   6
   ],
   [
    "Snuggs Snipers",
-   "CHEERS",
+   "ApologiseNow",
+   "12/28/2026",
+   11,
+   7,
+   6
+  ],
+  [
+   "Game Of Throws",
+   "Kookeez Krumble",
    "12/14/2026",
    12,
+   7,
+   6
+  ],
+  [
+   "ApologiseNow",
+   "Snuggs Snipers",
+   "12/28/2026",
+   11,
+   6,
+   7
+  ],
+  [
+   "Oh Look Butterflies",
+   "Galactic Platypus",
+   "12/14/2026",
+   12,
+   6,
+   7
+  ],
+  [
+   "APA",
+   "Kookeez Krumble",
+   "12/28/2026",
+   9,
    4,
    9
   ]
@@ -120,25 +120,19 @@
     2.39
    ],
    [
-    "Desmond Parris",
-    "Kookeez Krumble",
-    2.48,
-    2.5
-   ],
-   [
     "Todd Guichard",
     "ApologiseNow",
     2.37,
     2.39
+   ],
+   [
+    "Zach Baker",
+    "APA",
+    2.44,
+    2.45
    ]
   ],
   "x": [
-   [
-    "Matt Ferugia",
-    "APA",
-    17.21,
-    17.54
-   ],
    [
     "Dillen Malone",
     "Oh Look Butterflies",
@@ -146,10 +140,16 @@
     27.03
    ],
    [
-    "Mian Saladeen",
-    "ApologiseNow",
-    20.95,
-    21.16
+    "Matt Ferugia",
+    "APA",
+    17.29,
+    17.59
+   ],
+   [
+    "Shaun Stocking",
+    "CHEERS",
+    28.32,
+    28.52
    ]
   ]
  },
@@ -217,28 +217,28 @@
   [
    "Desmond Parris",
    "Kookeez Krumble",
-   2.5,
-   66,
-   16,
-   20,
-   1,
+   2.51,
+   72,
+   19,
+   22,
+   2,
    0,
-   32,
+   34,
    20,
-   3,
+   5,
    0,
    2
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
-   2.48,
-   66,
-   20,
-   16,
+   2.5,
+   72,
+   22,
+   19,
    1,
    0,
-   29,
+   30,
    12,
    10,
    0,
@@ -247,15 +247,15 @@
   [
    "Zach Baker",
    "APA",
-   2.47,
-   60,
-   14,
+   2.45,
+   66,
+   15,
    11,
    5,
    0,
    28,
-   12,
    13,
+   14,
    0,
    1
   ],
@@ -278,13 +278,13 @@
    "Todd Guichard",
    "ApologiseNow",
    2.39,
-   60,
-   12,
+   66,
+   13,
    12,
    0,
    0,
-   16,
-   11,
+   19,
+   12,
    6,
    0,
    0
@@ -322,13 +322,13 @@
   [
    "Mian Saladeen",
    "ApologiseNow",
-   2.17,
-   60,
+   2.15,
+   66,
    12,
-   12,
+   13,
    1,
    0,
-   23,
+   24,
    3,
    2,
    1,
@@ -337,28 +337,43 @@
   [
    "Matt Ferugia",
    "APA",
-   2.11,
-   60,
+   2.15,
+   66,
    11,
-   14,
+   15,
    0,
    0,
-   23,
+   27,
    6,
-   5,
+   7,
    0,
    0
   ],
   [
    "Rowdy Woodworth",
    "Snuggs Snipers",
-   2.04,
-   66,
-   13,
+   2.03,
+   72,
+   18,
    9,
    2,
    1,
-   16,
+   17,
+   6,
+   2,
+   0,
+   0
+  ],
+  [
+   "Shawn Laffin",
+   "Snuggs Snipers",
+   1.99,
+   72,
+   9,
+   18,
+   0,
+   0,
+   22,
    5,
    2,
    0,
@@ -376,21 +391,6 @@
    16,
    8,
    4,
-   0,
-   0
-  ],
-  [
-   "Shawn Laffin",
-   "Snuggs Snipers",
-   1.95,
-   66,
-   9,
-   13,
-   0,
-   0,
-   19,
-   5,
-   1,
    0,
    0
   ]
@@ -421,6 +421,18 @@
    98
   ],
   [
+   "Desmond Parris",
+   "Kookeez Krumble",
+   25.62,
+   84,
+   32,
+   15,
+   0,
+   0,
+   0,
+   101
+  ],
+  [
    "Mike Infantino",
    "Galactic Platypus",
    25.47,
@@ -431,18 +443,6 @@
    0,
    2,
    87
-  ],
-  [
-   "Desmond Parris",
-   "Kookeez Krumble",
-   25.47,
-   77,
-   29,
-   13,
-   0,
-   0,
-   0,
-   90
   ],
   [
    "Jim Gangarossa",
@@ -471,50 +471,50 @@
   [
    "Zach Baker",
    "APA",
-   23.24,
-   70,
-   23,
+   23.14,
+   77,
+   25,
    16,
    0,
    0,
    0,
-   64
+   70
   ],
   [
    "Hector Hernandez",
    "Kookeez Krumble",
-   23.14,
-   77,
-   15,
+   22.89,
+   84,
+   16,
    8,
    0,
    0,
    0,
-   72
-  ],
-  [
-   "Todd Guichard",
-   "ApologiseNow",
-   21.43,
-   70,
-   14,
-   10,
-   0,
-   0,
-   0,
-   51
+   78
   ],
   [
    "Mian Saladeen",
    "ApologiseNow",
-   21.16,
-   70,
-   19,
-   5,
+   21.56,
+   77,
+   21,
+   7,
    0,
    0,
    1,
-   48
+   57
+  ],
+  [
+   "Todd Guichard",
+   "ApologiseNow",
+   21.28,
+   77,
+   17,
+   11,
+   0,
+   0,
+   0,
+   57
   ],
   [
    "Todd Keller",
@@ -555,38 +555,38 @@
   [
    "Rowdy Woodworth",
    "Snuggs Snipers",
-   19.35,
-   77,
-   19,
-   3,
+   19.32,
+   84,
+   20,
+   4,
    0,
    0,
    0,
-   48
+   51
   ],
   [
    "Shawn Laffin",
    "Snuggs Snipers",
-   19.21,
-   77,
-   14,
+   19.26,
+   84,
+   15,
    3,
    0,
    0,
    0,
-   40
+   46
   ],
   [
    "Matt Ferugia",
    "APA",
-   17.54,
-   70,
-   14,
+   17.59,
+   77,
+   15,
    3,
    0,
    0,
    0,
-   29
+   33
   ]
  ],
  "teams": [
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-28T09:57:39Z"
+ "updated": "2026-12-29T03:46:50Z"
 }

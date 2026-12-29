@@ -6,8 +6,8 @@
  "standings": [
   [
    "Money Shot",
-   119,
-   37
+   128,
+   41
   ],
   [
    "Slow Mother Chuckers",
@@ -31,8 +31,8 @@
   ],
   [
    "Here 4 The Beer",
-   79,
-   64
+   90,
+   66
   ],
   [
    "Wired",
@@ -40,12 +40,12 @@
    72
   ],
   [
-   "IDF NightCaps",
-   71,
-   72
+   "Tegridy",
+   73,
+   83
   ],
   [
-   "Tegridy",
+   "IDF NightCaps",
    73,
    83
   ],
@@ -56,8 +56,8 @@
   ],
   [
    "Off Target",
-   52,
-   91
+   56,
+   100
   ],
   [
    "The Happy Accidents",
@@ -77,10 +77,10 @@
  ],
  "results": [
   [
-   "ChJokers",
-   "Halluciminatin",
-   "12/14/2026",
-   12,
+   "Here 4 The Beer",
+   "IDF NightCaps",
+   "12/28/2026",
+   9,
    11,
    2
   ],
@@ -93,26 +93,26 @@
    2
   ],
   [
+   "ChJokers",
+   "Halluciminatin",
+   "12/14/2026",
+   12,
+   11,
+   2
+  ],
+  [
+   "Money Shot",
+   "Off Target",
+   "12/28/2026",
+   13,
+   9,
+   4
+  ],
+  [
    "Tegridy",
    "IDF NightCaps",
    "12/21/2026",
    1,
-   8,
-   5
-  ],
-  [
-   "Here 4 The Beer",
-   "The Shockers",
-   "12/14/2026",
-   12,
-   8,
-   5
-  ],
-  [
-   "Money Shot",
-   "Bad News Beers",
-   "12/21/2026",
-   9,
    8,
    5
   ],
@@ -133,14 +133,6 @@
    6
   ],
   [
-   "Off Target",
-   "The Happy Accidents",
-   "12/14/2026",
-   12,
-   6,
-   7
-  ],
-  [
    "The Shockers",
    "Here 4 The Beer",
    "12/14/2026",
@@ -165,12 +157,12 @@
    8
   ],
   [
-   "IDF NightCaps",
-   "Tegridy",
-   "12/21/2026",
-   1,
-   5,
-   8
+   "Off Target",
+   "Money Shot",
+   "12/28/2026",
+   13,
+   4,
+   9
   ],
   [
    "Halluciminatin",
@@ -187,47 +179,55 @@
    12,
    2,
    11
+  ],
+  [
+   "IDF NightCaps",
+   "Here 4 The Beer",
+   "12/28/2026",
+   9,
+   2,
+   11
   ]
  ],
  "improved": {
   "c": [
    [
-    "Jason Sherman",
-    "The Shockers",
-    1.81,
-    1.89
+    "Randy Cook",
+    "Money Shot",
+    1.88,
+    1.92
    ],
    [
-    "Alex Todisco",
-    "Slow Mother Chuckers",
-    1.68,
-    1.76
-   ],
-   [
-    "Steve Strowbridge",
+    "Dave Cortese",
     "Off Target",
-    1.58,
-    1.63
+    1.16,
+    1.2
+   ],
+   [
+    "Dean Nicosia",
+    "Money Shot",
+    1.91,
+    1.93
    ]
   ],
   "x": [
    [
-    "Michelle Nguyen",
-    "Bad News Beers",
-    16.31,
-    16.64
+    "Eric Westrich",
+    "Money Shot",
+    20.48,
+    20.75
    ],
    [
-    "John Mitrano",
-    "Here 4 The Beer",
-    15.95,
-    16.21
+    "Kevin Rowland",
+    "Off Target",
+    17.21,
+    17.4
    ],
    [
-    "John Seward",
-    "RedEye",
-    14.42,
-    14.68
+    "Steve Strowbridge",
+    "Off Target",
+    16.19,
+    16.38
    ]
   ]
  },
@@ -250,10 +250,10 @@
   [
    "Chad Newbauer",
    "Money Shot",
-   2.58,
-   36,
-   13,
-   12,
+   2.5,
+   39,
+   14,
+   14,
    0,
    1,
    16,
@@ -325,13 +325,13 @@
   [
    "Eric Westrich",
    "Money Shot",
-   2.32,
-   30,
-   11,
-   16,
-   0,
-   0,
+   2.28,
+   33,
    13,
+   17,
+   0,
+   0,
+   14,
    5,
    4,
    0,
@@ -385,14 +385,14 @@
   [
    "Chad Pike",
    "Here 4 The Beer",
-   2.18,
-   30,
+   2.2,
+   33,
    11,
-   7,
+   9,
    0,
    0,
+   9,
    8,
-   6,
    2,
    0,
    1
@@ -413,21 +413,6 @@
    0
   ],
   [
-   "Shondell Kirton",
-   "IDF NightCaps",
-   2.17,
-   33,
-   13,
-   7,
-   0,
-   0,
-   6,
-   8,
-   1,
-   0,
-   1
-  ],
-  [
    "Leonardo Silva",
    "The Happy Accidents",
    2.17,
@@ -443,12 +428,42 @@
    1
   ],
   [
+   "Shawn Hodgeman",
+   "Here 4 The Beer",
+   2.15,
+   36,
+   11,
+   15,
+   1,
+   0,
+   10,
+   4,
+   3,
+   0,
+   0
+  ],
+  [
    "Joe Soriano",
    "The Shockers",
    2.14,
    3,
    0,
    1,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Steve Wemett",
+   "Good Smoke BBQ",
+   2.13,
+   6,
+   1,
+   2,
    0,
    0,
    2,
@@ -473,21 +488,6 @@
    0
   ],
   [
-   "Steve Wemett",
-   "Good Smoke BBQ",
-   2.13,
-   6,
-   1,
-   2,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ben Kulikowski",
    "Good Smoke BBQ",
    2.12,
@@ -499,21 +499,6 @@
    12,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Shawn Hodgeman",
-   "Here 4 The Beer",
-   2.11,
-   33,
-   8,
-   15,
-   1,
-   0,
-   9,
-   3,
-   3,
    0,
    0
   ],
@@ -531,6 +516,21 @@
    1,
    0,
    0
+  ],
+  [
+   "Shondell Kirton",
+   "IDF NightCaps",
+   2.1,
+   36,
+   14,
+   7,
+   0,
+   0,
+   6,
+   8,
+   1,
+   0,
+   1
   ],
   [
    "Steve Wright",
@@ -640,29 +640,29 @@
   [
    "Dean Nicosia",
    "Money Shot",
-   1.91,
-   9,
-   3,
-   5,
+   1.93,
+   12,
+   4,
+   7,
    0,
    0,
    3,
    1,
-   1,
+   2,
    0,
    0
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   1.91,
-   24,
-   6,
-   1,
+   "Randy Cook",
+   "Money Shot",
+   1.92,
+   36,
+   12,
+   15,
    0,
    0,
+   10,
    4,
-   3,
    1,
    0,
    0
@@ -683,17 +683,17 @@
    0
   ],
   [
-   "Randy Cook",
-   "Money Shot",
+   "David Caesar",
+   "IDF NightCaps",
    1.88,
-   33,
-   10,
-   14,
-   0,
-   0,
-   10,
-   4,
+   36,
+   8,
+   6,
    1,
+   0,
+   5,
+   3,
+   4,
    0,
    0
   ],
@@ -713,17 +713,17 @@
    0
   ],
   [
-   "David Caesar",
-   "IDF NightCaps",
-   1.85,
-   33,
-   8,
+   "Matt Cortese",
+   "Off Target",
+   1.86,
+   27,
    6,
+   1,
    0,
    0,
    4,
    3,
-   4,
+   1,
    0,
    0
   ],
@@ -731,13 +731,13 @@
    "Dave Biedrzycki",
    "Here 4 The Beer",
    1.85,
-   33,
-   13,
-   3,
+   36,
+   14,
+   5,
    0,
    0,
    9,
-   4,
+   5,
    0,
    0,
    0
@@ -758,21 +758,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Bad News Beers",
-   1.82,
-   36,
-   10,
-   12,
-   0,
-   0,
-   11,
-   8,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Maracle",
    "Slow Mother Chuckers",
    1.82,
@@ -783,6 +768,21 @@
    0,
    2,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Bad News Beers",
+   1.82,
+   36,
+   10,
+   12,
+   0,
+   0,
+   11,
+   8,
    0,
    0,
    0
@@ -878,13 +878,28 @@
    0
   ],
   [
+   "Chuck Marchbanks",
+   "Wired",
+   1.68,
+   3,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "John Mitrano",
    "Here 4 The Beer",
-   1.7,
-   33,
+   1.68,
+   36,
+   3,
+   10,
    2,
-   9,
-   1,
    0,
    9,
    2,
@@ -903,21 +918,6 @@
    0,
    8,
    5,
-   0,
-   0,
-   0
-  ],
-  [
-   "Chuck Marchbanks",
-   "Wired",
-   1.68,
-   3,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
    0,
    0,
    0
@@ -968,6 +968,21 @@
    0
   ],
   [
+   "Kevin Rowland",
+   "Off Target",
+   1.65,
+   36,
+   4,
+   6,
+   0,
+   0,
+   6,
+   3,
+   3,
+   0,
+   0
+  ],
+  [
    "Michelle Nguyen",
    "Bad News Beers",
    1.65,
@@ -979,21 +994,6 @@
    8,
    3,
    1,
-   0,
-   0
-  ],
-  [
-   "Kevin Rowland",
-   "Off Target",
-   1.64,
-   33,
-   4,
-   6,
-   0,
-   0,
-   5,
-   3,
-   2,
    0,
    0
   ],
@@ -1013,21 +1013,6 @@
    1
   ],
   [
-   "Steve Strowbridge",
-   "Off Target",
-   1.63,
-   33,
-   7,
-   6,
-   1,
-   0,
-   5,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Judson Brown",
    "Wired",
    1.61,
@@ -1038,6 +1023,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Steve Strowbridge",
+   "Off Target",
+   1.59,
+   36,
+   7,
+   6,
+   1,
+   0,
+   5,
+   1,
    0,
    0,
    0
@@ -1060,10 +1060,10 @@
   [
    "Tyrell Carver",
    "IDF NightCaps",
-   1.56,
-   33,
+   1.54,
+   36,
    4,
-   4,
+   5,
    0,
    0,
    3,
@@ -1103,6 +1103,21 @@
    0
   ],
   [
+   "Orion Wilkerson",
+   "IDF NightCaps",
+   1.49,
+   36,
+   3,
+   11,
+   0,
+   0,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
    "Keven Hagen",
    "Tegridy",
    1.48,
@@ -1113,21 +1128,6 @@
    0,
    4,
    4,
-   0,
-   0,
-   0
-  ],
-  [
-   "Orion Wilkerson",
-   "IDF NightCaps",
-   1.47,
-   33,
-   3,
-   11,
-   0,
-   0,
-   3,
-   2,
    0,
    0,
    0
@@ -1238,6 +1238,21 @@
    0
   ],
   [
+   "Dave Cortese",
+   "Off Target",
+   1.2,
+   36,
+   1,
+   6,
+   0,
+   0,
+   3,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "Debbie Luce",
    "The Happy Accidents",
    1.19,
@@ -1249,21 +1264,6 @@
    2,
    2,
    0,
-   0,
-   0
-  ],
-  [
-   "Dave Cortese",
-   "Off Target",
-   1.16,
-   33,
-   1,
-   6,
-   0,
-   0,
-   3,
-   1,
-   1,
    0,
    0
   ],
@@ -1387,18 +1387,6 @@
    38
   ],
   [
-   "Chad Newbauer",
-   "Money Shot",
-   22.38,
-   48,
-   18,
-   5,
-   0,
-   0,
-   0,
-   39
-  ],
-  [
    "Judson Brown",
    "Wired",
    22.15,
@@ -1409,6 +1397,18 @@
    0,
    0,
    3
+  ],
+  [
+   "Chad Newbauer",
+   "Money Shot",
+   22.13,
+   52,
+   19,
+   6,
+   0,
+   0,
+   0,
+   42
   ],
   [
    "Jeff Hunt",
@@ -1437,26 +1437,26 @@
   [
    "Chad Pike",
    "Here 4 The Beer",
-   21.27,
-   40,
+   21.28,
+   44,
    14,
    2,
    0,
    0,
    0,
-   24
+   28
   ],
   [
-   "Dean Nicosia",
+   "Eric Westrich",
    "Money Shot",
-   20.79,
-   12,
-   7,
+   20.75,
+   44,
+   13,
    1,
    0,
    0,
    0,
-   8
+   27
   ],
   [
    "Philip Rowland",
@@ -1519,16 +1519,16 @@
    28
   ],
   [
-   "Eric Westrich",
-   "Money Shot",
+   "Shawn Hodgeman",
+   "Here 4 The Beer",
    20.48,
-   40,
-   12,
-   1,
+   48,
+   13,
+   3,
    0,
    0,
    0,
-   24
+   27
   ],
   [
    "Alan Porteous",
@@ -1543,16 +1543,16 @@
    27
   ],
   [
-   "Shawn Hodgeman",
-   "Here 4 The Beer",
-   20.31,
-   44,
-   11,
-   2,
+   "Dean Nicosia",
+   "Money Shot",
+   20.33,
+   16,
+   7,
+   1,
    0,
    0,
    0,
-   26
+   9
   ],
   [
    "Steve Wright",
@@ -1603,18 +1603,6 @@
    30
   ],
   [
-   "Shondell Kirton",
-   "IDF NightCaps",
-   19.98,
-   44,
-   19,
-   0,
-   0,
-   0,
-   0,
-   27
-  ],
-  [
    "Alex Todisco",
    "Slow Mother Chuckers",
    19.93,
@@ -1627,16 +1615,16 @@
    15
   ],
   [
-   "Matt Cortese",
-   "Off Target",
-   19.93,
-   32,
-   13,
-   3,
+   "Shondell Kirton",
+   "IDF NightCaps",
+   19.81,
+   48,
+   19,
    0,
    0,
    0,
-   17
+   0,
+   28
   ],
   [
    "Mark Quill",
@@ -1675,6 +1663,18 @@
    21
   ],
   [
+   "Matt Cortese",
+   "Off Target",
+   19.46,
+   36,
+   14,
+   3,
+   0,
+   0,
+   0,
+   19
+  ],
+  [
    "Joe Rowland",
    "ChJokers",
    19.35,
@@ -1689,14 +1689,14 @@
   [
    "David Caesar",
    "IDF NightCaps",
-   18.77,
-   44,
-   13,
-   1,
+   18.95,
+   48,
+   14,
+   2,
    0,
    0,
    0,
-   20
+   24
   ],
   [
    "Darrin Costantini",
@@ -1735,23 +1735,11 @@
    3
   ],
   [
-   "Randy Cook",
-   "Money Shot",
-   18.47,
-   44,
-   11,
-   1,
-   0,
-   0,
-   1,
-   16
-  ],
-  [
    "Dave Biedrzycki",
    "Here 4 The Beer",
-   18.47,
-   44,
-   11,
+   18.5,
+   48,
+   12,
    1,
    1,
    0,
@@ -1781,6 +1769,18 @@
    0,
    0,
    4
+  ],
+  [
+   "Randy Cook",
+   "Money Shot",
+   18.33,
+   48,
+   12,
+   1,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Jason Sherman",
@@ -1845,14 +1845,26 @@
   [
    "Tyrell Carver",
    "IDF NightCaps",
-   17.49,
-   44,
+   17.43,
+   48,
    4,
    2,
    0,
    0,
    0,
-   13
+   15
+  ],
+  [
+   "Kevin Rowland",
+   "Off Target",
+   17.4,
+   48,
+   9,
+   1,
+   0,
+   0,
+   0,
+   10
   ],
   [
    "Ryan Cuer",
@@ -1865,18 +1877,6 @@
    0,
    1,
    14
-  ],
-  [
-   "Kevin Rowland",
-   "Off Target",
-   17.21,
-   44,
-   8,
-   1,
-   0,
-   0,
-   0,
-   10
   ],
   [
    "Steve Wemett",
@@ -1975,6 +1975,30 @@
    12
   ],
   [
+   "John Mitrano",
+   "Here 4 The Beer",
+   16.46,
+   48,
+   9,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  [
+   "Steve Strowbridge",
+   "Off Target",
+   16.38,
+   48,
+   7,
+   1,
+   0,
+   0,
+   1,
+   8
+  ],
+  [
    "Dave Vedro",
    "Wired",
    16.37,
@@ -2023,34 +2047,10 @@
    10
   ],
   [
-   "John Mitrano",
-   "Here 4 The Beer",
-   16.21,
-   44,
-   6,
-   2,
-   0,
-   0,
-   0,
-   8
-  ],
-  [
-   "Steve Strowbridge",
-   "Off Target",
-   16.19,
-   44,
-   6,
-   1,
-   0,
-   0,
-   1,
-   8
-  ],
-  [
    "Orion Wilkerson",
    "IDF NightCaps",
-   15.97,
-   44,
+   15.92,
+   48,
    7,
    1,
    0,
@@ -2167,18 +2167,6 @@
    3
   ],
   [
-   "Dave Cortese",
-   "Off Target",
-   14.66,
-   44,
-   5,
-   0,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
    "Amanda Paige",
    "The Happy Accidents",
    14.54,
@@ -2189,6 +2177,18 @@
    0,
    0,
    6
+  ],
+  [
+   "Dave Cortese",
+   "Off Target",
+   14.43,
+   48,
+   6,
+   0,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Jake Halluciminatin",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-28T20:54:44Z"
+ "updated": "2026-12-29T03:46:55Z"
 }
