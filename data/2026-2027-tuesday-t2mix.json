@@ -61,13 +61,13 @@
   ],
   [
    "Drunken Squids",
-   87,
-   93
+   99,
+   96
   ],
   [
    "Pointless",
-   69,
-   96
+   72,
+   108
   ],
   [
    "Dartaholicz",
@@ -96,11 +96,11 @@
   ],
   [
    "Drunken Squids",
-   "BYE INCOMPLETE",
-   "12/16/2026",
-   14,
-   15,
-   0
+   "Pointless",
+   "12/29/2026",
+   11,
+   12,
+   3
   ],
   [
    "Right There",
@@ -151,14 +151,6 @@
    8
   ],
   [
-   "Pointless",
-   "One Hole Away",
-   "12/15/2026",
-   12,
-   7,
-   8
-  ],
-  [
    "BetR WallaceMaloney",
    "Ya Know What I Mean",
    "12/15/2026",
@@ -199,6 +191,14 @@
    10
   ],
   [
+   "Pointless",
+   "Drunken Squids",
+   "12/29/2026",
+   11,
+   3,
+   12
+  ],
+  [
    "Dartaholicz",
    "Big And Little",
    "12/15/2026",
@@ -230,10 +230,10 @@
     2.54
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -394,6 +394,21 @@
    0
   ],
   [
+   "Shaun Stocking",
+   "Drunken Squids",
+   2.72,
+   6,
+   3,
+   2,
+   1,
+   0,
+   6,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
    "Justin Burdett",
    "Highmark Hitters",
    2.68,
@@ -484,21 +499,6 @@
    0
   ],
   [
-   "Melissa Miles",
-   "Pusc Paninis",
-   2.19,
-   60,
-   22,
-   17,
-   2,
-   0,
-   23,
-   13,
-   3,
-   0,
-   0
-  ],
-  [
    "Jason Miles",
    "Drunken Squids",
    2.19,
@@ -510,6 +510,21 @@
    21,
    14,
    4,
+   0,
+   0
+  ],
+  [
+   "Melissa Miles",
+   "Pusc Paninis",
+   2.19,
+   60,
+   22,
+   17,
+   2,
+   0,
+   23,
+   13,
+   3,
    0,
    0
   ],
@@ -606,14 +621,14 @@
   [
    "Brian Zicari",
    "Pointless",
-   1.9,
-   66,
-   20,
-   6,
+   1.93,
+   72,
+   21,
+   7,
    3,
    0,
-   16,
-   7,
+   18,
+   10,
    5,
    1,
    0
@@ -621,10 +636,10 @@
   [
    "Kelly Kilmer",
    "Drunken Squids",
-   1.89,
-   66,
-   19,
-   12,
+   1.88,
+   72,
+   22,
+   13,
    1,
    0,
    20,
@@ -712,12 +727,12 @@
    "Katrina ReedMullen",
    "Pointless",
    1.68,
-   66,
-   14,
+   72,
+   15,
    8,
    1,
    0,
-   24,
+   26,
    8,
    2,
    0,
@@ -945,6 +960,18 @@
    202
   ],
   [
+   "Shaun Stocking",
+   "Drunken Squids",
+   24.96,
+   7,
+   4,
+   4,
+   0,
+   0,
+   1,
+   15
+  ],
+  [
    "Dave Wallace",
    "BetR WallaceMaloney",
    24.94,
@@ -1067,14 +1094,14 @@
   [
    "Kelly Kilmer",
    "Drunken Squids",
-   18.13,
-   77,
-   13,
+   18.18,
+   84,
+   15,
    4,
    0,
    0,
    0,
-   81
+   91
   ],
   [
    "Taylor Koffenberger",
@@ -1139,14 +1166,14 @@
   [
    "Brian Zicari",
    "Pointless",
-   16.04,
-   77,
+   16.01,
+   84,
    14,
    2,
    0,
    0,
    1,
-   61
+   65
   ],
   [
    "Kelli Nash",
@@ -1175,14 +1202,14 @@
   [
    "Katrina ReedMullen",
    "Pointless",
-   15.44,
-   77,
-   16,
-   3,
+   15.42,
+   84,
+   17,
+   4,
    0,
    0,
    2,
-   45
+   48
   ],
   [
    "Kara Santelli",
@@ -1293,18 +1320,6 @@
    8
   ],
   [
-   "Shaunna Maloney",
-   "BetR WallaceMaloney",
-   12.69,
-   70,
-   1,
-   1,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
    "Julie DiGrazia",
    "And Then There Was 2",
    12.69,
@@ -1315,6 +1330,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Shaunna Maloney",
+   "BetR WallaceMaloney",
+   12.69,
+   70,
+   1,
+   1,
+   0,
+   0,
+   0,
+   19
   ],
   [
    "Alana Stromquist",
@@ -2154,5 +2181,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-30T01:56:46Z"
+ "updated": "2026-12-30T09:32:31Z"
 }

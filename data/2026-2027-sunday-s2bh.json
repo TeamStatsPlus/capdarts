@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.19,
-   54,
-   15,
-   12,
-   0,
-   0,
-   9,
-   9,
-   8,
-   0,
-   2
-  ],
-  [
    "Neal Kenyon",
    "One Hole Off",
    2.19,
@@ -349,6 +334,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.19,
+   54,
+   15,
+   12,
+   0,
+   0,
+   9,
+   9,
+   8,
+   0,
+   2
   ],
   [
    "Kenny Williams",
@@ -561,21 +561,6 @@
    0
   ],
   [
-   "Dave Heschke",
-   "Fing The Neighbors",
-   1.81,
-   66,
-   15,
-   17,
-   0,
-   0,
-   10,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Donovan Caraballo",
    "Talk Darty To Me",
    1.81,
@@ -591,6 +576,21 @@
    0
   ],
   [
+   "Dave Heschke",
+   "Fing The Neighbors",
+   1.81,
+   66,
+   15,
+   17,
+   0,
+   0,
+   10,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
    "Evan Caufield",
    "The Dartbags",
    1.8,
@@ -598,21 +598,6 @@
    1,
    2,
    1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "Tony Maiola",
-   "Docs Crew",
-   1.76,
-   6,
-   2,
-   4,
-   0,
    0,
    0,
    1,
@@ -633,6 +618,21 @@
    4,
    3,
    1,
+   0
+  ],
+  [
+   "Tony Maiola",
+   "Docs Crew",
+   1.76,
+   6,
+   2,
+   4,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-30T01:56:00Z"
+ "updated": "2026-12-30T09:31:48Z"
 }

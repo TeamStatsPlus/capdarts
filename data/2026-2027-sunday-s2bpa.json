@@ -140,16 +140,16 @@
  "improved": {
   "c": [
    [
-    "Efrain Figueroa",
-    "Black And Brown",
-    2.61,
-    2.62
-   ],
-   [
     "Judson Brown",
     "Brown Viper",
     2.48,
     2.49
+   ],
+   [
+    "Efrain Figueroa",
+    "Black And Brown",
+    2.61,
+    2.62
    ]
   ],
   "x": [
@@ -1551,5 +1551,5 @@
    "address": "111 Park Ave., Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-29T20:51:32Z"
+ "updated": "2026-12-30T09:31:53Z"
 }

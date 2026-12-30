@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Dave Cortese",
-    "Off Target",
-    1.16,
-    1.2
-   ],
-   [
     "Randy Cook",
     "Money Shot",
     1.88,
     1.92
+   ],
+   [
+    "Dave Cortese",
+    "Off Target",
+    1.16,
+    1.2
    ],
    [
     "Dean Nicosia",
@@ -218,16 +218,16 @@
     20.75
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    16.19,
-    16.38
-   ],
-   [
     "Kevin Rowland",
     "Off Target",
     17.21,
     17.4
+   ],
+   [
+    "Steve Strowbridge",
+    "Off Target",
+    16.19,
+    16.38
    ]
   ]
  },
@@ -758,21 +758,6 @@
    0
   ],
   [
-   "Rick Ernst",
-   "Bad News Beers",
-   1.82,
-   36,
-   10,
-   12,
-   0,
-   0,
-   11,
-   8,
-   0,
-   0,
-   0
-  ],
-  [
    "Jake Maracle",
    "Slow Mother Chuckers",
    1.82,
@@ -783,6 +768,21 @@
    0,
    2,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Rick Ernst",
+   "Bad News Beers",
+   1.82,
+   36,
+   10,
+   12,
+   0,
+   0,
+   11,
+   8,
    0,
    0,
    0
@@ -1028,21 +1028,6 @@
    0
   ],
   [
-   "Steve Strowbridge",
-   "Off Target",
-   1.59,
-   36,
-   7,
-   6,
-   1,
-   0,
-   5,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Dickie Rowland",
    "ChJokers",
    1.59,
@@ -1054,6 +1039,21 @@
    6,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Steve Strowbridge",
+   "Off Target",
+   1.59,
+   36,
+   7,
+   6,
+   1,
+   0,
+   5,
+   1,
+   0,
    0,
    0
   ],
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-30T01:56:31Z"
+ "updated": "2026-12-30T09:32:17Z"
 }

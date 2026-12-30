@@ -159,16 +159,16 @@
     3.17
    ],
    [
-    "Joe Gillett",
-    "Off In Church",
-    3.08,
-    3.09
-   ],
-   [
     "Carlton Smith",
     "Straight 2 The Point",
     3.39,
     3.4
+   ],
+   [
+    "Joe Gillett",
+    "Off In Church",
+    3.08,
+    3.09
    ]
   ],
   "x": [
@@ -533,21 +533,6 @@
    1
   ],
   [
-   "Amy DeBruyne",
-   "Dirty Kids MFWs",
-   2.54,
-   80,
-   8,
-   14,
-   3,
-   0,
-   39,
-   18,
-   9,
-   0,
-   2
-  ],
-  [
    "William Lupiani",
    "The Regulators",
    2.54,
@@ -561,6 +546,21 @@
    7,
    1,
    0
+  ],
+  [
+   "Amy DeBruyne",
+   "Dirty Kids MFWs",
+   2.54,
+   80,
+   8,
+   14,
+   3,
+   0,
+   39,
+   18,
+   9,
+   0,
+   2
   ],
   [
    "Anthony Nesci",
@@ -1672,5 +1672,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-29T20:51:39Z"
+ "updated": "2026-12-30T09:31:59Z"
 }
