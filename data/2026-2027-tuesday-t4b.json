@@ -11,8 +11,8 @@
   ],
   [
    "Sloppy Darts",
-   78,
-   65
+   86,
+   70
   ],
   [
    "Caps N Plaids",
@@ -21,8 +21,8 @@
   ],
   [
    "Dirty O Boys",
-   81,
-   75
+   86,
+   83
   ],
   [
    "Bad Boys",
@@ -63,6 +63,14 @@
    5
   ],
   [
+   "Sloppy Darts",
+   "Dirty O Boys",
+   "12/29/2026",
+   13,
+   8,
+   5
+  ],
+  [
    "Bad News Beers",
    "Sloppy Darts",
    "12/15/2026",
@@ -79,18 +87,10 @@
    8
   ],
   [
-   "Sloppy Darts",
-   "Bad News Beers",
-   "12/15/2026",
-   12,
-   5,
-   8
-  ],
-  [
    "Dirty O Boys",
-   "Caps N Plaids",
-   "12/15/2026",
-   12,
+   "Sloppy Darts",
+   "12/29/2026",
+   13,
    5,
    8
   ],
@@ -114,42 +114,42 @@
  "improved": {
   "c": [
    [
-    "Jake McGrath",
-    "Bad Boys",
-    1.05,
-    1.28
-   ],
-   [
     "Jon Novitsky",
     "Dirty O Boys",
-    1.93,
-    2.02
+    2.02,
+    2.07
    ],
    [
-    "Jeff Hunt",
-    "Bad News Beers",
-    2.43,
-    2.49
+    "Matthew Griffin",
+    "Dirty O Boys",
+    1.69,
+    1.72
+   ],
+   [
+    "Adam Grandmont",
+    "Sloppy Darts",
+    2.08,
+    2.1
    ]
   ],
   "x": [
    [
-    "Patrick Reilly",
-    "Bulls And Brews",
-    15.06,
-    17.29
+    "Adam Grandmont",
+    "Sloppy Darts",
+    18.09,
+    18.55
    ],
    [
-    "Jake McGrath",
-    "Bad Boys",
-    13.1,
-    13.57
+    "Brian Harrington",
+    "Sloppy Darts",
+    20.12,
+    20.56
    ],
    [
-    "Hernandez Michael",
-    "Goodlife",
-    16.01,
-    16.44
+    "Brendan Sheerwood",
+    "Dirty O Boys",
+    17.48,
+    17.69
    ]
   ]
  },
@@ -262,14 +262,14 @@
   [
    "Fredo Martinez",
    "Sloppy Darts",
-   2.21,
-   30,
-   10,
-   8,
+   2.18,
+   33,
+   12,
+   9,
    1,
    0,
    9,
-   2,
+   3,
    5,
    0,
    0
@@ -307,14 +307,14 @@
   [
    "Brian Harrington",
    "Sloppy Darts",
-   2.11,
-   30,
-   9,
+   2.12,
+   33,
+   11,
    6,
    0,
    0,
-   9,
-   4,
+   10,
+   5,
    1,
    0,
    0
@@ -322,14 +322,14 @@
   [
    "Adam Grandmont",
    "Sloppy Darts",
-   2.08,
-   30,
+   2.1,
+   33,
    10,
-   12,
+   13,
    1,
    0,
    5,
-   9,
+   10,
    0,
    0,
    0
@@ -365,6 +365,21 @@
    0
   ],
   [
+   "Jon Novitsky",
+   "Dirty O Boys",
+   2.07,
+   18,
+   7,
+   3,
+   0,
+   0,
+   4,
+   3,
+   3,
+   0,
+   0
+  ],
+  [
    "Robert Gare",
    "3 Guys And A Girl",
    2.06,
@@ -376,36 +391,6 @@
    17,
    2,
    3,
-   0,
-   0
-  ],
-  [
-   "Jon Novitsky",
-   "Dirty O Boys",
-   2.02,
-   15,
-   6,
-   2,
-   0,
-   0,
-   3,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
-   "Queron Jenkins",
-   "Bulls And Brews",
-   1.98,
-   30,
-   6,
-   7,
-   1,
-   0,
-   3,
-   2,
-   1,
    0,
    0
   ],
@@ -425,18 +410,18 @@
    0
   ],
   [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   1.91,
-   36,
-   11,
-   15,
+   "Queron Jenkins",
+   "Bulls And Brews",
+   1.98,
+   30,
+   6,
+   7,
+   1,
    0,
+   3,
+   2,
+   1,
    0,
-   16,
-   1,
-   1,
-   1,
    0
   ],
   [
@@ -465,6 +450,21 @@
    0,
    7,
    7,
+   1,
+   1,
+   0
+  ],
+  [
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   1.88,
+   39,
+   11,
+   15,
+   0,
+   0,
+   17,
+   1,
    1,
    1,
    0
@@ -605,17 +605,17 @@
    0
   ],
   [
-   "Chris Philbin",
+   "Matthew Griffin",
    "Dirty O Boys",
-   1.71,
-   36,
-   8,
-   9,
-   0,
-   0,
+   1.72,
+   39,
    6,
-   5,
-   1,
+   13,
+   0,
+   0,
+   10,
+   0,
+   0,
    0,
    0
   ],
@@ -635,17 +635,32 @@
    0
   ],
   [
-   "Matthew Griffin",
+   "Chris Philbin",
    "Dirty O Boys",
    1.69,
-   36,
-   6,
-   12,
-   0,
-   0,
+   39,
+   9,
    9,
    0,
    0,
+   6,
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Chebo Goodlife",
+   "Goodlife",
+   1.68,
+   24,
+   5,
+   7,
+   1,
+   0,
+   3,
+   1,
+   1,
    0,
    0
   ],
@@ -665,27 +680,12 @@
    1
   ],
   [
-   "Chebo Goodlife",
-   "Goodlife",
-   1.68,
-   24,
-   5,
-   7,
-   1,
-   0,
-   3,
-   1,
-   1,
-   0,
-   0
-  ],
-  [
    "Andrew Bochetto",
    "Sloppy Darts",
    1.65,
-   33,
+   36,
    5,
-   10,
+   12,
    0,
    0,
    8,
@@ -957,14 +957,14 @@
   [
    "Jon Novitsky",
    "Dirty O Boys",
-   22.04,
-   20,
-   9,
-   0,
+   22.24,
+   24,
+   10,
+   1,
    0,
    0,
    3,
-   17
+   22
   ],
   [
    "AJ Perry",
@@ -991,6 +991,18 @@
    3
   ],
   [
+   "Brian Harrington",
+   "Sloppy Darts",
+   20.56,
+   44,
+   14,
+   0,
+   0,
+   0,
+   1,
+   28
+  ],
+  [
    "Colin Sprague",
    "Sloppy Darts",
    20.55,
@@ -1001,18 +1013,6 @@
    0,
    1,
    6
-  ],
-  [
-   "Fredo Martinez",
-   "Sloppy Darts",
-   20.48,
-   40,
-   16,
-   1,
-   0,
-   0,
-   1,
-   31
   ],
   [
    "Peter Rogers",
@@ -1027,16 +1027,16 @@
    23
   ],
   [
-   "Brian Harrington",
+   "Fredo Martinez",
    "Sloppy Darts",
-   20.12,
-   40,
-   11,
-   0,
+   20.2,
+   44,
+   16,
+   1,
    0,
    0,
    1,
-   24
+   31
   ],
   [
    "Richard Pecorino",
@@ -1111,6 +1111,18 @@
    21
   ],
   [
+   "Adam Grandmont",
+   "Sloppy Darts",
+   18.55,
+   44,
+   8,
+   0,
+   0,
+   0,
+   1,
+   23
+  ],
+  [
    "Steve Wright",
    "Bad Boys",
    18.48,
@@ -1147,18 +1159,6 @@
    16
   ],
   [
-   "Adam Grandmont",
-   "Sloppy Darts",
-   18.09,
-   40,
-   7,
-   0,
-   0,
-   0,
-   1,
-   20
-  ],
-  [
    "Robert Gare",
    "3 Guys And A Girl",
    18.01,
@@ -1169,6 +1169,18 @@
    0,
    0,
    18
+  ],
+  [
+   "Brendan Sheerwood",
+   "Dirty O Boys",
+   17.69,
+   52,
+   10,
+   0,
+   0,
+   0,
+   2,
+   26
   ],
   [
    "Jonathan Ling",
@@ -1193,18 +1205,6 @@
    0,
    0,
    14
-  ],
-  [
-   "Brendan Sheerwood",
-   "Dirty O Boys",
-   17.48,
-   48,
-   10,
-   0,
-   0,
-   0,
-   2,
-   24
   ],
   [
    "Tim Rogers",
@@ -1303,18 +1303,6 @@
    12
   ],
   [
-   "Matthew Griffin",
-   "Dirty O Boys",
-   16.24,
-   48,
-   3,
-   0,
-   0,
-   0,
-   2,
-   10
-  ],
-  [
    "Ashley Samuelson",
    "Bad News Beers",
    16.23,
@@ -1325,6 +1313,18 @@
    0,
    0,
    11
+  ],
+  [
+   "Matthew Griffin",
+   "Dirty O Boys",
+   16.21,
+   52,
+   5,
+   0,
+   0,
+   0,
+   2,
+   10
   ],
   [
    "Chebo Goodlife",
@@ -1377,8 +1377,8 @@
   [
    "Andrew Bochetto",
    "Sloppy Darts",
-   15.59,
-   44,
+   15.61,
+   48,
    3,
    0,
    0,
@@ -1389,8 +1389,8 @@
   [
    "Chris Philbin",
    "Dirty O Boys",
-   15.2,
-   48,
+   15.18,
+   52,
    6,
    0,
    0,
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-29T20:52:15Z"
+ "updated": "2026-12-30T01:56:51Z"
 }

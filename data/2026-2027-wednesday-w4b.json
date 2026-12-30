@@ -114,36 +114,36 @@
  "improved": {
   "c": [
    [
-    "Dennis Obrien",
-    "Almost There",
-    1.43,
-    1.48
-   ],
-   [
     "Mike Ribis",
     "Gameday",
     1.92,
     1.97
    ],
    [
-    "Brent Ayers",
-    "OGs",
-    2.2,
-    2.24
+    "Dennis Obrien",
+    "Almost There",
+    1.43,
+    1.48
+   ],
+   [
+    "Dennis Manning",
+    "Almost There",
+    1.3,
+    1.34
    ]
   ],
   "x": [
-   [
-    "Tom Armstrong",
-    "Yearoff",
-    20.59,
-    21.26
-   ],
    [
     "Matt Horst",
     "FTO",
     17.33,
     18.0
+   ],
+   [
+    "Tom Armstrong",
+    "Yearoff",
+    20.59,
+    21.26
    ],
    [
     "Peter Guerrieri",
@@ -350,21 +350,6 @@
    1
   ],
   [
-   "Dean Nicosia",
-   "BullsHitters",
-   2.11,
-   33,
-   9,
-   5,
-   0,
-   0,
-   9,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Jason Ehmann",
    "Anotha One",
    2.11,
@@ -375,6 +360,21 @@
    0,
    7,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Dean Nicosia",
+   "BullsHitters",
+   2.11,
+   33,
+   9,
+   5,
+   0,
+   0,
+   9,
+   4,
    1,
    0,
    0
@@ -1300,18 +1300,6 @@
    5
   ],
   [
-   "Evan Mulvehil",
-   "Anotha One",
-   15.02,
-   32,
-   7,
-   0,
-   0,
-   0,
-   0,
-   5
-  ],
-  [
    "Robert Crew",
    "OGs",
    15.02,
@@ -1322,6 +1310,18 @@
    0,
    0,
    8
+  ],
+  [
+   "Evan Mulvehil",
+   "Anotha One",
+   15.02,
+   32,
+   7,
+   0,
+   0,
+   0,
+   0,
+   5
   ],
   [
    "Mike Toma",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-29T20:52:48Z"
+ "updated": "2026-12-30T01:57:28Z"
 }
