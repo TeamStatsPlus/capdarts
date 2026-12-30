@@ -634,21 +634,6 @@
    0
   ],
   [
-   "Kelly Kilmer",
-   "Drunken Squids",
-   1.88,
-   72,
-   22,
-   13,
-   1,
-   0,
-   20,
-   7,
-   3,
-   0,
-   0
-  ],
-  [
    "Mark Dalberth",
    "And Then There Was 2",
    1.88,
@@ -660,6 +645,21 @@
    8,
    6,
    2,
+   0,
+   0
+  ],
+  [
+   "Kelly Kilmer",
+   "Drunken Squids",
+   1.88,
+   72,
+   22,
+   13,
+   1,
+   0,
+   20,
+   7,
+   3,
    0,
    0
   ],
@@ -1116,18 +1116,6 @@
    4
   ],
   [
-   "Robyn Ralston",
-   "Sprinkles On Top",
-   17.78,
-   70,
-   12,
-   5,
-   0,
-   0,
-   0,
-   55
-  ],
-  [
    "Jason Miles",
    "Drunken Squids",
    17.78,
@@ -1138,6 +1126,18 @@
    0,
    3,
    66
+  ],
+  [
+   "Robyn Ralston",
+   "Sprinkles On Top",
+   17.78,
+   70,
+   12,
+   5,
+   0,
+   0,
+   0,
+   55
   ],
   [
    "Mark Dalberth",
@@ -1320,18 +1320,6 @@
    8
   ],
   [
-   "Julie DiGrazia",
-   "And Then There Was 2",
-   12.69,
-   77,
-   1,
-   1,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Shaunna Maloney",
    "BetR WallaceMaloney",
    12.69,
@@ -1342,6 +1330,18 @@
    0,
    0,
    19
+  ],
+  [
+   "Julie DiGrazia",
+   "And Then There Was 2",
+   12.69,
+   77,
+   1,
+   1,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Alana Stromquist",
@@ -2181,5 +2181,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-30T23:13:53Z"
+ "updated": "2026-12-30T23:46:16Z"
 }

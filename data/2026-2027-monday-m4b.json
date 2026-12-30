@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Dave Cortese",
-    "Off Target",
-    1.16,
-    1.2
-   ],
-   [
     "Randy Cook",
     "Money Shot",
     1.88,
     1.92
+   ],
+   [
+    "Dave Cortese",
+    "Off Target",
+    1.16,
+    1.2
    ],
    [
     "Dean Nicosia",
@@ -218,16 +218,16 @@
     20.75
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    16.19,
-    16.38
-   ],
-   [
     "Kevin Rowland",
     "Off Target",
     17.21,
     17.4
+   ],
+   [
+    "Steve Strowbridge",
+    "Off Target",
+    16.19,
+    16.38
    ]
   ]
  },
@@ -758,21 +758,6 @@
    0
   ],
   [
-   "Jake Maracle",
-   "Slow Mother Chuckers",
-   1.82,
-   9,
-   5,
-   1,
-   0,
-   0,
-   2,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Rick Ernst",
    "Bad News Beers",
    1.82,
@@ -783,6 +768,21 @@
    0,
    11,
    8,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jake Maracle",
+   "Slow Mother Chuckers",
+   1.82,
+   9,
+   5,
+   1,
+   0,
+   0,
+   2,
+   1,
    0,
    0,
    0
@@ -803,21 +803,6 @@
    1
   ],
   [
-   "Alex Todisco",
-   "Slow Mother Chuckers",
-   1.76,
-   15,
-   5,
-   7,
-   1,
-   0,
-   3,
-   2,
-   1,
-   0,
-   0
-  ],
-  [
    "Ryan Cuer",
    "RedEye",
    1.76,
@@ -833,17 +818,17 @@
    0
   ],
   [
-   "Matt Wedow",
-   "The Happy Accidents",
-   1.74,
-   6,
+   "Alex Todisco",
+   "Slow Mother Chuckers",
+   1.76,
+   15,
+   5,
+   7,
+   1,
    0,
+   3,
    2,
-   0,
-   0,
-   2,
-   0,
-   0,
+   1,
    0,
    0
   ],
@@ -858,6 +843,21 @@
    0,
    9,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Matt Wedow",
+   "The Happy Accidents",
+   1.74,
+   6,
+   0,
+   2,
+   0,
+   0,
+   2,
+   0,
    0,
    0,
    0
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -965,6 +950,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -1133,21 +1133,6 @@
    0
   ],
   [
-   "Jake Halluciminatin",
-   "Halluciminatin",
-   1.47,
-   33,
-   2,
-   0,
-   0,
-   0,
-   3,
-   2,
-   2,
-   0,
-   0
-  ],
-  [
    "Ed Rowland",
    "ChJokers",
    1.47,
@@ -1159,6 +1144,21 @@
    1,
    0,
    0,
+   0,
+   0
+  ],
+  [
+   "Jake Halluciminatin",
+   "Halluciminatin",
+   1.47,
+   33,
+   2,
+   0,
+   0,
+   0,
+   3,
+   2,
+   2,
    0,
    0
   ],
@@ -1963,18 +1963,6 @@
    3
   ],
   [
-   "Mike Wemett",
-   "Good Smoke BBQ",
-   16.46,
-   44,
-   8,
-   0,
-   0,
-   0,
-   0,
-   12
-  ],
-  [
    "John Mitrano",
    "Here 4 The Beer",
    16.46,
@@ -1985,6 +1973,18 @@
    0,
    0,
    10
+  ],
+  [
+   "Mike Wemett",
+   "Good Smoke BBQ",
+   16.46,
+   44,
+   8,
+   0,
+   0,
+   0,
+   0,
+   12
   ],
   [
    "Steve Strowbridge",
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2026-12-30T23:13:39Z"
+ "updated": "2026-12-30T23:46:01Z"
 }
