@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.19,
-   54,
-   15,
-   12,
-   0,
-   0,
-   9,
-   9,
-   8,
-   0,
-   2
-  ],
-  [
    "Neal Kenyon",
    "One Hole Off",
    2.19,
@@ -349,6 +334,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.19,
+   54,
+   15,
+   12,
+   0,
+   0,
+   9,
+   9,
+   8,
+   0,
+   2
   ],
   [
    "Kenny Williams",
@@ -501,21 +501,6 @@
    0
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   1.86,
-   54,
-   14,
-   11,
-   4,
-   0,
-   10,
-   4,
-   1,
-   0,
-   0
-  ],
-  [
    "Brian Kea",
    "TWINS",
    1.86,
@@ -526,6 +511,21 @@
    0,
    11,
    11,
+   1,
+   0,
+   0
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   1.86,
+   54,
+   14,
+   11,
+   4,
+   0,
+   10,
+   4,
    1,
    0,
    0
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-30T23:45:32Z"
+ "updated": "2026-12-31T06:47:58Z"
 }

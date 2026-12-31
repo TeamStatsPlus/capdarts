@@ -230,10 +230,10 @@
     2.54
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -499,21 +499,6 @@
    0
   ],
   [
-   "Melissa Miles",
-   "Pusc Paninis",
-   2.19,
-   60,
-   22,
-   17,
-   2,
-   0,
-   23,
-   13,
-   3,
-   0,
-   0
-  ],
-  [
    "Jason Miles",
    "Drunken Squids",
    2.19,
@@ -525,6 +510,21 @@
    21,
    14,
    4,
+   0,
+   0
+  ],
+  [
+   "Melissa Miles",
+   "Pusc Paninis",
+   2.19,
+   60,
+   22,
+   17,
+   2,
+   0,
+   23,
+   13,
+   3,
    0,
    0
   ],
@@ -634,21 +634,6 @@
    0
   ],
   [
-   "Mark Dalberth",
-   "And Then There Was 2",
-   1.88,
-   60,
-   12,
-   2,
-   1,
-   0,
-   8,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Kelly Kilmer",
    "Drunken Squids",
    1.88,
@@ -660,6 +645,21 @@
    20,
    7,
    3,
+   0,
+   0
+  ],
+  [
+   "Mark Dalberth",
+   "And Then There Was 2",
+   1.88,
+   60,
+   12,
+   2,
+   1,
+   0,
+   8,
+   6,
+   2,
    0,
    0
   ],
@@ -1320,18 +1320,6 @@
    8
   ],
   [
-   "Shaunna Maloney",
-   "BetR WallaceMaloney",
-   12.69,
-   70,
-   1,
-   1,
-   0,
-   0,
-   0,
-   19
-  ],
-  [
    "Julie DiGrazia",
    "And Then There Was 2",
    12.69,
@@ -1342,6 +1330,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Shaunna Maloney",
+   "BetR WallaceMaloney",
+   12.69,
+   70,
+   1,
+   1,
+   0,
+   0,
+   0,
+   19
   ],
   [
    "Alana Stromquist",
@@ -2181,5 +2181,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-30T23:46:16Z"
+ "updated": "2026-12-31T06:48:45Z"
 }

@@ -6,18 +6,18 @@
  "standings": [
   [
    "Fingerblasters",
-   91,
-   44
+   97,
+   53
   ],
   [
    "We Made The Cut",
-   85,
-   50
+   94,
+   56
   ],
   [
    "Satchel Of Richards",
-   71,
-   64
+   80,
+   70
   ],
   [
    "Water Off",
@@ -26,8 +26,8 @@
   ],
   [
    "Ryans Renegades",
-   59,
-   76
+   65,
+   85
   ],
   [
    "Bigg Darts",
@@ -37,28 +37,36 @@
  ],
  "results": [
   [
+   "Satchel Of Richards",
+   "Ryans Renegades",
+   "12/30/2026",
+   7,
+   9,
+   6
+  ],
+  [
    "We Made The Cut",
-   "Bigg Darts",
-   "12/09/2026",
-   10,
-   12,
-   3
+   "Fingerblasters",
+   "12/30/2026",
+   7,
+   9,
+   6
   ],
   [
    "Fingerblasters",
-   "Satchel Of Richards",
-   "12/16/2026",
-   5,
-   11,
-   4
+   "We Made The Cut",
+   "12/30/2026",
+   7,
+   6,
+   9
   ],
   [
    "Ryans Renegades",
-   "Water Off",
-   "12/09/2026",
-   10,
-   9,
-   6
+   "Satchel Of Richards",
+   "12/30/2026",
+   7,
+   6,
+   9
   ],
   [
    "Water Off",
@@ -67,14 +75,6 @@
    10,
    6,
    9
-  ],
-  [
-   "Satchel Of Richards",
-   "Fingerblasters",
-   "12/16/2026",
-   5,
-   4,
-   11
   ],
   [
    "Bigg Darts",
@@ -90,14 +90,14 @@
    [
     "Fred James",
     "We Made The Cut",
-    2.76,
-    2.85
+    2.61,
+    2.71
    ],
    [
     "Jeff Childs",
     "Fingerblasters",
-    3.36,
-    3.44
+    3.43,
+    3.5
    ],
    [
     "Pat Fagan",
@@ -110,20 +110,20 @@
    [
     "Jeff Childs",
     "Fingerblasters",
-    29.9,
-    30.57
+    29.94,
+    30.54
+   ],
+   [
+    "Scott Ingham",
+    "Bigg Darts",
+    18.72,
+    19.27
    ],
    [
     "Luis Rodriguez",
     "We Made The Cut",
-    21.25,
-    21.82
-   ],
-   [
-    "Justin Southwick",
-    "Satchel Of Richards",
-    22.03,
-    22.59
+    21.47,
+    21.96
    ]
   ]
  },
@@ -146,77 +146,77 @@
   [
    "Jeff Childs",
    "Fingerblasters",
-   3.44,
-   27,
-   15,
-   9,
+   3.5,
+   30,
+   16,
+   10,
    6,
    2,
-   28,
-   8,
+   32,
    9,
+   11,
    0,
    0
   ],
   [
    "Ashton Maracle",
    "Ryans Renegades",
-   3.25,
-   24,
-   9,
+   3.2,
+   27,
+   11,
    4,
    1,
    0,
-   21,
-   8,
-   12,
+   27,
+   11,
+   13,
    0,
    1
   ],
   [
-   "James Samuelson",
-   "Satchel Of Richards",
+   "Joe Kinney III",
+   "Fingerblasters",
    3.03,
-   24,
-   11,
-   5,
-   5,
-   0,
-   14,
-   9,
-   6,
+   30,
+   16,
+   3,
    1,
-   2
+   2,
+   20,
+   12,
+   9,
+   0,
+   0
   ],
   [
    "Justin Southwick",
    "Satchel Of Richards",
-   3.02,
-   27,
-   11,
-   5,
+   3.01,
+   30,
+   12,
+   6,
    5,
    0,
-   18,
-   15,
-   7,
+   21,
+   16,
+   8,
    0,
    0
   ],
   [
-   "Joe Kinney III",
-   "Fingerblasters",
-   2.98,
+   "James Samuelson",
+   "Satchel Of Richards",
+   3.01,
    27,
-   14,
-   3,
-   1,
-   2,
-   18,
-   8,
-   9,
+   12,
+   6,
+   5,
    0,
-   0
+   19,
+   9,
+   8,
+   1,
+   2
   ],
   [
    "Cory Humphries",
@@ -251,32 +251,17 @@
   [
    "Rich ODonnell",
    "We Made The Cut",
-   2.86,
-   27,
-   14,
+   2.89,
+   30,
+   15,
    3,
-   2,
+   3,
    0,
+   13,
    10,
-   8,
    8,
    0,
    1
-  ],
-  [
-   "Fred James",
-   "We Made The Cut",
-   2.85,
-   27,
-   10,
-   5,
-   1,
-   1,
-   17,
-   8,
-   6,
-   0,
-   2
   ],
   [
    "Jason Davis",
@@ -297,16 +282,31 @@
    "Joseph Shiner",
    "Satchel Of Richards",
    2.74,
-   27,
-   16,
+   30,
+   18,
    3,
    4,
    0,
-   16,
-   10,
-   6,
+   18,
+   11,
+   8,
    0,
    1
+  ],
+  [
+   "Fred James",
+   "We Made The Cut",
+   2.71,
+   30,
+   10,
+   5,
+   1,
+   1,
+   21,
+   8,
+   6,
+   0,
+   2
   ],
   [
    "Bob Conant",
@@ -354,45 +354,45 @@
    3
   ],
   [
+   "Luis Rodriguez",
+   "We Made The Cut",
+   2.64,
+   27,
+   10,
+   3,
+   0,
+   0,
+   15,
+   9,
+   4,
+   0,
+   2
+  ],
+  [
    "Nick Wahal",
    "Ryans Renegades",
-   2.63,
-   21,
-   4,
+   2.55,
+   24,
+   5,
    4,
    2,
    0,
    11,
-   6,
+   7,
    4,
    0,
    1
   ],
   [
-   "Luis Rodriguez",
-   "We Made The Cut",
-   2.61,
-   24,
-   9,
-   3,
-   0,
-   0,
-   12,
-   9,
-   2,
-   0,
-   2
-  ],
-  [
    "Justin Burdett",
    "We Made The Cut",
-   2.58,
-   27,
+   2.55,
+   30,
    7,
    8,
    0,
    0,
-   17,
+   19,
    7,
    5,
    0,
@@ -444,49 +444,64 @@
    0
   ],
   [
+   "Jake Maracle",
+   "Ryans Renegades",
+   2.33,
+   12,
+   0,
+   5,
+   2,
+   0,
+   3,
+   4,
+   2,
+   0,
+   0
+  ],
+  [
    "Alan Porteous",
    "Ryans Renegades",
-   2.32,
-   27,
+   2.31,
+   30,
    6,
    4,
    1,
    0,
-   16,
-   6,
+   17,
+   7,
    2,
+   0,
+   0
+  ],
+  [
+   "JOSIE GILLETT",
+   "{Substitutes}",
+   2.28,
+   3,
+   2,
+   1,
+   0,
+   0,
+   2,
+   0,
+   0,
    0,
    0
   ],
   [
    "Dave Hofstetter",
    "Satchel Of Richards",
-   2.28,
-   27,
-   6,
+   2.25,
+   30,
+   7,
    7,
    0,
    0,
-   10,
+   12,
    6,
    3,
    0,
    2
-  ],
-  [
-   "Jake Maracle",
-   "Ryans Renegades",
-   2.26,
-   9,
-   0,
-   3,
-   1,
-   0,
-   2,
-   3,
-   1,
-   0,
-   0
   ],
   [
    "Chris Hattala",
@@ -521,13 +536,13 @@
   [
    "Pat Childs",
    "Fingerblasters",
-   2.02,
-   27,
-   6,
+   2.01,
+   30,
    7,
-   0,
-   0,
    9,
+   0,
+   0,
+   10,
    3,
    4,
    0,
@@ -583,14 +598,26 @@
   [
    "Jeff Childs",
    "Fingerblasters",
-   30.57,
-   36,
+   30.54,
+   40,
    19,
    19,
    0,
    0,
    0,
-   59
+   69
+  ],
+  [
+   "Rich ODonnell",
+   "We Made The Cut",
+   24.85,
+   40,
+   18,
+   6,
+   0,
+   0,
+   2,
+   50
   ],
   [
    "Carlton Smith",
@@ -605,18 +632,6 @@
    6
   ],
   [
-   "Rich ODonnell",
-   "We Made The Cut",
-   24.46,
-   36,
-   15,
-   5,
-   0,
-   0,
-   2,
-   42
-  ],
-  [
    "Geno Bernardo",
    "Fingerblasters",
    23.13,
@@ -629,64 +644,64 @@
    7
   ],
   [
-   "Joe Kinney III",
-   "Fingerblasters",
-   22.97,
-   36,
-   16,
-   10,
-   0,
-   0,
-   0,
-   36
-  ],
-  [
    "James Samuelson",
    "Satchel Of Richards",
-   22.86,
-   32,
+   23.05,
+   36,
    8,
-   5,
+   7,
    0,
    0,
    1,
-   40
+   44
   ],
   [
    "Fred James",
    "We Made The Cut",
-   22.77,
-   36,
-   11,
+   22.83,
+   40,
+   14,
    5,
    0,
    0,
    0,
-   44
+   51
   ],
   [
    "Justin Southwick",
    "Satchel Of Richards",
-   22.59,
-   36,
-   7,
+   22.7,
+   40,
+   9,
    3,
    0,
    0,
    0,
-   44
+   49
+  ],
+  [
+   "Joe Kinney III",
+   "Fingerblasters",
+   22.62,
+   40,
+   16,
+   10,
+   0,
+   0,
+   1,
+   38
   ],
   [
    "Justin Burdett",
    "We Made The Cut",
-   22.59,
-   36,
+   22.52,
+   40,
    12,
    9,
    0,
    0,
    0,
-   31
+   35
   ],
   [
    "Cory Humphries",
@@ -703,14 +718,26 @@
   [
    "Luis Rodriguez",
    "We Made The Cut",
-   21.82,
-   32,
-   2,
-   4,
+   21.96,
+   36,
+   3,
+   5,
    0,
    0,
    0,
-   24
+   29
+  ],
+  [
+   "Ashton Maracle",
+   "Ryans Renegades",
+   21.71,
+   36,
+   8,
+   6,
+   0,
+   0,
+   3,
+   32
   ],
   [
    "Scott Mayne",
@@ -725,6 +752,18 @@
    6
   ],
   [
+   "Joseph Shiner",
+   "Satchel Of Richards",
+   21.59,
+   40,
+   3,
+   7,
+   0,
+   0,
+   0,
+   35
+  ],
+  [
    "Jason Davis",
    "Bigg Darts",
    21.56,
@@ -737,30 +776,6 @@
    10
   ],
   [
-   "Joseph Shiner",
-   "Satchel Of Richards",
-   21.56,
-   36,
-   3,
-   7,
-   0,
-   0,
-   0,
-   32
-  ],
-  [
-   "Ashton Maracle",
-   "Ryans Renegades",
-   21.38,
-   32,
-   7,
-   4,
-   0,
-   0,
-   2,
-   29
-  ],
-  [
    "Bob Conant",
    "Bigg Darts",
    21.31,
@@ -771,18 +786,6 @@
    0,
    0,
    19
-  ],
-  [
-   "Nick Wahal",
-   "Ryans Renegades",
-   21.12,
-   28,
-   2,
-   2,
-   0,
-   0,
-   0,
-   29
   ],
   [
    "Desmond Parris",
@@ -799,14 +802,26 @@
   [
    "Jake Maracle",
    "Ryans Renegades",
-   20.49,
-   12,
+   20.95,
+   16,
    0,
+   3,
+   0,
+   0,
+   0,
+   17
+  ],
+  [
+   "Nick Wahal",
+   "Ryans Renegades",
+   20.5,
+   32,
+   3,
    2,
    0,
    0,
    0,
-   14
+   33
   ],
   [
    "Dashay Earlsey",
@@ -869,6 +884,18 @@
    35
   ],
   [
+   "JOSIE GILLETT",
+   "{Substitutes}",
+   19.39,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  [
    "Chris Hattala",
    "Bigg Darts",
    19.38,
@@ -895,38 +922,38 @@
   [
    "Dave Hofstetter",
    "Satchel Of Richards",
-   18.68,
-   36,
-   7,
+   18.84,
+   40,
+   9,
    3,
    0,
    0,
    0,
-   23
+   29
   ],
   [
    "Alan Porteous",
    "Ryans Renegades",
-   18.01,
-   36,
-   7,
+   18.0,
+   40,
+   8,
    5,
    0,
    0,
    0,
-   23
+   26
   ],
   [
    "Pat Childs",
    "Fingerblasters",
-   17.73,
-   36,
+   17.61,
+   40,
    5,
    3,
    0,
    0,
    0,
-   18
+   21
   ],
   [
    "Tom Walter",
@@ -1423,5 +1450,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-30T23:47:20Z"
+ "updated": "2026-12-31T06:49:41Z"
 }

@@ -11,8 +11,8 @@
   ],
   [
    "In Whiskey We Trust",
-   77,
-   53
+   88,
+   55
   ],
   [
    "Two Furry Dudes",
@@ -55,17 +55,25 @@
    74
   ],
   [
-   "Fairly Oddparents",
+   "Shared Brain Cell",
    42,
    75
   ],
   [
-   "Shared Brain Cell",
-   42,
-   75
+   "Fairly Oddparents",
+   44,
+   86
   ]
  ],
  "results": [
+  [
+   "In Whiskey We Trust",
+   "Fairly Oddparents",
+   "12/30/2026",
+   11,
+   11,
+   2
+  ],
   [
    "Two Furry Dudes",
    "Shared Brain Cell",
@@ -91,14 +99,6 @@
    5
   ],
   [
-   "In Whiskey We Trust",
-   "Turd Ferguson",
-   "12/09/2026",
-   10,
-   7,
-   6
-  ],
-  [
    "Pointless",
    "Darts Deep",
    "12/16/2026",
@@ -119,14 +119,6 @@
    "Pointless",
    "12/16/2026",
    11,
-   6,
-   7
-  ],
-  [
-   "Fairly Oddparents",
-   "Pointless",
-   "12/09/2026",
-   10,
    6,
    7
   ],
@@ -161,6 +153,14 @@
    11,
    4,
    9
+  ],
+  [
+   "Fairly Oddparents",
+   "In Whiskey We Trust",
+   "12/30/2026",
+   11,
+   2,
+   11
   ]
  ],
  "improved": {
@@ -186,6 +186,12 @@
   ],
   "x": [
    [
+    "Chrissie Cosola",
+    "Fairly Oddparents",
+    10.94,
+    11.49
+   ],
+   [
     "Vinny Cardinale",
     "Bull Shitters",
     17.78,
@@ -196,12 +202,6 @@
     "Methodical Missers",
     16.58,
     16.82
-   ],
-   [
-    "Breonna Provorse",
-    "Shared Brain Cell",
-    16.65,
-    16.79
    ]
   ]
  },
@@ -209,15 +209,15 @@
   [
    "Greg Poltorak",
    "In Whiskey We Trust",
-   2.49,
-   60,
-   25,
-   10,
+   2.51,
+   66,
+   29,
+   11,
    4,
-   0,
-   26,
-   8,
-   5,
+   1,
+   27,
+   9,
+   6,
    0,
    0
   ],
@@ -342,21 +342,6 @@
    0
   ],
   [
-   "Vinny Cardinale",
-   "Bull Shitters",
-   1.77,
-   66,
-   13,
-   13,
-   1,
-   0,
-   6,
-   1,
-   1,
-   0,
-   1
-  ],
-  [
    "Zach Morgan",
    "Two Furry Dudes",
    1.77,
@@ -370,6 +355,21 @@
    2,
    0,
    0
+  ],
+  [
+   "Vinny Cardinale",
+   "Bull Shitters",
+   1.77,
+   66,
+   13,
+   13,
+   1,
+   0,
+   6,
+   1,
+   1,
+   0,
+   1
   ],
   [
    "Syrica Story",
@@ -404,13 +404,13 @@
   [
    "Tim Turner",
    "Fairly Oddparents",
-   1.67,
-   48,
-   16,
+   1.66,
+   54,
+   17,
    6,
    1,
    0,
-   6,
+   7,
    1,
    1,
    1,
@@ -465,13 +465,13 @@
    "Amy Poltorak",
    "In Whiskey We Trust",
    1.52,
-   24,
-   4,
-   10,
+   30,
+   5,
+   14,
    0,
    0,
    3,
-   1,
+   2,
    1,
    0,
    0
@@ -629,10 +629,10 @@
   [
    "Chrissie Cosola",
    "Fairly Oddparents",
-   0.96,
-   30,
+   0.97,
+   36,
    3,
-   11,
+   12,
    0,
    0,
    2,
@@ -661,14 +661,14 @@
   [
    "Greg Poltorak",
    "In Whiskey We Trust",
-   23.71,
-   70,
-   37,
-   6,
+   23.92,
+   77,
+   43,
+   9,
    0,
    1,
    5,
-   91
+   104
   ],
   [
    "Melissa Wallace",
@@ -803,18 +803,6 @@
    28
   ],
   [
-   "Tim Turner",
-   "Fairly Oddparents",
-   16.64,
-   56,
-   14,
-   3,
-   1,
-   0,
-   0,
-   31
-  ],
-  [
    "Karen Delbert",
    "Pointless",
    16.6,
@@ -825,6 +813,18 @@
    0,
    0,
    37
+  ],
+  [
+   "Tim Turner",
+   "Fairly Oddparents",
+   16.54,
+   63,
+   15,
+   3,
+   1,
+   0,
+   0,
+   34
   ],
   [
    "Zach Morgan",
@@ -925,14 +925,14 @@
   [
    "Amy Poltorak",
    "In Whiskey We Trust",
-   14.54,
-   28,
+   14.77,
+   35,
    3,
    0,
    0,
    0,
    0,
-   3
+   5
   ],
   [
    "James Miller",
@@ -1009,8 +1009,8 @@
   [
    "Chrissie Cosola",
    "Fairly Oddparents",
-   10.94,
-   35,
+   11.49,
+   42,
    3,
    0,
    0,
@@ -1827,11 +1827,17 @@
    "address": "250 Monroe Ave, Rochester, NY 14610"
   },
   {
+   "name": "Plotys",
+   "machines": 2,
+   "phone": "585-261-7165",
+   "address": "27 W Main St., Webster, NY 14580"
+  },
+  {
    "name": "TJ Ryans",
    "machines": 2,
    "phone": "585-388-1305",
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-30T23:46:40Z"
+ "updated": "2026-12-31T06:49:05Z"
 }

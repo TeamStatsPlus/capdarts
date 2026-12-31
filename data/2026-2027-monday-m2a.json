@@ -533,21 +533,6 @@
    1
   ],
   [
-   "William Lupiani",
-   "The Regulators",
-   2.54,
-   80,
-   5,
-   27,
-   1,
-   0,
-   39,
-   13,
-   7,
-   1,
-   0
-  ],
-  [
    "Amy DeBruyne",
    "Dirty Kids MFWs",
    2.54,
@@ -561,6 +546,21 @@
    9,
    0,
    2
+  ],
+  [
+   "William Lupiani",
+   "The Regulators",
+   2.54,
+   80,
+   5,
+   27,
+   1,
+   0,
+   39,
+   13,
+   7,
+   1,
+   0
   ],
   [
    "Anthony Nesci",
@@ -1672,5 +1672,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-30T23:45:43Z"
+ "updated": "2026-12-31T06:48:10Z"
 }

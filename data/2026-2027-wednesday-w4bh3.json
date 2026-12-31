@@ -16,13 +16,13 @@
   ],
   [
    "One For The Ditch",
-   70,
-   47
+   79,
+   51
   ],
   [
    "Andycapped",
-   50,
-   41
+   54,
+   50
   ],
   [
    "Wasted Talent",
@@ -42,14 +42,6 @@
  ],
  "results": [
   [
-   "Andycapped",
-   "TQMB",
-   "12/16/2026",
-   11,
-   10,
-   3
-  ],
-  [
    "Flight Phucked",
    "Wasted Talent",
    "12/16/2026",
@@ -59,11 +51,11 @@
   ],
   [
    "One For The Ditch",
-   "Duckin Farts",
-   "12/16/2026",
-   11,
-   7,
-   6
+   "Andycapped",
+   "12/30/2026",
+   8,
+   9,
+   4
   ],
   [
    "Duckin Farts",
@@ -72,6 +64,14 @@
    11,
    6,
    7
+  ],
+  [
+   "Andycapped",
+   "One For The Ditch",
+   "12/30/2026",
+   8,
+   4,
+   9
   ],
   [
    "Pig Roasters",
@@ -135,8 +135,8 @@
    [
     "Dave Radner",
     "Andycapped",
-    25.15,
-    25.58
+    24.99,
+    25.38
    ]
   ]
  },
@@ -160,12 +160,12 @@
    "Andy Georgetti",
    "Andycapped",
    2.76,
-   21,
-   11,
+   24,
+   13,
    5,
    3,
    0,
-   4,
+   7,
    3,
    8,
    0,
@@ -174,15 +174,15 @@
   [
    "Dave Radner",
    "Andycapped",
-   2.72,
-   15,
+   2.69,
+   18,
    4,
-   6,
+   7,
    0,
    0,
    7,
+   4,
    3,
-   2,
    0,
    0
   ],
@@ -204,10 +204,10 @@
   [
    "Ken Geer",
    "One For The Ditch",
-   2.46,
-   27,
+   2.42,
+   30,
    5,
-   8,
+   9,
    0,
    0,
    11,
@@ -262,6 +262,21 @@
    0
   ],
   [
+   "Kevin Welling",
+   "One For The Ditch",
+   2.32,
+   30,
+   8,
+   9,
+   0,
+   0,
+   12,
+   6,
+   1,
+   0,
+   1
+  ],
+  [
    "Brian Faucher",
    "Duckin Farts",
    2.28,
@@ -275,21 +290,6 @@
    2,
    0,
    0
-  ],
-  [
-   "Kevin Welling",
-   "One For The Ditch",
-   2.28,
-   27,
-   8,
-   7,
-   0,
-   0,
-   12,
-   4,
-   0,
-   0,
-   1
   ],
   [
    "Marc Hinds",
@@ -307,21 +307,6 @@
    1
   ],
   [
-   "Johnny Nichols",
-   "Wasted Talent",
-   2.22,
-   24,
-   6,
-   9,
-   0,
-   0,
-   7,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Tim Terborg",
    "Flight Phucked",
    2.22,
@@ -337,17 +322,17 @@
    0
   ],
   [
-   "John Bailey",
-   "One For The Ditch",
-   2.18,
-   15,
-   8,
-   2,
-   0,
-   0,
+   "Johnny Nichols",
+   "Wasted Talent",
+   2.22,
+   24,
+   6,
    9,
-   3,
    0,
+   0,
+   7,
+   1,
+   2,
    0,
    0
   ],
@@ -384,15 +369,30 @@
   [
    "Dominick Posadni",
    "Andycapped",
-   2.1,
-   21,
+   2.09,
+   24,
    6,
-   6,
+   7,
    0,
    0,
-   5,
-   8,
+   7,
+   9,
    1,
+   0,
+   0
+  ],
+  [
+   "John Bailey",
+   "One For The Ditch",
+   2.08,
+   18,
+   10,
+   2,
+   0,
+   0,
+   9,
+   3,
+   0,
    0,
    0
   ],
@@ -407,6 +407,21 @@
    0,
    6,
    3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Christopher Welling",
+   "One For The Ditch",
+   2.01,
+   30,
+   8,
+   13,
+   0,
+   0,
+   4,
+   7,
    1,
    0,
    0
@@ -453,21 +468,6 @@
    11,
    2,
    1,
-   0,
-   0
-  ],
-  [
-   "Christopher Welling",
-   "One For The Ditch",
-   1.93,
-   27,
-   6,
-   12,
-   0,
-   0,
-   3,
-   6,
-   0,
    0,
    0
   ],
@@ -669,8 +669,8 @@
   [
    "Kayla Ross",
    "Andycapped",
-   1.39,
-   21,
+   1.38,
+   24,
    5,
    8,
    0,
@@ -731,14 +731,14 @@
   [
    "Dave Radner",
    "Andycapped",
-   25.58,
-   20,
-   8,
-   4,
+   25.38,
+   24,
+   10,
+   5,
    0,
    0,
    0,
-   25
+   29
   ],
   [
    "Chris Marquis",
@@ -765,6 +765,18 @@
    35
   ],
   [
+   "Andy Georgetti",
+   "Andycapped",
+   24.03,
+   32,
+   8,
+   3,
+   0,
+   0,
+   0,
+   34
+  ],
+  [
    "Joel Diaz",
    "Duckin Farts",
    23.93,
@@ -775,18 +787,6 @@
    0,
    0,
    7
-  ],
-  [
-   "Andy Georgetti",
-   "Andycapped",
-   23.68,
-   28,
-   8,
-   3,
-   0,
-   0,
-   0,
-   26
   ],
   [
    "Mario Herman",
@@ -827,14 +827,26 @@
   [
    "John Bailey",
    "One For The Ditch",
-   22.18,
-   20,
+   21.9,
+   24,
    5,
    2,
    0,
    0,
    0,
-   10
+   12
+  ],
+  [
+   "Ken Geer",
+   "One For The Ditch",
+   21.57,
+   40,
+   11,
+   4,
+   0,
+   0,
+   0,
+   24
   ],
   [
    "Jay Musshafen",
@@ -873,16 +885,16 @@
    2
   ],
   [
-   "Ken Geer",
+   "Kevin Welling",
    "One For The Ditch",
-   20.8,
-   36,
-   8,
-   3,
+   20.62,
+   40,
+   11,
    0,
    0,
    0,
-   19
+   0,
+   21
   ],
   [
    "Zach Baker",
@@ -895,18 +907,6 @@
    0,
    0,
    25
-  ],
-  [
-   "Kevin Welling",
-   "One For The Ditch",
-   20.49,
-   36,
-   9,
-   0,
-   0,
-   0,
-   0,
-   19
   ],
   [
    "Brian Faucher",
@@ -957,18 +957,6 @@
    12
   ],
   [
-   "Dominick Posadni",
-   "Andycapped",
-   19.51,
-   28,
-   4,
-   2,
-   0,
-   0,
-   0,
-   15
-  ],
-  [
    "Tim Terborg",
    "Flight Phucked",
    19.31,
@@ -979,6 +967,18 @@
    0,
    0,
    23
+  ],
+  [
+   "Dominick Posadni",
+   "Andycapped",
+   19.2,
+   32,
+   4,
+   2,
+   0,
+   0,
+   0,
+   15
   ],
   [
    "Tom Alletto",
@@ -995,8 +995,8 @@
   [
    "Christopher Welling",
    "One For The Ditch",
-   18.89,
-   36,
+   18.63,
+   40,
    12,
    1,
    0,
@@ -1115,8 +1115,8 @@
   [
    "Kayla Ross",
    "Andycapped",
-   14.92,
-   28,
+   14.88,
+   32,
    2,
    0,
    0,
@@ -1698,5 +1698,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-30T23:47:15Z"
+ "updated": "2026-12-31T06:49:37Z"
 }
