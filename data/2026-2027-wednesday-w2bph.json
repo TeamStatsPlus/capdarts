@@ -724,7 +724,7 @@
   },
   {
    "name": "Squishy Business",
-   "site": "Porto Roc",
+   "site": "Gameday",
    "captain": "Erika Mardo",
    "phone": "585-683-0675"
   },
@@ -1264,6 +1264,12 @@
    "address": "3024 E. Henrietta Rd, Rochester, NY 14467"
   },
   {
+   "name": "Gameday",
+   "machines": 5,
+   "phone": "",
+   "address": "730 Elmgrove Rd, Rochester, NY 14624"
+  },
+  {
    "name": "My Apartment Bar",
    "machines": 8,
    "phone": "585-865-0375",
@@ -1288,5 +1294,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2026-12-31T15:28:12Z"
+ "updated": "2026-12-31T21:57:53Z"
 }

@@ -650,21 +650,6 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "3 Guys And A Girl",
-   1.68,
-   36,
-   7,
-   15,
-   0,
-   0,
-   8,
-   2,
-   1,
-   0,
-   1
-  ],
-  [
    "Chebo Goodlife",
    "Goodlife",
    1.68,
@@ -678,6 +663,21 @@
    1,
    0,
    0
+  ],
+  [
+   "Robin Guerrieri",
+   "3 Guys And A Girl",
+   1.68,
+   36,
+   7,
+   15,
+   0,
+   0,
+   8,
+   2,
+   1,
+   0,
+   1
   ],
   [
    "Andrew Bochetto",
@@ -2110,5 +2110,5 @@
    "address": "630 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2026-12-30T23:46:21Z"
+ "updated": "2026-12-31T21:57:23Z"
 }
