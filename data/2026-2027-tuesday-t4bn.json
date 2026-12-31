@@ -166,22 +166,22 @@
  "improved": {
   "c": [
    [
-    "Greg Cotchiti",
-    "Peppers And Onions",
-    1.14,
-    1.21
-   ],
-   [
     "Christopher Welling",
     "Chicks And Dicks",
     1.59,
     1.66
    ],
    [
-    "Kevin Moses",
+    "Greg Cotchiti",
+    "Peppers And Onions",
+    1.14,
+    1.21
+   ],
+   [
+    "Zach Zeek Smith",
     "Is It In",
-    1.78,
-    1.84
+    2.27,
+    2.33
    ]
   ],
   "x": [
@@ -417,21 +417,6 @@
    0
   ],
   [
-   "Jose Santiago",
-   "Dartbags",
-   2.06,
-   33,
-   11,
-   9,
-   2,
-   0,
-   6,
-   8,
-   2,
-   0,
-   0
-  ],
-  [
    "Tyler Giorgione",
    "Trippin On Trips",
    2.06,
@@ -443,6 +428,21 @@
    7,
    1,
    0,
+   0,
+   0
+  ],
+  [
+   "Jose Santiago",
+   "Dartbags",
+   2.06,
+   33,
+   11,
+   9,
+   2,
+   0,
+   6,
+   8,
+   2,
    0,
    0
   ],
@@ -492,21 +492,6 @@
    0
   ],
   [
-   "Brad Paradise",
-   "Dartbags",
-   2.0,
-   33,
-   12,
-   15,
-   0,
-   0,
-   9,
-   1,
-   2,
-   0,
-   0
-  ],
-  [
    "Jasen Torres",
    "Trippin On Trips",
    2.0,
@@ -548,6 +533,21 @@
    8,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "Brad Paradise",
+   "Dartbags",
+   2.0,
+   33,
+   12,
+   15,
+   0,
+   0,
+   9,
+   1,
+   2,
    0,
    0
   ],
@@ -657,21 +657,6 @@
    0
   ],
   [
-   "Jake Preston",
-   "Show Your Tips",
-   1.82,
-   30,
-   6,
-   8,
-   0,
-   1,
-   7,
-   5,
-   1,
-   0,
-   1
-  ],
-  [
    "Chris Laloggia",
    "Fat Bastards",
    1.82,
@@ -700,6 +685,21 @@
    0,
    0,
    0
+  ],
+  [
+   "Jake Preston",
+   "Show Your Tips",
+   1.82,
+   30,
+   6,
+   8,
+   0,
+   1,
+   7,
+   5,
+   1,
+   0,
+   1
   ],
   [
    "Zack Fee",
@@ -747,21 +747,6 @@
    1
   ],
   [
-   "Jamie Rialdi",
-   "Show Your Tips",
-   1.74,
-   33,
-   5,
-   9,
-   0,
-   0,
-   8,
-   3,
-   1,
-   1,
-   0
-  ],
-  [
    "Rudy Latta",
    "Show Your Tips",
    1.74,
@@ -774,6 +759,21 @@
    1,
    0,
    0,
+   0
+  ],
+  [
+   "Jamie Rialdi",
+   "Show Your Tips",
+   1.74,
+   33,
+   5,
+   9,
+   0,
+   0,
+   8,
+   3,
+   1,
+   1,
    0
   ],
   [
@@ -822,21 +822,6 @@
    0
   ],
   [
-   "Brian Leach",
-   "Truckin Bulls",
-   1.67,
-   36,
-   7,
-   8,
-   0,
-   0,
-   4,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Jim Oneill",
    "Points And Pints",
    1.67,
@@ -862,6 +847,21 @@
    0,
    7,
    5,
+   2,
+   0,
+   0
+  ],
+  [
+   "Brian Leach",
+   "Truckin Bulls",
+   1.67,
+   36,
+   7,
+   8,
+   0,
+   0,
+   4,
+   3,
    2,
    0,
    0
@@ -1032,21 +1032,6 @@
    0
   ],
   [
-   "Jennifer Wright",
-   "Aiming Fluid",
-   1.43,
-   36,
-   6,
-   6,
-   1,
-   0,
-   3,
-   3,
-   0,
-   0,
-   0
-  ],
-  [
    "Kathy Bailey",
    "Chicks And Dicks",
    1.43,
@@ -1057,6 +1042,21 @@
    0,
    1,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Jennifer Wright",
+   "Aiming Fluid",
+   1.43,
+   36,
+   6,
+   6,
+   1,
+   0,
+   3,
+   3,
    0,
    0,
    0
@@ -1092,21 +1092,6 @@
    0
   ],
   [
-   "Rob Earl",
-   "Peppers And Onions",
-   1.38,
-   36,
-   3,
-   4,
-   0,
-   0,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Tricia Busardo",
    "Aiming Fluid",
    1.38,
@@ -1118,6 +1103,21 @@
    5,
    2,
    1,
+   0,
+   0
+  ],
+  [
+   "Rob Earl",
+   "Peppers And Onions",
+   1.38,
+   36,
+   3,
+   4,
+   0,
+   0,
+   8,
+   0,
+   0,
    0,
    0
   ],
@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   19.82,
-   36,
-   11,
-   2,
-   0,
-   0,
-   1,
-   18
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   19.82,
+   36,
+   11,
+   2,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2026-12-31T06:48:59Z"
+ "updated": "2026-12-31T15:27:54Z"
 }

@@ -369,21 +369,6 @@
    2
   ],
   [
-   "Nick Wahal",
-   "Ryans Renegades",
-   2.55,
-   24,
-   5,
-   4,
-   2,
-   0,
-   11,
-   7,
-   4,
-   0,
-   1
-  ],
-  [
    "Justin Burdett",
    "We Made The Cut",
    2.55,
@@ -397,6 +382,21 @@
    5,
    0,
    0
+  ],
+  [
+   "Nick Wahal",
+   "Ryans Renegades",
+   2.55,
+   24,
+   5,
+   4,
+   2,
+   0,
+   11,
+   7,
+   4,
+   0,
+   1
   ],
   [
    "Scott Ingham",
@@ -474,8 +474,8 @@
    0
   ],
   [
-   "JOSIE GILLETT",
-   "{Substitutes}",
+   "Joe Gillett",
+   "Fingerblasters",
    2.28,
    3,
    2,
@@ -884,8 +884,8 @@
    35
   ],
   [
-   "JOSIE GILLETT",
-   "{Substitutes}",
+   "Joe Gillett",
+   "Fingerblasters",
    19.39,
    4,
    0,
@@ -1201,7 +1201,20 @@
    "week": 11,
    "date": "2027-01-06",
    "note": "Use 12/16-12/30 for Makeups. ALL TEAMS HAVE A MATCH 1/6.",
-   "matches": []
+   "matches": [
+    [
+     "Fingerblasters",
+     "We Made The Cut"
+    ],
+    [
+     "Satchel Of Richards",
+     "Water Off"
+    ],
+    [
+     "Ryans Renegades",
+     "Bigg Darts"
+    ]
+   ]
   },
   {
    "week": 12,
@@ -1450,5 +1463,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2026-12-31T06:49:41Z"
+ "updated": "2026-12-31T15:28:44Z"
 }
