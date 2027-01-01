@@ -211,16 +211,16 @@
     1.76
    ],
    [
-    "Sean Crowell",
-    "The Dartbags",
-    2.1,
-    2.13
-   ],
-   [
     "Ken Azzarello",
     "Ones Are Closed",
     1.28,
     1.31
+   ],
+   [
+    "Kristin Southwick",
+    "Tintins",
+    1.42,
+    1.45
    ]
   ],
   "x": [
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Steve Bauman",
-   "Docs Crew",
-   2.19,
-   54,
-   15,
-   12,
-   0,
-   0,
-   9,
-   9,
-   8,
-   0,
-   2
-  ],
-  [
    "Neal Kenyon",
    "One Hole Off",
    2.19,
@@ -349,6 +334,21 @@
    3,
    0,
    1
+  ],
+  [
+   "Steve Bauman",
+   "Docs Crew",
+   2.19,
+   54,
+   15,
+   12,
+   0,
+   0,
+   9,
+   9,
+   8,
+   0,
+   2
   ],
   [
    "Kenny Williams",
@@ -606,21 +606,6 @@
    0
   ],
   [
-   "Tony Maiola",
-   "Docs Crew",
-   1.76,
-   6,
-   2,
-   4,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "Dustin Nelson",
    "TWINS",
    1.76,
@@ -633,6 +618,21 @@
    4,
    3,
    1,
+   0
+  ],
+  [
+   "Tony Maiola",
+   "Docs Crew",
+   1.76,
+   6,
+   2,
+   4,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
    0
   ],
   [
@@ -929,18 +929,6 @@
    45
   ],
   [
-   "Adam Martinez",
-   "Talk Darty To Me",
-   19.22,
-   63,
-   13,
-   6,
-   0,
-   0,
-   0,
-   42
-  ],
-  [
    "TJ Vay",
    "Tintins",
    19.22,
@@ -951,6 +939,18 @@
    0,
    0,
    15
+  ],
+  [
+   "Adam Martinez",
+   "Talk Darty To Me",
+   19.22,
+   63,
+   13,
+   6,
+   0,
+   0,
+   0,
+   42
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2027-01-01T11:25:06Z"
+ "updated": "2027-01-01T20:01:25Z"
 }

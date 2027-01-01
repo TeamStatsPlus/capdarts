@@ -192,16 +192,16 @@
  "improved": {
   "c": [
    [
-    "Dave Cortese",
-    "Off Target",
-    1.16,
-    1.2
-   ],
-   [
     "Randy Cook",
     "Money Shot",
     1.88,
     1.92
+   ],
+   [
+    "Dave Cortese",
+    "Off Target",
+    1.16,
+    1.2
    ],
    [
     "Dean Nicosia",
@@ -218,16 +218,16 @@
     20.75
    ],
    [
-    "Steve Strowbridge",
-    "Off Target",
-    16.19,
-    16.38
-   ],
-   [
     "Kevin Rowland",
     "Off Target",
     17.21,
     17.4
+   ],
+   [
+    "Steve Strowbridge",
+    "Off Target",
+    16.19,
+    16.38
    ]
   ]
  },
@@ -938,21 +938,6 @@
    0
   ],
   [
-   "Dave Vedro",
-   "Wired",
-   1.66,
-   6,
-   1,
-   0,
-   0,
-   0,
-   1,
-   1,
-   0,
-   1,
-   0
-  ],
-  [
    "Brian Wills",
    "Tegridy",
    1.66,
@@ -965,6 +950,21 @@
    2,
    0,
    0,
+   0
+  ],
+  [
+   "Dave Vedro",
+   "Wired",
+   1.66,
+   6,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
    0
   ],
   [
@@ -3168,5 +3168,5 @@
    "address": "2300 East Main St., Rochester, NY 14609"
   }
  ],
- "updated": "2027-01-01T11:25:34Z"
+ "updated": "2027-01-01T20:01:54Z"
 }

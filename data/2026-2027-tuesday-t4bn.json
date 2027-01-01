@@ -166,16 +166,16 @@
  "improved": {
   "c": [
    [
-    "Christopher Welling",
-    "Chicks And Dicks",
-    1.59,
-    1.66
-   ],
-   [
     "Greg Cotchiti",
     "Peppers And Onions",
     1.14,
     1.21
+   ],
+   [
+    "Christopher Welling",
+    "Chicks And Dicks",
+    1.59,
+    1.66
    ],
    [
     "Zach Zeek Smith",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2027-01-01T11:26:03Z"
+ "updated": "2027-01-01T20:02:26Z"
 }

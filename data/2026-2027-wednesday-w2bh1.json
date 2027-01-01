@@ -178,10 +178,10 @@
     1.96
    ],
    [
-    "Greg Poltorak",
-    "In Whiskey We Trust",
-    2.49,
-    2.51
+    "Jim Cox",
+    "Methodical Missers",
+    1.61,
+    1.63
    ]
   ],
   "x": [
@@ -342,21 +342,6 @@
    0
   ],
   [
-   "Zach Morgan",
-   "Two Furry Dudes",
-   1.77,
-   60,
-   19,
-   14,
-   0,
-   0,
-   11,
-   6,
-   2,
-   0,
-   0
-  ],
-  [
    "Vinny Cardinale",
    "Bull Shitters",
    1.77,
@@ -370,6 +355,21 @@
    1,
    0,
    1
+  ],
+  [
+   "Zach Morgan",
+   "Two Furry Dudes",
+   1.77,
+   60,
+   19,
+   14,
+   0,
+   0,
+   11,
+   6,
+   2,
+   0,
+   0
   ],
   [
    "Syrica Story",
@@ -1839,5 +1839,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2027-01-01T11:26:08Z"
+ "updated": "2027-01-01T20:02:32Z"
 }

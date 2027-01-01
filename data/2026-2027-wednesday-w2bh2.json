@@ -260,21 +260,6 @@
    0
   ],
   [
-   "Mike Ward",
-   "No Bulls Hit",
-   2.06,
-   6,
-   0,
-   5,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Chris Hughson",
    "Aiming Fluid Needed",
    2.06,
@@ -286,6 +271,21 @@
    12,
    5,
    3,
+   0,
+   0
+  ],
+  [
+   "Mike Ward",
+   "No Bulls Hit",
+   2.06,
+   6,
+   0,
+   5,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1306,5 +1306,5 @@
    "address": "213 Main St, E. Rochester, NY 14445"
   }
  ],
- "updated": "2027-01-01T11:26:13Z"
+ "updated": "2027-01-01T20:02:36Z"
 }
