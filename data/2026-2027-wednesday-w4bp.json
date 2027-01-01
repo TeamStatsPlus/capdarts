@@ -189,21 +189,6 @@
    0
   ],
   [
-   "James Samuelson",
-   "Satchel Of Richards",
-   3.01,
-   27,
-   12,
-   6,
-   5,
-   0,
-   19,
-   9,
-   8,
-   1,
-   2
-  ],
-  [
    "Justin Southwick",
    "Satchel Of Richards",
    3.01,
@@ -217,6 +202,21 @@
    8,
    0,
    0
+  ],
+  [
+   "James Samuelson",
+   "Satchel Of Richards",
+   3.01,
+   27,
+   12,
+   6,
+   5,
+   0,
+   19,
+   9,
+   8,
+   1,
+   2
   ],
   [
    "Cory Humphries",
@@ -1463,5 +1463,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2027-01-01T02:53:26Z"
+ "updated": "2027-01-01T11:26:45Z"
 }
