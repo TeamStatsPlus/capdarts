@@ -134,16 +134,16 @@
   ],
   "x": [
    [
-    "Tom Armstrong",
-    "Yearoff",
-    20.59,
-    21.26
-   ],
-   [
     "Matt Horst",
     "FTO",
     17.33,
     18.0
+   ],
+   [
+    "Tom Armstrong",
+    "Yearoff",
+    20.59,
+    21.26
    ],
    [
     "Peter Guerrieri",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2026-12-31T15:28:18Z"
+ "updated": "2027-01-01T02:53:05Z"
 }
