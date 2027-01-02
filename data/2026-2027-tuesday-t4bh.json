@@ -134,16 +134,16 @@
   ],
   "x": [
    [
-    "Scott Etter",
-    "Thunderbuddies",
-    24.02,
-    24.27
-   ],
-   [
     "Debbie Lillie",
     "Lady And The Tramps",
     14.14,
     14.39
+   ],
+   [
+    "Scott Etter",
+    "Thunderbuddies",
+    24.02,
+    24.27
    ],
    [
     "Brett Harling",
@@ -530,6 +530,21 @@
    0
   ],
   [
+   "Mitch Jag",
+   "Thats Bullshoot",
+   1.45,
+   6,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "Mike Lewis",
    "Gettin Looped",
    1.45,
@@ -555,21 +570,6 @@
    0,
    6,
    2,
-   0,
-   0,
-   0
-  ],
-  [
-   "Mitch Jag",
-   "Thats Bullshoot",
-   1.45,
-   6,
-   1,
-   2,
-   0,
-   0,
-   1,
-   1,
    0,
    0,
    0
@@ -2035,5 +2035,5 @@
    "address": "18 Bennington Green, Rochester, NY 14616"
   }
  ],
- "updated": "2027-01-01T20:02:21Z"
+ "updated": "2027-01-02T01:17:42Z"
 }

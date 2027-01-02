@@ -189,21 +189,6 @@
    0
   ],
   [
-   "Justin Southwick",
-   "Satchel Of Richards",
-   3.01,
-   30,
-   12,
-   6,
-   5,
-   0,
-   21,
-   16,
-   8,
-   0,
-   0
-  ],
-  [
    "James Samuelson",
    "Satchel Of Richards",
    3.01,
@@ -217,6 +202,21 @@
    8,
    1,
    2
+  ],
+  [
+   "Justin Southwick",
+   "Satchel Of Richards",
+   3.01,
+   30,
+   12,
+   6,
+   5,
+   0,
+   21,
+   16,
+   8,
+   0,
+   0
   ],
   [
    "Cory Humphries",
@@ -369,21 +369,6 @@
    2
   ],
   [
-   "Justin Burdett",
-   "We Made The Cut",
-   2.55,
-   30,
-   7,
-   8,
-   0,
-   0,
-   19,
-   7,
-   5,
-   0,
-   0
-  ],
-  [
    "Nick Wahal",
    "Ryans Renegades",
    2.55,
@@ -397,6 +382,21 @@
    4,
    0,
    1
+  ],
+  [
+   "Justin Burdett",
+   "We Made The Cut",
+   2.55,
+   30,
+   7,
+   8,
+   0,
+   0,
+   19,
+   7,
+   5,
+   0,
+   0
   ],
   [
    "Scott Ingham",
@@ -1463,5 +1463,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2027-01-01T11:26:45Z"
+ "updated": "2027-01-02T01:18:34Z"
 }
