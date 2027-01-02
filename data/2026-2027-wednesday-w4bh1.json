@@ -178,10 +178,10 @@
     1.51
    ],
    [
-    "Stephen Popowych",
-    "ProjectileDysfncion",
-    1.71,
-    1.77
+    "Jason Post",
+    "Struggle Bus",
+    1.22,
+    1.28
    ]
   ],
   "x": [
@@ -792,21 +792,6 @@
    0
   ],
   [
-   "Tyler Campbell",
-   "Throwgasms",
-   1.38,
-   3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Paul Double Deuces",
    "Double Deuces",
    1.38,
@@ -818,6 +803,21 @@
    0,
    0,
    1,
+   0,
+   0
+  ],
+  [
+   "Tyler Campbell",
+   "Throwgasms",
+   1.38,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -957,21 +957,6 @@
    0
   ],
   [
-   "Josh Ward",
-   "Squeekertips",
-   1.28,
-   3,
-   1,
-   1,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Ellen Post",
    "Closer To Zero",
    1.28,
@@ -998,6 +983,21 @@
    3,
    1,
    1,
+   0,
+   0
+  ],
+  [
+   "Josh Ward",
+   "Squeekertips",
+   1.28,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
    0,
    0
   ],
@@ -1152,21 +1152,6 @@
    0
   ],
   [
-   "Brandon Shampoe",
-   "Struggle Bus",
-   1.06,
-   15,
-   1,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Sylvan Hemingway",
    "Squeekertips",
    1.06,
@@ -1179,6 +1164,21 @@
    0,
    1,
    1,
+   0
+  ],
+  [
+   "Brandon Shampoe",
+   "Struggle Bus",
+   1.06,
+   15,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
    0
   ],
   [
@@ -1856,6 +1856,18 @@
    2
   ],
   [
+   "Chuck Hathaway",
+   "Closer To Zero",
+   14.19,
+   32,
+   5,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  [
    "John Brennan",
    "Emerald Society",
    14.19,
@@ -1878,18 +1890,6 @@
    0,
    0,
    2
-  ],
-  [
-   "Chuck Hathaway",
-   "Closer To Zero",
-   14.19,
-   32,
-   5,
-   0,
-   0,
-   0,
-   0,
-   7
   ],
   [
    "Mark Pelcher",
@@ -1928,18 +1928,6 @@
    3
   ],
   [
-   "Tanner Curtis",
-   "Closer To Zero",
-   14.01,
-   8,
-   3,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
    "Stephanie Carlson",
    "The Limp Wristers",
    14.01,
@@ -1950,6 +1938,18 @@
    0,
    0,
    2
+  ],
+  [
+   "Tanner Curtis",
+   "Closer To Zero",
+   14.01,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   [
    "Aaron Struggle Bus",
@@ -3138,5 +3138,5 @@
    "address": "127 Railroad St., Suite 120, Rochester, NY 14609"
   }
  ],
- "updated": "2027-01-02T01:18:17Z"
+ "updated": "2027-01-02T07:56:01Z"
 }

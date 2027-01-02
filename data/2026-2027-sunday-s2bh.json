@@ -211,16 +211,16 @@
     1.76
    ],
    [
+    "Ken Azzarello",
+    "Ones Are Closed",
+    1.28,
+    1.31
+   ],
+   [
     "Kristin Southwick",
     "Tintins",
     1.42,
     1.45
-   ],
-   [
-    "Claude Yeoumas",
-    "Brothas",
-    2.11,
-    2.14
    ]
   ],
   "x": [
@@ -561,21 +561,6 @@
    0
   ],
   [
-   "Donovan Caraballo",
-   "Talk Darty To Me",
-   1.81,
-   54,
-   11,
-   14,
-   0,
-   0,
-   11,
-   3,
-   2,
-   0,
-   0
-  ],
-  [
    "Dave Heschke",
    "Fing The Neighbors",
    1.81,
@@ -591,6 +576,21 @@
    0
   ],
   [
+   "Donovan Caraballo",
+   "Talk Darty To Me",
+   1.81,
+   54,
+   11,
+   14,
+   0,
+   0,
+   11,
+   3,
+   2,
+   0,
+   0
+  ],
+  [
    "Evan Caufield",
    "The Dartbags",
    1.8,
@@ -598,6 +598,21 @@
    1,
    2,
    1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "Tony Maiola",
+   "Docs Crew",
+   1.76,
+   6,
+   2,
+   4,
+   0,
    0,
    0,
    1,
@@ -618,21 +633,6 @@
    4,
    3,
    1,
-   0
-  ],
-  [
-   "Tony Maiola",
-   "Docs Crew",
-   1.76,
-   6,
-   2,
-   4,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
    0
   ],
   [
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2027-01-02T01:16:44Z"
+ "updated": "2027-01-02T07:54:37Z"
 }

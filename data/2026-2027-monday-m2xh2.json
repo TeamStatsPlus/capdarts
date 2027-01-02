@@ -126,10 +126,10 @@
     2.39
    ],
    [
-    "Mike Infantino",
-    "Galactic Platypus",
-    2.69,
-    2.7
+    "Zach Baker",
+    "APA",
+    2.44,
+    2.45
    ]
   ],
   "x": [
@@ -260,21 +260,6 @@
    1
   ],
   [
-   "Todd Guichard",
-   "ApologiseNow",
-   2.39,
-   66,
-   13,
-   12,
-   0,
-   0,
-   19,
-   12,
-   6,
-   0,
-   0
-  ],
-  [
    "Will Zimmer",
    "Game Of Throws",
    2.39,
@@ -286,6 +271,21 @@
    31,
    11,
    8,
+   0,
+   0
+  ],
+  [
+   "Todd Guichard",
+   "ApologiseNow",
+   2.39,
+   66,
+   13,
+   12,
+   0,
+   0,
+   19,
+   12,
+   6,
    0,
    0
   ],
@@ -320,21 +320,6 @@
    0
   ],
   [
-   "Mian Saladeen",
-   "ApologiseNow",
-   2.15,
-   66,
-   12,
-   13,
-   1,
-   0,
-   24,
-   3,
-   2,
-   1,
-   1
-  ],
-  [
    "Matt Ferugia",
    "APA",
    2.15,
@@ -348,6 +333,21 @@
    7,
    0,
    0
+  ],
+  [
+   "Mian Saladeen",
+   "ApologiseNow",
+   2.15,
+   66,
+   12,
+   13,
+   1,
+   0,
+   24,
+   3,
+   2,
+   1,
+   1
   ],
   [
    "Rowdy Woodworth",
@@ -1204,5 +1204,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2027-01-02T01:17:08Z"
+ "updated": "2027-01-02T07:54:59Z"
 }

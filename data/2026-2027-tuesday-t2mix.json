@@ -694,21 +694,6 @@
    0
   ],
   [
-   "Grace Maracle",
-   "Big And Little",
-   1.73,
-   60,
-   10,
-   19,
-   0,
-   0,
-   15,
-   4,
-   4,
-   0,
-   1
-  ],
-  [
    "Carol Bartell",
    "Wags To Richs",
    1.73,
@@ -720,6 +705,21 @@
    16,
    8,
    1,
+   0,
+   1
+  ],
+  [
+   "Grace Maracle",
+   "Big And Little",
+   1.73,
+   60,
+   10,
+   19,
+   0,
+   0,
+   15,
+   4,
+   4,
    0,
    1
   ],
@@ -769,21 +769,6 @@
    0
   ],
   [
-   "James Shell",
-   "Dartaholicz",
-   1.45,
-   66,
-   14,
-   2,
-   0,
-   0,
-   9,
-   5,
-   4,
-   0,
-   1
-  ],
-  [
    "Alyssa Ham",
    "Highmark Hitters",
    1.45,
@@ -797,6 +782,21 @@
    1,
    0,
    0
+  ],
+  [
+   "James Shell",
+   "Dartaholicz",
+   1.45,
+   66,
+   14,
+   2,
+   0,
+   0,
+   9,
+   5,
+   4,
+   0,
+   1
   ],
   [
    "Julie DiGrazia",
@@ -2181,5 +2181,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2027-01-02T01:17:30Z"
+ "updated": "2027-01-02T07:55:19Z"
 }

@@ -126,10 +126,10 @@
     1.48
    ],
    [
-    "Brent Ayers",
-    "OGs",
-    2.2,
-    2.24
+    "Dennis Manning",
+    "Almost There",
+    1.3,
+    1.34
    ]
   ],
   "x": [
@@ -185,12 +185,12 @@
    0
   ],
   [
-   "Jojo Goodrell",
-   "Gameday",
+   "Jeff Every",
+   "FTO",
    2.42,
    3,
    1,
-   1,
+   2,
    1,
    0,
    1,
@@ -200,12 +200,12 @@
    0
   ],
   [
-   "Jeff Every",
-   "FTO",
+   "Jojo Goodrell",
+   "Gameday",
    2.42,
    3,
    1,
-   2,
+   1,
    1,
    0,
    1,
@@ -590,21 +590,6 @@
    0
   ],
   [
-   "Robin Guerrieri",
-   "Gameday",
-   1.69,
-   3,
-   0,
-   2,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Tom Clonch",
    "Almost There",
    1.69,
@@ -618,6 +603,21 @@
    0,
    1,
    1
+  ],
+  [
+   "Robin Guerrieri",
+   "Gameday",
+   1.69,
+   3,
+   0,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ],
   [
    "Jim Gates",
@@ -1969,5 +1969,5 @@
    "address": "989 S Clinton Ave., Rochester, NY 14620"
   }
  ],
- "updated": "2027-01-02T01:18:10Z"
+ "updated": "2027-01-02T07:55:54Z"
 }
