@@ -211,16 +211,16 @@
     1.76
    ],
    [
+    "Sean Crowell",
+    "The Dartbags",
+    2.1,
+    2.13
+   ],
+   [
     "Ken Azzarello",
     "Ones Are Closed",
     1.28,
     1.31
-   ],
-   [
-    "Kristin Southwick",
-    "Tintins",
-    1.42,
-    1.45
    ]
   ],
   "x": [
@@ -321,21 +321,6 @@
    1
   ],
   [
-   "Neal Kenyon",
-   "One Hole Off",
-   2.19,
-   66,
-   22,
-   25,
-   0,
-   0,
-   16,
-   8,
-   3,
-   0,
-   1
-  ],
-  [
    "Steve Bauman",
    "Docs Crew",
    2.19,
@@ -349,6 +334,21 @@
    8,
    0,
    2
+  ],
+  [
+   "Neal Kenyon",
+   "One Hole Off",
+   2.19,
+   66,
+   22,
+   25,
+   0,
+   0,
+   16,
+   8,
+   3,
+   0,
+   1
   ],
   [
    "Kenny Williams",
@@ -2285,5 +2285,5 @@
    "address": "510 Monroe Ave, Rochester, NY 14607"
   }
  ],
- "updated": "2027-01-02T07:54:37Z"
+ "updated": "2027-01-02T15:28:59Z"
 }

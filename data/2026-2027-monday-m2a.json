@@ -533,21 +533,6 @@
    1
   ],
   [
-   "Amy DeBruyne",
-   "Dirty Kids MFWs",
-   2.54,
-   80,
-   8,
-   14,
-   3,
-   0,
-   39,
-   18,
-   9,
-   0,
-   2
-  ],
-  [
    "William Lupiani",
    "The Regulators",
    2.54,
@@ -561,6 +546,21 @@
    7,
    1,
    0
+  ],
+  [
+   "Amy DeBruyne",
+   "Dirty Kids MFWs",
+   2.54,
+   80,
+   8,
+   14,
+   3,
+   0,
+   39,
+   18,
+   9,
+   0,
+   2
   ],
   [
    "Anthony Nesci",
@@ -634,18 +634,6 @@
    11
   ],
   [
-   "Taylor Bennett",
-   "IGY6",
-   29.97,
-   7,
-   0,
-   7,
-   0,
-   0,
-   0,
-   9
-  ],
-  [
    "Alex Brant",
    "RCE",
    29.97,
@@ -656,6 +644,18 @@
    1,
    14,
    96
+  ],
+  [
+   "Taylor Bennett",
+   "IGY6",
+   29.97,
+   7,
+   0,
+   7,
+   0,
+   0,
+   0,
+   9
   ],
   [
    "Steve Dailor",
@@ -1672,5 +1672,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2027-01-01T20:01:37Z"
+ "updated": "2027-01-02T15:29:10Z"
 }

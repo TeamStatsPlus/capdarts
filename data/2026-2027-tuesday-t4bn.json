@@ -1394,18 +1394,6 @@
    26
   ],
   [
-   "Alex Riley",
-   "New Wave",
-   19.82,
-   36,
-   11,
-   2,
-   0,
-   0,
-   1,
-   18
-  ],
-  [
    "Scott Stipulski",
    "Chicks And Dicks",
    19.82,
@@ -1416,6 +1404,18 @@
    0,
    1,
    17
+  ],
+  [
+   "Alex Riley",
+   "New Wave",
+   19.82,
+   36,
+   11,
+   2,
+   0,
+   0,
+   1,
+   18
   ],
   [
    "Mike Bisig",
@@ -2850,5 +2850,5 @@
    "address": "428 Manitou Rd., Hilton, NY 14468"
   }
  ],
- "updated": "2027-01-02T07:55:33Z"
+ "updated": "2027-01-02T15:29:53Z"
 }

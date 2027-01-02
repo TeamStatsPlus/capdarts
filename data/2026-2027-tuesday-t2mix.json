@@ -230,10 +230,10 @@
     2.54
    ],
    [
-    "Sue Dalton",
-    "Ya Know What I Mean",
-    1.71,
-    1.74
+    "Grace Maracle",
+    "Big And Little",
+    1.7,
+    1.73
    ]
   ],
   "x": [
@@ -694,21 +694,6 @@
    0
   ],
   [
-   "Carol Bartell",
-   "Wags To Richs",
-   1.73,
-   72,
-   13,
-   21,
-   0,
-   0,
-   16,
-   8,
-   1,
-   0,
-   1
-  ],
-  [
    "Grace Maracle",
    "Big And Little",
    1.73,
@@ -720,6 +705,21 @@
    15,
    4,
    4,
+   0,
+   1
+  ],
+  [
+   "Carol Bartell",
+   "Wags To Richs",
+   1.73,
+   72,
+   13,
+   21,
+   0,
+   0,
+   16,
+   8,
+   1,
    0,
    1
   ],
@@ -769,21 +769,6 @@
    0
   ],
   [
-   "Alyssa Ham",
-   "Highmark Hitters",
-   1.45,
-   72,
-   14,
-   24,
-   0,
-   0,
-   10,
-   8,
-   1,
-   0,
-   0
-  ],
-  [
    "James Shell",
    "Dartaholicz",
    1.45,
@@ -797,6 +782,21 @@
    4,
    0,
    1
+  ],
+  [
+   "Alyssa Ham",
+   "Highmark Hitters",
+   1.45,
+   72,
+   14,
+   24,
+   0,
+   0,
+   10,
+   8,
+   1,
+   0,
+   0
   ],
   [
    "Julie DiGrazia",
@@ -1116,18 +1116,6 @@
    4
   ],
   [
-   "Jason Miles",
-   "Drunken Squids",
-   17.78,
-   77,
-   16,
-   6,
-   0,
-   0,
-   3,
-   66
-  ],
-  [
    "Robyn Ralston",
    "Sprinkles On Top",
    17.78,
@@ -1138,6 +1126,18 @@
    0,
    0,
    55
+  ],
+  [
+   "Jason Miles",
+   "Drunken Squids",
+   17.78,
+   77,
+   16,
+   6,
+   0,
+   0,
+   3,
+   66
   ],
   [
    "Mark Dalberth",
@@ -2181,5 +2181,5 @@
    "address": "4670 Dewey Ave, Rochester, NY 14612"
   }
  ],
- "updated": "2027-01-02T07:55:19Z"
+ "updated": "2027-01-02T15:29:37Z"
 }

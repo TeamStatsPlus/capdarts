@@ -178,10 +178,10 @@
     1.96
    ],
    [
-    "Adam Deutsch",
+    "Jim Cox",
     "Methodical Missers",
-    1.98,
-    2.0
+    1.61,
+    1.63
    ]
   ],
   "x": [
@@ -372,21 +372,6 @@
    0
   ],
   [
-   "John Tubiolo",
-   "Bull Shitters",
-   1.74,
-   6,
-   2,
-   2,
-   0,
-   0,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Syrica Story",
    "Two Girls One Bull",
    1.74,
@@ -398,6 +383,21 @@
    7,
    3,
    1,
+   0,
+   0
+  ],
+  [
+   "John Tubiolo",
+   "Bull Shitters",
+   1.74,
+   6,
+   2,
+   2,
+   0,
+   0,
+   3,
+   0,
+   0,
    0,
    0
   ],
@@ -1839,5 +1839,5 @@
    "address": "49 N Main St, Fairport, NY 14610"
   }
  ],
- "updated": "2027-01-02T07:55:39Z"
+ "updated": "2027-01-02T15:29:57Z"
 }
